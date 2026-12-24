@@ -534,3 +534,75 @@ footer a:hover { color: var(--green); }
   .hero { padding: 48px 0 32px; }
   .farm-showcase { padding: 22px; }
 }
+/* YouTube Course Banner */
+.yt-banner {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 24px;
+  align-items: center;
+  background: linear-gradient(135deg, rgba(255, 0, 51, 0.16), rgba(255, 255, 255, 0.04) 60%, rgba(46, 204, 113, 0.10));
+  border: 1px solid rgba(255, 0, 51, 0.35);
+  border-radius: 24px;
+  padding: 30px;
+}
+
+.yt-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: rgba(255, 0, 51, 0.2);
+  border: 1px solid rgba(255, 0, 51, 0.42);
+  color: #ff99ad;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.yt-banner h3 {
+  font-size: clamp(1.45rem, 3vw, 1.95rem);
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.yt-banner p {
+  color: #e4ece8;
+  font-size: 0.95rem;
+  margin-bottom: 18px;
+}
+
+.btn-yt {
+  background: linear-gradient(135deg, #ff1f4b, #cc0029);
+  color: #ffffff;
+  box-shadow: 0 8px 24px rgba(255, 0, 51, 0.3);
+}
+
+.yt-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.yt-stat-box {
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 18px 14px;
+  text-align: center;
+}
+
+.yt-stat-box strong {
+  display: block;
+  font-size: 1.65rem;
+  color: #ffffff;
+}
+
+.yt-stat-box span {
+  font-size: 0.8rem;
+  color: #b7c9c1;
+}
+
+@media (max-width: 780px) {
+  .yt-banner { grid-template-columns: 1fr; padding: 22px; }
+}
