@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tech With Waqar (@WaqarTechAI) — 26 Free AI, App Building &amp; 3D Cartoon Courses</title>
+  <meta name="description" content="Watch 26 free Urdu &amp; English tutorials on Tech With Waqar (@WaqarTechAI). Learn how to build Android apps &amp; games on mobile with Flutter, FlutLab, Google AI Studio, DeepSeek AI, Back4App, AdMob, Play Console AAB fixes, Prompt Engineering &amp; 3D Cartoon Videos." />
+  <meta name="keywords" content="Tech With Waqar, WaqarTechAI, mobile se app kaise banaye, FlutLab AAB build error fix, DeepSeek API Flutter Urdu, AdMob in Flutter FlutLab, Google AI Studio Back4App, 3D cartoon video AI Urdu, Prompt Engineering Urdu course" />
+  <meta name="author" content="Tech With Waqar / Ajm Apps" />
+  <link rel="canonical" href="https://ajmapps.github.io/courses.html" />
+
+  <link rel="icon" type="image/png" href="icons/logo.png" />
+  <link rel="apple-touch-icon" href="icons/logo.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Tech With Waqar (@WaqarTechAI) — Free AI &amp; Mobile App Courses" />
+  <meta property="og:description" content="26 free step-by-step courses covering AI app building on mobile, DeepSeek AI, AdMob, Play Console, 3D Cartoon animation &amp; Prompt Engineering." />
+  <meta property="og:url" content="https://ajmapps.github.io/courses.html" />
+  <meta property="og:image" content="https://ajmapps.github.io/icons/logo.png" />
+
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .brand-mark { overflow: hidden; padding: 0; }
+    .brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
+    .courses-hero { padding: 44px 0 24px; }
+    .breadcrumb { font-size: 0.85rem; color: var(--muted); margin-bottom: 18px; }
+    .breadcrumb a:hover { color: #ff6b81; }
+    .yt-hero-box {
+      background: linear-gradient(135deg, rgba(255, 0, 51, 0.18), rgba(16, 185, 129, 0.10) 60%, rgba(56, 189, 248, 0.10));
+      border: 1px solid rgba(255, 0, 51, 0.38);
+      border-radius: 26px; padding: 30px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.36);
+    }
+    .yt-hero-box h1 { font-size: clamp(1.7rem, 4vw, 2.5rem); margin: 10px 0 10px; line-height: 1.18; }
+    .yt-hero-box p { color: #e6efeb; max-width: 740px; margin-bottom: 18px; }
+    .btn-yt {
+      background: linear-gradient(135deg, #ff1f4b, #cc0029);
+      color: #ffffff;
+      box-shadow: 0 8px 24px rgba(255, 0, 51, 0.32);
+    }
+    .quick-stats {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 12px; margin-top: 22px;
+    }
+    .qs {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 14px 12px; text-align: center;
+    }
+    .qs strong { display: block; font-size: 1.3rem; color: #ff8099; }
+    .qs span { font-size: 0.78rem; color: var(--muted); }
+    .toolbar {
+      display: flex; flex-wrap: wrap; justify-content: space-between;
+      align-items: center; gap: 14px; margin-bottom: 18px;
+    }
+    .search-input {
+      flex: 1; min-width: 220px; max-width: 340px;
+      padding: 10px 14px; border-radius: 12px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text); font-size: 0.92rem;
+    }
+    .search-input::placeholder { color: var(--muted); }
+    .course-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 16px;
+    }
+    .course-card {
+      background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.025));
+      border: 1px solid var(--border); border-radius: 18px; padding: 20px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .course-card:hover { transform: translateY(-3px); border-color: rgba(255, 77, 109, 0.48); }
+    .course-cat {
+      display: inline-block; font-size: 0.72rem; font-weight: 700;
+      padding: 3px 10px; border-radius: 999px; margin-bottom: 8px;
+    }
+    .cat-app { background: rgba(46, 204, 113, 0.16); color: #86efac; }
+    .cat-ai { background: rgba(56, 189, 248, 0.16); color: #7dd3fc; }
+    .cat-3d { background: rgba(244, 180, 0, 0.18); color: #fde047; }
+    .cat-grow { background: rgba(255, 0, 51, 0.18); color: #ff99ad; }
+    .course-card h3 { font-size: 0.98rem; line-height: 1.38; margin-bottom: 6px; }
+    .course-date { font-size: 0.78rem; color: var(--muted); }
+    .count-note { font-size: 0.85rem; color: #86efac; font-weight: 600; margin-bottom: 14px; }
+    .playlist-box {
+      background: linear-gradient(135deg, rgba(244, 180, 0, 0.13), rgba(255, 0, 51, 0.10));
+      border: 1px solid rgba(244, 180, 0, 0.34);
+      border-radius: 22px; padding: 26px;
+      display: flex; flex-wrap: wrap; justify-content: space-between;
+      align-items: center; gap: 18px;
+    }
+    .nav-links { flex-wrap: wrap; justify-content: flex-end; }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Tech With Waqar — Free AI, App Building & 3D Cartoon Courses",
+    "url": "https://ajmapps.github.io/courses.html",
+    "description": "Directory of 26 free Urdu and English YouTube courses on Tech With Waqar (@WaqarTechAI) teaching mobile app development, FlutLab, DeepSeek AI, Back4App, AdMob, Prompt Engineering, and 3D AI Cartoon animation.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Ajm Apps",
+      "url": "https://ajmapps.github.io/",
+      "sameAs": [
+        "https://www.youtube.com/@WaqarTechAI"
+      ]
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="https://ajmapps.github.io/">
+        <span class="brand-mark"><img src="icons/logo.png" alt="Ajm Apps Logo" onerror="this.parentNode.innerHTML='A'" /></span>
+        <div>Ajm <span>Apps</span></div>
+      </a>
+      <nav class="nav-links">
+        <a href="https://ajmapps.github.io/">Home</a>
+        <a href="https://ajmapps.github.io/#live-apps">Live Apps</a>
+        <a href="https://ajmapps.github.io/#smart-farm">3D Farm</a>
+        <a href="privacy-policy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="courses-hero">
+      <div class="breadcrumb"><a href="https://ajmapps.github.io/">Home</a> / Free Courses (Tech With Waqar)</div>
+
+      <div class="yt-hero-box">
+        <span class="badge" style="background: rgba(255,0,51,0.2); color: #ff99ad; border: 1px solid rgba(255,0,51,0.4);">&#9654; Official YouTube Library &bull; @WaqarTechAI</span>
+        <h1>Tech With Waqar — Free Courses &amp; Tutorials</h1>
+        <p>Learn how to build <strong>Android apps &amp; games on your mobile phone (no laptop needed)</strong>, integrate <strong>DeepSeek AI, Back4App &amp; AdMob</strong>, fix Play Console AAB errors, master <strong>Prompt Engineering</strong>, and create <strong>3D Cartoon Videos with Free AI</strong>—step-by-step in Urdu, Hindi &amp; English.</p>
+        <div class="hero-actions" style="justify-content: flex-start;">
+          <a class="btn btn-yt" href="https://www.youtube.com/@WaqarTechAI" target="_blank" rel="noopener noreferrer">&#9654; Subscribe on YouTube</a>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/playlists" target="_blank" rel="noopener noreferrer">Browse Playlists</a>
+        </div>
+      </div>
+
+      <div class="quick-stats">
+        <div class="qs"><strong>26</strong><span>Public Tutorials</span></div>
+        <div class="qs"><strong>11</strong><span>App &amp; Game Guides</span></div>
+        <div class="qs"><strong>9</strong><span>3D Cartoon AI</span></div>
+        <div class="qs"><strong>4</strong><span>DeepSeek &amp; Back4App</span></div>
+        <div class="qs"><strong>100%</strong><span>Free to Watch</span></div>
+      </div>
+    </section>
+
+    <!-- Featured Playlist -->
+    <section style="padding: 20px 0;">
+      <div class="playlist-box">
+        <div>
+          <span class="badge badge-star">&#x1F3AC; Featured Playlist &bull; 8 Videos</span>
+          <h2 style="font-size: 1.35rem; margin: 4px 0;">Learn 3D Cartoon Videos with Free AI</h2>
+          <p style="color: var(--muted); font-size: 0.92rem; max-width: 600px;">Complete Urdu/English series covering 3D Disney/Pixar-style stories, kids cartoon songs, vegetable moral stories, AI storytelling, and cinematic AI Shorts right from mobile.</p>
+        </div>
+        <a class="btn btn-gold" href="https://www.youtube.com/@WaqarTechAI/playlists" target="_blank" rel="noopener noreferrer">Open Playlist on YouTube</a>
+      </div>
+    </section>
+
+    <!-- Full Course Library with Filter & Search -->
+    <section id="library">
+      <div class="section-head">
+        <h2>Complete Course &amp; Tutorial Library</h2>
+        <p>Filter by topic or search keywords like <em>FlutLab, DeepSeek, AAB, AdMob, Ludo, Cartoon,</em> or <em>Urdu</em>.</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="Filter courses">
+          <button class="filter-btn active" data-filter="all">All (26)</button>
+          <button class="filter-btn" data-filter="app">Apps &amp; Games (11)</button>
+          <button class="filter-btn" data-filter="ai">DeepSeek &amp; AI Apps (4)</button>
+          <button class="filter-btn" data-filter="3d">3D Cartoon AI (9)</button>
+          <button class="filter-btn" data-filter="grow">Prompting &amp; YouTube (2)</button>
+        </div>
+        <input type="search" id="course-search" class="search-input" placeholder="Search courses (e.g. DeepSeek, AAB, Ludo)..." aria-label="Search courses" />
+      </div>
+
+      <div class="count-note" id="course-count">Showing all 26 courses</div>
+
+      <div class="course-grid" id="course-grid">
+        <!-- Apps & Games Building (11) -->
+        <article class="course-card" data-cat="app">
+          <div><span class="course-cat cat-app">App &amp; Game Building</span><h3>Google AI Studio Tutorial Latest | Mobile Se 3D App Banayein &amp; Play Store Pe Dalein</h3><div class="course-date">Published Dec 16, 2026</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=Mobile+Se+3D+App+Banayein" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <article class="course-card" data-cat="app">
+          <div><span class="course-cat cat-app">App &amp; Game Building</span><h3>How to Make Ludo Game Using AI | Mobile Se Game Banayein (Google AI Studio &amp; FlutLab)</h3><div class="course-date">Published Dec 1, 2026</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=How+to+Make+Ludo+Game+Using+AI" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <article class="course-card" data-cat="app">
+          <div><span class="course-cat cat-app">App &amp; Game Building</span><h3>How to Add AdMob Ads in Flutter App | Mobile Se Earning Karein (FlutLab)</h3><div class="course-date">Published Nov 24, 2026</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=How+to+Add+AdMob+Ads+in+Flutter+App" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <article class="course-card" data-cat="app">
+          <div><span class="course-cat cat-app">App &amp; Game Building</span><h3>How to Make Android Games Using AI | Mobile Se Game Banayein (FlutLab &amp; Gemini)</h3><div class="course-date">Published Nov 21, 2026</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=How+to+Make+Android+Games+Using+AI" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <article class="course-card" data-cat="app">
+          <div><span class="course-cat cat-app">App &amp; Game Building</span><h3>Fix FlutLab AAB Build Error &amp; Update App on Google Play Console (100% Mobile Guide)</h3><div class="course-date">Published Oct 2, 2026</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=Fix+FlutLab+AAB+Build+Error" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <article class="course-card" data-cat="app">
+          <div><span class="course-cat cat-app">App &amp; Game Building</span><h3>How to Make an App with AI! Easy AI Coding | How to Create APK Using AI &amp; Publish</h3><div class="course-date">Published Sep 30, 2026</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=How+to+Make+an+App+with+AI+Easy+AI+Coding" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <article class="course-card" data-cat="app">
+          <div><span class="course-cat cat-app">App &amp; Game Building</span><h3>How to Build an App with AI | How to Make App in Mobile (Flutter &amp; Google AI Studio)</h3><div class="course-date">Published Sep 25, 2026</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=How+to+Build+an+App+with+AI+Flutter" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <article class="course-card" data-cat="app">
+          <div><span class="course-cat cat-app">App &amp; Game Building</span><h3>Bina Laptop Mobile Se App Update Karein! | FlutLab to Play Console .aab Guide</h3><div class="course-date">Published Sep 20, 2026</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=Bina+Laptop+Mobile+Se+App+Update" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <article class="course-card" data-cat="app">
+          <div><span class="course-cat cat-app">App &amp; Game Building</span><h3>How to Make App for Android in Mobile with Coding | Google AI Studio &amp; Gemini (Part 1)</h3><div class="course-date">Published Sep 11, 2026</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=App+for+Android+in+Mobile+with+Coding" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <article class="course-card" data-cat="app">
+          <div><span class="course-cat cat-app">App &amp; Game Building</span><h3>Upgrade Your Flutter App to 20 Animals with AI! | FlutLab &amp; Gemini AI (Part 2)</h3><div class="course-date">Published Sep 1, 2026</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=Upgrade+Your+Flutter+App+to+20+Animals" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <article class="course-card" data-cat="app">
+          <div><span class="course-cat cat-app">App &amp; Game Building</span><h3>Bina Coding AI Se Android App Banayein! | Flutter &amp; FlutLab Tutorial (Part 1)</h3><div class="course-date">Published Aug 26, 2026</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=Bina+Coding+AI+Se+Android+App" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <!-- DeepSeek & AI Apps (4) -->
+        <article class="course-card" data-cat="ai">
+          <div><span class="course-cat cat-ai">DeepSeek &amp; AI Apps</span><h3>Mobile Se AI App Kaise Banayein (DeepSeek Urdu Tutorial) Part 1</h3><div class="course-date">Published Sep 7, 2026</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=DeepSeek+Urdu+Tutorial" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <article class="course-card" data-cat="ai">
+          <div><span class="course-cat cat-ai">DeepSeek &amp; AI Apps</span><h3>Build ChatGPT Clone with DeepSeek API &amp; Flutter | FlutLab Tutorial (Urdu/Hindi)</h3><div class="course-date">Published Sep 3, 2026</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=Build+ChatGPT+Clone+DeepSeek" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <article class="course-card" data-cat="ai">
+          <div><span class="course-cat cat-ai">DeepSeek &amp; AI Apps</span><h3>Make Your Own AI App on Your Phone with FlutLab.io &amp; DeepSeek API (Part 1)</h3><div class="course-date">Published Aug 22, 2026</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=Make+Your+Own+AI+App+DeepSeek+API" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <article class="course-card" data-cat="ai">
+          <div><span class="course-cat cat-ai">DeepSeek &amp; AI Apps</span><h3>How to Make &lsquo;AI Image Generator&rsquo; App in Flutter | Google AI Studio &amp; Back4App</h3><div class="course-date">Published Aug 20, 2026</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=AI+Image+Generator+Back4App" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <!-- 3D Cartoon Videos & AI Animation (9) -->
+        <article class="course-card" data-cat="3d">
+          <div><span class="course-cat cat-3d">3D Cartoon AI</span><h3>How to Make AI Cartoon Video on Android | 3D Video Making App Tutorial</h3><div class="course-date">Published Sep 16, 2026 &bull; Playlist</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=AI+Cartoon+Video+on+Android" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <article class="course-card" data-cat="3d">
+          <div><span class="course-cat cat-3d">3D Cartoon AI</span><h3>How to Make 3D Animated Stories with Free AI | Google AI Studio Tutorial</h3><div class="course-date">Published Sep 13, 2026 &bull; Playlist</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=3D+Animated+Stories+Free+AI" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <article class="course-card" data-cat="3d">
+          <div><span class="course-cat cat-3d">3D Cartoon AI</span><h3>How to Make 3D Kids Cartoon Song with Free AI | AI Cartoon Video Making Course</h3><div class="course-date">Published Sep 9, 2026 &bull; Playlist</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=3D+Kids+Cartoon+Song+Free+AI" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <article class="course-card" data-cat="3d">
+          <div><span class="course-cat cat-3d">3D Cartoon AI</span><h3>AI Se 3D Kids Videos Aur Android App Banayein (Step-by-Step Urdu)</h3><div class="course-date">Published Aug 24, 2026 &bull; Playlist</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=AI+Se+3D+Kids+Videos+Aur+Android+App" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <article class="course-card" data-cat="3d">
+          <div><span class="course-cat cat-3d">3D Cartoon AI</span><h3>Create 3D Animated Long Moral Stories with ChatGPT &amp; Gemini AI</h3><div class="course-date">Published Aug 18, 2026 &bull; Playlist</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=3D+Animated+Long+Moral+Stories" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <article class="course-card" data-cat="3d">
+          <div><span class="course-cat cat-3d">3D Cartoon AI</span><h3>How to Make 3D Cartoon Videos on Mobile | AI Storytelling Tutorial (2-Min Course)</h3><div class="course-date">Published Aug 15, 2026 &bull; Playlist</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=AI+Storytelling+Tutorial+2-Min" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <article class="course-card" data-cat="3d">
+          <div><span class="course-cat cat-3d">3D Cartoon AI</span><h3>How to Create 3D Vegetable Cartoon Stories with AI | Urdu Tutorial Part 1</h3><div class="course-date">Published Jul 13, 2026 &bull; Playlist</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=3D+Vegetable+Cartoon+Stories" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <article class="course-card" data-cat="3d">
+          <div><span class="course-cat cat-3d">3D Cartoon AI</span><h3>YouTube AI Playground Complete Tutorial (Step-by-Step Guide) | Urdu Tutorial</h3><div class="course-date">Published Jun 28, 2026</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=YouTube+AI+Playground+Complete+Tutorial" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <article class="course-card" data-cat="3d">
+          <div><span class="course-cat cat-3d">3D Cartoon AI</span><h3>How to Make Cinematic Historical AI Shorts &amp; Earn Money | Urdu Tutorial (Part 1)</h3><div class="course-date">Published Jun 15, 2026 &bull; Playlist</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=Cinematic+Historical+AI+Shorts" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <!-- Prompt Engineering & YouTube Growth (2) -->
+        <article class="course-card" data-cat="grow">
+          <div><span class="course-cat cat-grow">YouTube Growth</span><h3>YouTube Channel Kaise Banaye Aur Sahi Category Kaise Chune? | 0 Se 100K Full Course</h3><div class="course-date">Published Aug 30, 2026</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=0+Se+100K+Full+Course" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+
+        <article class="course-card" data-cat="grow">
+          <div><span class="course-cat cat-grow">Prompt Engineering</span><h3>Class 01: Mobile Se AI Seekhein | Complete Prompt Engineering Course in Urdu</h3><div class="course-date">Published Aug 28, 2026</div></div>
+          <a class="btn btn-outline" href="https://www.youtube.com/@WaqarTechAI/search?query=Complete+Prompt+Engineering+Course+Urdu" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Cross-link to Live Apps -->
+    <section>
+      <div class="section-head">
+        <h2>Explore Apps Built by Ajm Apps</h2>
+        <p>See the real live Google Play apps powered by these workflows:</p>
+      </div>
+      <div class="hero-actions" style="justify-content: flex-start;">
+        <a class="btn btn-outline" href="apps/kids-abc.html">Kids ABC: Urdu Qaida &amp; 123</a>
+        <a class="btn btn-outline" href="apps/ai-assistant.html">AI Assistant: Smart Chatbot</a>
+        <a class="btn btn-outline" href="apps/hw-buddy.html">HW Buddy: AI Homework Helper</a>
+        <a class="btn btn-outline" href="apps/ai-plant-identifier.html">AI Plant Identifier &amp; Doctor</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <a href="https://ajmapps.github.io/">Home</a>
+        <a href="https://ajmapps.github.io/#live-apps">Live Apps</a>
+        <a href="https://www.youtube.com/@WaqarTechAI" target="_blank" rel="noopener noreferrer">YouTube (@WaqarTechAI)</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="mailto:oaehoi398@gmail.com">oaehoi398@gmail.com</a>
+      </div>
+      <p>&copy; 2026 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const courseCards = document.querySelectorAll('.course-card');
+    const searchInput = document.getElementById('course-search');
+    const countNote = document.getElementById('course-count');
+    let activeCat = 'all';
+
+    function applyFilters() {
+      const q = searchInput.value.trim().toLowerCase();
+      let shown = 0;
+
+      courseCards.forEach((card) => {
+        const catOk = activeCat === 'all' || card.dataset.cat === activeCat;
+        const textOk = !q || card.textContent.toLowerCase().includes(q);
+        const show = catOk && textOk;
+        card.classList.toggle('hidden', !show);
+        if (show) shown++;
+      });
+
+      countNote.textContent = shown === 26
+        ? 'Showing all 26 courses'
+        : `Showing ${shown} matching course${shown === 1 ? '' : 's'}`;
+    }
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeCat = btn.dataset.filter;
+        applyFilters();
+      });
+    });
+
+    searchInput.addEventListener('input', applyFilters);
+  </script>
+</body>
+</html>
