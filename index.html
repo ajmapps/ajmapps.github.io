@@ -3,51 +3,171 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ajm Apps | AI Tools, Kids Urdu Learning &amp; Smart 3D Farming</title>
-  <meta name="description" content="Official studio hub of Ajm Apps. Download Kids ABC: Urdu Qaida &amp; 123, AI Assistant, HW Buddy, AI Plant Identifier &amp; Doctor, use our free 21-Day Chicken Egg Hatching Calculator, and join beta testing." />
-  <meta name="keywords" content="Ajm Apps, Kids ABC Urdu Qaida, AI Plant Identifier and Doctor, HW Buddy AI Homework Helper, AI Assistant Smart Chatbot, 21 day chicken egg hatching calculator, Smart 3D Farming AI, Android Apps Pakistan" />
+  <title>Ajm Apps &amp; Tech With Waqar | AI Tools, Kids Urdu Learning, Courses &amp; 3D Farming</title>
+  <meta name="description" content="Official hub of Ajm Apps and Tech With Waqar (@WaqarTechAI). Download Kids ABC: Urdu Qaida &amp; 123, AI Assistant, HW Buddy, AI Plant Identifier &amp; Doctor, watch ~30 free YouTube courses, and use our 21-Day Chicken Egg Hatching Calculator." />
+  <meta name="keywords" content="Ajm Apps, Tech With Waqar, WaqarTechAI, Kids ABC Urdu Qaida, AI Plant Identifier and Doctor, HW Buddy AI Homework Helper, AI Assistant Smart Chatbot, 21 day chicken egg hatching calculator, Smart 3D Farming AI, Android Apps Pakistan" />
   <meta name="author" content="Ajm Apps" />
   <link rel="canonical" href="https://ajmapps.github.io/" />
 
+  <!-- Favicon & App Icon -->
+  <link rel="icon" type="image/png" href="icons/logo.png" />
+  <link rel="apple-touch-icon" href="icons/logo.png" />
+
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Ajm Apps — AI Tools, Kids Learning &amp; Smart 3D Farming" />
-  <meta property="og:description" content="Explore live Google Play apps by Ajm Apps, try our free Egg Hatching Calculator, and join closed beta testing for upcoming AI apps and games." />
+  <meta property="og:title" content="Ajm Apps &amp; Tech With Waqar — AI Tools, Courses &amp; 3D Farming" />
+  <meta property="og:description" content="Explore live Google Play apps by Ajm Apps, watch ~30 free courses on Tech With Waqar, try our Egg Hatching Calculator, and join beta testing." />
   <meta property="og:url" content="https://ajmapps.github.io/" />
+  <meta property="og:image" content="https://ajmapps.github.io/icons/logo.png" />
 
   <!-- Google Search Console Verification tag baad mein yahan paste hoga -->
 
   <link rel="stylesheet" href="style.css" />
 
+  <!-- Guaranteed styles for Real Icons, YouTube Banner & Extra Polish -->
+  <style>
+    .brand-mark,
+    .app-icon {
+      overflow: hidden;
+      padding: 0;
+    }
+    .brand-mark img,
+    .app-icon img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      border-radius: inherit;
+    }
+    .yt-banner {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 24px;
+      align-items: center;
+      background: linear-gradient(135deg, rgba(255, 0, 51, 0.16), rgba(255, 255, 255, 0.04) 60%, rgba(46, 204, 113, 0.10));
+      border: 1px solid rgba(255, 0, 51, 0.36);
+      border-radius: 24px;
+      padding: 30px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.32);
+    }
+    .yt-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(255, 0, 51, 0.2);
+      border: 1px solid rgba(255, 0, 51, 0.42);
+      color: #ff99ad;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .yt-banner h3 {
+      font-size: clamp(1.45rem, 3vw, 1.95rem);
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+    .yt-banner p {
+      color: #e4ece8;
+      font-size: 0.95rem;
+      margin-bottom: 18px;
+    }
+    .btn-yt {
+      background: linear-gradient(135deg, #ff1f4b, #cc0029);
+      color: #ffffff;
+      box-shadow: 0 8px 24px rgba(255, 0, 51, 0.32);
+    }
+    .btn-yt:hover {
+      box-shadow: 0 12px 28px rgba(255, 0, 51, 0.46);
+    }
+    .yt-stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    .yt-stat-box {
+      background: rgba(0, 0, 0, 0.36);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 16px;
+      padding: 18px 12px;
+      text-align: center;
+    }
+    .yt-stat-box strong {
+      display: block;
+      font-size: 1.35rem;
+      color: #ffffff;
+      word-break: break-word;
+    }
+    .yt-stat-box span {
+      font-size: 0.8rem;
+      color: #b7c9c1;
+    }
+    .filter-count {
+      font-size: 0.85rem;
+      color: #86efac;
+      font-weight: 600;
+      margin-top: 8px;
+    }
+    .card {
+      animation: fadeUp 0.45s ease both;
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .nav-links {
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+    .hero-actions-left {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    @media (max-width: 780px) {
+      .yt-banner { grid-template-columns: 1fr; padding: 22px; }
+    }
+    @media (max-width: 520px) {
+      .nav { padding: 8px 0; }
+      .nav-links { gap: 10px; font-size: 0.8rem; }
+    }
+  </style>
+
+  <!-- Structured Data (Connects Website + YouTube Channel for Google) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "Ajm Apps",
     "url": "https://ajmapps.github.io/",
-    "sameAs": [
-  "https://www.youtube.com/@WaqarTechAI"
-],
+    "logo": "https://ajmapps.github.io/icons/logo.png",
     "email": "oaehoi398@gmail.com",
-    "description": "Independent Android and Web app studio creating AI tools, kids education apps, mobile games, and smart 3D farming apps."
+    "sameAs": [
+      "https://www.youtube.com/@WaqarTechAI"
+    ],
+    "description": "Independent Android and Web app studio creating AI tools, kids Urdu learning apps, games, smart 3D farming solutions, and ~30 free courses on Tech With Waqar."
   }
   </script>
 </head>
 <body>
 
+  <!-- Header -->
   <header>
     <div class="container nav">
       <a class="brand" href="https://ajmapps.github.io/">
-        <span class="brand-mark">A</span>
+        <span class="brand-mark">
+          <img src="icons/logo.png" alt="Ajm Apps Logo" onerror="this.parentNode.innerHTML='A'" />
+        </span>
         <div>Ajm <span>Apps</span></div>
       </a>
       <nav class="nav-links" aria-label="Main navigation">
         <a href="#live-apps">Live Apps</a>
         <a href="#smart-farm">3D Farm</a>
         <a href="#beta-apps">Beta</a>
+        <a href="#courses">Courses</a>
         <a href="#faq">FAQ</a>
         <a href="privacy-policy.html">Privacy</a>
-        <a href="#courses">Courses</a>
       </nav>
     </div>
   </header>
@@ -56,31 +176,32 @@
     <!-- Hero -->
     <section class="hero">
       <div class="container">
-        <span class="pill"><span class="dot"></span> Official Google Play Developer Hub</span>
-        <h1>Build Smarter with <span class="grad-text">AI Tools, Kids Learning &amp; 3D Farming</span></h1>
-        <p>Welcome to <strong>Ajm Apps</strong>. Discover fast, practical, and family-friendly Android &amp; Web apps trusted by growing learners, students, plant lovers, and future smart farmers.</p>
+        <span class="pill"><span class="dot"></span> Official Google Play Studio &amp; Tech With Waqar</span>
+        <h1>Build Smarter with <span class="grad-text">AI Tools, Kids Learning, Courses &amp; 3D Farming</span></h1>
+        <p>Welcome to <strong>Ajm Apps</strong> — home of fast, practical, family-friendly Android &amp; Web apps, our upcoming <strong>Smart 3D Farming AI</strong>, and <strong>~30 free courses</strong> on YouTube (<strong>@WaqarTechAI</strong>).</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#live-apps">Explore 4 Live Apps</a>
-          <a class="btn btn-gold" href="#smart-farm">Try Egg Calculator &amp; 3D Farm</a>
-          <a class="btn btn-outline" href="#beta-apps">Join Beta Testing</a>
+          <a class="btn btn-yt" href="https://www.youtube.com/@WaqarTechAI" target="_blank" rel="noopener noreferrer">&#9654; Watch Free Courses</a>
+          <a class="btn btn-gold" href="#smart-farm">Egg Calculator &amp; 3D Farm</a>
         </div>
 
         <div class="stats">
           <div class="stat"><strong>4</strong><small>Live on Google Play</small></div>
-          <div class="stat"><strong>8</strong><small>Beta Testing Apps</small></div>
+          <div class="stat"><strong>8</strong><small>Closed Beta Apps</small></div>
+          <div class="stat"><strong>~30</strong><small>YouTube Courses</small></div>
           <div class="stat"><strong>12+</strong><small>Studio Projects</small></div>
-          <div class="stat"><strong>AI</strong><small>Smart Powered Apps</small></div>
         </div>
       </div>
     </section>
 
-    <!-- Live Apps (Balanced 2x2 Grid) -->
+    <!-- Live Apps (Balanced 2x2 Grid with Real Icons) -->
     <section id="live-apps">
       <div class="container">
         <div class="section-top">
           <div class="section-head">
             <h2>Live Now on Google Play</h2>
-            <p>Our official production apps ready to download free today.</p>
+            <p>Download our official production apps free directly from Google Play Store.</p>
+            <div class="filter-count" id="filter-count">Showing all 12 apps</div>
           </div>
 
           <div class="filters" role="group" aria-label="Filter apps by category">
@@ -96,13 +217,15 @@
           <article class="card filterable" data-category="kids">
             <div>
               <div class="card-top">
-                <div class="app-icon ic-kids" aria-hidden="true">&#x1F4DA;</div>
+                <div class="app-icon ic-kids">
+                  <img src="icons/kids-abc.png" alt="Kids ABC Urdu Qaida &amp; 123 app icon" onerror="this.parentNode.innerHTML='&#x1F4DA;'" />
+                </div>
                 <div>
                   <span class="badge badge-star">&#9733; Top Performer &bull; Live</span>
                   <h3>Kids ABC: Urdu Qaida &amp; 123</h3>
                 </div>
               </div>
-              <p>A colorful, easy-to-use early learning app combining English ABC, Urdu Qaida, and 123 counting for young kids.</p>
+              <p>A colorful, easy-to-use early learning app combining English ABC, Urdu Qaida, and 123 counting for young learners.</p>
               <div class="card-meta">
                 <span class="chip">Urdu Qaida</span>
                 <span class="chip">English ABC</span>
@@ -115,7 +238,9 @@
           <article class="card filterable" data-category="ai">
             <div>
               <div class="card-top">
-                <div class="app-icon ic-ai" aria-hidden="true">&#x1F916;</div>
+                <div class="app-icon ic-ai">
+                  <img src="icons/ai-assistant.png" alt="AI Assistant Smart Chatbot app icon" onerror="this.parentNode.innerHTML='&#x1F916;'" />
+                </div>
                 <div>
                   <span class="badge badge-live">AI Tool &bull; Live</span>
                   <h3>AI Assistant: Smart Chatbot</h3>
@@ -134,7 +259,9 @@
           <article class="card filterable" data-category="ai kids">
             <div>
               <div class="card-top">
-                <div class="app-icon ic-hw" aria-hidden="true">&#x1F393;</div>
+                <div class="app-icon ic-hw">
+                  <img src="icons/hw-buddy.png" alt="HW Buddy AI Homework Helper app icon" onerror="this.parentNode.innerHTML='&#x1F393;'" />
+                </div>
                 <div>
                   <span class="badge badge-live">Study &amp; AI &bull; Live</span>
                   <h3>HW Buddy: AI Homework Helper</h3>
@@ -153,7 +280,9 @@
           <article class="card filterable" data-category="ai">
             <div>
               <div class="card-top">
-                <div class="app-icon ic-plant" aria-hidden="true">&#x1F331;</div>
+                <div class="app-icon ic-plant">
+                  <img src="icons/plant-doctor.png" alt="AI Plant Identifier &amp; Doctor app icon" onerror="this.parentNode.innerHTML='&#x1F331;'" />
+                </div>
                 <div>
                   <span class="badge badge-live">Agri &amp; Nature &bull; Live</span>
                   <h3>AI Plant Identifier &amp; Doctor</h3>
@@ -204,7 +333,7 @@
       </div>
     </section>
 
-    <!-- Closed Beta Testing Apps (Balanced 4x2 Grid) -->
+    <!-- Closed Beta Testing Apps (Balanced 4x2 Grid with Real Icons) -->
     <section id="beta-apps">
       <div class="container">
         <div class="section-head">
@@ -216,7 +345,9 @@
           <article class="card filterable" data-category="kids">
             <div>
               <div class="card-top">
-                <div class="app-icon ic-anim" aria-hidden="true">&#x1F981;</div>
+                <div class="app-icon ic-anim">
+                  <img src="icons/animal-sounds.png" alt="Animal Sounds Kids Zoo &amp; Farm app icon" loading="lazy" onerror="this.parentNode.innerHTML='&#x1F981;'" />
+                </div>
                 <div>
                   <span class="badge badge-beta">Beta</span>
                   <h3>Animal Sounds: Kids Zoo &amp; Farm</h3>
@@ -230,7 +361,9 @@
           <article class="card filterable" data-category="ai">
             <div>
               <div class="card-top">
-                <div class="app-icon ic-fish" aria-hidden="true">&#x1F41F;</div>
+                <div class="app-icon ic-fish">
+                  <img src="icons/fish-growth.png" alt="Fish Growth AI Fish Guider app icon" loading="lazy" onerror="this.parentNode.innerHTML='&#x1F41F;'" />
+                </div>
                 <div>
                   <span class="badge badge-beta">Beta</span>
                   <h3>Fish Growth: AI Fish Guider</h3>
@@ -244,7 +377,9 @@
           <article class="card filterable" data-category="health">
             <div>
               <div class="card-top">
-                <div class="app-icon ic-fit" aria-hidden="true">&#x1F4AA;</div>
+                <div class="app-icon ic-fit">
+                  <img src="icons/desi-fitness.png" alt="Desi Fitness Health Care app icon" loading="lazy" onerror="this.parentNode.innerHTML='&#x1F4AA;'" />
+                </div>
                 <div>
                   <span class="badge badge-beta">Beta</span>
                   <h3>Desi Fitness: Health Care</h3>
@@ -258,7 +393,9 @@
           <article class="card filterable" data-category="ai health">
             <div>
               <div class="card-top">
-                <div class="app-icon ic-cv" aria-hidden="true">&#x1F4C4;</div>
+                <div class="app-icon ic-cv">
+                  <img src="icons/ai-cv-boost.png" alt="AI CV Boost Resume &amp; Coach app icon" loading="lazy" onerror="this.parentNode.innerHTML='&#x1F4C4;'" />
+                </div>
                 <div>
                   <span class="badge badge-beta">Beta</span>
                   <h3>AI CV Boost: Resume &amp; Coach</h3>
@@ -272,7 +409,9 @@
           <article class="card filterable" data-category="games">
             <div>
               <div class="card-top">
-                <div class="app-icon ic-ludo" aria-hidden="true">&#x1F3B2;</div>
+                <div class="app-icon ic-ludo">
+                  <img src="icons/ludo-royal.png" alt="Ludo Royal Online Board Game app icon" loading="lazy" onerror="this.parentNode.innerHTML='&#x1F3B2;'" />
+                </div>
                 <div>
                   <span class="badge badge-beta">Beta</span>
                   <h3>Ludo Royal: Online Board Game</h3>
@@ -286,7 +425,9 @@
           <article class="card filterable" data-category="games">
             <div>
               <div class="card-top">
-                <div class="app-icon ic-flap" aria-hidden="true">&#x1F426;</div>
+                <div class="app-icon ic-flap">
+                  <img src="icons/flappy-fly.png" alt="Flappy Fly Tap to Jump Bird app icon" loading="lazy" onerror="this.parentNode.innerHTML='&#x1F426;'" />
+                </div>
                 <div>
                   <span class="badge badge-beta">Beta</span>
                   <h3>Flappy Fly: Tap to Jump Bird</h3>
@@ -300,7 +441,9 @@
           <article class="card filterable" data-category="games">
             <div>
               <div class="card-top">
-                <div class="app-icon ic-run" aria-hidden="true">&#x1F3C3;</div>
+                <div class="app-icon ic-run">
+                  <img src="icons/run-highway.png" alt="Run Highway 3D Dash app icon" loading="lazy" onerror="this.parentNode.innerHTML='&#x1F3C3;'" />
+                </div>
                 <div>
                   <span class="badge badge-beta">Beta</span>
                   <h3>Run Highway: 3D Dash</h3>
@@ -314,7 +457,9 @@
           <article class="card filterable" data-category="games">
             <div>
               <div class="card-top">
-                <div class="app-icon ic-race" aria-hidden="true">&#x1F3CE;&#xFE0F;</div>
+                <div class="app-icon ic-race">
+                  <img src="icons/gt-racer.png" alt="GT Racer 2D Racing Adventure app icon" loading="lazy" onerror="this.parentNode.innerHTML='&#x1F3CE;&#xFE0F;'" />
+                </div>
                 <div>
                   <span class="badge badge-beta">Beta</span>
                   <h3>GT Racer: 2D Racing Adventure</h3>
@@ -327,36 +472,37 @@
         </div>
       </div>
     </section>
-    <!-- YouTube Channel: Tech With Waqar -->
- <section id="courses">
-   <div class="container">
-     <div class="yt-banner">
-       <div>
-         <span class="yt-badge">&#9654; Official YouTube Channel &bull; @WaqarTechAI</span>
-         <h3>Tech With Waqar — Free Courses &amp; Tutorials</h3>
-         <p>Learn step-by-step technology, AI tools, app building, and practical digital skills through our growing library of <strong>~30 free courses</strong> on YouTube—made by the creator of Ajm Apps.</p>
-         <div class="hero-actions" style="justify-content: flex-start;">
-           <a class="btn btn-yt" href="https://www.youtube.com/@WaqarTechAI" target="_blank" rel="noopener noreferrer">Watch Courses on YouTube</a>
-           <a class="btn btn-outline" href="#live-apps">Try Our Apps</a>
-         </div>
-       </div>
 
-       <div class="yt-stats">
-         <div class="yt-stat-box"><strong>~30</strong><span>Free Courses</span></div>
-         <div class="yt-stat-box"><strong>AI</strong><span>&amp; App Building</span></div>
-         <div class="yt-stat-box"><strong>100%</strong><span>Free to Watch</span></div>
-         <div class="yt-stat-box"><strong>@WaqarTechAI</strong><span>Official Handle</span></div>
-       </div>
-     </div>
-   </div>
- </section>
+    <!-- YouTube Channel: Tech With Waqar -->
+    <section id="courses">
+      <div class="container">
+        <div class="yt-banner">
+          <div>
+            <span class="yt-badge">&#9654; Official YouTube Channel &bull; @WaqarTechAI</span>
+            <h3>Tech With Waqar — Free Courses &amp; Tutorials</h3>
+            <p>Learn step-by-step technology, AI tools, app building, and practical digital skills through our growing library of <strong>~30 free courses</strong> on YouTube—made by the creator of Ajm Apps.</p>
+            <div class="hero-actions-left">
+              <a class="btn btn-yt" href="https://www.youtube.com/@WaqarTechAI" target="_blank" rel="noopener noreferrer">&#9654; Watch Courses on YouTube</a>
+              <a class="btn btn-outline" href="#live-apps">Try Our Apps</a>
+            </div>
+          </div>
+
+          <div class="yt-stats">
+            <div class="yt-stat-box"><strong>~30</strong><span>Free Courses</span></div>
+            <div class="yt-stat-box"><strong>AI</strong><span>&amp; App Building</span></div>
+            <div class="yt-stat-box"><strong>100%</strong><span>Free to Watch</span></div>
+            <div class="yt-stat-box"><strong>@WaqarTechAI</strong><span>Official Handle</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!-- FAQ Section (Great for Google Search SEO) -->
     <section id="faq">
       <div class="container">
         <div class="section-head">
           <h2>Frequently Asked Questions</h2>
-          <p>Quick answers about Ajm Apps, beta testing, and our farming tools.</p>
+          <p>Quick answers about Ajm Apps, Tech With Waqar courses, beta testing, and our farming tools.</p>
         </div>
         <div class="faq-list">
           <details class="faq">
@@ -364,8 +510,12 @@
             <p>Yes! All 4 live apps—Kids ABC: Urdu Qaida &amp; 123, AI Assistant, HW Buddy, and AI Plant Identifier &amp; Doctor—are free to download directly from Google Play Store.</p>
           </details>
           <details class="faq">
+            <summary>Where can I watch the ~30 free courses by Tech With Waqar?</summary>
+            <p>All courses and tutorials are available free on our official YouTube channel: <strong>Tech With Waqar (@WaqarTechAI)</strong>.</p>
+          </details>
+          <details class="faq">
             <summary>How can I join Beta Testing for upcoming apps?</summary>
-            <p>Click the <strong>Join Beta</strong> button on any testing app card and send us a quick email at <strong>oaehoi398@gmail.com</strong>. We will invite your Gmail to the Google Play Closed Testing link.</p>
+            <p>Tap <strong>Join Beta</strong> on any testing app card and send us a quick email at <strong>oaehoi398@gmail.com</strong>. We will invite your Gmail to the Google Play Closed Testing link.</p>
           </details>
           <details class="faq">
             <summary>How many days do chicken eggs take to hatch?</summary>
@@ -373,7 +523,7 @@
           </details>
           <details class="faq">
             <summary>Will Smart 3D Farming AI work on both Android and Web?</summary>
-            <p>Yes! It is being built in Godot 4 to support both mobile Android devices and Web browsers right here on Ajm Apps.</p>
+            <p>Yes! It is being built with Godot 4 to run smoothly on both Android mobile devices and Web browsers right here on Ajm Apps.</p>
           </details>
         </div>
       </div>
@@ -387,29 +537,37 @@
         <a href="#live-apps">Live Apps</a>
         <a href="#smart-farm">Smart 3D Farm</a>
         <a href="#beta-apps">Beta Testing</a>
+        <a href="https://www.youtube.com/@WaqarTechAI" target="_blank" rel="noopener noreferrer">YouTube (@WaqarTechAI)</a>
         <a href="privacy-policy.html">Privacy Policy</a>
         <a href="mailto:oaehoi398@gmail.com">oaehoi398@gmail.com</a>
       </div>
-      <p>&copy; 2026 Ajm Apps. All rights reserved.</p>
+      <p>&copy; 2026 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
     </div>
   </footer>
 
   <script>
-    // Category Filter
+    // Category Filter with Live Counter
     const filterButtons = document.querySelectorAll('.filter-btn');
     const cards = document.querySelectorAll('.filterable');
+    const countLabel = document.getElementById('filter-count');
 
     filterButtons.forEach((btn) => {
       btn.addEventListener('click', () => {
         filterButtons.forEach((b) => b.classList.remove('active'));
         btn.classList.add('active');
         const filter = btn.dataset.filter;
+        let visible = 0;
 
         cards.forEach((card) => {
           const cats = (card.dataset.category || '').split(' ');
           const show = filter === 'all' || cats.includes(filter);
           card.classList.toggle('hidden', !show);
+          if (show) visible++;
         });
+
+        countLabel.textContent = filter === 'all'
+          ? `Showing all ${visible} apps`
+          : `Showing ${visible} matching app${visible === 1 ? '' : 's'}`;
       });
     });
 
