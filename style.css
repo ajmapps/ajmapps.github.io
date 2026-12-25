@@ -919,3 +919,120 @@ footer a:hover { color: var(--green); }
     font-size: 0.8rem;
   }
 }
+/* ========================================================
+   SUB-PAGES (APPS & COURSES) LIGHT MODE CRISP FIX
+   ======================================================== */
+:root[data-theme="light"] .app-banner {
+  background: linear-gradient(135deg, #fef3c7, #dcfce7 60%, #e0f2fe) !important;
+  border-color: #fde68a !important;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06) !important;
+}
+
+:root[data-theme="light"] .app-banner h1 {
+  color: #0f172a !important;
+}
+
+:root[data-theme="light"] .app-banner p {
+  color: #1e293b !important;
+}
+
+/* Stat Chips (7 Games, 1-100, etc.) */
+:root[data-theme="light"] .qs {
+  background: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.12) !important;
+}
+:root[data-theme="light"] .qs strong {
+  color: #15803d !important;
+}
+:root[data-theme="light"] .qs span {
+  color: #475569 !important;
+}
+
+/* Feature Cards (Safaid text ko deep dark karein) */
+:root[data-theme="light"] .feat-card {
+  background: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.10) !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04) !important;
+}
+:root[data-theme="light"] .feat-card h3 {
+  color: #0f172a !important;
+  font-weight: 800 !important;
+}
+:root[data-theme="light"] .feat-card p {
+  color: #334155 !important;
+}
+
+/* 7 Arcade Games / 8 Farming Tools */
+:root[data-theme="light"] .game-card,
+:root[data-theme="light"] .tool-card {
+  background: #f0fdf4 !important;
+  border-color: #bbf7d0 !important;
+}
+:root[data-theme="light"] .game-card strong,
+:root[data-theme="light"] .tool-card strong {
+  color: #166534 !important;
+}
+:root[data-theme="light"] .game-card span,
+:root[data-theme="light"] .tool-card span {
+  color: #334155 !important;
+}
+
+/* Language Box & Kid-Safe / Security Box */
+:root[data-theme="light"] .lang-box,
+:root[data-theme="light"] .safety-box,
+:root[data-theme="light"] .info-box {
+  background: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.12) !important;
+}
+:root[data-theme="light"] .safety-box h2,
+:root[data-theme="light"] .lang-box h2,
+:root[data-theme="light"] .info-box h2 {
+  color: #0f172a !important;
+}
+:root[data-theme="light"] .safety-list li,
+:root[data-theme="light"] .clean-list li {
+  color: #1e293b !important;
+}
+:root[data-theme="light"] .lang-tag {
+  background: #f1f5f9 !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
+
+/* Bottom CTA Strip */
+:root[data-theme="light"] .cta-strip {
+  background: linear-gradient(135deg, #dcfce7, #fef3c7) !important;
+  border-color: #86efac !important;
+}
+:root[data-theme="light"] .cta-strip h2 {
+  color: #0f172a !important;
+}
+:root[data-theme="light"] .cta-strip p {
+  color: #334155 !important;
+}
+
+/* Breadcrumb */
+:root[data-theme="light"] .breadcrumb {
+  color: #64748b !important;
+}
+:root[data-theme="light"] .breadcrumb a {
+  color: #15803d !important;
+}
+
+/* Courses Page Cards in Light Mode */
+:root[data-theme="light"] .course-card {
+  background: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.10) !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04) !important;
+}
+:root[data-theme="light"] .course-card h3 {
+  color: #0f172a !important;
+}
+:root[data-theme="light"] .course-date {
+  color: #64748b !important;
+}
+:root[data-theme="light"] .search-input {
+  background: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
