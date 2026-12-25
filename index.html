@@ -132,6 +132,147 @@
       .nav { padding: 8px 0; }
       .nav-links { gap: 10px; font-size: 0.8rem; }
     }
+    /* Front-Row Free Web Tools Grid (High-Contrast Dark & Light) */
+    :root {
+      --wt-card: #0d1e16;
+      --wt-border: rgba(255, 255, 255, 0.13);
+      --wt-heading: #f8fafc;
+      --wt-text: #b7cbc2;
+      --wt-badge-bg: rgba(46, 204, 113, 0.16);
+      --wt-badge-text: #86efac;
+      --wt-ai-bg: rgba(56, 189, 248, 0.16);
+      --wt-ai-text: #7dd3fc;
+      --wt-yt-bg: rgba(255, 0, 51, 0.18);
+      --wt-yt-text: #ff99ad;
+      --wt-gold-bg: rgba(244, 180, 0, 0.18);
+      --wt-gold-text: #fde047;
+      --wt-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+    }
+    @media (prefers-color-scheme: light) {
+      :root:not([data-theme="dark"]) {
+        --wt-card: #ffffff;
+        --wt-border: #cbd5e1;
+        --wt-heading: #0f172a;
+        --wt-text: #334155;
+        --wt-badge-bg: #dcfce7;
+        --wt-badge-text: #166534;
+        --wt-ai-bg: #e0f2fe;
+        --wt-ai-text: #075985;
+        --wt-yt-bg: #ffe4e6;
+        --wt-yt-text: #9f1239;
+        --wt-gold-bg: #fef3c7;
+        --wt-gold-text: #92400e;
+        --wt-shadow: 0 8px 24px rgba(15, 23, 42, 0.07);
+      }
+    }
+    :root[data-theme="light"] {
+      --wt-card: #ffffff;
+      --wt-border: #cbd5e1;
+      --wt-heading: #0f172a;
+      --wt-text: #334155;
+      --wt-badge-bg: #dcfce7;
+      --wt-badge-text: #166534;
+      --wt-ai-bg: #e0f2fe;
+      --wt-ai-text: #075985;
+      --wt-yt-bg: #ffe4e6;
+      --wt-yt-text: #9f1239;
+      --wt-gold-bg: #fef3c7;
+      --wt-gold-text: #92400e;
+      --wt-shadow: 0 8px 24px rgba(15, 23, 42, 0.07);
+    }
+
+    .tools-grid-front {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .wt-card {
+      background: var(--wt-card);
+      border: 1px solid var(--wt-border);
+      border-radius: 20px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      box-shadow: var(--wt-shadow);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .wt-card:hover {
+      transform: translateY(-3px);
+      border-color: #2ecc71;
+    }
+    .wt-top {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .wt-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 15px;
+      display: grid;
+      place-items: center;
+      font-size: 1.5rem;
+      flex-shrink: 0;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+    }
+    .wt-ic-photo { background: linear-gradient(135deg, #22c55e, #0d9488); }
+    .wt-ic-email { background: linear-gradient(135deg, #0ea5e9, #6366f1); }
+    .wt-ic-yt    { background: linear-gradient(135deg, #ff1f4b, #b91c1c); }
+    .wt-ic-egg   { background: linear-gradient(135deg, #facc15, #ea580c); }
+    .wt-tag {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .wt-tag-green { background: var(--wt-badge-bg); color: var(--wt-badge-text); }
+    .wt-tag-ai    { background: var(--wt-ai-bg); color: var(--wt-ai-text); }
+    .wt-tag-yt    { background: var(--wt-yt-bg); color: var(--wt-yt-text); }
+    .wt-tag-gold  { background: var(--wt-gold-bg); color: var(--wt-gold-text); }
+    .wt-card h3 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--wt-heading);
+      line-height: 1.25;
+      margin: 0;
+    }
+    .wt-card p {
+      font-size: 0.9rem;
+      color: var(--wt-text);
+      margin: 0;
+      line-height: 1.5;
+    }
+    .wt-open {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      font-weight: 800;
+      text-decoration: none;
+      background: linear-gradient(135deg, #2ecc71, #16a34a);
+      color: #04140b;
+    }
+    .wt-open-ai {
+      background: linear-gradient(135deg, #38bdf8, #3b82f6);
+      color: #031525;
+    }
+    .wt-open-yt {
+      background: linear-gradient(135deg, #ff1f4b, #cc0029);
+      color: #ffffff;
+    }
+    .wt-open-gold {
+      background: linear-gradient(135deg, #facc15, #f59e0b);
+      color: #1c1300;
+    }
+    @media (max-width: 720px) {
+      .tools-grid-front { grid-template-columns: 1fr; }
+    }
   </style>
 
   <!-- Structured Data (Connects Website + YouTube Channel for Google) -->
