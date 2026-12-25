@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free AI Email &amp; Application Writer (Roman Urdu to English) | Ajm Apps</title>
+  <meta name="description" content="Convert Roman Urdu or rough notes into professional English or Urdu emails, leave applications, job cover letters, and complaint letters in 1 second — free AI tool powered by DeepSeek." />
+  <meta name="keywords" content="roman urdu to english email writer, free ai application writer, leave application generator Pakistan, professional email maker urdu, job cover letter ai free, ajm apps" />
+  <meta name="author" content="Ajm Apps &amp; Tech With Waqar" />
+  <link rel="canonical" href="https://ajmapps.github.io/email-writer.html" />
+
+  <link rel="icon" type="image/png" href="icons/logo.png" />
+  <link rel="apple-touch-icon" href="icons/logo.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Free AI Email &amp; Application Writer (Roman Urdu to English)" />
+  <meta property="og:description" content="Write rough Roman Urdu — get a polished professional English or Urdu email, leave application, or cover letter instantly!" />
+  <meta property="og:url" content="https://ajmapps.github.io/email-writer.html" />
+  <meta property="og:image" content="https://ajmapps.github.io/icons/logo.png" />
+
+  <!-- Instant Theme Follow Script -->
+  <script>
+    const savedTheme = localStorage.getItem('ajm_theme');
+    if (savedTheme === 'light') {
+      document.documentElement.setAttribute('data-theme', 'light');
+    } else if (savedTheme === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    }
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Self-contained high-contrast tokens for BOTH Dark & Light Modes -->
+  <style>
+    :root {
+      --ew-card: #0c1b14;
+      --ew-card-soft: #12261d;
+      --ew-border: rgba(255, 255, 255, 0.14);
+      --ew-text: #f1f5f9;
+      --ew-heading: #ffffff;
+      --ew-muted: #b0c4bb;
+      --ew-input-bg: #08130e;
+      --ew-input-text: #f8fafc;
+      --ew-placeholder: #7a9488;
+      --ew-chip-bg: #162e23;
+      --ew-chip-text: #e2f1ea;
+      --ew-accent: #2ecc71;
+      --ew-accent-text: #04140b;
+      --ew-badge-bg: rgba(46, 204, 113, 0.18);
+      --ew-badge-text: #86efac;
+      --ew-warn-bg: rgba(244, 180, 0, 0.15);
+      --ew-warn-border: rgba(244, 180, 0, 0.45);
+      --ew-warn-text: #fde047;
+      --ew-err-bg: rgba(239, 68, 68, 0.15);
+      --ew-err-border: rgba(239, 68, 68, 0.45);
+      --ew-err-text: #fca5a5;
+      --ew-out-bg: #07120d;
+      --ew-shadow: 0 16px 40px rgba(0, 0, 0, 0.32);
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root:not([data-theme="dark"]) {
+        --ew-card: #ffffff;
+        --ew-card-soft: #f1f5f9;
+        --ew-border: #cbd5e1;
+        --ew-text: #1e293b;
+        --ew-heading: #0f172a;
+        --ew-muted: #475569;
+        --ew-input-bg: #f8fafc;
+        --ew-input-text: #0f172a;
+        --ew-placeholder: #64748b;
+        --ew-chip-bg: #f1f5f9;
+        --ew-chip-text: #0f172a;
+        --ew-accent: #15803d;
+        --ew-accent-text: #ffffff;
+        --ew-badge-bg: #dcfce7;
+        --ew-badge-text: #166534;
+        --ew-warn-bg: #fef3c7;
+        --ew-warn-border: #f59e0b;
+        --ew-warn-text: #92400e;
+        --ew-err-bg: #fee2e2;
+        --ew-err-border: #ef4444;
+        --ew-err-text: #991b1b;
+        --ew-out-bg: #f8fafc;
+        --ew-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      }
+    }
+
+    :root[data-theme="light"] {
+      --ew-card: #ffffff;
+      --ew-card-soft: #f1f5f9;
+      --ew-border: #cbd5e1;
+      --ew-text: #1e293b;
+      --ew-heading: #0f172a;
+      --ew-muted: #475569;
+      --ew-input-bg: #f8fafc;
+      --ew-input-text: #0f172a;
+      --ew-placeholder: #64748b;
+      --ew-chip-bg: #f1f5f9;
+      --ew-chip-text: #0f172a;
+      --ew-accent: #15803d;
+      --ew-accent-text: #ffffff;
+      --ew-badge-bg: #dcfce7;
+      --ew-badge-text: #166534;
+      --ew-warn-bg: #fef3c7;
+      --ew-warn-border: #f59e0b;
+      --ew-warn-text: #92400e;
+      --ew-err-bg: #fee2e2;
+      --ew-err-border: #ef4444;
+      --ew-err-text: #991b1b;
+      --ew-out-bg: #f8fafc;
+      --ew-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+    }
+
+    .brand-mark { overflow: hidden; padding: 0; }
+    .brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
+
+    .ew-hero { padding: 38px 0 24px; text-align: center; }
+    .ew-hero h1 {
+      font-size: clamp(1.75rem, 4.2vw, 2.55rem);
+      margin: 10px 0 10px;
+      line-height: 1.2;
+      color: var(--ew-heading);
+    }
+    .ew-hero > p {
+      color: var(--ew-muted);
+      max-width: 650px;
+      margin: 0 auto 22px;
+      font-size: 0.96rem;
+    }
+
+    .ew-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--ew-badge-bg);
+      color: var(--ew-badge-text);
+      border: 1px solid var(--ew-border);
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    .ew-box {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--ew-card);
+      border: 1px solid var(--ew-border);
+      border-radius: 24px;
+      padding: 26px 20px;
+      box-shadow: var(--ew-shadow);
+      text-align: left;
+    }
+
+    .ew-label {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--ew-heading);
+      margin: 14px 0 7px;
+    }
+
+    .ew-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .ew-chip {
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--ew-border);
+      background: var(--ew-chip-bg);
+      color: var(--ew-chip-text);
+      font-size: 0.83rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .ew-chip.active {
+      background: var(--ew-accent);
+      color: var(--ew-accent-text);
+      border-color: var(--ew-accent);
+    }
+
+    .ew-row {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 6px;
+    }
+
+    .ew-input,
+    .ew-select,
+    .ew-textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 13px;
+      border: 1px solid var(--ew-border);
+      background: var(--ew-input-bg);
+      color: var(--ew-input-text);
+      font-size: 0.94rem;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+    .ew-input::placeholder,
+    .ew-textarea::placeholder {
+      color: var(--ew-placeholder);
+    }
+    .ew-input:focus,
+    .ew-select:focus,
+    .ew-textarea:focus {
+      border-color: var(--ew-accent);
+    }
+    .ew-textarea {
+      min-height: 118px;
+      resize: vertical;
+      line-height: 1.5;
+    }
+
+    .ew-char {
+      text-align: right;
+      font-size: 0.78rem;
+      color: var(--ew-muted);
+      margin-top: 4px;
+    }
+
+    .ew-btn-main {
+      width: 100%;
+      margin-top: 14px;
+      padding: 14px 20px;
+      border-radius: 14px;
+      border: none;
+      background: var(--ew-accent);
+      color: var(--ew-accent-text);
+      font-size: 0.98rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: opacity 0.2s ease, transform 0.15s ease;
+    }
+    .ew-btn-main:hover { opacity: 0.94; transform: translateY(-1px); }
+    .ew-btn-main:disabled { opacity: 0.6; cursor: not-allowed; }
+
+    .ew-alert {
+      display: none;
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      background: var(--ew-err-bg);
+      border: 1px solid var(--ew-err-border);
+      color: var(--ew-err-text);
+    }
+    .ew-alert.info {
+      background: var(--ew-warn-bg);
+      border-color: var(--ew-warn-border);
+      color: var(--ew-warn-text);
+    }
+
+    .ew-result {
+      display: none;
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid var(--ew-border);
+    }
+    .ew-result h2 {
+      font-size: 1.08rem;
+      color: var(--ew-heading);
+      margin-bottom: 10px;
+    }
+    .ew-output {
+      white-space: pre-wrap;
+      word-wrap: break-word;
+      background: var(--ew-out-bg);
+      border: 1px solid var(--ew-border);
+      border-radius: 16px;
+      padding: 18px;
+      color: var(--ew-text);
+      font-size: 0.95rem;
+      line-height: 1.65;
+    }
+    .ew-output.rtl {
+      direction: rtl;
+      text-align: right;
+    }
+
+    .ew-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .ew-btn-sec {
+      flex: 1;
+      min-width: 140px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--ew-border);
+      background: var(--ew-card-soft);
+      color: var(--ew-heading);
+      font-size: 0.86rem;
+      font-weight: 700;
+      text-align: center;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .ew-sample-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 6px;
+    }
+    .ew-sample {
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px dashed var(--ew-border);
+      background: transparent;
+      color: var(--ew-muted);
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .ew-sample:hover {
+      color: var(--ew-heading);
+      border-color: var(--ew-accent);
+    }
+
+    .ew-promo {
+      margin-top: 24px;
+      background: var(--ew-card-soft);
+      border: 1px solid var(--ew-border);
+      border-radius: 18px;
+      padding: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .ew-promo h3 { color: var(--ew-heading); font-size: 1.02rem; margin-bottom: 4px; }
+    .ew-promo p { color: var(--ew-muted); font-size: 0.86rem; margin: 0; max-width: 440px; }
+
+    .ew-faq h2 { color: var(--ew-heading); }
+    .ew-faq p { color: var(--ew-muted); }
+
+    @media (max-width: 560px) {
+      .ew-row { grid-template-columns: 1fr; }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Free AI Email & Application Writer (Roman Urdu to English)",
+    "url": "https://ajmapps.github.io/email-writer.html",
+    "applicationCategory": "ProductivityApplication",
+    "operatingSystem": "All",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Ajm Apps",
+      "url": "https://ajmapps.github.io/"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Clean Mobile-Safe Header (Direct Back Button Outside nav-links) -->
+  <header>
+    <div class="container nav">
+      <a class="brand" href="https://ajmapps.github.io/">
+        <span class="brand-mark"><img src="icons/logo.png" alt="Ajm Apps Logo" onerror="this.parentNode.innerHTML='A'" /></span>
+        <div>Ajm <span>Apps</span></div>
+      </a>
+
+      <a class="btn" href="https://ajmapps.github.io/" style="padding: 6px 14px; font-size: 0.82rem; background: var(--ew-card-soft); border: 1px solid var(--ew-border); color: var(--ew-heading);">
+        ← Back to Home
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="ew-hero">
+      <span class="ew-pill">&#x2709;&#xFE0F; Free DeepSeek AI Tool &bull; No Login Required</span>
+      <h1>Roman Urdu to <span class="grad-text">Professional Email &amp; Application</span></h1>
+      <p>Type your message in simple <strong>Roman Urdu, Urdu, or rough English</strong> — get a polished, ready-to-send email or formal application in 1 second!</p>
+
+      <div class="ew-box">
+        <span class="ew-label" style="margin-top: 0;">1. Select Document Type:</span>
+        <div class="ew-chips" id="doc-chips">
+          <button type="button" class="ew-chip active" data-type="Leave Application">Leave Application</button>
+          <button type="button" class="ew-chip" data-type="Office Email">Office Email</button>
+          <button type="button" class="ew-chip" data-type="Job Cover Letter">Job Application</button>
+          <button type="button" class="ew-chip" data-type="University Request">University / College</button>
+          <button type="button" class="ew-chip" data-type="Complaint Letter">Complaint Letter</button>
+          <button type="button" class="ew-chip" data-type="Visa / Embassy Letter">Visa Request</button>
+        </div>
+
+        <div class="ew-row">
+          <div>
+            <label class="ew-label" for="tone-sel">2. Tone:</label>
+            <select id="tone-sel" class="ew-select">
+              <option value="Formal & Professional">Formal &amp; Professional</option>
+              <option value="Polite & Humble">Polite &amp; Humble</option>
+              <option value="Urgent & Clear">Urgent &amp; Clear</option>
+              <option value="Short & Direct">Short &amp; Direct</option>
+            </select>
+          </div>
+          <div>
+            <label class="ew-label" for="lang-sel">3. Output Language:</label>
+            <select id="lang-sel" class="ew-select">
+              <option value="English">English</option>
+              <option value="Urdu">اردو (Urdu)</option>
+              <option value="Arabic">العربية (Arabic)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="ew-row">
+          <div>
+            <label class="ew-label" for="sender-name">Your Name (Optional):</label>
+            <input type="text" id="sender-name" class="ew-input" maxlength="60" placeholder="e.g. Waqar Ahmed" />
+          </div>
+          <div>
+            <label class="ew-label" for="recipient-name">Send To (Optional):</label>
+            <input type="text" id="recipient-name" class="ew-input" maxlength="60" placeholder="e.g. HR Manager / Principal" />
+          </div>
+        </div>
+
+        <label class="ew-label" for="msg-input">4. Apna Message Likhein (Roman Urdu / English):</label>
+        <textarea id="msg-input" class="ew-textarea" maxlength="800" placeholder="Example: Sir kal meri ami ki tabiat kharab thi isliye office nahi aa saka, 1 din ki chutti approve kar dein..."></textarea>
+        <div class="ew-char"><span id="char-count">0</span> / 800</div>
+
+        <div class="ew-sample-row">
+          <button type="button" class="ew-sample" data-sample="Sir kal meri tabiat kharab hai bukhar ki wajah se, mujhe 2 din ki chutti chahiye." data-type="Leave Application">Try: Sick Leave</button>
+          <button type="button" class="ew-sample" data-sample="Mujhe graphic designer ki job ke liye apply karna hai, 2 saal ka experience hai aur portfolio ready hai." data-type="Job Cover Letter">Try: Job Email</button>
+          <button type="button" class="ew-sample" data-sample="Mera internet pichle 3 din se band hai aur bill paid hai, please jaldi theek karwayein." data-type="Complaint Letter">Try: Complaint</button>
+        </div>
+
+        <button type="button" id="gen-btn" class="ew-btn-main">&#x2728; Generate Professional Email / Letter</button>
+
+        <div id="alert-box" class="ew-alert"></div>
+
+        <!-- Result Area -->
+        <div id="result-area" class="ew-result">
+          <h2>&#x2705; Ready-to-Send Result</h2>
+          <div id="output-text" class="ew-output"></div>
+          <div class="ew-actions">
+            <button type="button" id="copy-btn" class="ew-btn-sec">&#x1F4CB; Copy Text</button>
+            <a id="wa-btn" class="ew-btn-sec" href="#" target="_blank" rel="noopener noreferrer">&#x1F4AC; Send to WhatsApp</a>
+            <a id="mail-btn" class="ew-btn-sec" href="#">&#x2709;&#xFE0F; Open Email App</a>
+          </div>
+        </div>
+
+        <!-- Cross-Promotion -->
+        <div class="ew-promo">
+          <div>
+            <h3>Want Daily AI Chat, PDF Solver &amp; CV Coach?</h3>
+            <p>Download <strong>AI Assistant: Smart Chatbot</strong> on Google Play or compress job portal photos under 20KB free!</p>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+            <a class="ew-btn-sec" href="apps/ai-assistant.html" style="min-width: auto;">AI Assistant</a>
+            <a class="ew-btn-sec" href="image-compressor.html" style="min-width: auto;">20KB Photo Tool</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="ew-faq" style="padding: 34px 0 60px;">
+      <div class="section-head" style="text-align: center; margin-bottom: 22px;">
+        <h2>Frequently Asked Questions</h2>
+        <p>Write fluent office emails and formal letters in seconds.</p>
+      </div>
+      <div class="faq-list" style="margin: 0 auto;">
+        <details class="faq">
+          <summary>Can I write my rough message in Roman Urdu?</summary>
+          <p>Yes! Just type naturally in Roman Urdu (like a WhatsApp message) and the AI writes a fluent, polite, professional email or application in English, Urdu, or Arabic.</p>
+        </details>
+        <details class="faq">
+          <summary>Is this tool free to use without creating an account?</summary>
+          <p>Yes! No signup or login is required. Simply pick your document type, enter your message, and copy or send it directly.</p>
+        </details>
+        <details class="faq">
+          <summary>Are my private messages or emails stored?</summary>
+          <p>No. This tool only generates your draft on demand and never asks for passwords, CNIC numbers, or bank details.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <a href="https://ajmapps.github.io/">Home</a>
+        <a href="image-compressor.html">20KB Photo Tool</a>
+        <a href="yt-thumbnail-downloader.html">Thumbnail Tool</a>
+        <a href="courses.html">Free Courses</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </div>
+      <p>&copy; 2026 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Back4App CLIENT keys ONLY (NEVER paste Master Key or DeepSeek API Key here!)
+    const B4A_APP_ID = "";
+    const B4A_REST_KEY = "";
+    const B4A_URL = "https://parseapi.back4app.com/functions/writeEmailAI";
+
+    const docChips = document.querySelectorAll('#doc-chips .ew-chip');
+    const toneSel = document.getElementById('tone-sel');
+    const langSel = document.getElementById('lang-sel');
+    const senderInput = document.getElementById('sender-name');
+    const recipientInput = document.getElementById('recipient-name');
+    const msgInput = document.getElementById('msg-input');
+    const charCount = document.getElementById('char-count');
+    const genBtn = document.getElementById('gen-btn');
+    const alertBox = document.getElementById('alert-box');
+    const resultArea = document.getElementById('result-area');
+    const outputText = document.getElementById('output-text');
+    const copyBtn = document.getElementById('copy-btn');
+    const waBtn = document.getElementById('wa-btn');
+    const mailBtn = document.getElementById('mail-btn');
+
+    let selectedType = 'Leave Application';
+    let lastGenerated = '';
+
+    function showAlert(msg, isInfo = false) {
+      alertBox.textContent = msg;
+      alertBox.classList.toggle('info', isInfo);
+      alertBox.style.display = 'block';
+    }
+
+    function hideAlert() {
+      alertBox.style.display = 'none';
+    }
+
+    docChips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        docChips.forEach((c) => c.classList.remove('active'));
+        chip.classList.add('active');
+        selectedType = chip.dataset.type;
+      });
+    });
+
+    document.querySelectorAll('.ew-sample').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        msgInput.value = btn.dataset.sample;
+        charCount.textContent = String(msgInput.value.length);
+        const targetType = btn.dataset.type;
+        docChips.forEach((c) => {
+          const match = c.dataset.type === targetType;
+          c.classList.toggle('active', match);
+          if (match) selectedType = targetType;
+        });
+        hideAlert();
+      });
+    });
+
+    msgInput.addEventListener('input', () => {
+      charCount.textContent = String(msgInput.value.length);
+    });
+
+    async function generateEmail() {
+      hideAlert();
+      const message = msgInput.value.trim();
+
+      if (message.length < 5) {
+        showAlert('Meharbani karke pehle apna short message likhein (kam az kam 5 haroof).');
+        return;
+      }
+
+      if (!B4A_APP_ID || !B4A_REST_KEY) {
+        showAlert('Setup Pending: email-writer.html ke <script> mein Back4App Application ID aur REST API Key paste karein (Master/DeepSeek key nahi!).', true);
+        return;
+      }
+
+      genBtn.disabled = true;
+      genBtn.textContent = 'Writing with DeepSeek AI...';
+
+      try {
+        const res = await fetch(B4A_URL, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'X-Parse-Application-Id': B4A_APP_ID,
+            'X-Parse-REST-API-Key': B4A_REST_KEY
+          },
+          body: JSON.stringify({
+            message,
+            docType: selectedType,
+            tone: toneSel.value,
+            outputLang: langSel.value,
+            senderName: senderInput.value.trim(),
+            recipientName: recipientInput.value.trim()
+          })
+        });
+
+        const data = await res.json();
+        if (!res.ok || !data.result || !data.result.reply) {
+          throw new Error(data.error || 'Server error. Please try again.');
+        }
+
+        lastGenerated = data.result.reply;
+        outputText.textContent = lastGenerated;
+        outputText.classList.toggle('rtl', langSel.value === 'Urdu' || langSel.value === 'Arabic');
+
+        // Extract Subject line if present for Gmail/Email button
+        const subMatch = lastGenerated.match(/^Subject:\s*(.+)$/im);
+        const subject = subMatch ? subMatch[1].trim() : selectedType;
+        const bodyOnly = subMatch ? lastGenerated.replace(subMatch[0], '').trim() : lastGenerated;
+
+        waBtn.href = `https://wa.me/?text=${encodeURIComponent(lastGenerated)}`;
+        mailBtn.href = `mailto:?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyOnly)}`;
+
+        resultArea.style.display = 'block';
+        resultArea.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      } catch (err) {
+        showAlert('Error: ' + (err.message || 'Connection failed. Dobara try karein.'));
+      } finally {
+        genBtn.disabled = false;
+        genBtn.textContent = '✨ Generate Professional Email / Letter';
+      }
+    }
+
+    genBtn.addEventListener('click', generateEmail);
+
+    copyBtn.addEventListener('click', async () => {
+      if (!lastGenerated) return;
+      try {
+        await navigator.clipboard.writeText(lastGenerated);
+        const old = copyBtn.textContent;
+        copyBtn.textContent = '✅ Copied!';
+        setTimeout(() => { copyBtn.textContent = old; }, 1600);
+      } catch {
+        showAlert('Copy failed — please select and copy the text manually.', true);
+      }
+    });
+  </script>
+</body>
+</html>
