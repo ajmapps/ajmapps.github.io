@@ -91,6 +91,14 @@
     .cta-strip p { color: var(--muted); max-width: 600px; margin: 0 auto 18px; }
     .nav-links { flex-wrap: wrap; justify-content: flex-end; }
   </style>
+  <script>
+    const savedTheme = localStorage.getItem('ajm_theme');
+    if (savedTheme === 'light') {
+      document.documentElement.setAttribute('data-theme', 'light');
+    } else if (savedTheme === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    }
+  </script>
 
   <script type="application/ld+json">
   {
