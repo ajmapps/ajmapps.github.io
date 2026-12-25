@@ -883,3 +883,25 @@ footer a:hover { color: var(--green); }
 .theme-btn:hover {
   border-color: var(--green);
 }
+/* Universal Back Button for Sub-pages */
+.btn-back-nav {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text) !important;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.btn-back-nav:hover {
+  border-color: var(--green);
+  color: var(--green) !important;
+  transform: translateX(-2px);
+}
