@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Compress Image to 20KB, 50KB &amp; 100KB Online Free (JPG) | Ajm Apps</title>
+  <meta name="description" content="Free online image compressor to reduce photo size to exact 20KB, 30KB, 50KB, or 100KB JPG. Perfect for FPSC, PPSC, NTS, MDCAT, NADRA, passport, and university admission portals. 100% private — works inside your browser." />
+  <meta name="keywords" content="compress image to 20kb, reduce photo size to 50kb online, fpsc photo size reducer, ppsc nts image compressor, mdcat photo 20kb, compress jpg to 100kb free, passport photo size reducer Pakistan, ajm apps" />
+  <meta name="author" content="Ajm Apps &amp; Tech With Waqar" />
+  <link rel="canonical" href="https://ajmapps.github.io/image-compressor.html" />
+
+  <link rel="icon" type="image/png" href="icons/logo.png" />
+  <link rel="apple-touch-icon" href="icons/logo.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Free Photo Size Reducer — Compress Image to 20KB / 50KB / 100KB" />
+  <meta property="og:description" content="Instantly reduce mobile photos for FPSC, PPSC, NTS, MDCAT, and admission portals. 100% private — your photo never leaves your phone." />
+  <meta property="og:url" content="https://ajmapps.github.io/image-compressor.html" />
+  <meta property="og:image" content="https://ajmapps.github.io/icons/logo.png" />
+
+  <!-- Instant Theme Follow Script (Prevents Flash) -->
+  <script>
+    const savedTheme = localStorage.getItem('ajm_theme');
+    if (savedTheme === 'light') {
+      document.documentElement.setAttribute('data-theme', 'light');
+    } else if (savedTheme === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    }
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    .brand-mark { overflow: hidden; padding: 0; }
+    .brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
+
+    .tool-hero { padding: 38px 0 24px; text-align: center; }
+
+    .tool-box {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 26px 20px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.22);
+      text-align: left;
+    }
+
+    :root[data-theme="light"] .tool-box {
+      background: #ffffff;
+      border-color: rgba(15, 23, 42, 0.1);
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+
+    .privacy-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(46, 204, 113, 0.13);
+      border: 1px solid rgba(46, 204, 113, 0.35);
+      color: #86efac;
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    :root[data-theme="light"] .privacy-pill {
+      background: #dcfce7;
+      color: #15803d;
+      border-color: #bbf7d0;
+    }
+
+    .dropzone {
+      border: 2px dashed rgba(46, 204, 113, 0.45);
+      border-radius: 18px;
+      padding: 30px 18px;
+      text-align: center;
+      cursor: pointer;
+      background: rgba(46, 204, 113, 0.05);
+      transition: all 0.2s ease;
+    }
+    .dropzone:hover, .dropzone.dragover {
+      border-color: var(--green);
+      background: rgba(46, 204, 113, 0.12);
+    }
+    :root[data-theme="light"] .dropzone {
+      background: #f0fdf4;
+      border-color: #86efac;
+    }
+    .dropzone strong {
+      display: block;
+      font-size: 1.05rem;
+      color: var(--text);
+      margin-top: 8px;
+    }
+    .dropzone span {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .presets-label {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--text);
+      margin: 20px 0 8px;
+    }
+
+    .presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .preset-btn {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text);
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .preset-btn.active {
+      background: var(--green);
+      color: #04140b;
+      border-color: var(--green);
+    }
+    :root[data-theme="light"] .preset-btn {
+      background: #f1f5f9;
+      color: #0f172a;
+      border-color: #cbd5e1;
+    }
+    :root[data-theme="light"] .preset-btn.active {
+      background: #16a34a;
+      color: #ffffff;
+      border-color: #16a34a;
+    }
+
+    .custom-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+      align-items: center;
+    }
+    .kb-input {
+      width: 130px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      font-size: 0.94rem;
+      font-weight: 700;
+      outline: none;
+    }
+    :root[data-theme="light"] .kb-input {
+      background: #f8fafc;
+      color: #0f172a;
+      border-color: #cbd5e1;
+    }
+
+    .portal-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      justify-content: center;
+      margin-bottom: 22px;
+    }
+
+    .status-msg {
+      display: none;
+      margin-top: 14px;
+      padding: 11px 14px;
+      border-radius: 12px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.32);
+      color: #7dd3fc;
+    }
+    :root[data-theme="light"] .status-msg {
+      background: #e0f2fe;
+      color: #0369a1;
+      border-color: #bae6fd;
+    }
+
+    .result-box {
+      display: none;
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    .stats-pair {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .mini-stat {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 10px;
+      text-align: center;
+    }
+    :root[data-theme="light"] .mini-stat {
+      background: #f8fafc;
+      border-color: #e2e8f0;
+    }
+    .mini-stat small {
+      display: block;
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+    .mini-stat strong {
+      font-size: 1.05rem;
+      color: var(--text);
+    }
+    .mini-stat.success strong {
+      color: var(--green);
+    }
+
+    .preview-wrap {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #0b1410;
+      text-align: center;
+      margin-bottom: 16px;
+      padding: 10px;
+    }
+    :root[data-theme="light"] .preview-wrap {
+      background: #f1f5f9;
+    }
+    .preview-wrap img {
+      max-width: 100%;
+      max-height: 360px;
+      border-radius: 10px;
+      display: inline-block;
+    }
+
+    .promo-card {
+      margin-top: 26px;
+      background: linear-gradient(135deg, rgba(46, 204, 113, 0.14), rgba(244, 180, 0, 0.10));
+      border: 1px solid rgba(46, 204, 113, 0.32);
+      border-radius: 18px;
+      padding: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+    :root[data-theme="light"] .promo-card {
+      background: linear-gradient(135deg, #f0fdf4, #fffbeb);
+      border-color: #86efac;
+    }
+    .promo-card h3 { font-size: 1.08rem; color: var(--text); margin-bottom: 4px; }
+    .promo-card p { font-size: 0.86rem; color: var(--muted); margin: 0; max-width: 440px; }
+
+    @media (max-width: 520px) {
+      .stats-pair { grid-template-columns: 1fr; }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Free 20KB / 50KB Image Compressor",
+    "url": "https://ajmapps.github.io/image-compressor.html",
+    "applicationCategory": "UtilityApplication",
+    "operatingSystem": "All",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Ajm Apps",
+      "url": "https://ajmapps.github.io/"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Clean Mobile-Safe Header (Direct Back Button Outside nav-links) -->
+  <header>
+    <div class="container nav">
+      <a class="brand" href="https://ajmapps.github.io/">
+        <span class="brand-mark"><img src="icons/logo.png" alt="Ajm Apps Logo" onerror="this.parentNode.innerHTML='A'" /></span>
+        <div>Ajm <span>Apps</span></div>
+      </a>
+
+      <a class="btn" href="https://ajmapps.github.io/" style="padding: 6px 14px; font-size: 0.82rem; background: var(--surface); border: 1px solid var(--border); color: var(--text);">
+        ← Back to Home
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="tool-hero">
+      <span class="badge badge-star">&#x26A1; Free JPG Photo Size Reducer &bull; No Upload</span>
+      <h1 style="font-size: clamp(1.75rem, 4.2vw, 2.6rem); margin: 10px 0 10px; line-height: 1.2;">
+        Compress Photo to <span class="grad-text">20KB, 50KB or 100KB</span>
+      </h1>
+      <p style="color: var(--muted); max-width: 640px; margin: 0 auto 14px; font-size: 0.96rem;">
+        Reduce large mobile camera photos into clean, portal-ready <strong>JPG</strong> files in 1 second — built for students &amp; job applicants.
+      </p>
+
+      <div class="portal-chips">
+        <span class="chip">FPSC</span>
+        <span class="chip">PPSC</span>
+        <span class="chip">NTS</span>
+        <span class="chip">MDCAT</span>
+        <span class="chip">NADRA / Passport</span>
+        <span class="chip">University Admissions</span>
+      </div>
+
+      <div class="tool-box">
+        <div class="privacy-pill">&#x1F512; 100% Private — Your photo NEVER leaves your phone!</div>
+
+        <!-- Hidden file input -->
+        <input type="file" id="file-input" accept="image/*" style="display: none;" />
+
+        <div class="dropzone" id="dropzone" role="button" tabindex="0" aria-label="Choose photo to compress">
+          <div style="font-size: 2.2rem;">&#x1F4F7;</div>
+          <strong id="drop-title">Tap to Select Photo from Gallery</strong>
+          <span id="drop-sub">Supports JPG, PNG, WebP (Converts automatically to clean .JPG)</span>
+        </div>
+
+        <div class="presets-label">Select Target File Size:</div>
+        <div class="presets" id="presets">
+          <button type="button" class="preset-btn active" data-kb="20">20 KB</button>
+          <button type="button" class="preset-btn" data-kb="30">30 KB</button>
+          <button type="button" class="preset-btn" data-kb="50">50 KB</button>
+          <button type="button" class="preset-btn" data-kb="100">100 KB</button>
+          <button type="button" class="preset-btn" data-kb="200">200 KB</button>
+        </div>
+
+        <div class="custom-row">
+          <label for="custom-kb" style="font-size: 0.86rem; color: var(--muted); font-weight: 600;">Custom KB:</label>
+          <input type="number" id="custom-kb" class="kb-input" min="5" max="2000" value="20" aria-label="Target size in KB" />
+          <button type="button" id="compress-btn" class="btn btn-primary" style="flex: 1; min-width: 180px;">Compress Photo Now</button>
+        </div>
+
+        <div id="status-msg" class="status-msg"></div>
+
+        <!-- Output Preview & Download -->
+        <div id="result-box" class="result-box">
+          <div class="stats-pair">
+            <div class="mini-stat">
+              <small>Original Size</small>
+              <strong id="orig-size">—</strong>
+            </div>
+            <div class="mini-stat success">
+              <small>New Compressed Size</small>
+              <strong id="new-size">—</strong>
+            </div>
+            <div class="mini-stat">
+              <small>Output Dimensions</small>
+              <strong id="new-dims">—</strong>
+            </div>
+          </div>
+
+          <div class="preview-wrap">
+            <img id="preview-img" src="" alt="Compressed photo preview" />
+          </div>
+
+          <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+            <a id="download-btn" class="btn btn-primary" href="#" download="ajm-compressed.jpg" style="flex: 1; min-width: 200px;">&#x2B07;&#xFE0F; Download Compressed JPG</a>
+            <button type="button" id="reset-btn" class="btn btn-outline">Choose Another Photo</button>
+          </div>
+        </div>
+
+        <!-- Cross-Promotion -->
+        <div class="promo-card">
+          <div>
+            <h3>Need Help With Exams or Resumes?</h3>
+            <p>Try <strong>HW Buddy: AI Homework Helper</strong> or build your future skills with 26 free tutorials on <strong>Tech With Waqar</strong>.</p>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+            <a class="btn btn-primary" href="apps/hw-buddy.html" style="padding: 9px 14px; font-size: 0.84rem;">HW Buddy App</a>
+            <a class="btn btn-outline" href="courses.html" style="padding: 9px 14px; font-size: 0.84rem;">Free Courses</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section for Google Search SEO -->
+    <section style="padding: 36px 0 60px;">
+      <div class="section-head" style="text-align: center; margin-bottom: 22px;">
+        <h2>Frequently Asked Questions</h2>
+        <p>Helpful tips for FPSC, PPSC, NTS, MDCAT, and online admission forms.</p>
+      </div>
+
+      <div class="faq-list" style="margin: 0 auto;">
+        <details class="faq">
+          <summary>Are my CNIC, passport, or personal photos uploaded to any server?</summary>
+          <p><strong>No! Never.</strong> All compression runs 100% locally inside your phone or computer browser using HTML5 Canvas. Your photos never leave your device.</p>
+        </details>
+        <details class="faq">
+          <summary>Which size should I choose for FPSC, PPSC, NTS, or MDCAT?</summary>
+          <p>Most Pakistani job and exam portals ask for <strong>20 KB to 30 KB</strong> for passport-size photos and <strong>50 KB to 100 KB</strong> for CNIC or document scans. Always check the exact KB limit shown on the portal.</p>
+        </details>
+        <details class="faq">
+          <summary>Does this tool convert PNG screenshots to JPG automatically?</summary>
+          <p>Yes! It automatically outputs a clean, white-background <strong>.jpg</strong> file accepted by virtually every government and university online portal.</p>
+        </details>
+        <details class="faq">
+          <summary>My photo is still slightly larger than 10 KB — what should I do?</summary>
+          <p>Try cropping out extra background first in your phone Gallery, then select <strong>20 KB</strong> or type your exact target size above.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <a href="https://ajmapps.github.io/">Home</a>
+        <a href="yt-thumbnail-downloader.html">Thumbnail Tool</a>
+        <a href="courses.html">Free Courses</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="mailto:oaehoi398@gmail.com">oaehoi398@gmail.com</a>
+      </div>
+      <p>&copy; 2026 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const fileInput = document.getElementById('file-input');
+    const dropzone = document.getElementById('dropzone');
+    const dropTitle = document.getElementById('drop-title');
+    const dropSub = document.getElementById('drop-sub');
+    const presetBtns = document.querySelectorAll('.preset-btn');
+    const customKbInput = document.getElementById('custom-kb');
+    const compressBtn = document.getElementById('compress-btn');
+    const statusMsg = document.getElementById('status-msg');
+    const resultBox = document.getElementById('result-box');
+    const origSizeEl = document.getElementById('orig-size');
+    const newSizeEl = document.getElementById('new-size');
+    const newDimsEl = document.getElementById('new-dims');
+    const previewImg = document.getElementById('preview-img');
+    const downloadBtn = document.getElementById('download-btn');
+    const resetBtn = document.getElementById('reset-btn');
+
+    let selectedFile = null;
+    let currentOutputUrl = null;
+
+    function formatBytes(bytes) {
+      if (bytes < 1024) return `${bytes} B`;
+      if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KB`;
+      return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
+    }
+
+    function showStatus(text) {
+      statusMsg.textContent = text;
+      statusMsg.style.display = 'block';
+    }
+
+    // Preset clicks
+    presetBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        presetBtns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        customKbInput.value = btn.dataset.kb;
+        if (selectedFile) runCompression();
+      });
+    });
+
+    customKbInput.addEventListener('input', () => {
+      const val = String(customKbInput.value);
+      presetBtns.forEach((b) => b.classList.toggle('active', b.dataset.kb === val));
+    });
+
+    // Dropzone click & drag
+    dropzone.addEventListener('click', () => fileInput.click());
+    dropzone.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        fileInput.click();
+      }
+    });
+
+    ['dragenter', 'dragover'].forEach((evt) => {
+      dropzone.addEventListener(evt, (e) => {
+        e.preventDefault();
+        dropzone.classList.add('dragover');
+      });
+    });
+
+    ['dragleave', 'drop'].forEach((evt) => {
+      dropzone.addEventListener(evt, (e) => {
+        e.preventDefault();
+        dropzone.classList.remove('dragover');
+      });
+    });
+
+    dropzone.addEventListener('drop', (e) => {
+      if (e.dataTransfer.files && e.dataTransfer.files[0]) {
+        handleFile(e.dataTransfer.files[0]);
+      }
+    });
+
+    fileInput.addEventListener('change', () => {
+      if (fileInput.files && fileInput.files[0]) {
+        handleFile(fileInput.files[0]);
+      }
+    });
+
+    function handleFile(file) {
+      if (!file.type.startsWith('image/')) {
+        showStatus('Please choose a valid image file (JPG, PNG, or WebP).');
+        return;
+      }
+      selectedFile = file;
+      dropTitle.textContent = file.name;
+      dropSub.textContent = `Original size: ${formatBytes(file.size)} — Tap to change photo`;
+      runCompression();
+    }
+
+    function loadImageFromFile(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => {
+          const img = new Image();
+          img.onload = () => resolve(img);
+          img.onerror = () => reject(new Error('Could not read image.'));
+          img.src = reader.result;
+        };
+        reader.onerror = () => reject(new Error('File read error.'));
+        reader.readAsDataURL(file);
+      });
+    }
+
+    function canvasToJpegBlob(canvas, quality) {
+      return new Promise((resolve) => {
+        canvas.toBlob((blob) => resolve(blob), 'image/jpeg', quality);
+      });
+    }
+
+    async function runCompression() {
+      if (!selectedFile) {
+        showStatus('Pehle Gallery se apni photo select karein!');
+        return;
+      }
+
+      const targetKb = Math.max(5, Math.min(2000, parseInt(customKbInput.value, 10) || 20));
+      const targetBytes = targetKb * 1024;
+      customKbInput.value = targetKb;
+
+      compressBtn.disabled = true;
+      showStatus(`Compressing photo under ${targetKb} KB...`);
+
+      try {
+        const img = await loadImageFromFile(selectedFile);
+        const canvas = document.createElement('canvas');
+        const ctx = canvas.getContext('2d');
+
+        // Start with smart dimension cap so 4000px camera photos hit 20KB cleanly
+        const maxInitSide = targetKb <= 25 ? 800 : targetKb <= 60 ? 1100 : targetKb <= 150 ? 1400 : 1800;
+        let scale = Math.min(1, maxInitSide / Math.max(img.naturalWidth, img.naturalHeight));
+
+        let bestBlob = null;
+        let bestW = img.naturalWidth;
+        let bestH = img.naturalHeight;
+
+        for (let step = 0; step < 12; step++) {
+          const w = Math.max(120, Math.round(img.naturalWidth * scale));
+          const h = Math.max(120, Math.round(img.naturalHeight * scale));
+          canvas.width = w;
+          canvas.height = h;
+
+          // White background so transparent PNGs stay clean in JPG
+          ctx.fillStyle = '#ffffff';
+          ctx.fillRect(0, 0, w, h);
+          ctx.drawImage(img, 0, 0, w, h);
+
+          // Binary search quality between 0.12 and 0.92 for sharpest possible result under targetBytes
+          let low = 0.12;
+          let high = 0.92;
+          let foundUnder = null;
+
+          for (let qStep = 0; qStep < 7; qStep++) {
+            const mid = (low + high) / 2;
+            const blob = await canvasToJpegBlob(canvas, mid);
+            if (!blob) break;
+            if (blob.size <= targetBytes) {
+              foundUnder = blob;
+              low = mid; // try higher quality while staying under target
+            } else {
+              high = mid;
+            }
+          }
+
+          if (foundUnder) {
+            bestBlob = foundUnder;
+            bestW = w;
+            bestH = h;
+            break;
+          }
+
+          // Fallback: save smallest blob seen so far, then shrink dimensions
+          const smallest = await canvasToJpegBlob(canvas, 0.12);
+          if (smallest && (!bestBlob || smallest.size < bestBlob.size)) {
+            bestBlob = smallest;
+            bestW = w;
+            bestH = h;
+          }
+
+          if (w <= 140 && h <= 140) break;
+          scale *= 0.80;
+        }
+
+        if (!bestBlob) throw new Error('Compression failed.');
+
+        if (currentOutputUrl) URL.revokeObjectURL(currentOutputUrl);
+        currentOutputUrl = URL.createObjectURL(bestBlob);
+
+        origSizeEl.textContent = formatBytes(selectedFile.size);
+        newSizeEl.textContent = formatBytes(bestBlob.size);
+        newDimsEl.textContent = `${bestW} × ${bestH}`;
+        previewImg.src = currentOutputUrl;
+
+        downloadBtn.href = currentOutputUrl;
+        downloadBtn.download = `ajm-photo-${targetKb}kb.jpg`;
+
+        resultBox.style.display = 'block';
+        if (bestBlob.size <= targetBytes) {
+          showStatus(`Done! Photo successfully compressed to ${formatBytes(bestBlob.size)} (under ${targetKb} KB).`);
+        } else {
+          showStatus(`Compressed to smallest possible size: ${formatBytes(bestBlob.size)}. Try cropping background or selecting a slightly higher KB.`);
+        }
+        resultBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      } catch (err) {
+        showStatus('Error processing photo. Please try a JPG or PNG image.');
+      } finally {
+        compressBtn.disabled = false;
+      }
+    }
+
+    compressBtn.addEventListener('click', runCompression);
+
+    resetBtn.addEventListener('click', () => {
+      selectedFile = null;
+      fileInput.value = '';
+      resultBox.style.display = 'none';
+      statusMsg.style.display = 'none';
+      dropTitle.textContent = 'Tap to Select Photo from Gallery';
+      dropSub.textContent = 'Supports JPG, PNG, WebP (Converts automatically to clean .JPG)';
+      fileInput.click();
+    });
+  </script>
+</body>
+</html>
