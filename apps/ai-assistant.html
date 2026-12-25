@@ -19,6 +19,14 @@
   <meta property="og:image" content="https://ajmapps.github.io/icons/ai-assistant.png" />
 
   <link rel="stylesheet" href="../style.css" />
+  <script>
+    const savedTheme = localStorage.getItem('ajm_theme');
+    if (savedTheme === 'light') {
+      document.documentElement.setAttribute('data-theme', 'light');
+    } else if (savedTheme === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    }
+  </script>
   <style>
     .brand-mark, .app-hero-icon { overflow: hidden; padding: 0; }
     .brand-mark img, .app-hero-icon img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
