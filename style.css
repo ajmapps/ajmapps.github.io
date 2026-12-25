@@ -631,3 +631,33 @@ footer a:hover { color: var(--green); }
 .brand-mark {
   overflow: hidden;
 }
+/* Clean Mobile Header Fix */
+@media (max-width: 600px) {
+  /* Mobile par header ke text links ko chupa dein taake header bhara hua na lage */
+  .nav-links a {
+    display: none !important;
+  }
+
+  /* Header row ko clean aur spacious karein */
+  .nav {
+    justify-content: space-between;
+    min-height: 58px;
+    padding: 0 4px;
+  }
+
+  /* Hero section ki padding aur text ko mobile ke liye perfect karein */
+  .hero {
+    padding: 34px 0 28px;
+  }
+
+  .hero h1 {
+    font-size: 1.85rem;
+    line-height: 1.2;
+    margin-bottom: 14px;
+  }
+
+  .hero p {
+    font-size: 0.94rem;
+    line-height: 1.5;
+  }
+}
