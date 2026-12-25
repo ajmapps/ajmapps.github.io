@@ -273,6 +273,135 @@
     @media (max-width: 720px) {
       .tools-grid-front { grid-template-columns: 1fr; }
     }
+    /* ============================================
+       ANIMATED TEXT, LASER LINE, TICKER & FLOATING ICONS
+       ============================================ */
+    header {
+      position: sticky;
+      top: 0;
+    }
+    /* 1. Sliding glowing laser line under header */
+    header::after {
+      content: "";
+      display: block;
+      height: 2px;
+      width: 100%;
+      background: linear-gradient(90deg, transparent, #2ecc71, #f4b400, #38bdf8, transparent);
+      background-size: 200% 100%;
+      animation: laserMove 4s linear infinite;
+    }
+    @keyframes laserMove {
+      0%   { background-position: -100% 0; }
+      100% { background-position: 100% 0; }
+    }
+
+    /* 2. Flowing shimmer gradient text */
+    .grad-text {
+      background-size: 220% auto !important;
+      animation: textShimmer 4.5s ease-in-out infinite;
+    }
+    @keyframes textShimmer {
+      0%   { background-position: 0% center; }
+      50%  { background-position: 100% center; }
+      100% { background-position: 0% center; }
+    }
+
+    /* 3. Clickable glowing marquee ticker right below header */
+    .ticker-wrap {
+      overflow: hidden;
+      width: 100%;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(46, 204, 113, 0.25);
+      background: rgba(16, 185, 129, 0.09);
+    }
+    :root[data-theme="light"] .ticker-wrap {
+      background: #ecfdf5;
+      border-bottom-color: #a7f3d0;
+    }
+    .ticker-track {
+      display: flex;
+      gap: 14px;
+      width: max-content;
+      animation: tickerScroll 22s linear infinite;
+    }
+    .ticker-wrap:hover .ticker-track {
+      animation-play-state: paused;
+    }
+    .ticker-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      white-space: nowrap;
+      text-decoration: none;
+      color: #e6fff0;
+      background: rgba(46, 204, 113, 0.14);
+      border: 1px solid rgba(46, 204, 113, 0.35);
+    }
+    :root[data-theme="light"] .ticker-item {
+      color: #064e3b;
+      background: #ffffff;
+      border-color: #6ee7b7;
+    }
+    @keyframes tickerScroll {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* 4. Floating animated tool icons */
+    .wt-icon {
+      animation: iconFloat 3.4s ease-in-out infinite;
+    }
+    .wt-card:nth-child(2) .wt-icon { animation-delay: 0.6s; }
+    .wt-card:nth-child(3) .wt-icon { animation-delay: 1.2s; }
+    .wt-card:nth-child(4) .wt-icon { animation-delay: 1.8s; }
+    @keyframes iconFloat {
+      0%, 100% { transform: translateY(0); }
+      50%      { transform: translateY(-5px); }
+    }
+
+    /* 5. Glossy light sweep on primary buttons */
+    .btn-primary, .wt-open {
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-primary::after, .wt-open::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -80%;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(120deg, transparent, rgba(255,255,255,0.42), transparent);
+      transform: skewX(-20deg);
+      animation: btnShine 4.2s ease-in-out infinite;
+    }
+    @keyframes btnShine {
+      0%       { left: -80%; }
+      35%,100% { left: 150%; }
+    }
+
+    /* 6. Pull Tools closer to the top! */
+    .hero { padding: 28px 0 18px !important; }
+    .stats { margin-top: 20px !important; }
+    #web-tools { padding: 24px 0 36px !important; }
+
+    @media (max-width: 600px) {
+      .hero { padding: 20px 0 14px !important; }
+      .hero h1 { font-size: 1.65rem !important; margin-bottom: 10px !important; }
+      .hero p { font-size: 0.88rem !important; margin-bottom: 16px !important; }
+      .stats { display: none !important; } /* Mobile par stats hide -> tools seedha UPAR aa jayenge! */
+      #web-tools { padding: 14px 0 28px !important; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      header::after, .grad-text, .ticker-track, .wt-icon, .btn-primary::after, .wt-open::after {
+        animation: none !important;
+      }
+      }
   </style>
 
   <!-- Structured Data (Connects Website + YouTube Channel for Google) -->
@@ -316,6 +445,24 @@
       </nav>
     </div>
   </header>
+  <!-- Live Clickable Animated Tools Ticker -->
+  <div class="ticker-wrap" aria-label="Quick web tools ticker">
+    <div class="ticker-track">
+      <a class="ticker-item" href="image-compressor.html">&#x1F5DC;&#xFE0F; Photo 20KB Compressor</a>
+      <a class="ticker-item" href="email-writer.html">&#x2709;&#xFE0F; Roman Urdu AI Email Writer</a>
+      <a class="ticker-item" href="yt-thumbnail-downloader.html">&#x1F4F8; YouTube HD Thumbnail Grabber</a>
+      <a class="ticker-item" href="#smart-farm">&#x1F95A; 21-Day Egg Calculator</a>
+      <a class="ticker-item" href="courses.html">&#x1F393; 26+ Free Tech &amp; AI Courses</a>
+      <a class="ticker-item" href="#live-apps">&#x1F4F1; 4 Live Google Play Apps</a>
+      <!-- Duplicate for seamless infinite loop -->
+      <a class="ticker-item" href="image-compressor.html">&#x1F5DC;&#xFE0F; Photo 20KB Compressor</a>
+      <a class="ticker-item" href="email-writer.html">&#x2709;&#xFE0F; Roman Urdu AI Email Writer</a>
+      <a class="ticker-item" href="yt-thumbnail-downloader.html">&#x1F4F8; YouTube HD Thumbnail Grabber</a>
+      <a class="ticker-item" href="#smart-farm">&#x1F95A; 21-Day Egg Calculator</a>
+      <a class="ticker-item" href="courses.html">&#x1F393; 26+ Free Tech &amp; AI Courses</a>
+      <a class="ticker-item" href="#live-apps">&#x1F4F1; 4 Live Google Play Apps</a>
+    </div>
+  </div>
 
   <main>
     <!-- Hero -->
