@@ -168,6 +168,9 @@
         <a href="#courses">Courses</a>
         <a href="#faq">FAQ</a>
         <a href="privacy-policy.html">Privacy</a>
+        <button class="theme-btn" id="theme-toggle" aria-label="Toggle Theme Mode">
+  <span id="theme-icon">🌓</span> <span id="theme-text">Auto</span>
+        </button>
       </nav>
     </div>
   </header>
@@ -607,6 +610,43 @@
     eggInput.value = `${yyyy}-${mm}-${dd}`;
     updateEggDates();
     eggInput.addEventListener('change', updateEggDates);
+    // Smart Theme Mode (System Default + User Override)
+    const themeBtn = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    const themeText = document.getElementById('theme-text');
+
+    const themes = ['system', 'light', 'dark'];
+    let currentThemeIndex = 0;
+
+    const savedTheme = localStorage.getItem('ajm_theme') || 'system';
+    applyTheme(savedTheme);
+
+    function applyTheme(theme) {
+      if (theme === 'system') {
+        document.documentElement.removeAttribute('data-theme');
+        if (themeIcon) themeIcon.textContent = '🌓';
+        if (themeText) themeText.textContent = 'Auto';
+        currentThemeIndex = 0;
+      } else if (theme === 'light') {
+        document.documentElement.setAttribute('data-theme', 'light');
+        if (themeIcon) themeIcon.textContent = '☀️';
+        if (themeText) themeText.textContent = 'Light';
+        currentThemeIndex = 1;
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        if (themeIcon) themeIcon.textContent = '🌙';
+        if (themeText) themeText.textContent = 'Dark';
+        currentThemeIndex = 2;
+      }
+      localStorage.setItem('ajm_theme', theme);
+    }
+
+    if (themeBtn) {
+      themeBtn.addEventListener('click', () => {
+        currentThemeIndex = (currentThemeIndex + 1) % themes.length;
+        applyTheme(themes[currentThemeIndex]);
+      });
+        }
   </script>
 </body>
 </html>
