@@ -905,3 +905,17 @@ footer a:hover { color: var(--green); }
   color: var(--green) !important;
   transform: translateX(-2px);
 }
+/* Mobile Header: Hide normal links BUT always show Back Button! */
+@media (max-width: 600px) {
+  /* Aam links chupa do */
+  .nav-links a:not(.btn-back-nav) {
+    display: none !important;
+  }
+
+  /* Back Button ko mobile par hamesha dikhao! */
+  .nav-links a.btn-back-nav {
+    display: inline-flex !important;
+    padding: 5px 12px;
+    font-size: 0.8rem;
+  }
+}
