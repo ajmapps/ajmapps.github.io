@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free YouTube Thumbnail Downloader — 1080p Full HD &amp; 4K Image Grabber | Ajm Apps</title>
+  <meta name="description" content="Free online YouTube thumbnail downloader. Download high-resolution 1080p Full HD, 720p, 480p, and Shorts video thumbnails instantly in one click. No login, no watermarks, 100% free." />
+  <meta name="keywords" content="youtube thumbnail download, youtube thumbnail downloader hd 1080p, download youtube shorts thumbnail, free yt thumbnail grabber, get high quality youtube thumbnail, ajm apps tools, tech with waqar" />
+  <meta name="author" content="Ajm Apps &amp; Tech With Waqar" />
+  <link rel="canonical" href="https://ajmapps.github.io/yt-thumbnail-downloader.html" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="icons/logo.png" />
+  <link rel="apple-touch-icon" href="icons/logo.png" />
+
+  <!-- Social Sharing (Open Graph) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Free YouTube Thumbnail Downloader (1080p Full HD)" />
+  <meta property="og:description" content="Grab full resolution thumbnails from any YouTube video or Shorts link in seconds. Free, fast &amp; no watermarks." />
+  <meta property="og:url" content="https://ajmapps.github.io/yt-thumbnail-downloader.html" />
+  <meta property="og:image" content="https://ajmapps.github.io/icons/logo.png" />
+
+  <!-- Theme Follow Script (Prevents White/Dark Flicker) -->
+  <script>
+    const savedTheme = localStorage.getItem('ajm_theme');
+    if (savedTheme === 'light') {
+      document.documentElement.setAttribute('data-theme', 'light');
+    } else if (savedTheme === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    }
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    .brand-mark { overflow: hidden; padding: 0; }
+    .brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
+    .tool-hero { padding: 44px 0 24px; text-align: center; }
+    .tool-box {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 30px 22px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+    }
+    .input-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .url-input {
+      flex: 1;
+      min-width: 240px;
+      padding: 14px 18px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text);
+      font-size: 0.96rem;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+    .url-input:focus {
+      border-color: var(--green);
+    }
+    :root[data-theme="light"] .url-input {
+      background: #ffffff;
+      color: #0f172a;
+      border-color: #cbd5e1;
+    }
+    .error-msg {
+      color: #ef4444;
+      font-size: 0.88rem;
+      margin-top: 10px;
+      display: none;
+    }
+    .result-section {
+      display: none;
+      margin-top: 30px;
+      text-align: left;
+    }
+    .preview-box {
+      width: 100%;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #000000;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+      margin-bottom: 22px;
+    }
+    .preview-box img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .download-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+    .dl-card {
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    :root[data-theme="light"] .dl-card {
+      background: #ffffff;
+      border-color: rgba(15, 23, 42, 0.1);
+    }
+    .dl-card strong {
+      font-size: 1rem;
+      color: var(--text);
+      display: block;
+    }
+    .dl-card span {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .dl-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      text-decoration: none;
+      background: var(--green);
+      color: #04140b;
+      transition: opacity 0.2s ease;
+    }
+    .dl-btn:hover { opacity: 0.9; }
+    .yt-promo {
+      margin-top: 40px;
+      background: linear-gradient(135deg, rgba(255, 0, 51, 0.16), rgba(46, 204, 113, 0.1));
+      border: 1px solid rgba(255, 0, 51, 0.32);
+      border-radius: 22px;
+      padding: 24px;
+      text-align: left;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+  </style>
+
+  <!-- Structured Data (Schema.org WebApplication) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Free YouTube Thumbnail Downloader",
+    "url": "https://ajmapps.github.io/yt-thumbnail-downloader.html",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "All",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Ajm Apps",
+      "url": "https://ajmapps.github.io/"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Header with Direct Mobile-Friendly Back Button -->
+  <header>
+    <div class="container nav">
+      <a class="brand" href="https://ajmapps.github.io/">
+        <span class="brand-mark"><img src="icons/logo.png" alt="Ajm Apps Logo" onerror="this.parentNode.innerHTML='A'" /></span>
+        <div>Ajm <span>Apps</span></div>
+      </a>
+
+      <a class="btn" href="https://ajmapps.github.io/" style="padding: 6px 14px; font-size: 0.82rem; background: var(--surface); border: 1px solid var(--border); color: var(--text);">
+        ← Back to Home
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="tool-hero">
+      <span class="badge badge-star">&#x1F4F8; 100% Free &bull; No Login &bull; No Watermark</span>
+      <h1 style="font-size: clamp(1.8rem, 4.2vw, 2.7rem); margin: 10px 0 12px; line-height: 1.2;">
+        YouTube <span class="grad-text">Thumbnail Downloader</span>
+      </h1>
+      <p style="color: var(--muted); max-width: 620px; margin: 0 auto 24px; font-size: 0.98rem;">
+        Download high-definition video &amp; Shorts thumbnails in <strong>1080p Ultra HD</strong>, 720p HD, or 480p quality for free in seconds.
+      </p>
+
+      <!-- Main Input Box -->
+      <div class="tool-box">
+        <label for="yt-url" style="display:block; text-align:left; font-size: 0.88rem; font-weight: 700; margin-bottom: 6px;">
+          Paste YouTube Video or Shorts URL:
+        </label>
+        <div class="input-group">
+          <input type="text" id="yt-url" class="url-input" placeholder="e.g. https://www.youtube.com/watch?v=... or https://youtu.be/..." aria-label="YouTube video URL" />
+          <button id="get-btn" class="btn btn-primary" style="padding: 13px 22px;">Get Thumbnails</button>
+        </div>
+        <div id="error-msg" class="error-msg">Please enter a valid YouTube video or Shorts link!</div>
+
+        <!-- Result Box (Hidden Until Valid Link) -->
+        <div id="result-section" class="result-section">
+          <h2 style="font-size: 1.25rem; margin-bottom: 12px; color: var(--text);">Preview &amp; Download Options</h2>
+          
+          <div class="preview-box">
+            <img id="main-preview" src="" alt="YouTube Video Thumbnail Preview" />
+          </div>
+
+          <div class="download-grid">
+            <div class="dl-card">
+              <div>
+                <strong>Ultra HD (1080p)</strong>
+                <span>Maximum Resolution (maxresdefault)</span>
+              </div>
+              <a id="btn-maxres" class="dl-btn" href="#" target="_blank" rel="noopener noreferrer">View &amp; Save (1080p)</a>
+            </div>
+
+            <div class="dl-card">
+              <div>
+                <strong>High Quality (720p)</strong>
+                <span>Standard High Definition (hqdefault)</span>
+              </div>
+              <a id="btn-hq" class="dl-btn" href="#" target="_blank" rel="noopener noreferrer">View &amp; Save (720p)</a>
+            </div>
+
+            <div class="dl-card">
+              <div>
+                <strong>Medium Quality (480p)</strong>
+                <span>Balanced size (sddefault)</span>
+              </div>
+              <a id="btn-sd" class="dl-btn" href="#" target="_blank" rel="noopener noreferrer">View &amp; Save (480p)</a>
+            </div>
+
+            <div class="dl-card">
+              <div>
+                <strong>Standard (360p)</strong>
+                <span>Quick preview (mqdefault)</span>
+              </div>
+              <a id="btn-mq" class="dl-btn" href="#" target="_blank" rel="noopener noreferrer">View &amp; Save (360p)</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cross-Promotion for Tech With Waqar -->
+        <div class="yt-promo">
+          <div>
+            <span class="badge" style="background: rgba(255,0,51,0.2); color: #ff99ad; margin-bottom: 6px;">&#9654; Tech With Waqar (@WaqarTechAI)</span>
+            <h3 style="font-size: 1.15rem; margin-bottom: 4px;">Learn How to Build AI Apps &amp; 3D Videos!</h3>
+            <p style="color: var(--muted); font-size: 0.88rem; max-width: 480px; margin: 0;">
+              Watch 26+ free step-by-step tutorials on YouTube covering 3D Cartoon animations, DeepSeek AI, and mobile app creation.
+            </p>
+          </div>
+          <a class="btn btn-yt" href="courses.html" style="font-size: 0.88rem;">Explore 26 Free Courses</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section (Great for Google Ranking) -->
+    <section style="padding: 40px 0 60px;">
+      <div class="section-head" style="text-align: center; margin-bottom: 24px;">
+        <h2>Frequently Asked Questions</h2>
+        <p>Everything you need to know about downloading YouTube thumbnails.</p>
+      </div>
+
+      <div class="faq-list" style="margin: 0 auto;">
+        <details class="faq">
+          <summary>How do I download a YouTube thumbnail on my phone?</summary>
+          <p>Copy the link of any YouTube video or Shorts, paste it into the box above, and tap <strong>Get Thumbnails</strong>. Choose your preferred quality (such as 1080p Ultra HD), tap the button, and save the image directly to your gallery.</p>
+        </details>
+        <details class="faq">
+          <summary>Does this tool work for YouTube Shorts?</summary>
+          <p>Yes! It fully supports YouTube Shorts links (e.g. <code>youtube.com/shorts/...</code>) as well as regular desktop and mobile YouTube URLs.</p>
+        </details>
+        <details class="faq">
+          <summary>Is downloading YouTube thumbnails legal?</summary>
+          <p>Yes, thumbnails are public images delivered by YouTube's servers. You can download them for inspiration, analysis, or your own video backups. Respect copyright if reusing someone else's artwork.</p>
+        </details>
+        <details class="faq">
+          <summary>Why does the 1080p button sometimes show a smaller image?</summary>
+          <p>Some older or low-resolution videos were not uploaded with a 1080p thumbnail. In that case, simply choose the <strong>High Quality (720p)</strong> option, which is always available for all videos.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <a href="https://ajmapps.github.io/">Home</a>
+        <a href="courses.html">Free Courses</a>
+        <a href="https://ajmapps.github.io/#live-apps">Ajm Apps</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="mailto:oaehoi398@gmail.com">oaehoi398@gmail.com</a>
+      </div>
+      <p>&copy; 2026 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Thumbnail Extraction Script -->
+  <script>
+    const urlInput = document.getElementById('yt-url');
+    const getBtn = document.getElementById('get-btn');
+    const errorMsg = document.getElementById('error-msg');
+    const resultSec = document.getElementById('result-section');
+    const previewImg = document.getElementById('main-preview');
+
+    const btnMaxres = document.getElementById('btn-maxres');
+    const btnHq = document.getElementById('btn-hq');
+    const btnSd = document.getElementById('btn-sd');
+    const btnMq = document.getElementById('btn-mq');
+
+    function extractVideoId(url) {
+      if (!url) return null;
+      const cleanUrl = url.trim();
+      const regExp = /(?:youtu\.be\/|youtube\.com\/(?:embed\/|v\/|watch\?v=|shorts\/|watch\?.+&v=))([\w-]{11})/;
+      const match = cleanUrl.match(regExp);
+      return (match && match[1]) ? match[1] : null;
+    }
+
+    function generateThumbnails() {
+      const vid = extractVideoId(urlInput.value);
+      if (!vid) {
+        errorMsg.style.display = 'block';
+        resultSec.style.display = 'none';
+        return;
+      }
+
+      errorMsg.style.display = 'none';
+
+      const maxresUrl = `https://img.youtube.com/vi/${vid}/maxresdefault.jpg`;
+      const hqUrl = `https://img.youtube.com/vi/${vid}/hqdefault.jpg`;
+      const sdUrl = `https://img.youtube.com/vi/${vid}/sddefault.jpg`;
+      const mqUrl = `https://img.youtube.com/vi/${vid}/mqdefault.jpg`;
+
+      // Set default preview to HQ first (always exists), then try maxres
+      previewImg.src = hqUrl;
+      const testImg = new Image();
+      testImg.src = maxresUrl;
+      testImg.onload = function() {
+        // If maxres has a real width (greater than 120px placeholder)
+        if (testImg.naturalWidth > 120) {
+          previewImg.src = maxresUrl;
+        }
+      };
+
+      btnMaxres.href = maxresUrl;
+      btnHq.href = hqUrl;
+      btnSd.href = sdUrl;
+      btnMq.href = mqUrl;
+
+      resultSec.style.display = 'block';
+      resultSec.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    getBtn.addEventListener('click', generateThumbnails);
+    urlInput.addEventListener('keypress', function(e) {
+      if (e.key === 'Enter') {
+        generateThumbnails();
+      }
+    });
+  </script>
+</body>
+</html>
