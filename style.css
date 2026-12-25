@@ -661,3 +661,101 @@ footer a:hover { color: var(--green); }
     line-height: 1.5;
   }
 }
+/* =========================================
+   LIGHT THEME & SYSTEM AUTO-THEME SUPPORT
+   ========================================= */
+
+/* Light Theme Variables */
+:root[data-theme="light"],
+:root:not([data-theme="dark"]) {
+  @media (prefers-color-scheme: light) {
+    --bg: #f4fbf7;
+    --surface: rgba(0, 0, 0, 0.035);
+    --surface-hover: rgba(0, 0, 0, 0.07);
+    --border: rgba(0, 0, 0, 0.12);
+    --border-glow: rgba(27, 142, 75, 0.45);
+    --text: #0d2016;
+    --muted: #4e6b5d;
+    --green: #1b8e4b;
+    --emerald: #059669;
+    --gold: #d99400;
+  }
+}
+
+:root[data-theme="light"] {
+  --bg: #f4fbf7;
+  --surface: rgba(0, 0, 0, 0.035);
+  --surface-hover: rgba(0, 0, 0, 0.07);
+  --border: rgba(0, 0, 0, 0.12);
+  --border-glow: rgba(27, 142, 75, 0.45);
+  --text: #0d2016;
+  --muted: #4e6b5d;
+  --green: #1b8e4b;
+  --emerald: #059669;
+  --gold: #d99400;
+}
+
+:root[data-theme="light"] body {
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(600px circle at 85% 5%, rgba(16, 185, 129, 0.10), transparent 60%),
+    radial-gradient(500px circle at 10% 25%, rgba(244, 180, 0, 0.08), transparent 55%),
+    linear-gradient(rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+}
+
+:root[data-theme="light"] header {
+  background: rgba(244, 251, 247, 0.88);
+}
+
+:root[data-theme="light"] .card,
+:root[data-theme="light"] .calc-card {
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+:root[data-theme="light"] .calc-input {
+  background: #f0f7f3;
+  color: #0d2016;
+  color-scheme: light;
+}
+
+:root[data-theme="light"] .stat,
+:root[data-theme="light"] .yt-stat-box {
+  background: #ffffff;
+  border-color: rgba(0, 0, 0, 0.10);
+}
+
+:root[data-theme="light"] .stat strong,
+:root[data-theme="light"] .yt-stat-box strong {
+  color: #0d2016;
+}
+
+:root[data-theme="light"] .yt-banner p,
+:root[data-theme="light"] .farm-showcase p {
+  color: #233d30;
+}
+
+:root[data-theme="light"] footer {
+  background: rgba(0, 0, 0, 0.03);
+}
+
+/* Theme Toggle Button Style */
+.theme-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.theme-btn:hover {
+  border-color: var(--green);
+}
