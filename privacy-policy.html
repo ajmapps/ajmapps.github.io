@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy | Ajm Apps &amp; Free Web Tools</title>
-  <meta name="description" content="Official Privacy Policy for Ajm Apps (ajmapps.github.io), our 7 free online browser &amp; AI web tools, and upcoming mobile applications." />
+  <title>Privacy Policy | Ajm Apps &amp; 10 Free Web Tools</title>
+  <meta name="description" content="Official Privacy Policy for Ajm Apps (ajmapps.github.io), covering all 10 free online browser and AI web tools, 8 language preferences, and mobile applications." />
   <link rel="canonical" href="https://ajmapps.github.io/privacy-policy.html" />
 
   <link rel="icon" type="image/png" href="icons/logo.png" />
@@ -69,7 +69,7 @@
       box-shadow: var(--pp-shadow);
     }
     .pp-card h1 { font-size: clamp(1.65rem, 3.8vw, 2.15rem); color: var(--pp-heading); margin-bottom: 6px; }
-    .pp-card h2 { font-size: 1.18rem; color: var(--pp-accent); margin: 24px 0 8px; }
+    .pp-card h2 { font-size: 1.16rem; color: var(--pp-accent); margin: 24px 0 8px; }
     .pp-card p, .pp-card li { color: var(--pp-text); font-size: 0.94rem; line-height: 1.65; margin-bottom: 8px; }
     .pp-card ul { padding-left: 20px; }
     .pp-meta { color: var(--pp-muted) !important; font-size: 0.88rem !important; margin-bottom: 16px !important; }
@@ -86,7 +86,7 @@
 </head>
 <body>
 
-  <!-- Clean Mobile-Safe Header -->
+  <!-- Clean Mobile-Safe Header (lang.js adds 🌐 selector beside Back button) -->
   <header>
     <div class="container nav">
       <a class="brand" href="https://ajmapps.github.io/">
@@ -94,7 +94,7 @@
         <div>Ajm <span>Apps</span></div>
       </a>
 
-      <a class="btn" href="https://ajmapps.github.io/" style="padding: 6px 14px; font-size: 0.82rem; background: var(--pp-soft); border: 1px solid var(--pp-border); color: var(--pp-heading);">
+      <a class="btn" href="https://ajmapps.github.io/" data-i18n="back_home" style="padding: 6px 14px; font-size: 0.82rem; background: var(--pp-soft); border: 1px solid var(--pp-border); color: var(--pp-heading);">
         ← Back to Home
       </a>
     </div>
@@ -103,52 +103,61 @@
   <main class="container">
     <article class="pp-card">
       <h1>Privacy Policy — Ajm Apps</h1>
-      <p class="pp-meta"><strong>Last Updated:</strong> December 26, 2026</p>
-      <p>This Privacy Policy explains how <strong>Ajm Apps</strong> (&ldquo;we&rdquo;, &ldquo;our&rdquo;, &ldquo;us&rdquo;) handles information on <strong>https://ajmapps.github.io/</strong>, our <strong>7 free online web tools</strong>, and our upcoming applications. Existing Google Play production apps may also link to their individual dedicated privacy policy pages listed on Google Play Store.</p>
+      <p class="pp-meta"><strong>Last Updated:</strong> December 27, 2026</p>
+      <p>This Privacy Policy explains how <strong>Ajm Apps</strong> (&ldquo;we&rdquo;, &ldquo;our&rdquo;, &ldquo;us&rdquo;) handles information on <strong>https://ajmapps.github.io/</strong>, across our <strong>10 free online web tools</strong>, and in our upcoming applications. Existing live Google Play production apps may also maintain their own dedicated privacy policy pages linked directly on the Google Play Store.</p>
 
-      <h2>1. 100% Local Browser Tools (No File Upload)</h2>
+      <h2>1. 100% Local Browser Tools (7 Tools — No File Upload)</h2>
       <div class="pp-callout">
-        <p><strong>Privacy Guarantee:</strong> Files, images, Wi-Fi passwords, and dates entered into the 5 tools below are processed <strong>locally inside your browser</strong> and are never uploaded to or stored on our servers.</p>
+        <p><strong>Privacy Guarantee:</strong> Personal photos, selfies, CNIC/ID scans, certificates, Wi-Fi passwords, WhatsApp numbers, and dates used in the 7 tools below are processed <strong>strictly inside your device&rsquo;s browser</strong>. They are never uploaded to or stored on our servers.</p>
       </div>
       <ul>
-        <li><strong>Photo 20KB / 50KB Compressor</strong> (<code>image-compressor.html</code>) — compresses photos locally using HTML5 Canvas.</li>
-        <li><strong>JPG to PDF Converter</strong> (<code>jpg-to-pdf.html</code>) — builds PDF documents locally inside your device browser.</li>
-        <li><strong>Free QR Code Generator</strong> (<code>qr-code-generator.html</code>) — generates static PNG QR codes locally without storing your links, WhatsApp numbers, or Wi-Fi passwords.</li>
+        <li><strong>Photo 20KB / 50KB Compressor</strong> (<code>image-compressor.html</code>) — compresses and converts images locally using HTML5 Canvas.</li>
+        <li><strong>Passport Photo Print Sheet Maker</strong> (<code>passport-photo-maker.html</code>) — crops, brightens, and arranges 300 DPI printable 4&times;6 and A4 sheets locally.</li>
+        <li><strong>Greeting Card Maker</strong> (<code>greeting-card-maker.html</code>) — creates New Year 2027, Jummah, Birthday, and Eid PNG cards locally with optional user photo.</li>
+        <li><strong>JPG to PDF Converter</strong> (<code>jpg-to-pdf.html</code>) — merges multiple photos into a clean PDF document locally inside your browser.</li>
+        <li><strong>Free QR Code Generator</strong> (<code>qr-code-generator.html</code>) — generates permanent static PNG QR codes locally without storing your links, numbers, or Wi-Fi passwords.</li>
         <li><strong>YouTube Thumbnail Downloader</strong> (<code>yt-thumbnail-downloader.html</code>) — extracts the video ID locally and loads public thumbnail images directly from YouTube&rsquo;s CDN (<code>img.youtube.com</code>).</li>
         <li><strong>21-Day Egg Hatching Calculator</strong> (<code>#smart-farm</code>) — calculates incubation milestone dates locally on your device.</li>
       </ul>
 
-      <h2>2. AI-Powered Web Tools (Text Processing)</h2>
-      <p>Two tools on our website use secure cloud AI processing strictly to generate the result you request:</p>
+      <h2>2. AI-Powered Web Tools (3 Tools — Cloud Text &amp; Image Processing)</h2>
+      <p>Three tools on our website send only the text prompt you submit over encrypted HTTPS through <strong>Back4App Cloud Code</strong> to generate your requested output:</p>
       <ul>
-        <li><strong>AI Email &amp; Application Writer</strong> (<code>email-writer.html</code>)</li>
-        <li><strong>AI YouTube Title, Description &amp; Tags Generator</strong> (<code>youtube-seo-generator.html</code>)</li>
+        <li><strong>AI Email &amp; Application Writer</strong> (<code>email-writer.html</code>) — processed by <strong>DeepSeek AI</strong> to draft formal emails and applications.</li>
+        <li><strong>AI YouTube Title, Description &amp; Tags Generator</strong> (<code>youtube-seo-generator.html</code>) — processed by <strong>DeepSeek AI</strong> to generate YouTube metadata.</li>
+        <li><strong>AI Image &amp; 3D Prompt Studio</strong> (<code>ai-image-studio.html</code>) — uses <strong>DeepSeek AI</strong> to enhance your prompt and <strong>Cloudflare Workers AI (FLUX.1)</strong> to generate the requested image directly back to your browser.</li>
       </ul>
-      <p>When you tap Generate, the text prompt you enter is transmitted securely over HTTPS through <strong>Back4App Cloud Code</strong> to the <strong>DeepSeek AI API</strong> to create your draft. Our website does not create user accounts or save your generated emails or YouTube metadata. Please <strong>do not enter sensitive personal information</strong> such as passwords, CNIC/ID numbers, bank details, or private medical records into AI prompts.</p>
+      <p>Our website requires no user accounts and does not store your generated emails, prompts, YouTube metadata, or AI images. An anonymous daily aggregate count (without personal identifiers) is maintained strictly to keep free web image generation within service quotas. Please <strong>do not enter sensitive personal details</strong> such as passwords, CNIC/passport numbers, bank details, or private medical records into AI prompt boxes.</p>
 
-      <h2>3. Local Storage &amp; Preferences</h2>
-      <p>Our website uses your browser&rsquo;s <code>localStorage</code> solely to remember your chosen display theme (<strong>Auto / Light / Dark</strong>) under the key <code>ajm_theme</code> so your preference carries smoothly across pages. This stays on your device and is not used to track you across other websites.</p>
+      <h2>3. Local Storage &amp; User Preferences</h2>
+      <p>We use your browser&rsquo;s <code>localStorage</code> solely on your own device to remember your interface preferences across pages:</p>
+      <ul>
+        <li><code>ajm_theme</code> — remembers your chosen display theme (<strong>Auto / Light / Dark</strong>).</li>
+        <li><code>ajm_lang</code> — remembers your selected language (<strong>English, Roman Urdu, Arabic, Hindi, Spanish, French, Turkish, or Indonesian</strong>).</li>
+      </ul>
+      <p>These preferences stay on your device and are never used to track you across other websites.</p>
 
       <h2>4. Third-Party Services &amp; Advertising</h2>
-      <p>Our website and mobile applications may rely on trusted third-party services, each governed by its own privacy policy:</p>
+      <p>Our website and apps may rely on trusted third-party services, each governed by its own privacy policy:</p>
       <ul>
-        <li><strong>GitHub Pages</strong> (website hosting)</li>
-        <li><strong>Back4App</strong> &amp; <strong>DeepSeek AI</strong> (secure backend and AI text generation for AI tools)</li>
-        <li><strong>YouTube</strong> (public thumbnail previews and links to Tech With Waqar <code>@WaqarTechAI</code>)</li>
+        <li><strong>GitHub Pages</strong> (static website hosting)</li>
+        <li><strong>Back4App</strong> (secure cloud proxy &amp; anonymous daily quota counter)</li>
+        <li><strong>DeepSeek AI</strong> &amp; <strong>Cloudflare Workers AI</strong> (AI text &amp; image generation for the 3 AI tools)</li>
+        <li><strong>YouTube</strong> (public video thumbnails and links to Tech With Waqar <code>@WaqarTechAI</code>)</li>
         <li><strong>Public CDNs</strong> (jsDelivr and Cloudflare cdnjs for lightweight QR and PDF scripts)</li>
         <li><strong>Google Play Services</strong> (Android app distribution, updates, and crash reporting)</li>
-        <li><strong>Google AdMob / Google AdSense</strong> (advertising services in apps or future website placements, which may use cookies or device identifiers in accordance with Google&rsquo;s Privacy Policy)</li>
+        <li><strong>Google AdMob / Google AdSense</strong> (advertising services in apps or future website placements, which may use cookies or device identifiers under Google&rsquo;s Privacy Policy)</li>
       </ul>
 
       <h2>5. Children&rsquo;s Privacy</h2>
-      <p>For apps created for children and early learners (such as <em>Kids ABC: Urdu Qaida &amp; 123</em>), we aim to follow Google Play Families policies and avoid knowingly collecting personal information from children. If a parent believes a child has sent us personal details via email, please contact us so we can delete them promptly.</p>
+      <p>For apps created for children and early learners (such as <em>Kids ABC: Urdu Qaida &amp; 123</em>), we aim to follow Google Play Families policies and avoid knowingly collecting personal information from children. If a parent believes a child has sent personal details via email, please contact us so we can remove them promptly.</p>
 
       <h2>6. Data Security &amp; External Links</h2>
-      <p>All connections to our website and AI endpoints use encrypted HTTPS. Our site links to external platforms such as Google Play Store and YouTube; we are not responsible for the privacy practices of third-party websites.</p>
+      <p>All connections to our website and AI endpoints use encrypted HTTPS. Our website links to external services such as Google Play Store and YouTube; we are not responsible for the privacy practices of third-party websites.</p>
 
       <h2>7. Policy Updates &amp; Contact</h2>
-      <p>We may update this Privacy Policy as new free tools or apps are added. Changes will appear on this page with an updated &ldquo;Last Updated&rdquo; date.</p>
-      <p>Questions, data inquiries, or beta testing requests? Email us at: <a href="mailto:oaehoi398@gmail.com" style="color: var(--pp-accent); font-weight: 700;">oaehoi398@gmail.com</a></p>
+      <p>We may update this Privacy Policy as new free tools or apps are launched. Any updates will appear on this page with a revised &ldquo;Last Updated&rdquo; date.</p>
+      <p>For questions, data inquiries, or beta testing requests, contact us at: <a href="mailto:oaehoi398@gmail.com" style="color: var(--pp-accent); font-weight: 700;">oaehoi398@gmail.com</a></p>
     </article>
   </main>
 
@@ -156,13 +165,14 @@
     <div class="container">
       <div class="footer-links">
         <a href="https://ajmapps.github.io/">Home</a>
-        <a href="https://ajmapps.github.io/#web-tools">7 Web Tools</a>
-        <a href="courses.html">26+ Courses</a>
+        <a href="https://ajmapps.github.io/#web-tools" data-i18n="nav_tools">Web Tools</a>
+        <a href="courses.html" data-i18n="nav_courses">Courses</a>
         <a href="mailto:oaehoi398@gmail.com">oaehoi398@gmail.com</a>
       </div>
-      <p>&copy; 2026 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
+      <p data-i18n="foot_copy">&copy; 2026 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
     </div>
   </footer>
 
+  <script src="lang.js"></script>
 </body>
 </html>
