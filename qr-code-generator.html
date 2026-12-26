@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free QR Code Generator (No Expiry) — Link, WhatsApp, Wi-Fi &amp; HD PNG | Ajm Apps</title>
+  <meta name="description" content="Create permanent, never-expiring QR codes free online. Generate HD PNG QR codes for websites, WhatsApp chat, Wi-Fi login, phone calls, and text with custom colors &amp; labels. 100% free &amp; private." />
+  <meta name="keywords" content="free qr code generator no expiry, whatsapp qr code maker, wifi qr code generator free, download hd qr code png, custom label qr code online, business qr code Pakistan, ajm apps" />
+  <meta name="author" content="Ajm Apps &amp; Tech With Waqar" />
+  <link rel="canonical" href="https://ajmapps.github.io/qr-code-generator.html" />
+
+  <link rel="icon" type="image/png" href="icons/logo.png" />
+  <link rel="apple-touch-icon" href="icons/logo.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Free QR Code Generator (No Expiry) — Link, WhatsApp &amp; Wi-Fi" />
+  <meta property="og:description" content="Generate crisp, print-ready HD PNG QR codes that never expire. Supports Links, WhatsApp, Wi-Fi, Phone &amp; Text!" />
+  <meta property="og:url" content="https://ajmapps.github.io/qr-code-generator.html" />
+  <meta property="og:image" content="https://ajmapps.github.io/icons/logo.png" />
+
+  <!-- Instant Theme Follow Script -->
+  <script>
+    const savedTheme = localStorage.getItem('ajm_theme');
+    if (savedTheme === 'light') {
+      document.documentElement.setAttribute('data-theme', 'light');
+    } else if (savedTheme === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    }
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- High-Contrast Self-Contained Dark & Light Tokens -->
+  <style>
+    :root {
+      --qr-card: #0c1b14;
+      --qr-soft: #12261d;
+      --qr-border: rgba(255, 255, 255, 0.14);
+      --qr-heading: #f8fafc;
+      --qr-text: #dce8e2;
+      --qr-muted: #a6bfb3;
+      --qr-input-bg: #08130e;
+      --qr-input-text: #f8fafc;
+      --qr-placeholder: #7a9488;
+      --qr-chip-bg: #162e23;
+      --qr-chip-text: #e2f1ea;
+      --qr-accent: #2ecc71;
+      --qr-accent-text: #04140b;
+      --qr-badge-bg: rgba(46, 204, 113, 0.18);
+      --qr-badge-text: #86efac;
+      --qr-err-bg: rgba(239, 68, 68, 0.16);
+      --qr-err-text: #fca5a5;
+      --qr-shadow: 0 16px 40px rgba(0, 0, 0, 0.30);
+    }
+    @media (prefers-color-scheme: light) {
+      :root:not([data-theme="dark"]) {
+        --qr-card: #ffffff;
+        --qr-soft: #f1f5f9;
+        --qr-border: #cbd5e1;
+        --qr-heading: #0f172a;
+        --qr-text: #1e293b;
+        --qr-muted: #475569;
+        --qr-input-bg: #f8fafc;
+        --qr-input-text: #0f172a;
+        --qr-placeholder: #64748b;
+        --qr-chip-bg: #f1f5f9;
+        --qr-chip-text: #0f172a;
+        --qr-accent: #15803d;
+        --qr-accent-text: #ffffff;
+        --qr-badge-bg: #dcfce7;
+        --qr-badge-text: #166534;
+        --qr-err-bg: #fee2e2;
+        --qr-err-text: #991b1b;
+        --qr-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      }
+    }
+    :root[data-theme="light"] {
+      --qr-card: #ffffff;
+      --qr-soft: #f1f5f9;
+      --qr-border: #cbd5e1;
+      --qr-heading: #0f172a;
+      --qr-text: #1e293b;
+      --qr-muted: #475569;
+      --qr-input-bg: #f8fafc;
+      --qr-input-text: #0f172a;
+      --qr-placeholder: #64748b;
+      --qr-chip-bg: #f1f5f9;
+      --qr-chip-text: #0f172a;
+      --qr-accent: #15803d;
+      --qr-accent-text: #ffffff;
+      --qr-badge-bg: #dcfce7;
+      --qr-badge-text: #166534;
+      --qr-err-bg: #fee2e2;
+      --qr-err-text: #991b1b;
+      --qr-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+    }
+
+    .brand-mark { overflow: hidden; padding: 0; }
+    .brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
+
+    .qr-hero { padding: 36px 0 24px; text-align: center; }
+    .qr-hero h1 { font-size: clamp(1.75rem, 4.2vw, 2.55rem); margin: 10px 0 10px; line-height: 1.2; color: var(--qr-heading); }
+    .qr-hero > p { color: var(--qr-muted); max-width: 650px; margin: 0 auto 22px; font-size: 0.96rem; }
+
+    .qr-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: var(--qr-badge-bg); color: var(--qr-badge-text);
+      border: 1px solid var(--qr-border);
+      font-size: 0.8rem; font-weight: 700;
+    }
+
+    .qr-layout {
+      max-width: 960px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 20px;
+      align-items: start;
+      text-align: left;
+    }
+
+    .qr-box {
+      background: var(--qr-card);
+      border: 1px solid var(--qr-border);
+      border-radius: 24px;
+      padding: 24px 20px;
+      box-shadow: var(--qr-shadow);
+    }
+
+    .qr-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .qr-tab {
+      padding: 8px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--qr-border);
+      background: var(--qr-chip-bg);
+      color: var(--qr-chip-text);
+      font-size: 0.83rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .qr-tab.active {
+      background: var(--qr-accent);
+      color: var(--qr-accent-text);
+      border-color: var(--qr-accent);
+    }
+
+    .qr-label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--qr-heading);
+      margin: 12px 0 6px;
+    }
+    .qr-input, .qr-select, .qr-textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 12px;
+      border: 1px solid var(--qr-border);
+      background: var(--qr-input-bg);
+      color: var(--qr-input-text);
+      font-size: 0.94rem;
+      font-family: inherit;
+      outline: none;
+    }
+    .qr-input::placeholder, .qr-textarea::placeholder { color: var(--qr-placeholder); }
+    .qr-input:focus, .qr-select:focus, .qr-textarea:focus { border-color: var(--qr-accent); }
+    .qr-textarea { min-height: 92px; resize: vertical; }
+
+    .qr-row {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .color-pick-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .color-input {
+      width: 44px;
+      height: 36px;
+      border: 1px solid var(--qr-border);
+      border-radius: 10px;
+      background: transparent;
+      cursor: pointer;
+      padding: 2px;
+    }
+    .swatch {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      border: 2px solid var(--qr-border);
+      cursor: pointer;
+    }
+
+    .qr-mode-panel { display: none; }
+    .qr-mode-panel.active { display: block; }
+
+    .qr-err {
+      display: none;
+      margin-top: 12px;
+      padding: 10px 13px;
+      border-radius: 12px;
+      background: var(--qr-err-bg);
+      color: var(--qr-err-text);
+      font-size: 0.86rem;
+      font-weight: 700;
+    }
+
+    .qr-preview-card {
+      text-align: center;
+      position: sticky;
+      top: 84px;
+    }
+    .canvas-stage {
+      display: inline-block;
+      background: #ffffff;
+      border: 1px solid var(--qr-border);
+      border-radius: 18px;
+      padding: 14px;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.14);
+      max-width: 100%;
+    }
+    #qr-canvas {
+      display: block;
+      width: 250px;
+      height: auto;
+      max-width: 100%;
+      border-radius: 8px;
+    }
+    .qr-note {
+      font-size: 0.8rem;
+      color: var(--qr-muted);
+      margin: 12px 0 14px;
+    }
+    .qr-btn-main {
+      width: 100%;
+      padding: 13px 18px;
+      border-radius: 13px;
+      border: none;
+      background: var(--qr-accent);
+      color: var(--qr-accent-text);
+      font-size: 0.96rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+    }
+    .qr-btn-sec {
+      width: 100%;
+      margin-top: 8px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--qr-border);
+      background: var(--qr-soft);
+      color: var(--qr-heading);
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .qr-faq h2 { color: var(--qr-heading); }
+    .qr-faq p { color: var(--qr-muted); }
+
+    @media (max-width: 820px) {
+      .qr-layout { grid-template-columns: 1fr; }
+      .qr-preview-card { position: static; }
+    }
+    @media (max-width: 520px) {
+      .qr-row { grid-template-columns: 1fr; }
+    }
+  </style>
+
+  <!-- QR Generator Library (12 KB, official jsDelivr CDN, zero tracking) -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Free QR Code Generator (No Expiry)",
+    "url": "https://ajmapps.github.io/qr-code-generator.html",
+    "applicationCategory": "UtilityApplication",
+    "operatingSystem": "All",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Ajm Apps",
+      "url": "https://ajmapps.github.io/"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Clean Mobile-Safe Header -->
+  <header>
+    <div class="container nav">
+      <a class="brand" href="https://ajmapps.github.io/">
+        <span class="brand-mark"><img src="icons/logo.png" alt="Ajm Apps Logo" onerror="this.parentNode.innerHTML='A'" /></span>
+        <div>Ajm <span>Apps</span></div>
+      </a>
+
+      <a class="btn" href="https://ajmapps.github.io/" style="padding: 6px 14px; font-size: 0.82rem; background: var(--qr-soft); border: 1px solid var(--qr-border); color: var(--qr-heading);">
+        ← Back to Home
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="qr-hero">
+      <span class="qr-pill">&#x1F517; Never Expires &bull; 100% Free &bull; HD PNG Download</span>
+      <h1>Free <span class="grad-text">QR Code Generator</span></h1>
+      <p>Create permanent, scan-ready QR codes for your <strong>website, WhatsApp, shop Wi-Fi, phone number, or text</strong> — add custom colors and a printed label in seconds!</p>
+
+      <div class="qr-layout">
+        <!-- Left Controls -->
+        <div class="qr-box">
+          <div class="qr-tabs" id="qr-tabs" role="tablist">
+            <button type="button" class="qr-tab active" data-mode="url">&#x1F310; Link</button>
+            <button type="button" class="qr-tab" data-mode="whatsapp">&#x1F4AC; WhatsApp</button>
+            <button type="button" class="qr-tab" data-mode="wifi">&#x1F4F6; Wi-Fi</button>
+            <button type="button" class="qr-tab" data-mode="phone">&#x1F4DE; Phone</button>
+            <button type="button" class="qr-tab" data-mode="text">&#x1F4DD; Text</button>
+          </div>
+
+          <!-- URL -->
+          <div class="qr-mode-panel active" id="panel-url">
+            <label class="qr-label" for="inp-url">Website / YouTube / Play Store Link:</label>
+            <input type="text" id="inp-url" class="qr-input" value="https://ajmapps.github.io/" placeholder="https://example.com" />
+          </div>
+
+          <!-- WhatsApp -->
+          <div class="qr-mode-panel" id="panel-whatsapp">
+            <label class="qr-label" for="inp-wa-num">WhatsApp Number (with country code, e.g. 923001234567):</label>
+            <input type="tel" id="inp-wa-num" class="qr-input" placeholder="923001234567" />
+            <label class="qr-label" for="inp-wa-msg">Pre-filled Message (Optional):</label>
+            <input type="text" id="inp-wa-msg" class="qr-input" placeholder="Assalam-o-Alaikum, I want to order..." />
+          </div>
+
+          <!-- Wi-Fi -->
+          <div class="qr-mode-panel" id="panel-wifi">
+            <label class="qr-label" for="inp-wifi-ssid">Wi-Fi Name (SSID):</label>
+            <input type="text" id="inp-wifi-ssid" class="qr-input" placeholder="MyShop_WiFi" />
+            <div class="qr-row">
+              <div>
+                <label class="qr-label" for="inp-wifi-pass">Password:</label>
+                <input type="text" id="inp-wifi-pass" class="qr-input" placeholder="Wi-Fi Password" />
+              </div>
+              <div>
+                <label class="qr-label" for="inp-wifi-enc">Security Type:</label>
+                <select id="inp-wifi-enc" class="qr-select">
+                  <option value="WPA">WPA / WPA2 (Normal)</option>
+                  <option value="WEP">WEP</option>
+                  <option value="nopass">No Password (Open)</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Phone -->
+          <div class="qr-mode-panel" id="panel-phone">
+            <label class="qr-label" for="inp-phone">Phone Number:</label>
+            <input type="tel" id="inp-phone" class="qr-input" placeholder="+923001234567" />
+          </div>
+
+          <!-- Text -->
+          <div class="qr-mode-panel" id="panel-text">
+            <label class="qr-label" for="inp-text">Any Text (English, Urdu, Address, Payment Info):</label>
+            <textarea id="inp-text" class="qr-textarea" placeholder="Write your shop address, message, or instructions..."></textarea>
+          </div>
+
+          <!-- Customization -->
+          <div class="qr-row" style="margin-top: 8px;">
+            <div>
+              <label class="qr-label" for="inp-label">Bottom Label (Optional for Print):</label>
+              <input type="text" id="inp-label" class="qr-input" maxlength="32" placeholder="e.g. Scan for Wi-Fi" />
+            </div>
+            <div>
+              <label class="qr-label" for="inp-size">Download Size (PNG):</label>
+              <select id="inp-size" class="qr-select">
+                <option value="512">512 × 512 px (Web / Mobile)</option>
+                <option value="1024" selected>1024 × 1024 px (Print HD)</option>
+                <option value="2048">2048 × 2048 px (Poster HD)</option>
+              </select>
+            </div>
+          </div>
+
+          <label class="qr-label">QR Color (Keep Dark for Fast Scanning):</label>
+          <div class="color-pick-row">
+            <input type="color" id="inp-fg" class="color-input" value="#0f172a" aria-label="QR code color" />
+            <button type="button" class="swatch" data-color="#0f172a" style="background:#0f172a" aria-label="Black"></button>
+            <button type="button" class="swatch" data-color="#15803d" style="background:#15803d" aria-label="Green"></button>
+            <button type="button" class="swatch" data-color="#1d4ed8" style="background:#1d4ed8" aria-label="Blue"></button>
+            <button type="button" class="swatch" data-color="#b91c1c" style="background:#b91c1c" aria-label="Red"></button>
+            <button type="button" class="swatch" data-color="#6d28d9" style="background:#6d28d9" aria-label="Purple"></button>
+          </div>
+
+          <div id="qr-err" class="qr-err"></div>
+        </div>
+
+        <!-- Right Live Preview -->
+        <div class="qr-box qr-preview-card">
+          <div class="canvas-stage">
+            <canvas id="qr-canvas" width="512" height="512" aria-label="Generated QR Code"></canvas>
+          </div>
+          <p class="qr-note">Point your phone camera at this preview to test it live before printing!</p>
+          <button type="button" id="download-qr" class="qr-btn-main">&#x2B07;&#xFE0F; Download HD PNG</button>
+          <button type="button" id="reset-qr" class="qr-btn-sec">Reset to Classic Black</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="qr-faq" style="padding: 36px 0 60px;">
+      <div class="section-head" style="text-align: center; margin-bottom: 22px;">
+        <h2>Frequently Asked Questions</h2>
+        <p>Permanent QR codes built for shops, restaurants, cards, and online sharing.</p>
+      </div>
+      <div class="faq-list" style="margin: 0 auto;">
+        <details class="faq">
+          <summary>Do these QR codes ever expire?</summary>
+          <p><strong>No! Never.</strong> These are static QR codes that store your link, Wi-Fi, or WhatsApp details directly inside the image—they work forever with zero subscription.</p>
+        </details>
+        <details class="faq">
+          <summary>How does the Wi-Fi QR code work?</summary>
+          <p>Enter your Wi-Fi name and password, print the PNG, and place it in your shop or home. Customers simply scan it with their phone camera to connect automatically without typing the password.</p>
+        </details>
+        <details class="faq">
+          <summary>Are my passwords or WhatsApp numbers saved anywhere?</summary>
+          <p>No. Everything is generated 100% locally inside your browser — nothing is uploaded to any server.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <a href="https://ajmapps.github.io/">Home</a>
+        <a href="image-compressor.html">20KB Photo Tool</a>
+        <a href="email-writer.html">AI Email Writer</a>
+        <a href="yt-thumbnail-downloader.html">Thumbnail Tool</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </div>
+      <p>&copy; 2026 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    if (typeof qrcode !== 'undefined' && qrcode.stringToBytesFuncs && qrcode.stringToBytesFuncs['UTF-8']) {
+      qrcode.stringToBytes = qrcode.stringToBytesFuncs['UTF-8'];
+    }
+
+    const tabs = document.querySelectorAll('.qr-tab');
+    const panels = document.querySelectorAll('.qr-mode-panel');
+    const canvas = document.getElementById('qr-canvas');
+    const ctx = canvas.getContext('2d');
+    const errBox = document.getElementById('qr-err');
+    const fgInput = document.getElementById('inp-fg');
+    const labelInput = document.getElementById('inp-label');
+    const sizeSelect = document.getElementById('inp-size');
+    const downloadBtn = document.getElementById('download-qr');
+    const resetBtn = document.getElementById('reset-qr');
+
+    let activeMode = 'url';
+
+    function showErr(msg) {
+      errBox.textContent = msg;
+      errBox.style.display = 'block';
+    }
+    function clearErr() {
+      errBox.style.display = 'none';
+    }
+
+    function escapeWifi(str) {
+      return String(str).replace(/([\\;,:"])/g, '\\$1');
+    }
+
+    function buildPayload() {
+      if (activeMode === 'url') {
+        let val = document.getElementById('inp-url').value.trim();
+        if (!val) return '';
+        if (!/^https?:\/\//i.test(val)) val = 'https://' + val;
+        return val;
+      }
+      if (activeMode === 'whatsapp') {
+        let num = document.getElementById('inp-wa-num').value.replace(/\D/g, '');
+        if (!num) return '';
+        if (num.startsWith('0') && num.length >= 10) num = '92' + num.slice(1);
+        const msg = document.getElementById('inp-wa-msg').value.trim();
+        return msg
+          ? `https://wa.me/${num}?text=${encodeURIComponent(msg)}`
+          : `https://wa.me/${num}`;
+      }
+      if (activeMode === 'wifi') {
+        const ssid = document.getElementById('inp-wifi-ssid').value.trim();
+        const pass = document.getElementById('inp-wifi-pass').value;
+        const enc = document.getElementById('inp-wifi-enc').value;
+        if (!ssid) return '';
+        return `WIFI:T:${enc};S:${escapeWifi(ssid)};P:${enc === 'nopass' ? '' : escapeWifi(pass)};;`;
+      }
+      if (activeMode === 'phone') {
+        const ph = document.getElementById('inp-phone').value.replace(/[^+\d]/g, '');
+        return ph ? `tel:${ph}` : '';
+      }
+      return document.getElementById('inp-text').value.trim();
+    }
+
+    function renderToCanvas(targetCanvas, pxSize) {
+      const payload = buildPayload();
+      if (!payload) {
+        return false;
+      }
+      const byteLen = new TextEncoder().encode(payload).length;
+      if (byteLen > 1800) {
+        showErr('Text is too long for a scannable QR code. Please keep it shorter.');
+        return false;
+      }
+      if (typeof qrcode === 'undefined') {
+        showErr('QR library failed to load. Please check your internet and refresh.');
+        return false;
+      }
+
+      clearErr();
+      const qr = qrcode(0, 'M');
+      qr.addData(payload);
+      qr.make();
+
+      const count = qr.getModuleCount();
+      const marginModules = 4;
+      const totalModules = count + marginModules * 2;
+      const scale = Math.floor(pxSize / totalModules);
+      const qrPixelSize = totalModules * scale;
+
+      const labelText = labelInput.value.trim();
+      const labelHeight = labelText ? Math.round(pxSize * 0.12) : 0;
+
+      targetCanvas.width = qrPixelSize;
+      targetCanvas.height = qrPixelSize + labelHeight;
+
+      const tctx = targetCanvas.getContext('2d');
+      tctx.fillStyle = '#ffffff';
+      tctx.fillRect(0, 0, targetCanvas.width, targetCanvas.height);
+
+      tctx.fillStyle = fgInput.value || '#0f172a';
+      for (let r = 0; r < count; r++) {
+        for (let c = 0; c < count; c++) {
+          if (qr.isDark(r, c)) {
+            tctx.fillRect(
+              (c + marginModules) * scale,
+              (r + marginModules) * scale,
+              scale,
+              scale
+            );
+          }
+        }
+      }
+
+      if (labelText) {
+        tctx.fillStyle = fgInput.value || '#0f172a';
+        const fontSize = Math.max(18, Math.round(qrPixelSize * 0.068));
+        tctx.font = `bold ${fontSize}px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif`;
+        tctx.textAlign = 'center';
+        tctx.textBaseline = 'middle';
+        tctx.fillText(labelText, qrPixelSize / 2, qrPixelSize + labelHeight * 0.42, qrPixelSize * 0.9);
+      }
+
+      return true;
+    }
+
+    function updatePreview() {
+      const ok = renderToCanvas(canvas, 512);
+      if (!ok) {
+        ctx.fillStyle = '#ffffff';
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.fillStyle = '#64748b';
+        ctx.font = 'bold 20px sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText('Enter details to generate QR', canvas.width / 2, canvas.height / 2);
+      }
+    }
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        tabs.forEach((t) => t.classList.remove('active'));
+        panels.forEach((p) => p.classList.remove('active'));
+        tab.classList.add('active');
+        activeMode = tab.dataset.mode;
+        document.getElementById('panel-' + activeMode).classList.add('active');
+        clearErr();
+        updatePreview();
+      });
+    });
+
+    document.querySelectorAll('.swatch').forEach((sw) => {
+      sw.addEventListener('click', () => {
+        fgInput.value = sw.dataset.color;
+        updatePreview();
+      });
+    });
+
+    document.querySelectorAll('.qr-input, .qr-select, .qr-textarea, #inp-fg').forEach((el) => {
+      el.addEventListener('input', updatePreview);
+      el.addEventListener('change', updatePreview);
+    });
+
+    downloadBtn.addEventListener('click', () => {
+      const payload = buildPayload();
+      if (!payload) {
+        showErr('Pehle link, WhatsApp number, Wi-Fi ya text likhein!');
+        return;
+      }
+      const size = parseInt(sizeSelect.value, 10) || 1024;
+      const exportCanvas = document.createElement('canvas');
+      if (!renderToCanvas(exportCanvas, size)) return;
+
+      const a = document.createElement('a');
+      a.download = `ajm-qr-${activeMode}-${size}px.png`;
+      a.href = exportCanvas.toDataURL('image/png');
+      a.click();
+    });
+
+    resetBtn.addEventListener('click', () => {
+      fgInput.value = '#0f172a';
+      labelInput.value = '';
+      updatePreview();
+    });
+
+    updatePreview();
+  </script>
+</body>
+</html>
