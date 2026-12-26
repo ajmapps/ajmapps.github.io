@@ -3,58 +3,164 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy | Ajm Apps</title>
-  <meta name="description" content="Official Privacy Policy for Ajm Apps website and mobile applications." />
+  <title>Privacy Policy | Ajm Apps &amp; Free Web Tools</title>
+  <meta name="description" content="Official Privacy Policy for Ajm Apps (ajmapps.github.io), our 7 free online browser &amp; AI web tools, and upcoming mobile applications." />
   <link rel="canonical" href="https://ajmapps.github.io/privacy-policy.html" />
+
+  <link rel="icon" type="image/png" href="icons/logo.png" />
+  <link rel="apple-touch-icon" href="icons/logo.png" />
+
+  <!-- Instant Theme Follow Script -->
+  <script>
+    const savedTheme = localStorage.getItem('ajm_theme');
+    if (savedTheme === 'light') {
+      document.documentElement.setAttribute('data-theme', 'light');
+    } else if (savedTheme === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    }
+  </script>
+
   <link rel="stylesheet" href="style.css" />
+
+  <!-- High-Contrast Self-Contained Dark & Light Tokens -->
+  <style>
+    :root {
+      --pp-card: #0c1b14;
+      --pp-soft: #12261d;
+      --pp-border: rgba(255, 255, 255, 0.14);
+      --pp-heading: #f8fafc;
+      --pp-accent: #2ecc71;
+      --pp-text: #dce8e2;
+      --pp-muted: #a6bfb3;
+      --pp-shadow: 0 14px 36px rgba(0, 0, 0, 0.28);
+    }
+    @media (prefers-color-scheme: light) {
+      :root:not([data-theme="dark"]) {
+        --pp-card: #ffffff;
+        --pp-soft: #f1f5f9;
+        --pp-border: #cbd5e1;
+        --pp-heading: #0f172a;
+        --pp-accent: #15803d;
+        --pp-text: #1e293b;
+        --pp-muted: #475569;
+        --pp-shadow: 0 10px 28px rgba(15, 23, 42, 0.07);
+      }
+    }
+    :root[data-theme="light"] {
+      --pp-card: #ffffff;
+      --pp-soft: #f1f5f9;
+      --pp-border: #cbd5e1;
+      --pp-heading: #0f172a;
+      --pp-accent: #15803d;
+      --pp-text: #1e293b;
+      --pp-muted: #475569;
+      --pp-shadow: 0 10px 28px rgba(15, 23, 42, 0.07);
+    }
+
+    .brand-mark { overflow: hidden; padding: 0; }
+    .brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
+
+    .pp-card {
+      background: var(--pp-card);
+      border: 1px solid var(--pp-border);
+      border-radius: 22px;
+      padding: 28px 24px;
+      margin: 28px 0 48px;
+      box-shadow: var(--pp-shadow);
+    }
+    .pp-card h1 { font-size: clamp(1.65rem, 3.8vw, 2.15rem); color: var(--pp-heading); margin-bottom: 6px; }
+    .pp-card h2 { font-size: 1.18rem; color: var(--pp-accent); margin: 24px 0 8px; }
+    .pp-card p, .pp-card li { color: var(--pp-text); font-size: 0.94rem; line-height: 1.65; margin-bottom: 8px; }
+    .pp-card ul { padding-left: 20px; }
+    .pp-meta { color: var(--pp-muted) !important; font-size: 0.88rem !important; margin-bottom: 16px !important; }
+    .pp-callout {
+      background: var(--pp-soft);
+      border: 1px solid var(--pp-border);
+      border-left: 4px solid var(--pp-accent);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 14px 0;
+    }
+    .pp-callout p { margin: 0; font-size: 0.9rem; }
+  </style>
 </head>
 <body>
 
+  <!-- Clean Mobile-Safe Header -->
   <header>
     <div class="container nav">
-      <a class="brand" href="https://ajmapps.github.io/">Ajm <span>Apps</span></a>
-      <nav class="nav-links">
-        <a href="https://ajmapps.github.io/">Home</a>
-        <a href="https://ajmapps.github.io/#live-apps">Live Apps</a>
-      </nav>
+      <a class="brand" href="https://ajmapps.github.io/">
+        <span class="brand-mark"><img src="icons/logo.png" alt="Ajm Apps Logo" onerror="this.parentNode.innerHTML='A'" /></span>
+        <div>Ajm <span>Apps</span></div>
+      </a>
+
+      <a class="btn" href="https://ajmapps.github.io/" style="padding: 6px 14px; font-size: 0.82rem; background: var(--pp-soft); border: 1px solid var(--pp-border); color: var(--pp-heading);">
+        ← Back to Home
+      </a>
     </div>
   </header>
 
   <main class="container">
-    <article class="policy-box">
+    <article class="pp-card">
       <h1>Privacy Policy — Ajm Apps</h1>
-      <p><strong>Last Updated:</strong> December 24, 2026</p>
-      <p>This Privacy Policy explains how <strong>Ajm Apps</strong> handles information on <strong>https://ajmapps.github.io/</strong> and across our upcoming applications. Existing Google Play apps may also link to their individual dedicated privacy policy pages listed on Google Play.</p>
+      <p class="pp-meta"><strong>Last Updated:</strong> December 26, 2026</p>
+      <p>This Privacy Policy explains how <strong>Ajm Apps</strong> (&ldquo;we&rdquo;, &ldquo;our&rdquo;, &ldquo;us&rdquo;) handles information on <strong>https://ajmapps.github.io/</strong>, our <strong>7 free online web tools</strong>, and our upcoming applications. Existing Google Play production apps may also link to their individual dedicated privacy policy pages listed on Google Play Store.</p>
 
-      <h2>1. Information We Collect</h2>
-      <p>Our website itself does not require account registration and does not directly collect personal information unless you voluntarily contact us by email (for example, to request beta testing access or support).</p>
-
-      <h2>2. Third-Party Services &amp; Advertising</h2>
-      <p>Some Ajm Apps mobile applications and future web services may use trusted third-party services such as:</p>
+      <h2>1. 100% Local Browser Tools (No File Upload)</h2>
+      <div class="pp-callout">
+        <p><strong>Privacy Guarantee:</strong> Files, images, Wi-Fi passwords, and dates entered into the 5 tools below are processed <strong>locally inside your browser</strong> and are never uploaded to or stored on our servers.</p>
+      </div>
       <ul>
-        <li><strong>Google Play Services</strong> (distribution, updates, crash reporting)</li>
-        <li><strong>Google AdMob / Google AdSense</strong> (advertising, which may use device identifiers or cookies per Google's Privacy Policy)</li>
-        <li><strong>Cloud Backend &amp; AI Services</strong> (used securely for app features you choose to interact with)</li>
+        <li><strong>Photo 20KB / 50KB Compressor</strong> (<code>image-compressor.html</code>) — compresses photos locally using HTML5 Canvas.</li>
+        <li><strong>JPG to PDF Converter</strong> (<code>jpg-to-pdf.html</code>) — builds PDF documents locally inside your device browser.</li>
+        <li><strong>Free QR Code Generator</strong> (<code>qr-code-generator.html</code>) — generates static PNG QR codes locally without storing your links, WhatsApp numbers, or Wi-Fi passwords.</li>
+        <li><strong>YouTube Thumbnail Downloader</strong> (<code>yt-thumbnail-downloader.html</code>) — extracts the video ID locally and loads public thumbnail images directly from YouTube&rsquo;s CDN (<code>img.youtube.com</code>).</li>
+        <li><strong>21-Day Egg Hatching Calculator</strong> (<code>#smart-farm</code>) — calculates incubation milestone dates locally on your device.</li>
       </ul>
 
-      <h2>3. Children's Privacy</h2>
-      <p>For apps designed for children and early learners (such as Kids ABC: Urdu Qaida &amp; 123), we aim to follow Google Play Families policies and avoid knowingly collecting personal data from children.</p>
+      <h2>2. AI-Powered Web Tools (Text Processing)</h2>
+      <p>Two tools on our website use secure cloud AI processing strictly to generate the result you request:</p>
+      <ul>
+        <li><strong>AI Email &amp; Application Writer</strong> (<code>email-writer.html</code>)</li>
+        <li><strong>AI YouTube Title, Description &amp; Tags Generator</strong> (<code>youtube-seo-generator.html</code>)</li>
+      </ul>
+      <p>When you tap Generate, the text prompt you enter is transmitted securely over HTTPS through <strong>Back4App Cloud Code</strong> to the <strong>DeepSeek AI API</strong> to create your draft. Our website does not create user accounts or save your generated emails or YouTube metadata. Please <strong>do not enter sensitive personal information</strong> such as passwords, CNIC/ID numbers, bank details, or private medical records into AI prompts.</p>
 
-      <h2>4. Data Security</h2>
-      <p>We take reasonable technical precautions to protect user requests and app data. No method of online transmission is 100% secure, and users should avoid sharing sensitive personal details via email or AI chats.</p>
+      <h2>3. Local Storage &amp; Preferences</h2>
+      <p>Our website uses your browser&rsquo;s <code>localStorage</code> solely to remember your chosen display theme (<strong>Auto / Light / Dark</strong>) under the key <code>ajm_theme</code> so your preference carries smoothly across pages. This stays on your device and is not used to track you across other websites.</p>
 
-      <h2>5. Contact Us</h2>
-      <p>If you have any questions about this Privacy Policy, data requests, or beta testing, contact us at: <a href="mailto:oaehoi398@gmail.com" style="color: #2ecc71;">oaehoi398@gmail.com</a></p>
+      <h2>4. Third-Party Services &amp; Advertising</h2>
+      <p>Our website and mobile applications may rely on trusted third-party services, each governed by its own privacy policy:</p>
+      <ul>
+        <li><strong>GitHub Pages</strong> (website hosting)</li>
+        <li><strong>Back4App</strong> &amp; <strong>DeepSeek AI</strong> (secure backend and AI text generation for AI tools)</li>
+        <li><strong>YouTube</strong> (public thumbnail previews and links to Tech With Waqar <code>@WaqarTechAI</code>)</li>
+        <li><strong>Public CDNs</strong> (jsDelivr and Cloudflare cdnjs for lightweight QR and PDF scripts)</li>
+        <li><strong>Google Play Services</strong> (Android app distribution, updates, and crash reporting)</li>
+        <li><strong>Google AdMob / Google AdSense</strong> (advertising services in apps or future website placements, which may use cookies or device identifiers in accordance with Google&rsquo;s Privacy Policy)</li>
+      </ul>
+
+      <h2>5. Children&rsquo;s Privacy</h2>
+      <p>For apps created for children and early learners (such as <em>Kids ABC: Urdu Qaida &amp; 123</em>), we aim to follow Google Play Families policies and avoid knowingly collecting personal information from children. If a parent believes a child has sent us personal details via email, please contact us so we can delete them promptly.</p>
+
+      <h2>6. Data Security &amp; External Links</h2>
+      <p>All connections to our website and AI endpoints use encrypted HTTPS. Our site links to external platforms such as Google Play Store and YouTube; we are not responsible for the privacy practices of third-party websites.</p>
+
+      <h2>7. Policy Updates &amp; Contact</h2>
+      <p>We may update this Privacy Policy as new free tools or apps are added. Changes will appear on this page with an updated &ldquo;Last Updated&rdquo; date.</p>
+      <p>Questions, data inquiries, or beta testing requests? Email us at: <a href="mailto:oaehoi398@gmail.com" style="color: var(--pp-accent); font-weight: 700;">oaehoi398@gmail.com</a></p>
     </article>
   </main>
 
   <footer>
     <div class="container">
       <div class="footer-links">
-        <a href="https://ajmapps.github.io/">Back to Home</a>
+        <a href="https://ajmapps.github.io/">Home</a>
+        <a href="https://ajmapps.github.io/#web-tools">7 Web Tools</a>
+        <a href="courses.html">26+ Courses</a>
         <a href="mailto:oaehoi398@gmail.com">oaehoi398@gmail.com</a>
       </div>
-      <p>&copy; 2026 Ajm Apps. All rights reserved.</p>
+      <p>&copy; 2026 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
     </div>
   </footer>
 
