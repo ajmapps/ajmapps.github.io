@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ajm Apps &amp; Tech With Waqar | Free AI Web Tools, Play Store Apps &amp; 26+ Courses</title>
-  <meta name="description" content="Official hub of Ajm Apps and Tech With Waqar (@WaqarTechAI). Use 7 free browser tools (20KB Photo Compressor, Roman Urdu AI Email Writer, AI YouTube SEO Generator, QR Code Generator, JPG to PDF, HD Thumbnail Grabber &amp; 21-Day Egg Calculator), download 4 live Google Play apps &amp; watch 26+ free courses." />
-  <meta name="keywords" content="Ajm Apps, Tech With Waqar, WaqarTechAI, 20kb photo compressor, roman urdu ai email writer, ai youtube title tags generator, free qr code generator, jpg to pdf converter free, youtube thumbnail downloader, 21 day egg hatching calculator, Kids ABC Urdu Qaida" />
+  <title>Ajm Apps &amp; Tech With Waqar | 10 Free AI Web Tools, Apps &amp; 26+ Courses</title>
+  <meta name="description" content="Official hub of Ajm Apps &amp; Tech With Waqar (@WaqarTechAI). Use 10 free online tools: 20KB Photo Compressor, Passport Photo Sheet Maker, New Year 2027 Card Maker, AI Image &amp; 3D Prompt Studio, Roman Urdu AI Email Writer, AI YouTube SEO, Thumbnail Grabber, QR Generator, JPG to PDF &amp; 21-Day Egg Calculator." />
+  <meta name="keywords" content="Ajm Apps, Tech With Waqar, WaqarTechAI, 20kb photo compressor, passport photo maker 4x6, happy new year 2027 card maker, free ai image generator flux, 3d cartoon prompt generator, roman urdu ai email writer, youtube seo generator ai, qr code generator, jpg to pdf converter" />
   <meta name="author" content="Ajm Apps" />
   <link rel="canonical" href="https://ajmapps.github.io/" />
 
@@ -13,132 +13,158 @@
   <link rel="apple-touch-icon" href="icons/logo.png" />
 
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Ajm Apps &amp; Tech With Waqar — 7 Free AI Web Tools, Apps &amp; Courses" />
-  <meta property="og:description" content="Free online tools with no login: Photo 20KB Compressor, AI Email Writer, YouTube SEO &amp; Thumbnail Tools, QR Generator, JPG to PDF &amp; Egg Calculator." />
+  <meta property="og:title" content="Ajm Apps &amp; Tech With Waqar — 10 Free AI Web Tools, Apps &amp; Courses" />
+  <meta property="og:description" content="10 free browser &amp; AI tools, 4 live Google Play apps, and 26+ free YouTube courses — available in 8 global languages including Roman Urdu." />
   <meta property="og:url" content="https://ajmapps.github.io/" />
   <meta property="og:image" content="https://ajmapps.github.io/icons/logo.png" />
 
   <!-- Instant Theme Follow Script (Prevents Flash) -->
   <script>
-    const savedInitTheme = localStorage.getItem('ajm_theme');
-    if (savedInitTheme === 'light') {
+    const initTheme = localStorage.getItem('ajm_theme');
+    if (initTheme === 'light') {
       document.documentElement.setAttribute('data-theme', 'light');
-    } else if (savedInitTheme === 'dark') {
+    } else if (initTheme === 'dark') {
       document.documentElement.setAttribute('data-theme', 'dark');
     }
   </script>
 
   <link rel="stylesheet" href="style.css" />
 
-  <!-- Self-Contained High-Contrast Styles, Front Tools Grid & Animations -->
+  <!-- Complete High-Contrast Theme Tokens, Shining Effects & Responsive Layout -->
   <style>
     :root {
-      --wt-card: #0d1e16;
-      --wt-border: rgba(255, 255, 255, 0.13);
-      --wt-heading: #f8fafc;
-      --wt-text: #b7cbc2;
-      --wt-badge-bg: rgba(46, 204, 113, 0.16);
-      --wt-badge-text: #86efac;
-      --wt-ai-bg: rgba(56, 189, 248, 0.16);
-      --wt-ai-text: #7dd3fc;
-      --wt-yt-bg: rgba(255, 0, 51, 0.18);
-      --wt-yt-text: #ff99ad;
-      --wt-gold-bg: rgba(244, 180, 0, 0.18);
-      --wt-gold-text: #fde047;
-      --wt-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
-      --tk-bg: rgba(16, 185, 129, 0.09);
-      --tk-border: rgba(46, 204, 113, 0.25);
-      --tk-item-bg: rgba(46, 204, 113, 0.14);
-      --tk-item-text: #e6fff0;
-      --tk-item-border: rgba(46, 204, 113, 0.35);
+      --hm-card: #0c1d15;
+      --hm-soft: #132a20;
+      --hm-border: rgba(255, 255, 255, 0.13);
+      --hm-heading: #f8fafc;
+      --hm-text: #c2d6cc;
+      --hm-muted: #9eb8ac;
+      --hm-badge-bg: rgba(46, 204, 113, 0.16);
+      --hm-badge-text: #86efac;
+      --hm-ai-bg: rgba(56, 189, 248, 0.16);
+      --hm-ai-text: #7dd3fc;
+      --hm-yt-bg: rgba(255, 0, 51, 0.18);
+      --hm-yt-text: #ff99ad;
+      --hm-gold-bg: rgba(244, 180, 0, 0.18);
+      --hm-gold-text: #fde047;
+      --hm-tk-bg: rgba(16, 185, 129, 0.10);
+      --hm-tk-border: rgba(46, 204, 113, 0.28);
+      --hm-tk-pill: rgba(12, 29, 21, 0.9);
+      --hm-tk-text: #e6fff0;
+      --hm-shadow: 0 14px 32px rgba(0, 0, 0, 0.30);
+      --hm-orb1: rgba(46, 204, 113, 0.22);
+      --hm-orb2: rgba(244, 180, 0, 0.16);
+      --hm-orb3: rgba(56, 189, 248, 0.15);
     }
 
     @media (prefers-color-scheme: light) {
       :root:not([data-theme="dark"]) {
-        --wt-card: #ffffff;
-        --wt-border: #cbd5e1;
-        --wt-heading: #0f172a;
-        --wt-text: #334155;
-        --wt-badge-bg: #dcfce7;
-        --wt-badge-text: #166534;
-        --wt-ai-bg: #e0f2fe;
-        --wt-ai-text: #075985;
-        --wt-yt-bg: #ffe4e6;
-        --wt-yt-text: #9f1239;
-        --wt-gold-bg: #fef3c7;
-        --wt-gold-text: #92400e;
-        --wt-shadow: 0 8px 24px rgba(15, 23, 42, 0.07);
-        --tk-bg: #ecfdf5;
-        --tk-border: #a7f3d0;
-        --tk-item-bg: #ffffff;
-        --tk-item-text: #064e3b;
-        --tk-item-border: #6ee7b7;
+        --hm-card: #ffffff;
+        --hm-soft: #f1f5f9;
+        --hm-border: #cbd5e1;
+        --hm-heading: #0f172a;
+        --hm-text: #334155;
+        --hm-muted: #475569;
+        --hm-badge-bg: #dcfce7;
+        --hm-badge-text: #166534;
+        --hm-ai-bg: #e0f2fe;
+        --hm-ai-text: #075985;
+        --hm-yt-bg: #ffe4e6;
+        --hm-yt-text: #9f1239;
+        --hm-gold-bg: #fef3c7;
+        --hm-gold-text: #92400e;
+        --hm-tk-bg: #ecfdf5;
+        --hm-tk-border: #a7f3d0;
+        --hm-tk-pill: #ffffff;
+        --hm-tk-text: #064e3b;
+        --hm-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
+        --hm-orb1: rgba(22, 163, 74, 0.14);
+        --hm-orb2: rgba(245, 158, 11, 0.12);
+        --hm-orb3: rgba(14, 165, 233, 0.10);
       }
     }
 
     :root[data-theme="light"] {
-      --wt-card: #ffffff;
-      --wt-border: #cbd5e1;
-      --wt-heading: #0f172a;
-      --wt-text: #334155;
-      --wt-badge-bg: #dcfce7;
-      --wt-badge-text: #166534;
-      --wt-ai-bg: #e0f2fe;
-      --wt-ai-text: #075985;
-      --wt-yt-bg: #ffe4e6;
-      --wt-yt-text: #9f1239;
-      --wt-gold-bg: #fef3c7;
-      --wt-gold-text: #92400e;
-      --wt-shadow: 0 8px 24px rgba(15, 23, 42, 0.07);
-      --tk-bg: #ecfdf5;
-      --tk-border: #a7f3d0;
-      --tk-item-bg: #ffffff;
-      --tk-item-text: #064e3b;
-      --tk-item-border: #6ee7b7;
+      --hm-card: #ffffff;
+      --hm-soft: #f1f5f9;
+      --hm-border: #cbd5e1;
+      --hm-heading: #0f172a;
+      --hm-text: #334155;
+      --hm-muted: #475569;
+      --hm-badge-bg: #dcfce7;
+      --hm-badge-text: #166534;
+      --hm-ai-bg: #e0f2fe;
+      --hm-ai-text: #075985;
+      --hm-yt-bg: #ffe4e6;
+      --hm-yt-text: #9f1239;
+      --hm-gold-bg: #fef3c7;
+      --hm-gold-text: #92400e;
+      --hm-tk-bg: #ecfdf5;
+      --hm-tk-border: #a7f3d0;
+      --hm-tk-pill: #ffffff;
+      --hm-tk-text: #064e3b;
+      --hm-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
+      --hm-orb1: rgba(22, 163, 74, 0.14);
+      --hm-orb2: rgba(245, 158, 11, 0.12);
+      --hm-orb3: rgba(14, 165, 233, 0.10);
     }
 
     .brand-mark, .app-icon { overflow: hidden; padding: 0; }
     .brand-mark img, .app-icon img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
 
-    /* Sliding Neon Laser Line Under Header */
+    /* Sticky Header + Sliding Rainbow/Emerald Laser Line */
     header { position: sticky; top: 0; z-index: 100; }
     header::after {
       content: "";
       display: block;
-      height: 2px;
+      height: 2.5px;
       width: 100%;
-      background: linear-gradient(90deg, transparent, #2ecc71, #f4b400, #38bdf8, transparent);
-      background-size: 200% 100%;
-      animation: laserMove 4s linear infinite;
+      background: linear-gradient(90deg, transparent, #2ecc71, #facc15, #38bdf8, #ec4899, #2ecc71, transparent);
+      background-size: 220% 100%;
+      animation: laserGlide 3.8s linear infinite;
     }
-    @keyframes laserMove {
-      0% { background-position: -100% 0; }
-      100% { background-position: 100% 0; }
-    }
-
-    /* Animated Shimmer Headline */
-    .grad-text {
-      background-size: 220% auto !important;
-      animation: textShimmer 4.5s ease-in-out infinite;
-    }
-    @keyframes textShimmer {
-      0%, 100% { background-position: 0% center; }
-      50% { background-position: 100% center; }
+    @keyframes laserGlide {
+      0% { background-position: -120% 0; }
+      100% { background-position: 120% 0; }
     }
 
-    /* Clickable Animated Ticker Strip */
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: nowrap;
+    }
+
+    .theme-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--hm-border);
+      background: var(--hm-card);
+      color: var(--hm-heading);
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .theme-btn:hover { border-color: #2ecc71; }
+
+    /* Clickable Animated Ticker Right Under Header */
     .ticker-wrap {
       overflow: hidden;
       width: 100%;
       padding: 8px 0;
-      border-bottom: 1px solid var(--tk-border);
-      background: var(--tk-bg);
+      border-bottom: 1px solid var(--hm-tk-border);
+      background: var(--hm-tk-bg);
     }
     .ticker-track {
       display: flex;
       gap: 12px;
       width: max-content;
-      animation: tickerScroll 26s linear infinite;
+      animation: tickerRun 30s linear infinite;
     }
     .ticker-wrap:hover .ticker-track { animation-play-state: paused; }
     .ticker-item {
@@ -151,50 +177,163 @@
       font-weight: 700;
       white-space: nowrap;
       text-decoration: none;
-      color: var(--tk-item-text);
-      background: var(--tk-item-bg);
-      border: 1px solid var(--tk-item-border);
+      color: var(--hm-tk-text);
+      background: var(--hm-tk-pill);
+      border: 1px solid var(--hm-tk-border);
+      transition: transform 0.15s ease;
     }
-    @keyframes tickerScroll {
+    .ticker-item:hover { transform: scale(1.04); }
+    @keyframes tickerRun {
       0% { transform: translateX(0); }
       100% { transform: translateX(-50%); }
     }
 
-    /* Theme Toggle Button */
-    .theme-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      padding: 6px 12px;
-      border-radius: 999px;
-      border: 1px solid var(--wt-border);
-      background: var(--wt-card);
-      color: var(--wt-heading);
-      font-size: 0.8rem;
-      font-weight: 700;
-      cursor: pointer;
+    /* Animated Aurora Orbs & Twinkling Sparkles in Hero */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 28px 0 18px !important;
+    }
+    .hero::before,
+    .hero::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(55px);
+      pointer-events: none;
+      z-index: 0;
+      animation: orbDrift 9s ease-in-out infinite alternate;
+    }
+    .hero::before {
+      width: 280px;
+      height: 280px;
+      top: -90px;
+      left: 6%;
+      background: radial-gradient(circle, var(--hm-orb1), transparent 70%);
+    }
+    .hero::after {
+      width: 300px;
+      height: 300px;
+      bottom: -110px;
+      right: 4%;
+      background: radial-gradient(circle, var(--hm-orb2), var(--hm-orb3) 55%, transparent 75%);
+      animation-delay: -4s;
+    }
+    @keyframes orbDrift {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(26px, 18px) scale(1.16); }
+    }
+    .hero > .container { position: relative; z-index: 2; }
+
+    /* Twinkling Sparkles */
+    .sparkle-layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      overflow: hidden;
+    }
+    .spark {
+      position: absolute;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #fde047;
+      box-shadow: 0 0 12px #facc15, 0 0 22px #2ecc71;
+      animation: twinkle 3s ease-in-out infinite;
+    }
+    .spark.s1 { top: 18%; left: 12%; animation-delay: 0s; }
+    .spark.s2 { top: 28%; right: 14%; background: #4ade80; animation-delay: 0.9s; }
+    .spark.s3 { bottom: 24%; left: 22%; background: #38bdf8; animation-delay: 1.7s; }
+    .spark.s4 { bottom: 28%; right: 20%; animation-delay: 2.3s; }
+    .spark.s5 { top: 14%; left: 52%; width: 5px; height: 5px; background: #fb7185; animation-delay: 1.2s; }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.18; transform: scale(0.7); }
+      50% { opacity: 0.95; transform: scale(1.35); }
     }
 
-    /* Front-Row Free Web Tools Grid */
+    /* Animated Shimmer Pill */
+    .pill {
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 0 20px rgba(46, 204, 113, 0.18);
+    }
+    .pill::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -80%;
+      width: 45%;
+      height: 100%;
+      background: linear-gradient(120deg, transparent, rgba(255,255,255,0.38), transparent);
+      transform: skewX(-20deg);
+      animation: btnShine 4.8s ease-in-out infinite;
+    }
+
+    /* Animated Flowing Shimmer Gradient Headline */
+    .grad-text {
+      background-size: 260% auto !important;
+      animation: shimmerText 4s ease-in-out infinite;
+    }
+    @keyframes shimmerText {
+      0%, 100% { background-position: 0% center; }
+      50% { background-position: 100% center; }
+    }
+
+    /* Hero Stats */
+    .stats { margin-top: 20px !important; }
+
+    /* Front-Row Free Web Tools (10 Balanced 2x5 Grid!) */
+    #web-tools { padding: 22px 0 38px !important; }
     .tools-grid-front {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 16px;
     }
     .wt-card {
-      background: var(--wt-card);
-      border: 1px solid var(--wt-border);
+      position: relative;
+      overflow: hidden;
+      background: var(--hm-card);
+      border: 1px solid var(--hm-border);
       border-radius: 20px;
       padding: 20px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       gap: 14px;
-      box-shadow: var(--wt-shadow);
-      transition: transform 0.2s ease, border-color 0.2s ease;
+      box-shadow: var(--hm-shadow);
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
     }
-    .wt-card:hover { transform: translateY(-3px); border-color: #2ecc71; }
-    .wt-card-wide { grid-column: 1 / -1; }
+    /* Diagonal Glass Sheen Glint on Cards */
+    .wt-card::before {
+      content: "";
+      position: absolute;
+      top: -60%;
+      left: -70%;
+      width: 45%;
+      height: 220%;
+      background: linear-gradient(120deg, transparent, rgba(255,255,255,0.09), transparent);
+      transform: rotate(24deg);
+      pointer-events: none;
+      transition: left 0.65s ease;
+    }
+    .wt-card:hover::before { left: 135%; }
+    .wt-card:hover {
+      transform: translateY(-4px);
+      border-color: #2ecc71;
+      box-shadow: 0 18px 36px rgba(0, 0, 0, 0.34), 0 0 20px rgba(46, 204, 113, 0.16);
+    }
+
+    /* Special Glowing New Year 2027 Featured Card */
+    .wt-card-featured {
+      border-color: rgba(244, 180, 0, 0.62) !important;
+      animation: goldPulse 3.2s ease-in-out infinite;
+    }
+    @keyframes goldPulse {
+      0%, 100% { box-shadow: var(--hm-shadow), 0 0 0 rgba(244, 180, 0, 0); }
+      50% { box-shadow: var(--hm-shadow), 0 0 26px rgba(244, 180, 0, 0.28); }
+    }
+
     .wt-top { display: flex; align-items: center; gap: 14px; }
     .wt-icon {
       width: 52px;
@@ -204,74 +343,78 @@
       place-items: center;
       font-size: 1.5rem;
       flex-shrink: 0;
-      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.24);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.26);
       animation: iconFloat 3.4s ease-in-out infinite;
     }
-    .wt-card:nth-child(2) .wt-icon { animation-delay: 0.5s; }
-    .wt-card:nth-child(3) .wt-icon { animation-delay: 1.0s; }
-    .wt-card:nth-child(4) .wt-icon { animation-delay: 1.5s; }
-    .wt-card:nth-child(5) .wt-icon { animation-delay: 2.0s; }
-    .wt-card:nth-child(6) .wt-icon { animation-delay: 2.5s; }
+    .wt-card:nth-child(2n) .wt-icon { animation-delay: 0.7s; }
+    .wt-card:nth-child(3n) .wt-icon { animation-delay: 1.4s; }
     @keyframes iconFloat {
       0%, 100% { transform: translateY(0); }
       50% { transform: translateY(-5px); }
     }
-    .wt-ic-photo { background: linear-gradient(135deg, #22c55e, #0d9488); }
-    .wt-ic-email { background: linear-gradient(135deg, #0ea5e9, #6366f1); }
-    .wt-ic-seo   { background: linear-gradient(135deg, #ff1f4b, #9333ea); }
-    .wt-ic-yt    { background: linear-gradient(135deg, #ff1f4b, #b91c1c); }
-    .wt-ic-qr    { background: linear-gradient(135deg, #8b5cf6, #4f46e5); }
-    .wt-ic-pdf   { background: linear-gradient(135deg, #f97316, #dc2626); }
-    .wt-ic-egg   { background: linear-gradient(135deg, #facc15, #ea580c); }
+
+    .wt-ic-photo  { background: linear-gradient(135deg, #22c55e, #0d9488); }
+    .wt-ic-pass   { background: linear-gradient(135deg, #0ea5e9, #10b981); }
+    .wt-ic-card   { background: linear-gradient(135deg, #facc15, #db2777); }
+    .wt-ic-studio { background: linear-gradient(135deg, #8b5cf6, #ec4899); }
+    .wt-ic-email  { background: linear-gradient(135deg, #0ea5e9, #6366f1); }
+    .wt-ic-seo    { background: linear-gradient(135deg, #ff1f4b, #9333ea); }
+    .wt-ic-yt     { background: linear-gradient(135deg, #ff1f4b, #b91c1c); }
+    .wt-ic-qr     { background: linear-gradient(135deg, #8b5cf6, #4f46e5); }
+    .wt-ic-pdf    { background: linear-gradient(135deg, #f97316, #dc2626); }
+    .wt-ic-egg    { background: linear-gradient(135deg, #facc15, #ea580c); }
 
     .wt-tag {
       display: inline-block;
       padding: 3px 9px;
       border-radius: 999px;
-      font-size: 0.72rem;
+      font-size: 0.71rem;
       font-weight: 700;
       margin-bottom: 4px;
     }
-    .wt-tag-green { background: var(--wt-badge-bg); color: var(--wt-badge-text); }
-    .wt-tag-ai    { background: var(--wt-ai-bg); color: var(--wt-ai-text); }
-    .wt-tag-yt    { background: var(--wt-yt-bg); color: var(--wt-yt-text); }
-    .wt-tag-gold  { background: var(--wt-gold-bg); color: var(--wt-gold-text); }
+    .wt-tag-green { background: var(--hm-badge-bg); color: var(--hm-badge-text); }
+    .wt-tag-ai    { background: var(--hm-ai-bg); color: var(--hm-ai-text); }
+    .wt-tag-yt    { background: var(--hm-yt-bg); color: var(--hm-yt-text); }
+    .wt-tag-gold  { background: var(--hm-gold-bg); color: var(--hm-gold-text); }
 
-    .wt-card h3 { font-size: 1.1rem; font-weight: 800; color: var(--wt-heading); line-height: 1.25; margin: 0; }
-    .wt-card p  { font-size: 0.9rem; color: var(--wt-text); margin: 0; line-height: 1.5; }
+    .wt-card h3 { font-size: 1.08rem; font-weight: 800; color: var(--hm-heading); line-height: 1.25; margin: 0; }
+    .wt-card p  { font-size: 0.89rem; color: var(--hm-text); margin: 0; line-height: 1.5; }
 
-    .wt-open {
+    /* Glossy Shine Sweep on Action Buttons */
+    .btn-primary, .btn-gold, .btn-yt, .wt-open {
       position: relative;
       overflow: hidden;
+    }
+    .btn-primary::after, .btn-gold::after, .wt-open::after {
+      content: "";
+      position: absolute;
+      top: 0; left: -85%;
+      width: 48%; height: 100%;
+      background: linear-gradient(120deg, transparent, rgba(255,255,255,0.42), transparent);
+      transform: skewX(-20deg);
+      animation: btnShine 4.2s ease-in-out infinite;
+    }
+    @keyframes btnShine {
+      0% { left: -85%; }
+      38%, 100% { left: 155%; }
+    }
+
+    .wt-open {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       padding: 10px 16px;
       border-radius: 12px;
-      font-size: 0.9rem;
+      font-size: 0.89rem;
       font-weight: 800;
       text-decoration: none;
       background: linear-gradient(135deg, #2ecc71, #16a34a);
       color: #04140b;
     }
     .wt-open-ai   { background: linear-gradient(135deg, #38bdf8, #3b82f6); color: #031525; }
+    .wt-open-purp { background: linear-gradient(135deg, #a78bfa, #ec4899); color: #ffffff; }
     .wt-open-yt   { background: linear-gradient(135deg, #ff1f4b, #cc0029); color: #ffffff; }
     .wt-open-gold { background: linear-gradient(135deg, #facc15, #f59e0b); color: #1c1300; }
-
-    .btn-primary, .wt-open { position: relative; overflow: hidden; }
-    .btn-primary::after, .wt-open::after {
-      content: "";
-      position: absolute;
-      top: 0; left: -80%;
-      width: 50%; height: 100%;
-      background: linear-gradient(120deg, transparent, rgba(255,255,255,0.42), transparent);
-      transform: skewX(-20deg);
-      animation: btnShine 4.5s ease-in-out infinite;
-    }
-    @keyframes btnShine {
-      0% { left: -80%; }
-      35%, 100% { left: 150%; }
-    }
 
     /* YouTube Banner */
     .yt-banner {
@@ -283,7 +426,7 @@
       border: 1px solid rgba(255, 0, 51, 0.36);
       border-radius: 24px;
       padding: 30px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.30);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.28);
     }
     .yt-badge {
       display: inline-flex; align-items: center; gap: 7px;
@@ -296,39 +439,36 @@
     .btn-yt { background: linear-gradient(135deg, #ff1f4b, #cc0029); color: #ffffff; box-shadow: 0 8px 24px rgba(255, 0, 51, 0.32); }
     .yt-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
     .yt-stat-box {
-      background: rgba(0, 0, 0, 0.36); border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(0, 0, 0, 0.34); border: 1px solid rgba(255, 255, 255, 0.12);
       border-radius: 16px; padding: 18px 12px; text-align: center;
     }
     .yt-stat-box strong { display: block; font-size: 1.3rem; color: #ffffff; word-break: break-word; }
     .yt-stat-box span { font-size: 0.8rem; color: #b7c9c1; }
 
     .hero-actions-left { display: flex; flex-wrap: wrap; gap: 12px; }
-    .filter-count { font-size: 0.85rem; color: #2ecc71; font-weight: 600; margin-top: 8px; }
+    .filter-count { font-size: 0.85rem; color: #16a34a; font-weight: 700; margin-top: 8px; }
     .card-btns { display: flex; flex-wrap: wrap; gap: 8px; }
-
-    /* Compact Top Spacing so Tools Sit Front & Center */
-    .hero { padding: 28px 0 18px !important; }
-    .stats { margin-top: 20px !important; }
-    #web-tools { padding: 22px 0 36px !important; }
 
     @media (max-width: 780px) {
       .yt-banner { grid-template-columns: 1fr; padding: 22px; }
     }
     @media (max-width: 720px) {
       .tools-grid-front { grid-template-columns: 1fr; }
-      .wt-card-wide { grid-column: auto; }
     }
-    @media (max-width: 600px) {
+    @media (max-width: 680px) {
+      /* Hide long nav text links on mobile, keep Language + Theme pills crystal clear! */
       .nav-links a { display: none !important; }
       .nav { justify-content: space-between; min-height: 58px; }
-      .hero { padding: 18px 0 12px !important; }
+      .hero { padding: 20px 0 12px !important; }
       .hero h1 { font-size: 1.65rem !important; margin-bottom: 8px !important; }
       .hero p { font-size: 0.88rem !important; margin-bottom: 14px !important; }
       .stats { display: none !important; }
       #web-tools { padding: 14px 0 28px !important; }
     }
     @media (prefers-reduced-motion: reduce) {
-      header::after, .grad-text, .ticker-track, .wt-icon, .btn-primary::after, .wt-open::after {
+      header::after, .grad-text, .ticker-track, .wt-icon, .pill::after,
+      .btn-primary::after, .btn-gold::after, .wt-open::after,
+      .hero::before, .hero::after, .spark, .wt-card-featured {
         animation: none !important;
       }
     }
@@ -346,13 +486,13 @@
     "sameAs": [
       "https://www.youtube.com/@WaqarTechAI"
     ],
-    "description": "Independent Android and Web app studio offering 7 free online AI & utility tools, live Google Play apps, FarmAI livestock tools, and 26+ free tutorials on Tech With Waqar."
+    "description": "Independent Android and Web app studio offering 10 free online AI & utility tools, live Google Play apps, FarmAI livestock tools, and 26+ free tutorials on Tech With Waqar in 8 global languages including Roman Urdu."
   }
   </script>
 </head>
 <body>
 
-  <!-- Header -->
+  <!-- Header (lang.js automatically adds 🌐 Language selector right beside Theme toggle!) -->
   <header>
     <div class="container nav">
       <a class="brand" href="https://ajmapps.github.io/">
@@ -362,12 +502,12 @@
         <div>Ajm <span>Apps</span></div>
       </a>
       <nav class="nav-links" aria-label="Main navigation">
-        <a href="#web-tools">Web Tools</a>
-        <a href="#live-apps">Live Apps</a>
-        <a href="#smart-farm">FarmAI</a>
-        <a href="#beta-apps">Beta</a>
-        <a href="courses.html">Courses</a>
-        <a href="privacy-policy.html">Privacy</a>
+        <a href="#web-tools" data-i18n="nav_tools">Web Tools</a>
+        <a href="#live-apps" data-i18n="nav_live">Live Apps</a>
+        <a href="#smart-farm" data-i18n="nav_farm">FarmAI</a>
+        <a href="#beta-apps" data-i18n="nav_beta">Beta</a>
+        <a href="courses.html" data-i18n="nav_courses">Courses</a>
+        <a href="privacy-policy.html" data-i18n="nav_privacy">Privacy</a>
         <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle Theme Mode">
           <span id="theme-icon">🌓</span> <span id="theme-text">Auto</span>
         </button>
@@ -375,195 +515,222 @@
     </div>
   </header>
 
-  <!-- Animated Clickable Tools Ticker (Visible Right at the Top!) -->
+  <!-- Live Clickable Animated Tools Ticker (All 10 Tools Right at the Top!) -->
   <div class="ticker-wrap" aria-label="Quick free web tools ticker">
     <div class="ticker-track">
+      <a class="ticker-item" href="greeting-card-maker.html">&#x1F389; New Year 2027 Card Maker</a>
+      <a class="ticker-item" href="ai-image-studio.html">&#x1F3A8; AI Image &amp; 3D Prompt Studio</a>
+      <a class="ticker-item" href="passport-photo-maker.html">&#x1F933; Passport Photo 4×6 Sheet</a>
       <a class="ticker-item" href="image-compressor.html">&#x1F5DC;&#xFE0F; Photo 20KB Compressor</a>
       <a class="ticker-item" href="email-writer.html">&#x2709;&#xFE0F; Roman Urdu AI Email Writer</a>
       <a class="ticker-item" href="youtube-seo-generator.html">&#x1F3C6; AI YouTube Title &amp; Tags</a>
       <a class="ticker-item" href="qr-code-generator.html">&#x1F517; Free QR Code Generator</a>
       <a class="ticker-item" href="jpg-to-pdf.html">&#x1F4C4; JPG to PDF Converter</a>
-      <a class="ticker-item" href="yt-thumbnail-downloader.html">&#x1F4F8; YouTube HD Thumbnail Grabber</a>
+      <a class="ticker-item" href="yt-thumbnail-downloader.html">&#x1F4F8; YouTube HD Thumbnails</a>
       <a class="ticker-item" href="#smart-farm">&#x1F95A; 21-Day Egg Calculator</a>
-      <!-- Seamless loop duplicate -->
+      <!-- Seamless infinite duplicate -->
+      <a class="ticker-item" href="greeting-card-maker.html">&#x1F389; New Year 2027 Card Maker</a>
+      <a class="ticker-item" href="ai-image-studio.html">&#x1F3A8; AI Image &amp; 3D Prompt Studio</a>
+      <a class="ticker-item" href="passport-photo-maker.html">&#x1F933; Passport Photo 4×6 Sheet</a>
       <a class="ticker-item" href="image-compressor.html">&#x1F5DC;&#xFE0F; Photo 20KB Compressor</a>
       <a class="ticker-item" href="email-writer.html">&#x2709;&#xFE0F; Roman Urdu AI Email Writer</a>
       <a class="ticker-item" href="youtube-seo-generator.html">&#x1F3C6; AI YouTube Title &amp; Tags</a>
       <a class="ticker-item" href="qr-code-generator.html">&#x1F517; Free QR Code Generator</a>
       <a class="ticker-item" href="jpg-to-pdf.html">&#x1F4C4; JPG to PDF Converter</a>
-      <a class="ticker-item" href="yt-thumbnail-downloader.html">&#x1F4F8; YouTube HD Thumbnail Grabber</a>
+      <a class="ticker-item" href="yt-thumbnail-downloader.html">&#x1F4F8; YouTube HD Thumbnails</a>
       <a class="ticker-item" href="#smart-farm">&#x1F95A; 21-Day Egg Calculator</a>
-      <a class="ticker-item" href="passport-photo-maker.html">&#x1F933; Passport Photo Sheet Maker</a>
     </div>
   </div>
 
   <main>
-    <!-- Compact Upgraded Hero -->
+    <!-- Glowing Animated Hero -->
     <section class="hero">
+      <div class="sparkle-layer" aria-hidden="true">
+        <span class="spark s1"></span>
+        <span class="spark s2"></span>
+        <span class="spark s3"></span>
+        <span class="spark s4"></span>
+        <span class="spark s5"></span>
+      </div>
       <div class="container">
-        <span class="pill"><span class="dot"></span> 10 Free Online Tools &bull; Play Store Apps &bull; 26+ Courses</span>
-        <h1>Fast <span class="grad-text">Free Web Tools, AI Apps &amp; Courses</span></h1>
-        <p>Welcome to <strong>Ajm Apps &amp; Tech With Waqar</strong> — compress job photos to <strong>20KB</strong>, write English emails from <strong>Roman Urdu</strong>, generate <strong>YouTube SEO</strong>, create QR codes, convert photos to PDF &amp; download our live Android apps — no login needed!</p>
+        <span class="pill"><span class="dot"></span> <span data-i18n="hero_pill">10 Free Online Tools &bull; Play Store Apps &bull; 26+ Courses</span></span>
+        <h1>
+          <span data-i18n="hero_h1_a">Fast</span>
+          <span class="grad-text" data-i18n="hero_h1_b">Free Web Tools, AI Apps &amp; Courses</span>
+        </h1>
+        <p data-i18n="hero_p">Welcome to Ajm Apps &amp; Tech With Waqar — compress photos to 20KB, make passport sheets, write emails from Roman Urdu, generate AI images &amp; YouTube SEO, create QR codes, convert photos to PDF &amp; download our live apps — free, no login!</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#web-tools">&#x26A1; Open 10 Free Tools</a>
-          <a class="btn btn-outline" href="#live-apps">Explore 4 Live Apps</a>
-          <a class="btn btn-yt" href="courses.html">&#9654; 26+ Free Courses</a>
+          <a class="btn btn-primary" href="#web-tools" data-i18n="btn_tools">&#x26A1; Open 10 Free Tools</a>
+          <a class="btn btn-outline" href="#live-apps" data-i18n="btn_apps">Explore 4 Live Apps</a>
+          <a class="btn btn-yt" href="courses.html" data-i18n="btn_courses">&#9654; 26+ Free Courses</a>
         </div>
 
         <div class="stats">
-          <div class="stat"><strong>10</strong><small>Free Web Tools</small></div>
-          <div class="stat"><strong>4</strong><small>Live Play Apps</small></div>
-          <div class="stat"><strong>26+</strong><small>YouTube Courses</small></div>
-          <div class="stat"><strong>8</strong><small>Beta Projects</small></div>
+          <div class="stat"><strong>10</strong><small data-i18n="st_tools">Free Web Tools</small></div>
+          <div class="stat"><strong>4</strong><small data-i18n="st_live">Live Play Apps</small></div>
+          <div class="stat"><strong>26+</strong><small data-i18n="st_courses">YouTube Courses</small></div>
+          <div class="stat"><strong>8</strong><small data-i18n="st_beta">Beta Projects</small></div>
         </div>
       </div>
     </section>
 
-    <!-- Front-Row Free Online Web Tools (All 7 Ready!) -->
+    <!-- Front-Row Free Online Web Tools (All 10 Balanced 2x5 Grid!) -->
     <section id="web-tools">
       <div class="container">
         <div class="section-head">
-          <h2>&#x26A1; Free Online Web Tools (10 Ready)</h2>
-          <p>Instant browser tools built for students, job seekers, creators, shops &amp; farmers — zero login required.</p>
+          <h2 data-i18n="tools_h2">&#x26A1; Free Online Web Tools (10 Ready)</h2>
+          <p data-i18n="tools_p">Instant browser tools built for students, job seekers, creators, shops &amp; farmers — zero login required.</p>
         </div>
 
         <div class="tools-grid-front">
+          <!-- 1. Featured New Year 2027 Card Maker -->
+          <article class="wt-card wt-card-featured">
+            <div>
+              <div class="wt-top">
+                <div class="wt-icon wt-ic-card" aria-hidden="true">&#x1F389;</div>
+                <div>
+                  <span class="wt-tag wt-tag-gold">&#x2728; New Year 2027 &bull; Jummah &amp; Eid</span>
+                  <h3 data-i18n="t_card_h3">Greeting Card Maker</h3>
+                </div>
+              </div>
+              <p style="margin-top: 10px;" data-i18n="t_card_p">Design HD New Year 2027, Jummah Mubarak, Birthday &amp; Eid cards with your name &amp; photo for WhatsApp Status.</p>
+            </div>
+            <a class="wt-open wt-open-gold" href="greeting-card-maker.html" data-i18n="btn_open">Open Tool →</a>
+          </article>
+
+          <!-- 2. AI Image & 3D Prompt Studio -->
+          <article class="wt-card">
+            <div>
+              <div class="wt-top">
+                <div class="wt-icon wt-ic-studio" aria-hidden="true">&#x1F3A8;</div>
+                <div>
+                  <span class="wt-tag wt-tag-ai">DeepSeek + FLUX.1 &bull; 2-in-1</span>
+                  <h3 data-i18n="t_studio_h3">AI Image &amp; 3D Prompt Studio</h3>
+                </div>
+              </div>
+              <p style="margin-top: 10px;" data-i18n="t_studio_p">Turn simple Roman Urdu into pro 3D Cartoon/Video prompts and generate real FLUX.1 AI pictures free.</p>
+            </div>
+            <a class="wt-open wt-open-purp" href="ai-image-studio.html" data-i18n="btn_open">Open Tool →</a>
+          </article>
+
+          <!-- 3. Photo 20KB Compressor -->
           <article class="wt-card">
             <div>
               <div class="wt-top">
                 <div class="wt-icon wt-ic-photo" aria-hidden="true">&#x1F5DC;&#xFE0F;</div>
                 <div>
                   <span class="wt-tag wt-tag-green">100% Private &bull; No Upload</span>
-                  <h3>Photo 20KB / 50KB Compressor</h3>
+                  <h3 data-i18n="t_photo_h3">Photo 20KB / 50KB Compressor</h3>
                 </div>
               </div>
-              <p style="margin-top: 10px;">Reduce large mobile photos to exact 20KB, 30KB, 50KB, or 100KB JPG for FPSC, PPSC, NTS, MDCAT, NADRA &amp; passport forms.</p>
+              <p style="margin-top: 10px;" data-i18n="t_photo_p">Reduce large mobile photos to exact 20KB, 30KB, 50KB, or 100KB JPG for FPSC, PPSC, NTS, MDCAT, NADRA &amp; passport forms.</p>
             </div>
-            <a class="wt-open" href="image-compressor.html">Open Photo Compressor →</a>
+            <a class="wt-open" href="image-compressor.html" data-i18n="btn_open">Open Tool →</a>
           </article>
 
+          <!-- 4. Passport Photo Sheet Maker -->
+          <article class="wt-card">
+            <div>
+              <div class="wt-top">
+                <div class="wt-icon wt-ic-pass" aria-hidden="true">&#x1F933;</div>
+                <div>
+                  <span class="wt-tag wt-tag-green">300 DPI &bull; 4×6 &amp; A4 Print</span>
+                  <h3 data-i18n="t_pass_h3">Passport Photo Sheet Maker</h3>
+                </div>
+              </div>
+              <p style="margin-top: 10px;" data-i18n="t_pass_p">Make 6 or 8 passport photos on a 4×6 sheet (or 20/25 on A4) with zoom, brightness &amp; scissor cut lines.</p>
+            </div>
+            <a class="wt-open" href="passport-photo-maker.html" data-i18n="btn_open">Open Tool →</a>
+          </article>
+
+          <!-- 5. AI Email Writer -->
           <article class="wt-card">
             <div>
               <div class="wt-top">
                 <div class="wt-icon wt-ic-email" aria-hidden="true">&#x2709;&#xFE0F;</div>
                 <div>
                   <span class="wt-tag wt-tag-ai">DeepSeek AI &bull; Instant</span>
-                  <h3>AI Email &amp; Application Writer</h3>
+                  <h3 data-i18n="t_email_h3">AI Email &amp; Application Writer</h3>
                 </div>
               </div>
-              <p style="margin-top: 10px;">Write simple Roman Urdu — get a polished professional English, Urdu, or Arabic email, leave application, or cover letter.</p>
+              <p style="margin-top: 10px;" data-i18n="t_email_p">Write simple Roman Urdu — get a polished professional English, Urdu, or Arabic email, leave application, or cover letter.</p>
             </div>
-            <a class="wt-open wt-open-ai" href="email-writer.html">Open AI Email Writer →</a>
+            <a class="wt-open wt-open-ai" href="email-writer.html" data-i18n="btn_open">Open Tool →</a>
           </article>
 
+          <!-- 6. AI YouTube SEO Generator -->
           <article class="wt-card">
             <div>
               <div class="wt-top">
                 <div class="wt-icon wt-ic-seo" aria-hidden="true">&#x1F3C6;</div>
                 <div>
                   <span class="wt-tag wt-tag-yt">DeepSeek AI &bull; Creators</span>
-                  <h3>AI YouTube Title, Desc &amp; Tags</h3>
+                  <h3 data-i18n="t_seo_h3">AI YouTube Title, Desc &amp; Tags</h3>
                 </div>
               </div>
-              <p style="margin-top: 10px;">Generate 5 viral titles, SEO descriptions, ready-to-paste Studio tags &amp; hashtags for Long Videos &amp; Shorts.</p>
+              <p style="margin-top: 10px;" data-i18n="t_seo_p">Generate 5 viral titles, SEO descriptions, ready-to-paste Studio tags &amp; hashtags for Long Videos &amp; Shorts.</p>
             </div>
-            <a class="wt-open wt-open-yt" href="youtube-seo-generator.html">Open YT SEO AI →</a>
+            <a class="wt-open wt-open-yt" href="youtube-seo-generator.html" data-i18n="btn_open">Open Tool →</a>
           </article>
 
+          <!-- 7. YouTube Thumbnail Downloader -->
           <article class="wt-card">
             <div>
               <div class="wt-top">
                 <div class="wt-icon wt-ic-yt" aria-hidden="true">&#x1F4F8;</div>
                 <div>
                   <span class="wt-tag wt-tag-yt">HD Grabber &bull; Free</span>
-                  <h3>YouTube Thumbnail Downloader</h3>
+                  <h3 data-i18n="t_thumb_h3">YouTube Thumbnail Downloader</h3>
                 </div>
               </div>
-              <p style="margin-top: 10px;">Download 1080p Ultra HD, 720p, and 480p thumbnails from any YouTube video or Shorts link with zero watermarks.</p>
+              <p style="margin-top: 10px;" data-i18n="t_thumb_p">Download 1080p Ultra HD, 720p, and 480p thumbnails from any YouTube video or Shorts link with zero watermarks.</p>
             </div>
-            <a class="wt-open wt-open-yt" href="yt-thumbnail-downloader.html">Open Thumbnail Tool →</a>
+            <a class="wt-open wt-open-yt" href="yt-thumbnail-downloader.html" data-i18n="btn_open">Open Tool →</a>
           </article>
 
+          <!-- 8. Free QR Code Generator -->
           <article class="wt-card">
             <div>
               <div class="wt-top">
                 <div class="wt-icon wt-ic-qr" aria-hidden="true">&#x1F517;</div>
                 <div>
                   <span class="wt-tag wt-tag-ai">Never Expires &bull; HD PNG</span>
-                  <h3>Free QR Code Generator</h3>
+                  <h3 data-i18n="t_qr_h3">Free QR Code Generator</h3>
                 </div>
               </div>
-              <p style="margin-top: 10px;">Create permanent QR codes for links, WhatsApp chat, shop Wi-Fi, phone calls, or text with custom colors &amp; print labels.</p>
+              <p style="margin-top: 10px;" data-i18n="t_qr_p">Create permanent QR codes for links, WhatsApp chat, shop Wi-Fi, phone calls, or text with custom colors &amp; print labels.</p>
             </div>
-            <a class="wt-open wt-open-ai" href="qr-code-generator.html">Open QR Generator →</a>
+            <a class="wt-open wt-open-ai" href="qr-code-generator.html" data-i18n="btn_open">Open Tool →</a>
           </article>
 
+          <!-- 9. JPG to PDF Converter -->
           <article class="wt-card">
             <div>
               <div class="wt-top">
                 <div class="wt-icon wt-ic-pdf" aria-hidden="true">&#x1F4C4;</div>
                 <div>
                   <span class="wt-tag wt-tag-gold">100% Private &bull; Multi-Page</span>
-                  <h3>JPG to PDF Converter</h3>
+                  <h3 data-i18n="t_pdf_h3">JPG to PDF Converter</h3>
                 </div>
               </div>
-              <p style="margin-top: 10px;">Combine CNIC, degrees, assignments, or screenshots into one clean A4/Letter PDF — reorder pages with zero upload.</p>
+              <p style="margin-top: 10px;" data-i18n="t_pdf_p">Combine CNIC, degrees, assignments, or screenshots into one clean A4/Letter PDF — reorder pages with zero upload.</p>
             </div>
-            <a class="wt-open wt-open-gold" href="jpg-to-pdf.html">Open PDF Converter →</a>
+            <a class="wt-open wt-open-gold" href="jpg-to-pdf.html" data-i18n="btn_open">Open Tool →</a>
           </article>
 
-          <article class="wt-card wt-card-wide">
+          <!-- 10. 21-Day Egg Hatching Calculator -->
+          <article class="wt-card">
             <div>
               <div class="wt-top">
                 <div class="wt-icon wt-ic-egg" aria-hidden="true">&#x1F95A;</div>
                 <div>
-                  <span class="wt-tag wt-tag-gold">Live Calculator &bull; Poultry Farming</span>
-                  <h3>21-Day Chicken Egg Hatching Calculator</h3>
+                  <span class="wt-tag wt-tag-gold">Live Calculator &bull; Poultry</span>
+                  <h3 data-i18n="t_egg_h3">21-Day Chicken Egg Hatching Calculator</h3>
                 </div>
               </div>
-              <p style="margin-top: 10px;">Pick your incubator start date to instantly get Day 7 candling, Day 18 lockdown, and Day 21 expected hatch dates.</p>
+              <p style="margin-top: 10px;" data-i18n="t_egg_p">Pick your incubator start date to instantly get Day 7 candling, Day 18 lockdown, and Day 21 expected hatch dates.</p>
             </div>
-            <a class="wt-open wt-open-gold" href="#smart-farm" style="max-width: 280px;">Jump to Egg Calculator →</a>
-          </article>
-          <article class="wt-card">
-            <div>
-              <div class="wt-top">
-                <div class="wt-icon" style="background: linear-gradient(135deg, #facc15, #db2777);" aria-hidden="true">&#x1F389;</div>
-                <div>
-                  <span class="wt-tag wt-tag-gold">New Year 2027 &bull; Jummah</span>
-                  <h3>Greeting Card Maker</h3>
-                </div>
-              </div>
-              <p style="margin-top: 10px;">Design HD New Year 2027, Jummah Mubarak, Birthday &amp; Eid cards with your name &amp; photo for WhatsApp Status.</p>
-            </div>
-            <a class="wt-open wt-open-gold" href="greeting-card-maker.html">Create Free Card →</a>
-          </article>
-
-          <article class="wt-card">
-            <div>
-              <div class="wt-top">
-                <div class="wt-icon" style="background: linear-gradient(135deg, #8b5cf6, #ec4899);" aria-hidden="true">&#x1F3A8;</div>
-                <div>
-                  <span class="wt-tag wt-tag-ai">DeepSeek + FLUX.1 &bull; 2-in-1</span>
-                  <h3>AI Image &amp; 3D Prompt Studio</h3>
-                </div>
-              </div>
-              <p style="margin-top: 10px;">Turn simple Roman Urdu into pro 3D Cartoon/Video prompts and generate real FLUX.1 AI pictures free.</p>
-            </div>
-            <a class="wt-open wt-open-ai" href="ai-image-studio.html">Open AI Studio →</a>
-          </article>
-          <article class="wt-card">
-            <div>
-              <div class="wt-top">
-                <div class="wt-icon" style="background: linear-gradient(135deg, #0ea5e9, #10b981);" aria-hidden="true">&#x1F933;</div>
-                <div>
-                  <span class="wt-tag wt-tag-green">300 DPI &bull; 100% Private</span>
-                  <h3>Passport Photo Sheet Maker</h3>
-                </div>
-              </div>
-              <p style="margin-top: 10px;">Make 6 or 8 passport photos on a 4×6 sheet (or 20/25 on A4) with zoom, brightness &amp; scissor cut lines.</p>
-            </div>
-            <a class="wt-open" href="passport-photo-maker.html">Open Passport Maker →</a>
+            <a class="wt-open wt-open-gold" href="#smart-farm" data-i18n="btn_open">Open Tool →</a>
           </article>
         </div>
       </div>
@@ -574,8 +741,8 @@
       <div class="container">
         <div class="section-top">
           <div class="section-head">
-            <h2>Live Now on Google Play</h2>
-            <p>Download our official production apps free directly from Google Play Store.</p>
+            <h2 data-i18n="live_h2">Live Now on Google Play</h2>
+            <p data-i18n="live_p">Download our official production apps free directly from Google Play Store.</p>
             <div class="filter-count" id="filter-count">Showing all 12 apps</div>
           </div>
 
@@ -608,8 +775,8 @@
               </div>
             </div>
             <div class="card-btns">
-              <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ajm.kidsabc" target="_blank" rel="noopener noreferrer">Download</a>
-              <a class="btn btn-outline" href="apps/kids-abc.html">View Details</a>
+              <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ajm.kidsabc" target="_blank" rel="noopener noreferrer" data-i18n="btn_dl">Download</a>
+              <a class="btn btn-outline" href="apps/kids-abc.html" data-i18n="btn_details">View Details</a>
             </div>
           </article>
 
@@ -632,8 +799,8 @@
               </div>
             </div>
             <div class="card-btns">
-              <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ajmappslabs.aiassistant" target="_blank" rel="noopener noreferrer">Download</a>
-              <a class="btn btn-outline" href="apps/ai-assistant.html">View Details</a>
+              <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ajmappslabs.aiassistant" target="_blank" rel="noopener noreferrer" data-i18n="btn_dl">Download</a>
+              <a class="btn btn-outline" href="apps/ai-assistant.html" data-i18n="btn_details">View Details</a>
             </div>
           </article>
 
@@ -656,8 +823,8 @@
               </div>
             </div>
             <div class="card-btns">
-              <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ajm.studywithai" target="_blank" rel="noopener noreferrer">Download</a>
-              <a class="btn btn-outline" href="apps/hw-buddy.html">View Details</a>
+              <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ajm.studywithai" target="_blank" rel="noopener noreferrer" data-i18n="btn_dl">Download</a>
+              <a class="btn btn-outline" href="apps/hw-buddy.html" data-i18n="btn_details">View Details</a>
             </div>
           </article>
 
@@ -680,28 +847,28 @@
               </div>
             </div>
             <div class="card-btns">
-              <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ajm.plant.geniusai" target="_blank" rel="noopener noreferrer">Download</a>
-              <a class="btn btn-outline" href="apps/ai-plant-identifier.html">View Details</a>
+              <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ajm.plant.geniusai" target="_blank" rel="noopener noreferrer" data-i18n="btn_dl">Download</a>
+              <a class="btn btn-outline" href="apps/ai-plant-identifier.html" data-i18n="btn_details">View Details</a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Flagship Upcoming FarmAI + Free Working Egg Calculator -->
+    <!-- Flagship FarmAI + Live 21-Day Egg Calculator -->
     <section id="smart-farm">
       <div class="container">
         <div class="farm-showcase">
           <div>
-            <span class="badge badge-star">&#9889; Flagship Upcoming &bull; Flutter Android</span>
+            <span class="badge badge-star">&#9889; Flagship Project &bull; Flutter Android</span>
             <h3>FarmAI: Poultry, Dairy &amp; Goats</h3>
-            <p>Our upcoming smart farming app built with <strong>Flutter</strong>, secure <strong>Back4App</strong> cloud backend, and <strong>DeepSeek AI</strong>. Track daily growth, feed plans, milk yield, vaccination reminders, and egg incubation for 100% Halal livestock.</p>
+            <p>Smart farming app built with <strong>Flutter</strong>, secure <strong>Back4App</strong> cloud backend, and <strong>DeepSeek AI</strong> — featuring 3D glossy UI, AI Vet voice calling, growth tracking &amp; egg incubation for 100% Halal livestock.</p>
             <div class="animal-row">
               <span class="animal-tag">&#x1F414; Hen &amp; Rooster</span>
               <span class="animal-tag">&#x1F95A; Egg Incubator</span>
               <span class="animal-tag">&#x1F410; Goat Tracker</span>
               <span class="animal-tag">&#x1F404; Cow Dairy AI</span>
-              <span class="animal-tag">&#x1F9E0; DeepSeek AI Advisor</span>
+              <span class="animal-tag">&#x1F9E0; AI Vet Voice</span>
             </div>
             <a class="btn btn-gold" href="mailto:oaehoi398@gmail.com?subject=FarmAI%20Early%20Access">Request Early Access</a>
           </div>
@@ -724,137 +891,97 @@
     <section id="beta-apps">
       <div class="container">
         <div class="section-head">
-          <h2>In Closed Testing &amp; Coming Soon</h2>
-          <p>Join early access on Google Play and help us polish our next 8 apps before public launch.</p>
+          <h2 data-i18n="beta_h2">In Closed Testing &amp; Coming Soon</h2>
+          <p data-i18n="beta_p">Join early access on Google Play and help us polish our next 8 apps before public launch.</p>
         </div>
 
         <div class="grid-beta">
           <article class="card filterable" data-category="kids">
             <div>
               <div class="card-top">
-                <div class="app-icon ic-anim">
-                  <img src="icons/animal-sounds.png" alt="Animal Sounds Kids Zoo &amp; Farm app icon" loading="lazy" onerror="this.parentNode.innerHTML='&#x1F981;'" />
-                </div>
-                <div>
-                  <span class="badge badge-beta">Beta</span>
-                  <h3>Animal Sounds: Kids Zoo &amp; Farm</h3>
-                </div>
+                <div class="app-icon ic-anim"><img src="icons/animal-sounds.png" alt="Animal Sounds Kids Zoo &amp; Farm app icon" loading="lazy" onerror="this.parentNode.innerHTML='&#x1F981;'" /></div>
+                <div><span class="badge badge-beta">Beta</span><h3>Animal Sounds: Kids Zoo &amp; Farm</h3></div>
               </div>
               <p>Interactive zoo &amp; farm animal sound learning made fun for toddlers.</p>
             </div>
-            <a class="btn btn-outline" href="mailto:oaehoi398@gmail.com?subject=Beta%20Test%20Request%20-%20Animal%20Sounds">Join Beta</a>
+            <a class="btn btn-outline" href="mailto:oaehoi398@gmail.com?subject=Beta%20Test%20Request%20-%20Animal%20Sounds" data-i18n="btn_beta">Join Beta</a>
           </article>
 
           <article class="card filterable" data-category="ai">
             <div>
               <div class="card-top">
-                <div class="app-icon ic-fish">
-                  <img src="icons/fish-growth.png" alt="Fish Growth AI Fish Guider app icon" loading="lazy" onerror="this.parentNode.innerHTML='&#x1F41F;'" />
-                </div>
-                <div>
-                  <span class="badge badge-beta">Beta</span>
-                  <h3>Fish Growth: AI Fish Guider</h3>
-                </div>
+                <div class="app-icon ic-fish"><img src="icons/fish-growth.png" alt="Fish Growth AI Fish Guider app icon" loading="lazy" onerror="this.parentNode.innerHTML='&#x1F41F;'" /></div>
+                <div><span class="badge badge-beta">Beta</span><h3>Fish Growth: AI Fish Guider</h3></div>
               </div>
               <p>AI-powered pond &amp; fish growth guide for smarter aquaculture care.</p>
             </div>
-            <a class="btn btn-outline" href="mailto:oaehoi398@gmail.com?subject=Beta%20Test%20Request%20-%20Fish%20Growth">Join Beta</a>
+            <a class="btn btn-outline" href="mailto:oaehoi398@gmail.com?subject=Beta%20Test%20Request%20-%20Fish%20Growth" data-i18n="btn_beta">Join Beta</a>
           </article>
 
           <article class="card filterable" data-category="health">
             <div>
               <div class="card-top">
-                <div class="app-icon ic-fit">
-                  <img src="icons/desi-fitness.png" alt="Desi Fitness Health Care app icon" loading="lazy" onerror="this.parentNode.innerHTML='&#x1F4AA;'" />
-                </div>
-                <div>
-                  <span class="badge badge-beta">Beta</span>
-                  <h3>Desi Fitness: Health Care</h3>
-                </div>
+                <div class="app-icon ic-fit"><img src="icons/desi-fitness.png" alt="Desi Fitness Health Care app icon" loading="lazy" onerror="this.parentNode.innerHTML='&#x1F4AA;'" /></div>
+                <div><span class="badge badge-beta">Beta</span><h3>Desi Fitness: Health Care</h3></div>
               </div>
               <p>Daily health tips, fitness habits, and practical wellness tracking.</p>
             </div>
-            <a class="btn btn-outline" href="mailto:oaehoi398@gmail.com?subject=Beta%20Test%20Request%20-%20Desi%20Fitness">Join Beta</a>
+            <a class="btn btn-outline" href="mailto:oaehoi398@gmail.com?subject=Beta%20Test%20Request%20-%20Desi%20Fitness" data-i18n="btn_beta">Join Beta</a>
           </article>
 
           <article class="card filterable" data-category="ai health">
             <div>
               <div class="card-top">
-                <div class="app-icon ic-cv">
-                  <img src="icons/ai-cv-boost.png" alt="AI CV Boost Resume &amp; Coach app icon" loading="lazy" onerror="this.parentNode.innerHTML='&#x1F4C4;'" />
-                </div>
-                <div>
-                  <span class="badge badge-beta">Beta</span>
-                  <h3>AI CV Boost: Resume &amp; Coach</h3>
-                </div>
+                <div class="app-icon ic-cv"><img src="icons/ai-cv-boost.png" alt="AI CV Boost Resume &amp; Coach app icon" loading="lazy" onerror="this.parentNode.innerHTML='&#x1F4C4;'" /></div>
+                <div><span class="badge badge-beta">Beta</span><h3>AI CV Boost: Resume &amp; Coach</h3></div>
               </div>
               <p>Create standout resumes and practice smarter interviews with AI.</p>
             </div>
-            <a class="btn btn-outline" href="mailto:oaehoi398@gmail.com?subject=Beta%20Test%20Request%20-%20AI%20CV%20Boost">Join Beta</a>
+            <a class="btn btn-outline" href="mailto:oaehoi398@gmail.com?subject=Beta%20Test%20Request%20-%20AI%20CV%20Boost" data-i18n="btn_beta">Join Beta</a>
           </article>
 
           <article class="card filterable" data-category="games">
             <div>
               <div class="card-top">
-                <div class="app-icon ic-ludo">
-                  <img src="icons/ludo-royal.png" alt="Ludo Royal Online Board Game app icon" loading="lazy" onerror="this.parentNode.innerHTML='&#x1F3B2;'" />
-                </div>
-                <div>
-                  <span class="badge badge-beta">Beta</span>
-                  <h3>Ludo Royal: Online Board Game</h3>
-                </div>
+                <div class="app-icon ic-ludo"><img src="icons/ludo-royal.png" alt="Ludo Royal Online Board Game app icon" loading="lazy" onerror="this.parentNode.innerHTML='&#x1F3B2;'" /></div>
+                <div><span class="badge badge-beta">Beta</span><h3>Ludo Royal: Online Board Game</h3></div>
               </div>
               <p>Classic multiplayer board fun designed for smooth family sessions.</p>
             </div>
-            <a class="btn btn-outline" href="mailto:oaehoi398@gmail.com?subject=Beta%20Test%20Request%20-%20Ludo%20Royal">Join Beta</a>
+            <a class="btn btn-outline" href="mailto:oaehoi398@gmail.com?subject=Beta%20Test%20Request%20-%20Ludo%20Royal" data-i18n="btn_beta">Join Beta</a>
           </article>
 
           <article class="card filterable" data-category="games">
             <div>
               <div class="card-top">
-                <div class="app-icon ic-flap">
-                  <img src="icons/flappy-fly.png" alt="Flappy Fly Tap to Jump Bird app icon" loading="lazy" onerror="this.parentNode.innerHTML='&#x1F426;'" />
-                </div>
-                <div>
-                  <span class="badge badge-beta">Beta</span>
-                  <h3>Flappy Fly: Tap to Jump Bird</h3>
-                </div>
+                <div class="app-icon ic-flap"><img src="icons/flappy-fly.png" alt="Flappy Fly Tap to Jump Bird app icon" loading="lazy" onerror="this.parentNode.innerHTML='&#x1F426;'" /></div>
+                <div><span class="badge badge-beta">Beta</span><h3>Flappy Fly: Tap to Jump Bird</h3></div>
               </div>
               <p>Fast tap-to-jump arcade challenge built to test your reflexes.</p>
             </div>
-            <a class="btn btn-outline" href="mailto:oaehoi398@gmail.com?subject=Beta%20Test%20Request%20-%20Flappy%20Fly">Join Beta</a>
+            <a class="btn btn-outline" href="mailto:oaehoi398@gmail.com?subject=Beta%20Test%20Request%20-%20Flappy%20Fly" data-i18n="btn_beta">Join Beta</a>
           </article>
 
           <article class="card filterable" data-category="games">
             <div>
               <div class="card-top">
-                <div class="app-icon ic-run">
-                  <img src="icons/run-highway.png" alt="Run Highway 3D Dash app icon" loading="lazy" onerror="this.parentNode.innerHTML='&#x1F3C3;'" />
-                </div>
-                <div>
-                  <span class="badge badge-beta">Beta</span>
-                  <h3>Run Highway: 3D Dash</h3>
-                </div>
+                <div class="app-icon ic-run"><img src="icons/run-highway.png" alt="Run Highway 3D Dash app icon" loading="lazy" onerror="this.parentNode.innerHTML='&#x1F3C3;'" /></div>
+                <div><span class="badge badge-beta">Beta</span><h3>Run Highway: 3D Dash</h3></div>
               </div>
               <p>High-speed 3D highway runner packed with dodging &amp; action.</p>
             </div>
-            <a class="btn btn-outline" href="mailto:oaehoi398@gmail.com?subject=Beta%20Test%20Request%20-%20Run%20Highway">Join Beta</a>
+            <a class="btn btn-outline" href="mailto:oaehoi398@gmail.com?subject=Beta%20Test%20Request%20-%20Run%20Highway" data-i18n="btn_beta">Join Beta</a>
           </article>
 
           <article class="card filterable" data-category="games">
             <div>
               <div class="card-top">
-                <div class="app-icon ic-race">
-                  <img src="icons/gt-racer.png" alt="GT Racer 2D Racing Adventure app icon" loading="lazy" onerror="this.parentNode.innerHTML='&#x1F3CE;&#xFE0F;'" />
-                </div>
-                <div>
-                  <span class="badge badge-beta">Beta</span>
-                  <h3>GT Racer: 2D Racing Adventure</h3>
-                </div>
+                <div class="app-icon ic-race"><img src="icons/gt-racer.png" alt="GT Racer 2D Racing Adventure app icon" loading="lazy" onerror="this.parentNode.innerHTML='&#x1F3CE;&#xFE0F;'" /></div>
+                <div><span class="badge badge-beta">Beta</span><h3>GT Racer: 2D Racing Adventure</h3></div>
               </div>
               <p>Thrilling 2D racing action for quick, exciting casual drives.</p>
             </div>
-            <a class="btn btn-outline" href="mailto:oaehoi398@gmail.com?subject=Beta%20Test%20Request%20-%20GT%20Racer">Join Beta</a>
+            <a class="btn btn-outline" href="mailto:oaehoi398@gmail.com?subject=Beta%20Test%20Request%20-%20GT%20Racer" data-i18n="btn_beta">Join Beta</a>
           </article>
         </div>
       </div>
@@ -866,11 +993,11 @@
         <div class="yt-banner">
           <div>
             <span class="yt-badge">&#9654; Official YouTube Channel &bull; @WaqarTechAI</span>
-            <h3>Tech With Waqar — Free Courses &amp; Tutorials</h3>
-            <p>Learn step-by-step technology, AI tools, app building, and practical digital skills through our growing library of <strong>26+ free courses</strong> on YouTube—made by the creator of Ajm Apps.</p>
+            <h3 data-i18n="yt_h3">Tech With Waqar — Free Courses &amp; Tutorials</h3>
+            <p data-i18n="yt_p">Learn step-by-step technology, AI tools, app building, and practical digital skills through our growing library of 26+ free courses on YouTube.</p>
             <div class="hero-actions-left">
-              <a class="btn btn-yt" href="https://www.youtube.com/@WaqarTechAI" target="_blank" rel="noopener noreferrer">&#9654; Watch on YouTube</a>
-              <a class="btn btn-outline" href="courses.html">Browse All 26 Courses</a>
+              <a class="btn btn-yt" href="https://www.youtube.com/@WaqarTechAI" target="_blank" rel="noopener noreferrer" data-i18n="yt_watch">&#9654; Watch on YouTube</a>
+              <a class="btn btn-outline" href="courses.html" data-i18n="yt_browse">Browse All 26 Courses</a>
             </div>
           </div>
 
@@ -888,25 +1015,25 @@
     <section id="faq">
       <div class="container">
         <div class="section-head">
-          <h2>Frequently Asked Questions</h2>
-          <p>Quick answers about our 7 free online tools, Ajm Apps, beta testing &amp; courses.</p>
+          <h2 data-i18n="faq_h2">Frequently Asked Questions</h2>
+          <p data-i18n="faq_p">Quick answers about our 10 free online tools, Ajm Apps, beta testing &amp; courses.</p>
         </div>
         <div class="faq-list">
           <details class="faq">
-            <summary>Are the 7 online web tools free without login?</summary>
-            <p>Yes! Photo 20KB Compressor, AI Email Writer, AI YouTube SEO Generator, YouTube Thumbnail Downloader, QR Code Generator, JPG to PDF Converter, and Egg Hatching Calculator are all 100% free with zero signup.</p>
+            <summary>Are all 10 online web tools free without login?</summary>
+            <p>Yes! Photo 20KB Compressor, Passport Photo Sheet Maker, Greeting Card Maker, AI Image &amp; 3D Prompt Studio, AI Email Writer, AI YouTube SEO Generator, Thumbnail Downloader, QR Code Generator, JPG to PDF Converter, and Egg Hatching Calculator are all free with zero signup.</p>
           </details>
           <details class="faq">
-            <summary>Are my CNIC or personal photos safe in the Photo Compressor &amp; JPG to PDF tools?</summary>
-            <p>Yes! Both tools run 100% locally inside your browser — your photos never leave your phone or get uploaded to any server.</p>
+            <summary>Are my personal photos, CNIC, or selfies safe?</summary>
+            <p>Yes! Photo Compressor, Passport Photo Maker, JPG to PDF, QR Generator, and Greeting Card Maker run <strong>100% locally inside your browser</strong> — your files never leave your phone or get uploaded to any server.</p>
           </details>
           <details class="faq">
-            <summary>Where can I watch the free courses by Tech With Waqar?</summary>
-            <p>Open our searchable <a href="courses.html" style="color: #2ecc71;">Courses Directory</a> or visit <strong>Tech With Waqar (@WaqarTechAI)</strong> on YouTube.</p>
+            <summary>Which languages does the website support?</summary>
+            <p>Use the top <strong>&#x1F310; Language</strong> selector to switch instantly between 8 famous languages: <strong>English, Roman Urdu, Arabic (RTL), Hindi, Spanish, French, Turkish &amp; Indonesian</strong>.</p>
           </details>
           <details class="faq">
-            <summary>How can I join Beta Testing for upcoming apps?</summary>
-            <p>Tap <strong>Join Beta</strong> on any testing app card and email us at <strong>oaehoi398@gmail.com</strong>.</p>
+            <summary>How can I join Beta Testing or watch free courses?</summary>
+            <p>Tap <strong>Join Beta</strong> on any testing app card to email <strong>oaehoi398@gmail.com</strong>, or visit our <a href="courses.html" style="color: #16a34a; font-weight: 700;">Courses Directory</a> (26+ free tutorials on <strong>@WaqarTechAI</strong>).</p>
           </details>
         </div>
       </div>
@@ -917,14 +1044,14 @@
     <div class="container">
       <div class="footer-links">
         <a href="https://ajmapps.github.io/">Home</a>
-        <a href="#web-tools">7 Web Tools</a>
-        <a href="#live-apps">Live Apps</a>
-        <a href="courses.html">26+ Courses</a>
+        <a href="#web-tools" data-i18n="nav_tools">Web Tools</a>
+        <a href="#live-apps" data-i18n="nav_live">Live Apps</a>
+        <a href="courses.html" data-i18n="nav_courses">Courses</a>
         <a href="https://www.youtube.com/@WaqarTechAI" target="_blank" rel="noopener noreferrer">YouTube</a>
-        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="privacy-policy.html" data-i18n="nav_privacy">Privacy Policy</a>
         <a href="mailto:oaehoi398@gmail.com">oaehoi398@gmail.com</a>
       </div>
-      <p>&copy; 2026 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
+      <p data-i18n="foot_copy">&copy; 2026 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
     </div>
   </footer>
 
@@ -1015,5 +1142,8 @@
       });
     }
   </script>
+
+  <!-- 8-Language Controller (incl. Roman Urdu, Arabic RTL, Hindi, Spanish, French, Turkish, Indonesian) -->
+  <script src="lang.js"></script>
 </body>
 </html>
