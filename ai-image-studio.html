@@ -465,9 +465,7 @@
         if (r.image) {
           imgEl.src = r.image;
           dlLink.href = r.image;
-          quotaEl.textContent = typeof r.remainingToday === 'number'
-            ? `Remaining free web images today: ${r.remainingToday} (resets 5:00 AM PKT)`
-            : '';
+          quotaEl.textContent = '';
           imgWrap.style.display = 'block';
         } else {
           imgWrap.style.display = 'none';
