@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Happy New Year 2027, Jummah &amp; Birthday Card Maker (Name &amp; Photo) | Ajm Apps</title>
+  <meta name="description" content="Create stunning Happy New Year 2027, Jummah Mubarak, Birthday, and Eid greeting cards with your name and photo free online. Download HD PNG for WhatsApp Status, Instagram &amp; Facebook — no login, 100% private." />
+  <meta name="keywords" content="happy new year 2027 card maker with name and photo, jummah mubarak card maker online free, birthday greeting card maker whatsapp status, eid mubarak card generator urdu english, free greeting card maker Pakistan, ajm apps" />
+  <meta name="author" content="Ajm Apps &amp; Tech With Waqar" />
+  <link rel="canonical" href="https://ajmapps.github.io/greeting-card-maker.html" />
+
+  <link rel="icon" type="image/png" href="icons/logo.png" />
+  <link rel="apple-touch-icon" href="icons/logo.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Free New Year 2027, Jummah &amp; Birthday Card Maker" />
+  <meta property="og:description" content="Add your name &amp; photo to design luxury HD greeting cards for WhatsApp Status &amp; sharing — 100% free!" />
+  <meta property="og:url" content="https://ajmapps.github.io/greeting-card-maker.html" />
+  <meta property="og:image" content="https://ajmapps.github.io/icons/logo.png" />
+
+  <script>
+    const savedTheme = localStorage.getItem('ajm_theme');
+    if (savedTheme === 'light') {
+      document.documentElement.setAttribute('data-theme', 'light');
+    } else if (savedTheme === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    }
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- High-Contrast Self-Contained Dark & Light Tokens -->
+  <style>
+    :root {
+      --gc-card: #0c1b14;
+      --gc-soft: #12261d;
+      --gc-border: rgba(255, 255, 255, 0.14);
+      --gc-heading: #f8fafc;
+      --gc-text: #dce8e2;
+      --gc-muted: #a6bfb3;
+      --gc-input-bg: #08130e;
+      --gc-input-text: #f8fafc;
+      --gc-placeholder: #7a9488;
+      --gc-chip-bg: #162e23;
+      --gc-chip-text: #e2f1ea;
+      --gc-accent: #f4b400;
+      --gc-accent-text: #1c1300;
+      --gc-badge-bg: rgba(244, 180, 0, 0.18);
+      --gc-badge-text: #fde047;
+      --gc-shadow: 0 16px 40px rgba(0, 0, 0, 0.30);
+    }
+    @media (prefers-color-scheme: light) {
+      :root:not([data-theme="dark"]) {
+        --gc-card: #ffffff;
+        --gc-soft: #f1f5f9;
+        --gc-border: #cbd5e1;
+        --gc-heading: #0f172a;
+        --gc-text: #1e293b;
+        --gc-muted: #475569;
+        --gc-input-bg: #f8fafc;
+        --gc-input-text: #0f172a;
+        --gc-placeholder: #64748b;
+        --gc-chip-bg: #f1f5f9;
+        --gc-chip-text: #0f172a;
+        --gc-accent: #d97706;
+        --gc-accent-text: #ffffff;
+        --gc-badge-bg: #fef3c7;
+        --gc-badge-text: #92400e;
+        --gc-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      }
+    }
+    :root[data-theme="light"] {
+      --gc-card: #ffffff;
+      --gc-soft: #f1f5f9;
+      --gc-border: #cbd5e1;
+      --gc-heading: #0f172a;
+      --gc-text: #1e293b;
+      --gc-muted: #475569;
+      --gc-input-bg: #f8fafc;
+      --gc-input-text: #0f172a;
+      --gc-placeholder: #64748b;
+      --gc-chip-bg: #f1f5f9;
+      --gc-chip-text: #0f172a;
+      --gc-accent: #d97706;
+      --gc-accent-text: #ffffff;
+      --gc-badge-bg: #fef3c7;
+      --gc-badge-text: #92400e;
+      --gc-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+    }
+
+    .brand-mark { overflow: hidden; padding: 0; }
+    .brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
+
+    .gc-hero { padding: 34px 0 24px; text-align: center; }
+    .gc-hero h1 { font-size: clamp(1.7rem, 4.2vw, 2.5rem); margin: 10px 0 10px; line-height: 1.2; color: var(--gc-heading); }
+    .gc-hero > p { color: var(--gc-muted); max-width: 660px; margin: 0 auto 22px; font-size: 0.96rem; }
+
+    .gc-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: var(--gc-badge-bg); color: var(--gc-badge-text);
+      border: 1px solid var(--gc-border);
+      font-size: 0.8rem; font-weight: 700;
+    }
+
+    .gc-layout {
+      max-width: 980px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 20px;
+      align-items: start;
+      text-align: left;
+    }
+
+    .gc-box {
+      background: var(--gc-card);
+      border: 1px solid var(--gc-border);
+      border-radius: 24px;
+      padding: 22px 18px;
+      box-shadow: var(--gc-shadow);
+    }
+
+    .gc-label { display: block; font-size: 0.84rem; font-weight: 700; color: var(--gc-heading); margin: 12px 0 6px; }
+    .gc-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .gc-chip {
+      padding: 7px 12px; border-radius: 999px;
+      border: 1px solid var(--gc-border);
+      background: var(--gc-chip-bg); color: var(--gc-chip-text);
+      font-size: 0.82rem; font-weight: 700; cursor: pointer;
+    }
+    .gc-chip.active { background: var(--gc-accent); color: var(--gc-accent-text); border-color: var(--gc-accent); }
+
+    .gc-input, .gc-select, .gc-textarea {
+      width: 100%; padding: 11px 13px; border-radius: 12px;
+      border: 1px solid var(--gc-border);
+      background: var(--gc-input-bg); color: var(--gc-input-text);
+      font-size: 0.93rem; font-family: inherit; outline: none;
+    }
+    .gc-input::placeholder, .gc-textarea::placeholder { color: var(--gc-placeholder); }
+    .gc-textarea { min-height: 78px; resize: vertical; }
+    .gc-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
+    .gc-photo-row {
+      display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 4px;
+    }
+    .gc-btn-sec {
+      padding: 9px 14px; border-radius: 11px;
+      border: 1px solid var(--gc-border);
+      background: var(--gc-soft); color: var(--gc-heading);
+      font-size: 0.84rem; font-weight: 700; cursor: pointer;
+    }
+    .gc-check {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 0.83rem; color: var(--gc-muted); margin-top: 12px; cursor: pointer;
+    }
+
+    .gc-preview { text-align: center; position: sticky; top: 82px; }
+    #card-canvas {
+      display: block;
+      margin: 0 auto;
+      width: 100%;
+      max-width: 360px;
+      height: auto;
+      border-radius: 16px;
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
+      border: 1px solid var(--gc-border);
+    }
+    .gc-btn-main {
+      width: 100%; margin-top: 14px; padding: 13px 18px;
+      border-radius: 13px; border: none;
+      background: linear-gradient(135deg, #2ecc71, #16a34a);
+      color: #04140b; font-size: 0.96rem; font-weight: 800; cursor: pointer;
+    }
+    .gc-share-btn {
+      width: 100%; margin-top: 8px; padding: 11px 16px;
+      border-radius: 12px; border: 1px solid var(--gc-border);
+      background: var(--gc-soft); color: var(--gc-heading);
+      font-size: 0.88rem; font-weight: 700; cursor: pointer;
+    }
+
+    .gc-faq h2 { color: var(--gc-heading); }
+    .gc-faq p { color: var(--gc-muted); }
+
+    @media (max-width: 820px) {
+      .gc-layout { grid-template-columns: 1fr; }
+      .gc-preview { position: static; }
+    }
+    @media (max-width: 520px) {
+      .gc-row { grid-template-columns: 1fr; }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Free New Year 2027, Jummah & Birthday Card Maker",
+    "url": "https://ajmapps.github.io/greeting-card-maker.html",
+    "applicationCategory": "DesignApplication",
+    "operatingSystem": "All",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "publisher": { "@type": "Organization", "name": "Ajm Apps", "url": "https://ajmapps.github.io/" }
+  }
+  </script>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="https://ajmapps.github.io/">
+        <span class="brand-mark"><img src="icons/logo.png" alt="Ajm Apps Logo" onerror="this.parentNode.innerHTML='A'" /></span>
+        <div>Ajm <span>Apps</span></div>
+      </a>
+      <a class="btn" href="https://ajmapps.github.io/" style="padding: 6px 14px; font-size: 0.82rem; background: var(--gc-soft); border: 1px solid var(--gc-border); color: var(--gc-heading);">
+        ← Back to Home
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="gc-hero">
+      <span class="gc-pill">&#x1F389; New Year 2027 Special &bull; Free HD Card PNG</span>
+      <h1>Greeting <span class="grad-text">Card Maker</span> (Name &amp; Photo)</h1>
+      <p>Create luxury <strong>Happy New Year 2027, Jummah Mubarak, Birthday &amp; Eid</strong> cards in seconds — download HD PNG for <strong>WhatsApp Status, DP &amp; Stories</strong>!</p>
+
+      <div class="gc-layout">
+        <!-- Left Controls -->
+        <div class="gc-box">
+          <span class="gc-label" style="margin-top: 0;">1. Choose Occasion:</span>
+          <div class="gc-chips" id="occ-chips">
+            <button type="button" class="gc-chip active" data-occ="newyear">&#x1F386; New Year 2027</button>
+            <button type="button" class="gc-chip" data-occ="jummah">&#x1F319; Jummah Mubarak</button>
+            <button type="button" class="gc-chip" data-occ="birthday">&#x1F382; Birthday</button>
+            <button type="button" class="gc-chip" data-occ="eid">&#x2728; Eid Mubarak</button>
+          </div>
+
+          <span class="gc-label">2. Card Design Theme:</span>
+          <div class="gc-chips" id="theme-chips">
+            <button type="button" class="gc-chip active" data-t="midnight">Midnight Gold</button>
+            <button type="button" class="gc-chip" data-t="emerald">Royal Emerald</button>
+            <button type="button" class="gc-chip" data-t="crimson">Festive Rose</button>
+            <button type="button" class="gc-chip" data-t="pearl">Pearl Light</button>
+          </div>
+
+          <label class="gc-label" for="inp-title">3. Main Title (English / Urdu / Arabic):</label>
+          <input type="text" id="inp-title" class="gc-input" maxlength="48" value="Happy New Year 2027" />
+
+          <label class="gc-label" for="inp-wish">4. Your Wish / Message:</label>
+          <textarea id="inp-wish" class="gc-textarea" maxlength="160">May 2027 bring you peace, good health, barakah, and endless success for you and your family!</textarea>
+
+          <div class="gc-row">
+            <div>
+              <label class="gc-label" for="inp-from">5. Your Name:</label>
+              <input type="text" id="inp-from" class="gc-input" maxlength="38" placeholder="e.g. Waqar Ahmed" />
+            </div>
+            <div>
+              <label class="gc-label" for="inp-format">6. Card Size:</label>
+              <select id="inp-format" class="gc-select">
+                <option value="square">Square Post / DP (1080×1080)</option>
+                <option value="story">WhatsApp Status (1080×1920)</option>
+              </select>
+            </div>
+          </div>
+
+          <span class="gc-label">7. Add Photo / Selfie (Optional — 100% Private):</span>
+          <input type="file" id="inp-photo" accept="image/*" style="display: none;" />
+          <div class="gc-photo-row">
+            <button type="button" id="pick-photo" class="gc-btn-sec">&#x1F4F7; Choose Photo</button>
+            <button type="button" id="remove-photo" class="gc-btn-sec" style="display: none;">Remove Photo</button>
+          </div>
+
+          <label class="gc-check">
+            <input type="checkbox" id="chk-brand" checked />
+            <span>Show subtle credit (ajmapps.github.io) at bottom</span>
+          </label>
+        </div>
+
+        <!-- Right Live Preview -->
+        <div class="gc-box gc-preview">
+          <canvas id="card-canvas" width="1080" height="1080" aria-label="Greeting card live preview"></canvas>
+          <button type="button" id="dl-btn" class="gc-btn-main">&#x2B07;&#xFE0F; Download HD Card (PNG)</button>
+          <button type="button" id="share-btn" class="gc-share-btn">&#x1F4AC; Share to WhatsApp / Friends</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="gc-faq" style="padding: 34px 0 60px;">
+      <div class="section-head" style="text-align: center; margin-bottom: 20px;">
+        <h2>Frequently Asked Questions</h2>
+        <p>Instant greeting cards with zero watermarks required and complete privacy.</p>
+      </div>
+      <div class="faq-list" style="margin: 0 auto;">
+        <details class="faq">
+          <summary>Is my selfie or family photo uploaded to any server?</summary>
+          <p><strong>No! Never.</strong> Your greeting card is rendered 100% locally inside your phone browser — photos never leave your device.</p>
+        </details>
+        <details class="faq">
+          <summary>Which size is best for WhatsApp Status and Instagram Stories?</summary>
+          <p>Select <strong>WhatsApp Status (1080×1920)</strong> for full-screen vertical status images, or <strong>Square (1080×1080)</strong> for posts and profile pictures.</p>
+        </details>
+        <details class="faq">
+          <summary>Can I write Urdu or Arabic wishes?</summary>
+          <p>Yes! Type Urdu (like <em>جمعہ مبارک</em> or <em>نیا سال مبارک</em>) or Arabic wishes and the card automatically aligns them beautifully.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <a href="https://ajmapps.github.io/">Home</a>
+        <a href="image-compressor.html">20KB Photo Tool</a>
+        <a href="qr-code-generator.html">QR Generator</a>
+        <a href="ai-image-studio.html">AI Image Studio</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </div>
+      <p>&copy; 2026 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const OCCASIONS = {
+      newyear: {
+        title: 'Happy New Year 2027',
+        wish: 'May 2027 bring you peace, good health, barakah, and endless success for you and your family!',
+        tag: 'NEW YEAR 2027',
+        theme: 'midnight',
+        deco: 'fireworks'
+      },
+      jummah: {
+        title: 'Jummah Mubarak',
+        wish: 'May Allah bless this blessed Friday with forgiveness, peace, happiness, and countless mercies.',
+        tag: 'BLESSED FRIDAY',
+        theme: 'emerald',
+        deco: 'moon'
+      },
+      birthday: {
+        title: 'Happy Birthday!',
+        wish: 'Wishing you a joyful year ahead filled with laughter, good health, and dreams coming true!',
+        tag: 'SPECIAL DAY',
+        theme: 'crimson',
+        deco: 'confetti'
+      },
+      eid: {
+        title: 'Eid Mubarak',
+        wish: 'Taqabbal Allahu Minna wa Minkum! Wishing you and your loved ones warmth, peace, and celebration.',
+        tag: 'EID MUBARAK',
+        theme: 'emerald',
+        deco: 'moon'
+      }
+    };
+
+    const THEMES = {
+      midnight: { bg1: '#070f26', bg2: '#132247', accent: '#f6c85f', accent2: '#38bdf8', text: '#f8fafc', sub: '#cbd5e1', border: '#f4c553' },
+      emerald:  { bg1: '#052216', bg2: '#0f4730', accent: '#f5cc5d', accent2: '#4ade80', text: '#f8fafc', sub: '#d1fae5', border: '#f4c553' },
+      crimson:  { bg1: '#2a0818', bg2: '#5c1430', accent: '#ffd166', accent2: '#fb7185', text: '#fff8f6', sub: '#fecdd3', border: '#ffd166' },
+      pearl:    { bg1: '#faf6ec', bg2: '#e9f4ee', accent: '#14532d', accent2: '#b45309', text: '#0f172a', sub: '#334155', border: '#b45309' }
+    };
+
+    const canvas = document.getElementById('card-canvas');
+    const ctx = canvas.getContext('2d');
+    const inpTitle = document.getElementById('inp-title');
+    const inpWish = document.getElementById('inp-wish');
+    const inpFrom = document.getElementById('inp-from');
+    const inpFormat = document.getElementById('inp-format');
+    const inpPhoto = document.getElementById('inp-photo');
+    const pickPhotoBtn = document.getElementById('pick-photo');
+    const removePhotoBtn = document.getElementById('remove-photo');
+    const chkBrand = document.getElementById('chk-brand');
+    const dlBtn = document.getElementById('dl-btn');
+    const shareBtn = document.getElementById('share-btn');
+
+    let activeOcc = 'newyear';
+    let activeTheme = 'midnight';
+    let userImg = null;
+    let userImgUrl = null;
+
+    function hasRtl(str) {
+      return /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/.test(str || '');
+    }
+
+    function wrapText(text, maxWidth, font) {
+      ctx.font = font;
+      const lines = [];
+      const paras = String(text || '').split('\n');
+      for (const p of paras) {
+        const words = p.trim().split(/\s+/);
+        let cur = '';
+        for (const w of words) {
+          const test = cur ? cur + ' ' + w : w;
+          if (ctx.measureText(test).width > maxWidth && cur) {
+            lines.push(cur);
+            cur = w;
+          } else {
+            cur = test;
+          }
+        }
+        if (cur) lines.push(cur);
+      }
+      return lines;
+    }
+
+    function drawStar(cx, cy, r, color, alpha) {
+      ctx.save();
+      ctx.globalAlpha = alpha;
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      for (let i = 0; i < 8; i++) {
+        const ang = (i * Math.PI) / 4;
+        const rad = i % 2 === 0 ? r : r * 0.35;
+        const x = cx + Math.cos(ang) * rad;
+        const y = cy + Math.sin(ang) * rad;
+        if (i === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+    }
+
+    function drawFirework(cx, cy, rad, color) {
+      ctx.save();
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 3;
+      ctx.globalAlpha = 0.55;
+      for (let i = 0; i < 16; i++) {
+        const a = (i * Math.PI * 2) / 16;
+        ctx.beginPath();
+        ctx.moveTo(cx + Math.cos(a) * rad * 0.25, cy + Math.sin(a) * rad * 0.25);
+        ctx.lineTo(cx + Math.cos(a) * rad, cy + Math.sin(a) * rad);
+        ctx.stroke();
+      }
+      ctx.restore();
+    }
+
+    function drawCard() {
+      const isStory = inpFormat.value === 'story';
+      const W = 1080;
+      const H = isStory ? 1920 : 1080;
+      canvas.width = W;
+      canvas.height = H;
+
+      const t = THEMES[activeTheme];
+      const occ = OCCASIONS[activeOcc];
+
+      // Gradient background
+      const grad = ctx.createRadialGradient(W * 0.5, H * 0.28, 60, W * 0.5, H * 0.5, Math.max(W, H) * 0.78);
+      grad.addColorStop(0, t.bg2);
+      grad.addColorStop(1, t.bg1);
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, W, H);
+
+      // Soft ambient bokeh orbs
+      ctx.save();
+      ctx.globalAlpha = activeTheme === 'pearl' ? 0.14 : 0.16;
+      ctx.fillStyle = t.accent;
+      ctx.beginPath(); ctx.arc(W * 0.16, H * 0.18, 170, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = t.accent2;
+      ctx.beginPath(); ctx.arc(W * 0.86, H * 0.80, 210, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+
+      // Occasion decorations
+      if (occ.deco === 'fireworks') {
+        drawFirework(180, isStory ? 340 : 210, 95, t.accent);
+        drawFirework(900, isStory ? 410 : 230, 82, t.accent2);
+        drawFirework(880, H - (isStory ? 360 : 180), 70, t.accent);
+      } else if (occ.deco === 'moon') {
+        ctx.save();
+        ctx.fillStyle = t.accent;
+        ctx.globalAlpha = 0.88;
+        const mx = 880, my = isStory ? 290 : 190, mr = 64;
+        ctx.beginPath(); ctx.arc(mx, my, mr, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = t.bg2;
+        ctx.beginPath(); ctx.arc(mx - 22, my - 12, mr * 0.86, 0, Math.PI * 2); ctx.fill();
+        ctx.restore();
+      } else {
+        const dots = ['#ffd166', '#fb7185', '#38bdf8', '#4ade80', '#c084fc'];
+        for (let i = 0; i < 26; i++) {
+          ctx.save();
+          ctx.globalAlpha = 0.55;
+          ctx.fillStyle = dots[i % dots.length];
+          const px = 90 + ((i * 173) % (W - 180));
+          const py = 90 + ((i * 257) % (H - 180));
+          ctx.beginPath(); ctx.arc(px, py, 8 + (i % 6) * 2, 0, Math.PI * 2); ctx.fill();
+          ctx.restore();
+        }
+      }
+
+      // Twinkling corner stars
+      drawStar(140, 140, 22, t.accent, 0.85);
+      drawStar(940, 140, 18, t.accent, 0.75);
+      drawStar(140, H - 140, 18, t.accent, 0.75);
+      drawStar(940, H - 140, 22, t.accent, 0.85);
+
+      // Ornate double border frame
+      ctx.save();
+      ctx.strokeStyle = t.border;
+      ctx.globalAlpha = 0.65;
+      ctx.lineWidth = 4;
+      ctx.strokeRect(48, 48, W - 96, H - 96);
+      ctx.globalAlpha = 0.28;
+      ctx.lineWidth = 2;
+      ctx.strokeRect(66, 66, W - 132, H - 132);
+      ctx.restore();
+
+      // Top occasion pill
+      const topY = isStory ? 270 : 145;
+      ctx.font = 'bold 28px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+      const tagW = ctx.measureText(occ.tag).width + 64;
+      ctx.save();
+      ctx.fillStyle = activeTheme === 'pearl' ? 'rgba(20, 83, 45, 0.10)' : 'rgba(255,255,255,0.10)';
+      ctx.strokeStyle = t.accent;
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.roundRect((W - tagW) / 2, topY - 32, tagW, 60, 30);
+      ctx.fill();
+      ctx.stroke();
+      ctx.restore();
+      ctx.fillStyle = t.accent;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.direction = 'ltr';
+      ctx.fillText(occ.tag, W / 2, topY - 1);
+
+      // Optional User Photo inside glowing gold circle
+      let curY = isStory ? 440 : 250;
+      if (userImg) {
+        const radius = isStory ? 185 : 132;
+        const cy = curY + radius;
+        ctx.save();
+        ctx.beginPath(); ctx.arc(W / 2, cy, radius + 12, 0, Math.PI * 2);
+        ctx.fillStyle = t.accent; ctx.fill();
+        ctx.beginPath(); ctx.arc(W / 2, cy, radius, 0, Math.PI * 2);
+        ctx.closePath(); ctx.clip();
+        const scale = Math.max((radius * 2) / userImg.naturalWidth, (radius * 2) / userImg.naturalHeight);
+        const dw = userImg.naturalWidth * scale;
+        const dh = userImg.naturalHeight * scale;
+        ctx.drawImage(userImg, W / 2 - dw / 2, cy - dh / 2, dw, dh);
+        ctx.restore();
+        curY = cy + radius + (isStory ? 95 : 58);
+      } else {
+        curY = isStory ? 660 : 340;
+      }
+
+      // Main Title
+      const titleStr = inpTitle.value.trim() || occ.title;
+      ctx.direction = hasRtl(titleStr) ? 'rtl' : 'ltr';
+      ctx.fillStyle = t.accent;
+      const tFontSize = titleStr.length > 26 ? 68 : 84;
+      const tFont = `900 ${tFontSize}px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif`;
+      const tLines = wrapText(titleStr, W - 180, tFont);
+      ctx.font = tFont;
+      ctx.textAlign = 'center';
+      tLines.slice(0, 2).forEach((line) => {
+        ctx.fillText(line, W / 2, curY);
+        curY += tFontSize * 1.16;
+      });
+
+      // Divider
+      curY += 16;
+      ctx.save();
+      ctx.strokeStyle = t.accent;
+      ctx.globalAlpha = 0.65;
+      ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(W / 2 - 120, curY); ctx.lineTo(W / 2 + 120, curY); ctx.stroke();
+      ctx.restore();
+      curY += isStory ? 74 : 58;
+
+      // Wish text
+      const wishStr = inpWish.value.trim() || occ.wish;
+      ctx.direction = hasRtl(wishStr) ? 'rtl' : 'ltr';
+      ctx.fillStyle = t.sub;
+      const wFont = '500 38px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+      const wLines = wrapText(wishStr, W - 200, wFont);
+      ctx.font = wFont;
+      wLines.slice(0, 5).forEach((line) => {
+        ctx.fillText(line, W / 2, curY);
+        curY += 56;
+      });
+
+      // From Name
+      const fromStr = inpFrom.value.trim();
+      if (fromStr) {
+        curY += isStory ? 60 : 32;
+        ctx.direction = hasRtl(fromStr) ? 'rtl' : 'ltr';
+        ctx.fillStyle = t.text;
+        ctx.font = '800 42px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+        ctx.fillText(`— ${fromStr}`, W / 2, Math.min(curY, H - 185));
+      }
+
+      // Subtle Brand Credit Watermark
+      if (chkBrand.checked) {
+        ctx.direction = 'ltr';
+        ctx.fillStyle = t.sub;
+        ctx.globalAlpha = 0.68;
+        ctx.font = '600 26px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+        ctx.fillText('Created free at ajmapps.github.io', W / 2, H - 102);
+        ctx.globalAlpha = 1;
+      }
+    }
+
+    document.querySelectorAll('#occ-chips .gc-chip').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#occ-chips .gc-chip').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeOcc = btn.dataset.occ;
+        const occ = OCCASIONS[activeOcc];
+        inpTitle.value = occ.title;
+        inpWish.value = occ.wish;
+        activeTheme = occ.theme;
+        document.querySelectorAll('#theme-chips .gc-chip').forEach((b) => {
+          b.classList.toggle('active', b.dataset.t === activeTheme);
+        });
+        drawCard();
+      });
+    });
+
+    document.querySelectorAll('#theme-chips .gc-chip').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#theme-chips .gc-chip').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeTheme = btn.dataset.t;
+        drawCard();
+      });
+    });
+
+    [inpTitle, inpWish, inpFrom, inpFormat, chkBrand].forEach((el) => {
+      el.addEventListener('input', drawCard);
+      el.addEventListener('change', drawCard);
+    });
+
+    pickPhotoBtn.addEventListener('click', () => inpPhoto.click());
+    inpPhoto.addEventListener('change', () => {
+      const f = inpPhoto.files && inpPhoto.files[0];
+      if (!f || !f.type.startsWith('image/')) return;
+      if (userImgUrl) URL.revokeObjectURL(userImgUrl);
+      userImgUrl = URL.createObjectURL(f);
+      const img = new Image();
+      img.onload = () => {
+        userImg = img;
+        removePhotoBtn.style.display = 'inline-block';
+        drawCard();
+      };
+      img.src = userImgUrl;
+    });
+
+    removePhotoBtn.addEventListener('click', () => {
+      userImg = null;
+      if (userImgUrl) { URL.revokeObjectURL(userImgUrl); userImgUrl = null; }
+      inpPhoto.value = '';
+      removePhotoBtn.style.display = 'none';
+      drawCard();
+    });
+
+    dlBtn.addEventListener('click', () => {
+      drawCard();
+      const a = document.createElement('a');
+      a.download = `ajm-${activeOcc}-card.png`;
+      a.href = canvas.toDataURL('image/png');
+      a.click();
+    });
+
+    shareBtn.addEventListener('click', async () => {
+      drawCard();
+      const textMsg = `${inpTitle.value.trim()} — Create your own free card with name & photo at https://ajmapps.github.io/greeting-card-maker.html`;
+      if (navigator.share && canvas.toBlob) {
+        canvas.toBlob(async (blob) => {
+          try {
+            const file = new File([blob], `ajm-${activeOcc}-card.png`, { type: 'image/png' });
+            if (navigator.canShare && navigator.canShare({ files: [file] })) {
+              await navigator.share({ title: inpTitle.value, text: textMsg, files: [file] });
+              return;
+            }
+          } catch (_) {}
+          window.open(`https://wa.me/?text=${encodeURIComponent(textMsg)}`, '_blank', 'noopener');
+        }, 'image/png');
+      } else {
+        window.open(`https://wa.me/?text=${encodeURIComponent(textMsg)}`, '_blank', 'noopener');
+      }
+    });
+
+    drawCard();
+  </script>
+</body>
+</html>
