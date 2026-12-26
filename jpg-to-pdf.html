@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free JPG to PDF Converter — Combine Photos into 1 PDF Online | Ajm Apps</title>
+  <meta name="description" content="Convert JPG, PNG, and WebP photos into one clean A4 or Letter PDF online free. Reorder pages, shrink PDF size, and protect privacy — 100% processed inside your phone browser." />
+  <meta name="keywords" content="jpg to pdf converter free, combine photos into one pdf mobile, image to pdf a4 online, merge cnic images to pdf, convert screenshots to pdf free, ajm apps" />
+  <meta name="author" content="Ajm Apps &amp; Tech With Waqar" />
+  <link rel="canonical" href="https://ajmapps.github.io/jpg-to-pdf.html" />
+
+  <link rel="icon" type="image/png" href="icons/logo.png" />
+  <link rel="apple-touch-icon" href="icons/logo.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Free JPG / Photos to PDF Converter — 100% Private" />
+  <meta property="og:description" content="Merge multiple mobile photos into one clean A4 PDF instantly — no upload, no login, no watermark." />
+  <meta property="og:url" content="https://ajmapps.github.io/jpg-to-pdf.html" />
+  <meta property="og:image" content="https://ajmapps.github.io/icons/logo.png" />
+
+  <!-- Instant Theme Follow Script -->
+  <script>
+    const savedTheme = localStorage.getItem('ajm_theme');
+    if (savedTheme === 'light') {
+      document.documentElement.setAttribute('data-theme', 'light');
+    } else if (savedTheme === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    }
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- High-Contrast Self-Contained Dark & Light Tokens -->
+  <style>
+    :root {
+      --pdf-card: #0c1b14;
+      --pdf-soft: #12261d;
+      --pdf-border: rgba(255, 255, 255, 0.14);
+      --pdf-heading: #f8fafc;
+      --pdf-text: #dce8e2;
+      --pdf-muted: #a6bfb3;
+      --pdf-input-bg: #08130e;
+      --pdf-input-text: #f8fafc;
+      --pdf-placeholder: #7a9488;
+      --pdf-accent: #2ecc71;
+      --pdf-accent-text: #04140b;
+      --pdf-badge-bg: rgba(244, 180, 0, 0.18);
+      --pdf-badge-text: #fde047;
+      --pdf-drop-bg: rgba(46, 204, 113, 0.06);
+      --pdf-drop-border: rgba(46, 204, 113, 0.45);
+      --pdf-status-bg: rgba(56, 189, 248, 0.14);
+      --pdf-status-text: #7dd3fc;
+      --pdf-err-bg: rgba(239, 68, 68, 0.16);
+      --pdf-err-text: #fca5a5;
+      --pdf-shadow: 0 16px 40px rgba(0, 0, 0, 0.30);
+    }
+    @media (prefers-color-scheme: light) {
+      :root:not([data-theme="dark"]) {
+        --pdf-card: #ffffff;
+        --pdf-soft: #f1f5f9;
+        --pdf-border: #cbd5e1;
+        --pdf-heading: #0f172a;
+        --pdf-text: #1e293b;
+        --pdf-muted: #475569;
+        --pdf-input-bg: #f8fafc;
+        --pdf-input-text: #0f172a;
+        --pdf-placeholder: #64748b;
+        --pdf-accent: #15803d;
+        --pdf-accent-text: #ffffff;
+        --pdf-badge-bg: #fef3c7;
+        --pdf-badge-text: #92400e;
+        --pdf-drop-bg: #f0fdf4;
+        --pdf-drop-border: #4ade80;
+        --pdf-status-bg: #e0f2fe;
+        --pdf-status-text: #075985;
+        --pdf-err-bg: #fee2e2;
+        --pdf-err-text: #991b1b;
+        --pdf-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      }
+    }
+    :root[data-theme="light"] {
+      --pdf-card: #ffffff;
+      --pdf-soft: #f1f5f9;
+      --pdf-border: #cbd5e1;
+      --pdf-heading: #0f172a;
+      --pdf-text: #1e293b;
+      --pdf-muted: #475569;
+      --pdf-input-bg: #f8fafc;
+      --pdf-input-text: #0f172a;
+      --pdf-placeholder: #64748b;
+      --pdf-accent: #15803d;
+      --pdf-accent-text: #ffffff;
+      --pdf-badge-bg: #fef3c7;
+      --pdf-badge-text: #92400e;
+      --pdf-drop-bg: #f0fdf4;
+      --pdf-drop-border: #4ade80;
+      --pdf-status-bg: #e0f2fe;
+      --pdf-status-text: #075985;
+      --pdf-err-bg: #fee2e2;
+      --pdf-err-text: #991b1b;
+      --pdf-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+    }
+
+    .brand-mark { overflow: hidden; padding: 0; }
+    .brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
+
+    .pdf-hero { padding: 36px 0 24px; text-align: center; }
+    .pdf-hero h1 { font-size: clamp(1.75rem, 4.2vw, 2.55rem); margin: 10px 0 10px; line-height: 1.2; color: var(--pdf-heading); }
+    .pdf-hero > p { color: var(--pdf-muted); max-width: 650px; margin: 0 auto 22px; font-size: 0.96rem; }
+
+    .pdf-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: var(--pdf-badge-bg); color: var(--pdf-badge-text);
+      border: 1px solid var(--pdf-border);
+      font-size: 0.8rem; font-weight: 700;
+    }
+
+    .pdf-box {
+      max-width: 800px;
+      margin: 0 auto;
+      background: var(--pdf-card);
+      border: 1px solid var(--pdf-border);
+      border-radius: 24px;
+      padding: 24px 20px;
+      box-shadow: var(--pdf-shadow);
+      text-align: left;
+    }
+
+    .pdf-drop {
+      border: 2px dashed var(--pdf-drop-border);
+      background: var(--pdf-drop-bg);
+      border-radius: 18px;
+      padding: 28px 18px;
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+    .pdf-drop.dragover { transform: scale(1.01); }
+    .pdf-drop strong { display: block; font-size: 1.05rem; color: var(--pdf-heading); margin-top: 6px; }
+    .pdf-drop span { font-size: 0.84rem; color: var(--pdf-muted); }
+
+    .pdf-list {
+      display: grid;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .pdf-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--pdf-soft);
+      border: 1px solid var(--pdf-border);
+      border-radius: 14px;
+      padding: 8px 10px;
+    }
+    .pdf-thumb {
+      width: 54px;
+      height: 54px;
+      border-radius: 10px;
+      object-fit: cover;
+      flex-shrink: 0;
+      background: #ffffff;
+    }
+    .pdf-item-info {
+      flex: 1;
+      min-width: 0;
+    }
+    .pdf-item-info strong {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--pdf-heading);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .pdf-item-info small {
+      font-size: 0.76rem;
+      color: var(--pdf-muted);
+    }
+    .pdf-item-btns {
+      display: flex;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+    .mini-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      border: 1px solid var(--pdf-border);
+      background: var(--pdf-card);
+      color: var(--pdf-heading);
+      font-size: 0.85rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .mini-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+
+    .pdf-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .pdf-label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--pdf-heading);
+      margin-bottom: 5px;
+    }
+    .pdf-input, .pdf-select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--pdf-border);
+      background: var(--pdf-input-bg);
+      color: var(--pdf-input-text);
+      font-size: 0.92rem;
+      outline: none;
+    }
+    .pdf-input::placeholder { color: var(--pdf-placeholder); }
+
+    .pdf-btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .pdf-btn-main {
+      flex: 1;
+      min-width: 210px;
+      padding: 14px 20px;
+      border-radius: 14px;
+      border: none;
+      background: var(--pdf-accent);
+      color: var(--pdf-accent-text);
+      font-size: 0.96rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .pdf-btn-main:disabled { opacity: 0.55; cursor: not-allowed; }
+    .pdf-btn-sec {
+      padding: 12px 16px;
+      border-radius: 13px;
+      border: 1px solid var(--pdf-border);
+      background: var(--pdf-soft);
+      color: var(--pdf-heading);
+      font-size: 0.88rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .pdf-status {
+      display: none;
+      margin-top: 14px;
+      padding: 11px 14px;
+      border-radius: 12px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      background: var(--pdf-status-bg);
+      color: var(--pdf-status-text);
+    }
+    .pdf-status.err {
+      background: var(--pdf-err-bg);
+      color: var(--pdf-err-text);
+    }
+
+    .pdf-promo {
+      margin-top: 24px;
+      background: var(--pdf-soft);
+      border: 1px solid var(--pdf-border);
+      border-radius: 18px;
+      padding: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .pdf-promo h3 { color: var(--pdf-heading); font-size: 1.02rem; margin-bottom: 4px; }
+    .pdf-promo p { color: var(--pdf-muted); font-size: 0.86rem; margin: 0; max-width: 440px; }
+
+    .pdf-faq h2 { color: var(--pdf-heading); }
+    .pdf-faq p { color: var(--pdf-muted); }
+
+    @media (max-width: 560px) {
+      .pdf-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+
+  <!-- Official jsPDF UMD library via Cloudflare cdnjs -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/4.2.1/jspdf.umd.min.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Free JPG to PDF Converter",
+    "url": "https://ajmapps.github.io/jpg-to-pdf.html",
+    "applicationCategory": "UtilityApplication",
+    "operatingSystem": "All",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Ajm Apps",
+      "url": "https://ajmapps.github.io/"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Clean Mobile-Safe Header -->
+  <header>
+    <div class="container nav">
+      <a class="brand" href="https://ajmapps.github.io/">
+        <span class="brand-mark"><img src="icons/logo.png" alt="Ajm Apps Logo" onerror="this.parentNode.innerHTML='A'" /></span>
+        <div>Ajm <span>Apps</span></div>
+      </a>
+
+      <a class="btn" href="https://ajmapps.github.io/" style="padding: 6px 14px; font-size: 0.82rem; background: var(--pdf-soft); border: 1px solid var(--pdf-border); color: var(--pdf-heading);">
+        ← Back to Home
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="pdf-hero">
+      <span class="pdf-pill">&#x1F512; 100% Private &bull; No Upload &bull; Unlimited Free PDFs</span>
+      <h1>JPG / Photos to <span class="grad-text">Clean PDF Converter</span></h1>
+      <p>Combine CNIC photos, degrees, handwritten assignments, or screenshots into <strong>one A4 or Letter PDF</strong> — reorder pages and download in seconds!</p>
+
+      <div class="pdf-box">
+        <input type="file" id="pdf-files" accept="image/*" multiple style="display: none;" />
+
+        <div class="pdf-drop" id="pdf-drop" role="button" tabindex="0" aria-label="Select photos to convert to PDF">
+          <div style="font-size: 2.2rem;">&#x1F4C4;</div>
+          <strong>Tap to Select 1 or Multiple Photos</strong>
+          <span>Supports JPG, PNG, WebP &bull; Your files NEVER leave your phone!</span>
+        </div>
+
+        <div class="pdf-list" id="pdf-list"></div>
+
+        <div class="pdf-grid">
+          <div>
+            <label class="pdf-label" for="opt-size">Page Size:</label>
+            <select id="opt-size" class="pdf-select">
+              <option value="a4" selected>A4 (Standard Docs / Assignments)</option>
+              <option value="letter">US Letter</option>
+              <option value="fit">Fit Exact Photo Size</option>
+            </select>
+          </div>
+          <div>
+            <label class="pdf-label" for="opt-orient">Orientation:</label>
+            <select id="opt-orient" class="pdf-select">
+              <option value="auto" selected>Auto (Best Fit Per Photo)</option>
+              <option value="portrait">Portrait (Vertical)</option>
+              <option value="landscape">Landscape (Horizontal)</option>
+            </select>
+          </div>
+          <div>
+            <label class="pdf-label" for="opt-margin">Page Margin:</label>
+            <select id="opt-margin" class="pdf-select">
+              <option value="8" selected>Small Margin (8 mm)</option>
+              <option value="0">None (Full Page)</option>
+              <option value="15">Normal Print (15 mm)</option>
+            </select>
+          </div>
+          <div>
+            <label class="pdf-label" for="opt-quality">PDF Quality / Size:</label>
+            <select id="opt-quality" class="pdf-select">
+              <option value="balanced" selected>Balanced (Sharp &amp; Small)</option>
+              <option value="compact">Compact (Smallest Upload Size)</option>
+              <option value="high">High Quality (Best for Print)</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="margin-top: 12px;">
+          <label class="pdf-label" for="opt-name">PDF File Name:</label>
+          <input type="text" id="opt-name" class="pdf-input" value="ajm-documents" placeholder="e.g. my-assignment" />
+        </div>
+
+        <div class="pdf-btn-row">
+          <button type="button" id="build-btn" class="pdf-btn-main">&#x2B07;&#xFE0F; Create &amp; Download PDF</button>
+          <button type="button" id="add-more-btn" class="pdf-btn-sec">+ Add Photos</button>
+          <button type="button" id="clear-btn" class="pdf-btn-sec">Clear All</button>
+        </div>
+
+        <div id="pdf-status" class="pdf-status"></div>
+
+        <!-- Cross-Promotion -->
+        <div class="pdf-promo">
+          <div>
+            <h3>Uploading Docs to FPSC, PPSC, NTS or MDCAT?</h3>
+            <p>Compress passport photos to exact <strong>20KB or 50KB JPG</strong> or generate permanent QR codes for free!</p>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+            <a class="pdf-btn-sec" href="image-compressor.html">20KB Photo Tool</a>
+            <a class="pdf-btn-sec" href="qr-code-generator.html">QR Generator</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pdf-faq" style="padding: 36px 0 60px;">
+      <div class="section-head" style="text-align: center; margin-bottom: 22px;">
+        <h2>Frequently Asked Questions</h2>
+        <p>Fast, secure PDF creation straight from your phone gallery.</p>
+      </div>
+      <div class="faq-list" style="margin: 0 auto;">
+        <details class="faq">
+          <summary>Are my CNIC, certificates, or private photos uploaded anywhere?</summary>
+          <p><strong>No! Never.</strong> Everything runs locally inside your browser using JavaScript. Zero files leave your device.</p>
+        </details>
+        <details class="faq">
+          <summary>Can I change the page order before saving the PDF?</summary>
+          <p>Yes! Use the <strong>↑</strong> and <strong>↓</strong> buttons next to any photo to put pages in the exact order you want.</p>
+        </details>
+        <details class="faq">
+          <summary>Which option makes the smallest PDF for portal uploads?</summary>
+          <p>Select <strong>Compact (Smallest Upload Size)</strong> under PDF Quality — it keeps text clearly readable while shrinking heavy camera photos drastically.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <a href="https://ajmapps.github.io/">Home</a>
+        <a href="image-compressor.html">20KB Photo Tool</a>
+        <a href="qr-code-generator.html">QR Generator</a>
+        <a href="email-writer.html">AI Email Writer</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </div>
+      <p>&copy; 2026 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const fileInput = document.getElementById('pdf-files');
+    const dropzone = document.getElementById('pdf-drop');
+    const listEl = document.getElementById('pdf-list');
+    const buildBtn = document.getElementById('build-btn');
+    const addMoreBtn = document.getElementById('add-more-btn');
+    const clearBtn = document.getElementById('clear-btn');
+    const statusEl = document.getElementById('pdf-status');
+
+    let items = []; // { file, url, id }
+    let nextId = 1;
+
+    function formatBytes(b) {
+      if (b < 1024) return `${b} B`;
+      if (b < 1048576) return `${(b / 1024).toFixed(1)} KB`;
+      return `${(b / 1048576).toFixed(2)} MB`;
+    }
+
+    function setStatus(msg, isErr = false) {
+      statusEl.textContent = msg;
+      statusEl.classList.toggle('err', isErr);
+      statusEl.style.display = 'block';
+    }
+
+    function addFiles(fileList) {
+      let added = 0;
+      Array.from(fileList).forEach((file) => {
+        if (!file.type.startsWith('image/')) return;
+        items.push({ file, url: URL.createObjectURL(file), id: nextId++ });
+        added++;
+      });
+      if (added === 0) {
+        setStatus('Please select valid image files (JPG, PNG, or WebP).', true);
+        return;
+      }
+      statusEl.style.display = 'none';
+      renderList();
+    }
+
+    function renderList() {
+      listEl.innerHTML = '';
+      items.forEach((it, idx) => {
+        const row = document.createElement('div');
+        row.className = 'pdf-item';
+
+        const img = document.createElement('img');
+        img.className = 'pdf-thumb';
+        img.src = it.url;
+        img.alt = `Page ${idx + 1}`;
+
+        const info = document.createElement('div');
+        info.className = 'pdf-item-info';
+        const name = document.createElement('strong');
+        name.textContent = `Page ${idx + 1}: ${it.file.name}`;
+        const meta = document.createElement('small');
+        meta.textContent = formatBytes(it.file.size);
+        info.appendChild(name);
+        info.appendChild(meta);
+
+        const btns = document.createElement('div');
+        btns.className = 'pdf-item-btns';
+
+        const up = document.createElement('button');
+        up.type = 'button';
+        up.className = 'mini-btn';
+        up.textContent = '↑';
+        up.disabled = idx === 0;
+        up.onclick = () => {
+          [items[idx - 1], items[idx]] = [items[idx], items[idx - 1]];
+          renderList();
+        };
+
+        const down = document.createElement('button');
+        down.type = 'button';
+        down.className = 'mini-btn';
+        down.textContent = '↓';
+        down.disabled = idx === items.length - 1;
+        down.onclick = () => {
+          [items[idx + 1], items[idx]] = [items[idx], items[idx + 1]];
+          renderList();
+        };
+
+        const del = document.createElement('button');
+        del.type = 'button';
+        del.className = 'mini-btn';
+        del.textContent = '✕';
+        del.onclick = () => {
+          URL.revokeObjectURL(it.url);
+          items.splice(idx, 1);
+          renderList();
+        };
+
+        btns.appendChild(up);
+        btns.appendChild(down);
+        btns.appendChild(del);
+
+        row.appendChild(img);
+        row.appendChild(info);
+        row.appendChild(btns);
+        listEl.appendChild(row);
+      });
+    }
+
+    dropzone.addEventListener('click', () => fileInput.click());
+    addMoreBtn.addEventListener('click', () => fileInput.click());
+    dropzone.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        fileInput.click();
+      }
+    });
+
+    ['dragenter', 'dragover'].forEach((ev) => {
+      dropzone.addEventListener(ev, (e) => {
+        e.preventDefault();
+        dropzone.classList.add('dragover');
+      });
+    });
+    ['dragleave', 'drop'].forEach((ev) => {
+      dropzone.addEventListener(ev, (e) => {
+        e.preventDefault();
+        dropzone.classList.remove('dragover');
+      });
+    });
+    dropzone.addEventListener('drop', (e) => {
+      if (e.dataTransfer.files) addFiles(e.dataTransfer.files);
+    });
+    fileInput.addEventListener('change', () => {
+      if (fileInput.files) addFiles(fileInput.files);
+      fileInput.value = '';
+    });
+
+    clearBtn.addEventListener('click', () => {
+      items.forEach((it) => URL.revokeObjectURL(it.url));
+      items = [];
+      renderList();
+      statusEl.style.display = 'none';
+    });
+
+    function fileToCleanJpeg(file, maxSide, quality) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => {
+          const img = new Image();
+          img.onload = () => {
+            const scale = Math.min(1, maxSide / Math.max(img.naturalWidth, img.naturalHeight));
+            const w = Math.max(1, Math.round(img.naturalWidth * scale));
+            const h = Math.max(1, Math.round(img.naturalHeight * scale));
+            const canvas = document.createElement('canvas');
+            canvas.width = w;
+            canvas.height = h;
+            const ctx = canvas.getContext('2d');
+            ctx.fillStyle = '#ffffff';
+            ctx.fillRect(0, 0, w, h);
+            ctx.drawImage(img, 0, 0, w, h);
+            resolve({
+              dataUrl: canvas.toDataURL('image/jpeg', quality),
+              w,
+              h
+            });
+          };
+          img.onerror = () => reject(new Error('Could not read ' + file.name));
+          img.src = reader.result;
+        };
+        reader.onerror = () => reject(new Error('File read error.'));
+        reader.readAsDataURL(file);
+      });
+    }
+
+    buildBtn.addEventListener('click', async () => {
+      if (items.length === 0) {
+        setStatus('Pehle kam az kam 1 photo select karein!', true);
+        return;
+      }
+      if (!window.jspdf || !window.jspdf.jsPDF) {
+        setStatus('PDF library failed to load. Please check internet and refresh.', true);
+        return;
+      }
+
+      const { jsPDF } = window.jspdf;
+      const pageSize = document.getElementById('opt-size').value;
+      const orientMode = document.getElementById('opt-orient').value;
+      const margin = parseFloat(document.getElementById('opt-margin').value) || 0;
+      const qualityMode = document.getElementById('opt-quality').value;
+      const rawName = (document.getElementById('opt-name').value || 'ajm-documents')
+        .replace(/\.pdf$/i, '')
+        .replace(/[^a-zA-Z0-9_-]+/g, '-');
+      const fileName = (rawName || 'ajm-documents') + '.pdf';
+
+      const maxSide = qualityMode === 'high' ? 2200 : qualityMode === 'compact' ? 1100 : 1600;
+      const jpegQ = qualityMode === 'high' ? 0.90 : qualityMode === 'compact' ? 0.56 : 0.78;
+
+      buildBtn.disabled = true;
+      setStatus(`Converting ${items.length} photo(s) into PDF...`);
+
+      try {
+        let doc = null;
+
+        for (let i = 0; i < items.length; i++) {
+          const { dataUrl, w, h } = await fileToCleanJpeg(items[i].file, maxSide, jpegQ);
+          const isLand = w > h;
+
+          if (pageSize === 'fit') {
+            const fitW = 210;
+            const fitH = Math.max(40, (fitW * h) / w);
+            const o = fitW > fitH ? 'l' : 'p';
+            if (i === 0) {
+              doc = new jsPDF({ orientation: o, unit: 'mm', format: [fitW, fitH] });
+            } else {
+              doc.addPage([fitW, fitH], o);
+            }
+            doc.addImage(dataUrl, 'JPEG', 0, 0, fitW, fitH, undefined, 'FAST');
+          } else {
+            const o = orientMode === 'auto'
+              ? (isLand ? 'l' : 'p')
+              : (orientMode === 'landscape' ? 'l' : 'p');
+
+            if (i === 0) {
+              doc = new jsPDF({ orientation: o, unit: 'mm', format: pageSize });
+            } else {
+              doc.addPage(pageSize, o);
+            }
+
+            const pw = doc.internal.pageSize.getWidth();
+            const ph = doc.internal.pageSize.getHeight();
+            const availW = Math.max(10, pw - margin * 2);
+            const availH = Math.max(10, ph - margin * 2);
+
+            const ratio = Math.min(availW / w, availH / h);
+            const drawW = w * ratio;
+            const drawH = h * ratio;
+            const x = (pw - drawW) / 2;
+            const y = (ph - drawH) / 2;
+
+            doc.addImage(dataUrl, 'JPEG', x, y, drawW, drawH, undefined, 'FAST');
+          }
+        }
+
+        const pdfBlob = doc.output('blob');
+        doc.save(fileName);
+        setStatus(`Done! Created ${fileName} (${items.length} page${items.length === 1 ? '' : 's'}, ${formatBytes(pdfBlob.size)}).`);
+      } catch (err) {
+        setStatus('Error: ' + (err.message || 'Could not create PDF.'), true);
+      } finally {
+        buildBtn.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>
