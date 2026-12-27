@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Passport Photo Maker with Camera — 6 / 8 Photos on 4×6 &amp; A4 (300 DPI) | Ajm Apps</title>
-  <meta name="description" content="Take a selfie with your camera or upload from gallery to make 300 DPI print-ready passport photos free online. 6 or 8 photos on 4×6 sheet, 20/25/30 on A4, with brightness, mirror flip, rotation &amp; cut lines. 100% private." />
+  <meta name="description" content="Take a selfie with your phone camera or upload from gallery to make 300 DPI print-ready passport photos free online. 6 or 8 photos on 4×6, 20/25/30 on A4, with studio filters, mirror flip, rotate, cut lines &amp; 8 live languages incl. Roman Urdu." />
   <meta name="keywords" content="passport size photo maker with camera, 8 passport photos on 4x6 sheet, 6 passport photos 4x6 print, pakistan passport photo 35x45mm online free, a4 passport photo sheet 30 photos, nadra visa photo maker mobile, ajm apps" />
   <meta name="author" content="Ajm Apps &amp; Tech With Waqar" />
   <link rel="canonical" href="https://ajmapps.github.io/passport-photo-maker.html" />
@@ -13,28 +13,28 @@
   <link rel="apple-touch-icon" href="icons/logo.png" />
 
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Passport Photo Print Sheet Maker — Camera + 300 DPI Studio" />
-  <meta property="og:description" content="Capture directly with your phone camera or upload from gallery to create crisp 4×6 &amp; A4 printable passport photo sheets — 100% private &amp; free!" />
+  <meta property="og:title" content="Passport Photo Print Sheet Studio — Camera + 300 DPI" />
+  <meta property="og:description" content="Direct camera capture, mirror flip, studio filters, 4×6 &amp; A4 300 DPI print sheets &amp; 8 live languages — 100% private &amp; free!" />
   <meta property="og:url" content="https://ajmapps.github.io/passport-photo-maker.html" />
   <meta property="og:image" content="https://ajmapps.github.io/icons/logo.png" />
 
   <!-- Instant Theme Follow Script -->
   <script>
-    const savedTheme = localStorage.getItem('ajm_theme');
-    if (savedTheme === 'light') {
+    const initTheme = localStorage.getItem('ajm_theme');
+    if (initTheme === 'light') {
       document.documentElement.setAttribute('data-theme', 'light');
-    } else if (savedTheme === 'dark') {
+    } else if (initTheme === 'dark') {
       document.documentElement.setAttribute('data-theme', 'dark');
     }
   </script>
 
   <link rel="stylesheet" href="style.css" />
 
-  <!-- High-Contrast Self-Contained Dark & Light Tokens -->
+  <!-- Self-Contained High-Contrast Dark & Light Tokens + Animations -->
   <style>
     :root {
-      --pm-card: #0c1b14;
-      --pm-soft: #13281e;
+      --pm-card: #0c1d15;
+      --pm-soft: #132a20;
       --pm-border: rgba(255, 255, 255, 0.14);
       --pm-heading: #f8fafc;
       --pm-text: #dce8e2;
@@ -44,13 +44,13 @@
       --pm-chip-bg: #162e23;
       --pm-chip-text: #e2f1ea;
       --pm-accent: #2ecc71;
-      --pm-accent-2: #38bdf8;
       --pm-accent-text: #04140b;
       --pm-badge-bg: rgba(46, 204, 113, 0.18);
       --pm-badge-text: #86efac;
       --pm-drop-bg: rgba(14, 165, 233, 0.08);
       --pm-drop-border: rgba(56, 189, 248, 0.45);
-      --pm-shadow: 0 18px 42px rgba(0, 0, 0, 0.34);
+      --pm-orb: rgba(14, 165, 233, 0.16);
+      --pm-shadow: 0 18px 44px rgba(0, 0, 0, 0.34);
     }
     @media (prefers-color-scheme: light) {
       :root:not([data-theme="dark"]) {
@@ -65,12 +65,12 @@
         --pm-chip-bg: #f1f5f9;
         --pm-chip-text: #0f172a;
         --pm-accent: #15803d;
-        --pm-accent-2: #0284c7;
         --pm-accent-text: #ffffff;
         --pm-badge-bg: #dcfce7;
         --pm-badge-text: #166534;
         --pm-drop-bg: #f0f9ff;
         --pm-drop-border: #38bdf8;
+        --pm-orb: rgba(14, 165, 233, 0.12);
         --pm-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
       }
     }
@@ -86,19 +86,52 @@
       --pm-chip-bg: #f1f5f9;
       --pm-chip-text: #0f172a;
       --pm-accent: #15803d;
-      --pm-accent-2: #0284c7;
       --pm-accent-text: #ffffff;
       --pm-badge-bg: #dcfce7;
       --pm-badge-text: #166534;
       --pm-drop-bg: #f0f9ff;
       --pm-drop-border: #38bdf8;
+      --pm-orb: rgba(14, 165, 233, 0.12);
       --pm-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
     }
 
     .brand-mark { overflow: hidden; padding: 0; }
     .brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
 
-    .pm-hero { padding: 34px 0 24px; text-align: center; }
+    /* Sliding neon laser line under sticky header */
+    header { position: sticky; top: 0; z-index: 100; }
+    header::after {
+      content: ""; display: block; height: 2.5px; width: 100%;
+      background: linear-gradient(90deg, transparent, #0ea5e9, #2ecc71, #facc15, #0ea5e9, transparent);
+      background-size: 220% 100%;
+      animation: laserSlide 3.8s linear infinite;
+    }
+    @keyframes laserSlide {
+      0% { background-position: -120% 0; }
+      100% { background-position: 120% 0; }
+    }
+
+    .pm-hero {
+      position: relative; overflow: hidden;
+      padding: 34px 0 24px; text-align: center;
+    }
+    .pm-hero::before {
+      content: ""; position: absolute; top: -80px; left: 50%; transform: translateX(-50%);
+      width: 480px; height: 260px;
+      background: radial-gradient(circle, var(--pm-orb), transparent 70%);
+      pointer-events: none; z-index: 0;
+    }
+    .pm-hero > * { position: relative; z-index: 1; }
+
+    .grad-text {
+      background-size: 240% auto !important;
+      animation: shimmerTxt 4.2s ease-in-out infinite;
+    }
+    @keyframes shimmerTxt {
+      0%, 100% { background-position: 0% center; }
+      50% { background-position: 100% center; }
+    }
+
     .pm-hero h1 { font-size: clamp(1.7rem, 4.2vw, 2.55rem); margin: 10px 0 10px; line-height: 1.2; color: var(--pm-heading); }
     .pm-hero > p { color: var(--pm-muted); max-width: 680px; margin: 0 auto 22px; font-size: 0.96rem; }
 
@@ -111,70 +144,44 @@
     }
 
     .pm-layout {
-      max-width: 1060px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1.06fr 0.94fr;
-      gap: 20px;
-      align-items: start;
-      text-align: left;
+      max-width: 1060px; margin: 0 auto;
+      display: grid; grid-template-columns: 1.06fr 0.94fr;
+      gap: 20px; align-items: start; text-align: start;
     }
-
     .pm-box {
-      background: var(--pm-card);
-      border: 1px solid var(--pm-border);
-      border-radius: 24px;
-      padding: 22px 18px;
-      box-shadow: var(--pm-shadow);
+      background: var(--pm-card); border: 1px solid var(--pm-border);
+      border-radius: 24px; padding: 22px 18px; box-shadow: var(--pm-shadow);
     }
 
     .step-title {
       display: flex; align-items: center; gap: 8px;
-      font-size: 0.92rem; font-weight: 800; color: var(--pm-heading);
+      font-size: 0.93rem; font-weight: 800; color: var(--pm-heading);
       margin: 16px 0 9px;
     }
     .step-title:first-child { margin-top: 0; }
     .step-num {
       width: 24px; height: 24px; border-radius: 50%;
       background: var(--pm-accent); color: var(--pm-accent-text);
-      display: grid; place-items: center; font-size: 0.78rem; font-weight: 900;
-      flex-shrink: 0;
+      display: grid; place-items: center; font-size: 0.78rem; font-weight: 900; flex-shrink: 0;
     }
 
-    /* Camera + Gallery Dual Source Box */
     .source-box {
       border: 2px dashed var(--pm-drop-border);
       background: var(--pm-drop-bg);
-      border-radius: 18px;
-      padding: 16px;
-      text-align: center;
+      border-radius: 18px; padding: 16px; text-align: center;
     }
-    .source-btns {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
+    .source-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     .src-btn {
       display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px;
-      padding: 14px 10px; border-radius: 14px; border: 1px solid transparent;
+      padding: 14px 10px; border-radius: 14px; border: none;
       font-size: 0.88rem; font-weight: 800; cursor: pointer;
-      transition: transform 0.15s ease, opacity 0.15s ease;
+      transition: transform 0.15s ease;
     }
-    .src-btn:hover { transform: translateY(-2px); opacity: 0.95; }
-    .src-btn .src-ico { font-size: 1.55rem; line-height: 1; }
-    .src-cam {
-      background: linear-gradient(135deg, #0ea5e9, #2563eb);
-      color: #ffffff;
-      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.28);
-    }
-    .src-gal {
-      background: linear-gradient(135deg, #22c55e, #0d9488);
-      color: #04140b;
-      box-shadow: 0 8px 20px rgba(34, 197, 94, 0.24);
-    }
-    .src-note {
-      font-size: 0.78rem; color: var(--pm-muted); margin-top: 10px;
-    }
+    .src-btn:hover { transform: translateY(-2px); }
+    .src-ico { font-size: 1.55rem; line-height: 1; }
+    .src-cam { background: linear-gradient(135deg, #0ea5e9, #2563eb); color: #ffffff; box-shadow: 0 8px 20px rgba(37, 99, 235, 0.28); }
+    .src-gal { background: linear-gradient(135deg, #22c55e, #0d9488); color: #04140b; box-shadow: 0 8px 20px rgba(34, 197, 94, 0.24); }
+    .src-note { font-size: 0.78rem; color: var(--pm-muted); margin-top: 10px; }
 
     .pm-label {
       display: flex; justify-content: space-between; align-items: center;
@@ -192,24 +199,15 @@
     .pm-range { width: 100%; accent-color: var(--pm-accent); cursor: pointer; }
     .pm-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 
-    /* Transform Quick Bar (Rotate / Flip / Reset) */
-    .transform-bar {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 7px;
-      margin-top: 10px;
-    }
+    .transform-bar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; margin-top: 10px; }
     .t-btn {
       padding: 9px 6px; border-radius: 11px;
       border: 1px solid var(--pm-border);
       background: var(--pm-soft); color: var(--pm-heading);
-      font-size: 0.78rem; font-weight: 700; cursor: pointer;
+      font-size: 0.77rem; font-weight: 700; cursor: pointer;
     }
-    .t-btn.active {
-      background: var(--pm-accent); color: var(--pm-accent-text); border-color: var(--pm-accent);
-    }
+    .t-btn.active { background: var(--pm-accent); color: var(--pm-accent-text); border-color: var(--pm-accent); }
 
-    /* Filter Chips & Backdrop Swatches */
     .chip-row { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 4px; }
     .pm-chip {
       padding: 6px 12px; border-radius: 999px;
@@ -217,9 +215,7 @@
       background: var(--pm-chip-bg); color: var(--pm-chip-text);
       font-size: 0.79rem; font-weight: 700; cursor: pointer;
     }
-    .pm-chip.active {
-      background: var(--pm-accent); color: var(--pm-accent-text); border-color: var(--pm-accent);
-    }
+    .pm-chip.active { background: var(--pm-accent); color: var(--pm-accent-text); border-color: var(--pm-accent); }
 
     .bg-swatches { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
     .bg-dot {
@@ -230,10 +226,7 @@
       font-size: 0.76rem; font-weight: 700; cursor: pointer;
     }
     .bg-dot.active { border-color: var(--pm-accent); }
-    .bg-dot i {
-      width: 14px; height: 14px; border-radius: 50%; display: inline-block;
-      border: 1px solid rgba(0,0,0,0.2);
-    }
+    .bg-dot i { width: 14px; height: 14px; border-radius: 50%; display: inline-block; border: 1px solid rgba(0,0,0,0.2); }
 
     .toggles-box {
       display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
@@ -246,32 +239,21 @@
     }
     .pm-check input { accent-color: #22c55e; width: 15px; height: 15px; }
 
-    /* Right Live Preview Panel */
+    /* Live Preview Column */
     .pm-preview-col { position: sticky; top: 82px; }
-    .pm-preview-title {
-      font-size: 0.85rem; font-weight: 800; color: var(--pm-heading);
-      margin: 0 0 8px; text-align: center;
-    }
+    .pm-preview-title { font-size: 0.85rem; font-weight: 800; color: var(--pm-heading); margin: 0 0 8px; text-align: center; }
     .pm-single-wrap {
-      position: relative;
-      width: 196px;
-      margin: 0 auto 16px;
-      border-radius: 12px;
-      overflow: hidden;
-      border: 2px solid var(--pm-border);
-      background: #ffffff;
+      position: relative; width: 196px; margin: 0 auto 16px;
+      border-radius: 12px; overflow: hidden;
+      border: 2px solid var(--pm-border); background: #ffffff;
       box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
     }
     #single-canvas { display: block; width: 100%; height: auto; }
-    .face-guide {
-      position: absolute; inset: 0; pointer-events: none;
-      display: flex; align-items: center; justify-content: center;
-    }
+    .face-guide { position: absolute; inset: 0; pointer-events: none; display: flex; align-items: center; justify-content: center; }
     .face-guide::before {
       content: ""; width: 58%; height: 60%;
       border: 2px dashed rgba(22, 163, 74, 0.8);
-      border-radius: 50%;
-      transform: translateY(-7%);
+      border-radius: 50%; transform: translateY(-7%);
     }
     .face-guide::after {
       content: ""; position: absolute; left: 10%; right: 10%; top: 41%;
@@ -279,8 +261,7 @@
     }
 
     .pm-sheet-wrap {
-      background: var(--pm-soft);
-      border: 1px solid var(--pm-border);
+      background: var(--pm-soft); border: 1px solid var(--pm-border);
       border-radius: 16px; padding: 12px; text-align: center;
     }
     #sheet-canvas {
@@ -289,45 +270,102 @@
       border-radius: 6px; background: #ffffff;
       box-shadow: 0 8px 22px rgba(0, 0, 0, 0.24);
     }
-    .pm-meta {
-      font-size: 0.78rem; color: var(--pm-muted); margin-top: 8px; font-weight: 600;
-    }
+    .pm-meta { font-size: 0.78rem; color: var(--pm-muted); margin-top: 8px; font-weight: 600; }
 
     .pm-btn-main {
+      position: relative; overflow: hidden;
       width: 100%; margin-top: 14px; padding: 14px 18px;
       border-radius: 14px; border: none;
       background: linear-gradient(135deg, #2ecc71, #16a34a);
       color: #04140b; font-size: 0.96rem; font-weight: 800; cursor: pointer;
       box-shadow: 0 8px 22px rgba(46, 204, 113, 0.28);
     }
+    .pm-btn-main::after {
+      content: ""; position: absolute; top: 0; left: -80%; width: 46%; height: 100%;
+      background: linear-gradient(120deg, transparent, rgba(255,255,255,0.45), transparent);
+      transform: skewX(-20deg);
+      animation: btnShine 4.2s ease-in-out infinite;
+    }
+    @keyframes btnShine {
+      0% { left: -80%; }
+      35%, 100% { left: 155%; }
+    }
     .pm-btn-main:disabled { opacity: 0.5; cursor: not-allowed; }
     .pm-btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
     .pm-btn-sec {
-      width: 100%; padding: 10px 12px;
-      border-radius: 12px; border: 1px solid var(--pm-border);
+      width: 100%; padding: 10px 12px; border-radius: 12px;
+      border: 1px solid var(--pm-border);
       background: var(--pm-soft); color: var(--pm-heading);
       font-size: 0.82rem; font-weight: 700; cursor: pointer;
       text-decoration: none; text-align: center;
+      display: inline-flex; justify-content: center; align-items: center; gap: 5px;
     }
+    .pm-btn-sec:hover { border-color: var(--pm-accent); }
     .pm-btn-sec:disabled { opacity: 0.45; cursor: not-allowed; }
 
-    .pm-promo {
-      margin-top: 14px; padding: 12px 14px;
-      border-radius: 14px; background: var(--pm-soft); border: 1px solid var(--pm-border);
-      font-size: 0.82rem; color: var(--pm-muted); text-align: center;
-    }
-    .pm-promo a { color: var(--pm-accent); font-weight: 700; text-decoration: underline; }
+    /* Related Web Tools & Related Apps Showcases */
+    .rel-section { max-width: 1060px; margin: 34px auto 0; text-align: start; }
+    .rel-head { margin-bottom: 14px; }
+    .rel-head h2 { font-size: clamp(1.25rem, 3vw, 1.55rem); color: var(--pm-heading); margin-bottom: 4px; }
+    .rel-head p { font-size: 0.9rem; color: var(--pm-muted); margin: 0; }
 
+    .rel-tools-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .rel-tool-card {
+      background: var(--pm-card); border: 1px solid var(--pm-border);
+      border-radius: 18px; padding: 16px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+      box-shadow: var(--pm-shadow);
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+    .rel-tool-card:hover { transform: translateY(-2px); border-color: var(--pm-accent); }
+    .rt-top { display: flex; align-items: center; gap: 12px; }
+    .rt-ico {
+      width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0;
+      display: grid; place-items: center; font-size: 1.3rem;
+    }
+    .rt-title { font-size: 0.98rem; font-weight: 800; color: var(--pm-heading); margin: 0 0 2px; }
+    .rt-desc { font-size: 0.82rem; color: var(--pm-muted); margin: 0; line-height: 1.45; }
+
+    .rel-apps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .rel-app-card {
+      background: var(--pm-card); border: 1px solid var(--pm-border);
+      border-radius: 18px; padding: 16px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+      box-shadow: var(--pm-shadow);
+    }
+    .ra-top { display: flex; align-items: center; gap: 11px; }
+    .ra-icon {
+      width: 48px; height: 48px; border-radius: 13px; overflow: hidden; flex-shrink: 0;
+      background: var(--pm-soft); display: grid; place-items: center; font-size: 1.4rem;
+    }
+    .ra-icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .ra-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+    .ra-play {
+      padding: 8px 10px; border-radius: 10px;
+      background: var(--pm-accent); color: var(--pm-accent-text);
+      font-size: 0.78rem; font-weight: 800; text-decoration: none; text-align: center;
+    }
+    .ra-det {
+      padding: 8px 10px; border-radius: 10px;
+      border: 1px solid var(--pm-border); background: var(--pm-soft);
+      color: var(--pm-heading); font-size: 0.78rem; font-weight: 700; text-decoration: none; text-align: center;
+    }
+
+    .pm-faq { max-width: 1060px; margin: 0 auto; }
     .pm-faq h2 { color: var(--pm-heading); }
     .pm-faq p { color: var(--pm-muted); }
 
     @media (max-width: 860px) {
       .pm-layout { grid-template-columns: 1fr; }
       .pm-preview-col { position: static; }
+      .rel-apps-grid { grid-template-columns: 1fr; }
     }
-    @media (max-width: 520px) {
-      .pm-row, .source-btns, .toggles-box, .pm-btn-row { grid-template-columns: 1fr; }
+    @media (max-width: 600px) {
+      .pm-row, .source-btns, .toggles-box, .pm-btn-row, .rel-tools-grid { grid-template-columns: 1fr; }
       .transform-bar { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      header::after, .grad-text, .pm-btn-main::after { animation: none !important; }
     }
   </style>
 
@@ -335,7 +373,7 @@
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "name": "Passport Photo Print Sheet Maker (Camera + 300 DPI 4x6 & A4)",
+    "name": "Passport Photo Print Sheet Studio (Camera + 300 DPI 4x6 & A4)",
     "url": "https://ajmapps.github.io/passport-photo-maker.html",
     "applicationCategory": "PhotographyApplication",
     "operatingSystem": "All",
@@ -360,17 +398,17 @@
 
   <main class="container">
     <section class="pm-hero">
-      <span class="pm-pill">&#x1F4F8; Direct Camera + Gallery &bull; 300 DPI &bull; 100% Private</span>
-      <h1>Passport Photo <span class="grad-text">Print Sheet Studio</span></h1>
-      <p>Capture directly with your <strong>phone camera</strong> or pick from gallery — create print-ready <strong>4×6 (6 or 8 photos)</strong> &amp; <strong>A4 (20 / 25 / 30 photos)</strong> sheets in seconds!</p>
+      <span class="pm-pill" data-pi18n="pill">&#x1F4F8; Direct Camera + Gallery &bull; 300 DPI &bull; 100% Private</span>
+      <h1>
+        <span data-pi18n="h1_a">Passport Photo</span>
+        <span class="grad-text" data-pi18n="h1_b">Print Sheet Studio</span>
+      </h1>
+      <p data-pi18n="subtitle">Capture directly with your phone camera or pick from gallery — create print-ready 4×6 (6 or 8 photos) &amp; A4 (20 / 25 / 30 photos) sheets in seconds!</p>
 
       <div class="pm-layout">
-        <!-- Left Studio Controls -->
+        <!-- Left Controls -->
         <div class="pm-box">
-          <!-- Step 1: Camera OR Gallery -->
-          <div class="step-title"><span class="step-num">1</span> Capture or Choose Photo</div>
-
-          <!-- Separate inputs: Camera direct capture vs Gallery picker -->
+          <div class="step-title"><span class="step-num">1</span> <span data-pi18n="step1">Capture or Choose Photo</span></div>
           <input type="file" id="inp-camera" accept="image/*" capture="user" style="display: none;" />
           <input type="file" id="inp-gallery" accept="image/*" style="display: none;" />
 
@@ -378,160 +416,259 @@
             <div class="source-btns">
               <button type="button" id="btn-camera" class="src-btn src-cam">
                 <span class="src-ico">&#x1F4F8;</span>
-                <span>Open Camera</span>
+                <span data-pi18n="btn_cam">Open Camera</span>
               </button>
               <button type="button" id="btn-gallery" class="src-btn src-gal">
                 <span class="src-ico">&#x1F5BC;&#xFE0F;</span>
-                <span>Choose Gallery</span>
+                <span data-pi18n="btn_gal">Choose Gallery</span>
               </button>
             </div>
-            <div class="src-note" id="src-note">Tip: Stand facing good light in front of a plain white or light-blue wall. Photo NEVER leaves your phone!</div>
+            <div class="src-note" id="src-note" data-pi18n="src_note">Tip: Stand facing good light in front of a plain white or light-blue wall. Photo NEVER leaves your phone!</div>
           </div>
 
-          <!-- Step 2: Smart Adjustments -->
-          <div class="step-title"><span class="step-num">2</span> Framing, Rotate &amp; Studio Filters</div>
+          <div class="step-title"><span class="step-num">2</span> <span data-pi18n="step2">Framing, Rotate &amp; Studio Filters</span></div>
 
           <div class="transform-bar">
-            <button type="button" id="btn-rot-l" class="t-btn">&#x21BA; Rotate -90°</button>
-            <button type="button" id="btn-rot-r" class="t-btn">&#x21BB; Rotate +90°</button>
-            <button type="button" id="btn-flip" class="t-btn">&#x21C4; Flip Mirror</button>
-            <button type="button" id="btn-reset" class="t-btn">&#x1F504; Reset</button>
+            <button type="button" id="btn-rot-l" class="t-btn" data-pi18n="btn_rot_l">&#x21BA; Rotate -90°</button>
+            <button type="button" id="btn-rot-r" class="t-btn" data-pi18n="btn_rot_r">&#x21BB; Rotate +90°</button>
+            <button type="button" id="btn-flip" class="t-btn" data-pi18n="btn_flip">&#x21C4; Flip Mirror</button>
+            <button type="button" id="btn-reset" class="t-btn" data-pi18n="btn_reset">&#x1F504; Reset</button>
           </div>
 
-          <label class="pm-label">1-Tap Auto Studio Look:</label>
+          <label class="pm-label" data-pi18n="lbl_filter">1-Tap Auto Studio Look:</label>
           <div class="chip-row" id="filter-chips">
-            <button type="button" class="pm-chip active" data-f="natural">Natural</button>
-            <button type="button" class="pm-chip" data-f="bright">Studio Bright</button>
-            <button type="button" class="pm-chip" data-f="crisp">Crisp Sharp</button>
-            <button type="button" class="pm-chip" data-f="warm">Warm Glow</button>
-            <button type="button" class="pm-chip" data-f="bw">Black &amp; White</button>
+            <button type="button" class="pm-chip active" data-f="natural" data-pi18n="f_nat">Natural</button>
+            <button type="button" class="pm-chip" data-f="bright" data-pi18n="f_bri">Studio Bright</button>
+            <button type="button" class="pm-chip" data-f="crisp" data-pi18n="f_cri">Crisp Sharp</button>
+            <button type="button" class="pm-chip" data-f="warm" data-pi18n="f_war">Warm Glow</button>
+            <button type="button" class="pm-chip" data-f="bw" data-pi18n="f_bw">Black &amp; White</button>
           </div>
 
-          <label class="pm-label" for="r-zoom">Zoom <span id="v-zoom">1.00×</span></label>
+          <label class="pm-label" for="r-zoom"><span data-pi18n="lbl_zoom">Zoom</span> <span id="v-zoom">1.00×</span></label>
           <input type="range" id="r-zoom" class="pm-range" min="0.85" max="3.0" step="0.02" value="1" />
 
           <div class="pm-row">
             <div>
-              <label class="pm-label" for="r-x">Left / Right <span id="v-x">0</span></label>
+              <label class="pm-label" for="r-x"><span data-pi18n="lbl_x">Left / Right</span> <span id="v-x">0</span></label>
               <input type="range" id="r-x" class="pm-range" min="-100" max="100" step="1" value="0" />
             </div>
             <div>
-              <label class="pm-label" for="r-y">Up / Down <span id="v-y">0</span></label>
+              <label class="pm-label" for="r-y"><span data-pi18n="lbl_y">Up / Down</span> <span id="v-y">0</span></label>
               <input type="range" id="r-y" class="pm-range" min="-100" max="100" step="1" value="0" />
             </div>
           </div>
 
           <div class="pm-row">
             <div>
-              <label class="pm-label" for="r-bright">Brightness <span id="v-bright">105%</span></label>
+              <label class="pm-label" for="r-bright"><span data-pi18n="lbl_bri">Brightness</span> <span id="v-bright">105%</span></label>
               <input type="range" id="r-bright" class="pm-range" min="70" max="140" step="1" value="105" />
             </div>
             <div>
-              <label class="pm-label" for="r-contrast">Contrast <span id="v-contrast">104%</span></label>
+              <label class="pm-label" for="r-contrast"><span data-pi18n="lbl_con">Contrast</span> <span id="v-contrast">104%</span></label>
               <input type="range" id="r-contrast" class="pm-range" min="75" max="135" step="1" value="104" />
             </div>
           </div>
 
-          <label class="pm-label">Backdrop Fill Color (visible when zoomed out):</label>
+          <label class="pm-label" data-pi18n="lbl_bg">Backdrop Fill Color (when zoomed out):</label>
           <div class="bg-swatches" id="bg-swatches">
-            <button type="button" class="bg-dot active" data-bg="#e6f2fc"><i style="background:#e6f2fc"></i>Sky Blue</button>
-            <button type="button" class="bg-dot" data-bg="#ffffff"><i style="background:#ffffff"></i>Pure White</button>
-            <button type="button" class="bg-dot" data-bg="#dbeafe"><i style="background:#dbeafe"></i>Visa Blue</button>
-            <button type="button" class="bg-dot" data-bg="#f1f5f9"><i style="background:#f1f5f9"></i>Soft Grey</button>
+            <button type="button" class="bg-dot active" data-bg="#e6f2fc"><i style="background:#e6f2fc"></i><span data-pi18n="bg_sky">Sky Blue</span></button>
+            <button type="button" class="bg-dot" data-bg="#ffffff"><i style="background:#ffffff"></i><span data-pi18n="bg_wh">White</span></button>
+            <button type="button" class="bg-dot" data-bg="#dbeafe"><i style="background:#dbeafe"></i><span data-pi18n="bg_visa">Visa Blue</span></button>
+            <button type="button" class="bg-dot" data-bg="#f1f5f9"><i style="background:#f1f5f9"></i><span data-pi18n="bg_grey">Soft Grey</span></button>
           </div>
 
-          <!-- Step 3: Size & Sheet -->
-          <div class="step-title"><span class="step-num">3</span> Passport Size &amp; Print Sheet</div>
+          <div class="step-title"><span class="step-num">3</span> <span data-pi18n="step3">Passport Size &amp; Print Sheet</span></div>
 
           <div class="pm-row">
             <div>
-              <label class="pm-label" for="pm-size">Photo Size:</label>
+              <label class="pm-label" for="pm-size" data-pi18n="lbl_size">Photo Size:</label>
               <select id="pm-size" class="pm-select">
-                <option value="pk" selected>35 × 45 mm (PK / Visa / NADRA)</option>
-                <option value="us">2 × 2 inch (US / Square)</option>
-                <option value="exam">1.5 × 2 inch (School / Exam)</option>
-                <option value="cn">33 × 48 mm (Official / Visa)</option>
+                <option value="pk" selected data-pi18n="sz_pk">35 × 45 mm (PK / Visa / NADRA)</option>
+                <option value="us" data-pi18n="sz_us">2 × 2 inch (US / Square)</option>
+                <option value="exam" data-pi18n="sz_ex">1.5 × 2 inch (School / Exam)</option>
+                <option value="cn" data-pi18n="sz_cn">33 × 48 mm (Official / Visa)</option>
               </select>
             </div>
             <div>
-              <label class="pm-label" for="pm-sheet">Sheet Layout:</label>
+              <label class="pm-label" for="pm-sheet" data-pi18n="lbl_sheet">Sheet Layout:</label>
               <select id="pm-sheet" class="pm-select">
-                <option value="4x6-8" selected>4×6 inch — 8 Photos (4×2)</option>
-                <option value="4x6-6">4×6 inch — 6 Photos (3×2)</option>
-                <option value="a4-20">A4 Sheet — 20 Photos (4×5)</option>
-                <option value="a4-25">A4 Sheet — 25 Photos (5×5)</option>
-                <option value="a4-30">A4 Sheet — 30 Photos (5×6)</option>
+                <option value="4x6-8" selected data-pi18n="sh_8">4×6 inch — 8 Photos (4×2)</option>
+                <option value="4x6-6" data-pi18n="sh_6">4×6 inch — 6 Photos (3×2)</option>
+                <option value="a4-20" data-pi18n="sh_20">A4 Sheet — 20 Photos (4×5)</option>
+                <option value="a4-25" data-pi18n="sh_25">A4 Sheet — 25 Photos (5×5)</option>
+                <option value="a4-30" data-pi18n="sh_30">A4 Sheet — 30 Photos (5×6)</option>
               </select>
             </div>
           </div>
 
           <div class="pm-row" style="margin-top: 4px;">
             <div>
-              <label class="pm-label" for="pm-cut">Scissor Cut Lines:</label>
+              <label class="pm-label" for="pm-cut" data-pi18n="lbl_cut">Scissor Cut Lines:</label>
               <select id="pm-cut" class="pm-select">
-                <option value="dashed" selected>Dashed Cut Guide</option>
-                <option value="solid">Thin Solid Border</option>
-                <option value="none">Clean Borderless</option>
+                <option value="dashed" selected data-pi18n="cut_d">Dashed Cut Guide</option>
+                <option value="solid" data-pi18n="cut_s">Thin Solid Border</option>
+                <option value="none" data-pi18n="cut_n">Clean Borderless</option>
               </select>
             </div>
             <div>
-              <label class="pm-label" for="pm-stamp">Name / Date Strip (Optional):</label>
+              <label class="pm-label" for="pm-stamp" data-pi18n="lbl_stamp">Name / Date Strip (Optional):</label>
               <input type="text" id="pm-stamp" class="pm-input" maxlength="22" placeholder="e.g. 27 Dec 2026" />
             </div>
           </div>
 
           <div class="toggles-box">
-            <label class="pm-check"><input type="checkbox" id="chk-guide" checked /><span>Head Oval &amp; Eye Line (preview)</span></label>
-            <label class="pm-check"><input type="checkbox" id="chk-gap" checked /><span>Extra White Cutting Gap</span></label>
+            <label class="pm-check"><input type="checkbox" id="chk-guide" checked /><span data-pi18n="chk_guide">Head Oval &amp; Eye Line (preview)</span></label>
+            <label class="pm-check"><input type="checkbox" id="chk-gap" checked /><span data-pi18n="chk_gap">Extra White Cutting Gap</span></label>
           </div>
         </div>
 
-        <!-- Right Live Previews & Export -->
+        <!-- Right Live Previews -->
         <div class="pm-box pm-preview-col">
-          <div class="pm-preview-title">1. Single Passport Preview (Align Eyes on Blue Line)</div>
+          <div class="pm-preview-title" data-pi18n="prev1">1. Single Passport Preview (Align Eyes on Blue Line)</div>
           <div class="pm-single-wrap">
             <canvas id="single-canvas" width="413" height="531" aria-label="Single passport photo preview"></canvas>
             <div class="face-guide" id="face-guide"></div>
           </div>
 
-          <div class="pm-preview-title">2. Full Print Sheet Preview (300 DPI)</div>
+          <div class="pm-preview-title" data-pi18n="prev2">2. Full Print Sheet Preview (300 DPI)</div>
           <div class="pm-sheet-wrap">
             <canvas id="sheet-canvas" width="1800" height="1200" aria-label="Printable passport sheet preview"></canvas>
             <div class="pm-meta" id="sheet-meta">4×6 inch (1800×1200 px • 300 DPI) • 8 Photos</div>
           </div>
 
-          <button type="button" id="dl-sheet" class="pm-btn-main" disabled>&#x2B07;&#xFE0F; Download Print Sheet (JPG)</button>
+          <button type="button" id="dl-sheet" class="pm-btn-main" disabled data-pi18n="btn_dl_sheet">&#x2B07;&#xFE0F; Download Print Sheet (JPG)</button>
 
           <div class="pm-btn-row">
-            <button type="button" id="dl-single" class="pm-btn-sec" disabled>&#x1F464; Single Photo JPG</button>
-            <button type="button" id="share-sheet" class="pm-btn-sec" disabled>&#x1F4AC; Share to Print Shop</button>
-          </div>
-
-          <div class="pm-promo">
-            Need your single photo <strong>under 20KB or 50KB</strong> for FPSC, PPSC, NTS or MDCAT?
-            <br /><a href="image-compressor.html">Open 20KB Photo Compressor →</a>
+            <button type="button" id="dl-single" class="pm-btn-sec" disabled data-pi18n="btn_dl_single">&#x1F464; Single Photo JPG</button>
+            <button type="button" id="share-sheet" class="pm-btn-sec" disabled data-pi18n="btn_share">&#x1F4AC; Share to Print Shop</button>
           </div>
         </div>
       </div>
+
+      <!-- Tool-Related OTHER WEB TOOLS -->
+      <section class="rel-section">
+        <div class="rel-head">
+          <h2 data-pi18n="rel_tools_h2">&#x1F9F0; Related Free Web Tools</h2>
+          <p data-pi18n="rel_tools_p">Compress, merge &amp; prepare all your passport, job &amp; exam documents free.</p>
+        </div>
+
+        <div class="rel-tools-grid">
+          <div class="rel-tool-card">
+            <div class="rt-top">
+              <div class="rt-ico" style="background: linear-gradient(135deg,#22c55e,#0d9488);">&#x1F5DC;&#xFE0F;</div>
+              <div>
+                <div class="rt-title" data-pi18n="rt_comp_t">Photo 20KB / 50KB Compressor</div>
+                <p class="rt-desc" data-pi18n="rt_comp_d">Shrink your single passport photo under 20KB for FPSC, PPSC, NTS &amp; MDCAT.</p>
+              </div>
+            </div>
+            <a class="pm-btn-sec" href="image-compressor.html" data-pi18n="open_tool">Open Tool →</a>
+          </div>
+
+          <div class="rel-tool-card">
+            <div class="rt-top">
+              <div class="rt-ico" style="background: linear-gradient(135deg,#f97316,#dc2626);">&#x1F4C4;</div>
+              <div>
+                <div class="rt-title" data-pi18n="rt_pdf_t">JPG to PDF Converter</div>
+                <p class="rt-desc" data-pi18n="rt_pdf_d">Merge CNIC, degrees &amp; passport copies into one clean A4/Letter PDF.</p>
+              </div>
+            </div>
+            <a class="pm-btn-sec" href="jpg-to-pdf.html" data-pi18n="open_tool">Open Tool →</a>
+          </div>
+
+          <div class="rel-tool-card">
+            <div class="rt-top">
+              <div class="rt-ico" style="background: linear-gradient(135deg,#facc15,#db2777);">&#x1F389;</div>
+              <div>
+                <div class="rt-title" data-pi18n="rt_card_t">Greeting Card Maker</div>
+                <p class="rt-desc" data-pi18n="rt_card_d">Create luxury New Year 2027, Jummah, Birthday &amp; Eid cards with photo.</p>
+              </div>
+            </div>
+            <a class="pm-btn-sec" href="greeting-card-maker.html" data-pi18n="open_tool">Open Tool →</a>
+          </div>
+
+          <div class="rel-tool-card">
+            <div class="rt-top">
+              <div class="rt-ico" style="background: linear-gradient(135deg,#0ea5e9,#6366f1);">&#x2709;&#xFE0F;</div>
+              <div>
+                <div class="rt-title" data-pi18n="rt_email_t">AI Email &amp; Application Writer</div>
+                <p class="rt-desc" data-pi18n="rt_email_d">Convert simple Roman Urdu into formal job emails &amp; visa applications.</p>
+              </div>
+            </div>
+            <a class="pm-btn-sec" href="email-writer.html" data-pi18n="open_tool">Open Tool →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tool-Related AJM APPS (Google Play) -->
+      <section class="rel-section">
+        <div class="rel-head">
+          <h2 data-pi18n="rel_apps_h2">&#x1F4F1; Related Android Apps by Ajm Apps</h2>
+          <p data-pi18n="rel_apps_p">Explore AI photo scanners, study helpers &amp; productivity apps on Google Play.</p>
+        </div>
+
+        <div class="rel-apps-grid">
+          <div class="rel-app-card">
+            <div class="ra-top">
+              <div class="ra-icon"><img src="icons/hw-buddy.png" alt="HW Buddy icon" onerror="this.parentNode.innerHTML='&#x1F393;'" /></div>
+              <div>
+                <div class="rt-title">HW Buddy: AI Homework Helper</div>
+                <p class="rt-desc" data-pi18n="ra_hw_d">Scan homework photos, solve PDFs &amp; study with 3D flashcards.</p>
+              </div>
+            </div>
+            <div class="ra-btns">
+              <a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajm.studywithai" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a>
+              <a class="ra-det" href="apps/hw-buddy.html" data-pi18n="btn_det">Details</a>
+            </div>
+          </div>
+
+          <div class="rel-app-card">
+            <div class="ra-top">
+              <div class="ra-icon"><img src="icons/ai-assistant.png" alt="AI Assistant icon" onerror="this.parentNode.innerHTML='&#x1F916;'" /></div>
+              <div>
+                <div class="rt-title">AI Assistant: Smart Chatbot</div>
+                <p class="rt-desc" data-pi18n="ra_ai_d">Visual photo scanner, PDF chat, AI images &amp; voice calls.</p>
+              </div>
+            </div>
+            <div class="ra-btns">
+              <a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajmappslabs.aiassistant" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a>
+              <a class="ra-det" href="apps/ai-assistant.html" data-pi18n="btn_det">Details</a>
+            </div>
+          </div>
+
+          <div class="rel-app-card">
+            <div class="ra-top">
+              <div class="ra-icon"><img src="icons/plant-doctor.png" alt="AI Plant Doctor icon" onerror="this.parentNode.innerHTML='&#x1F331;'" /></div>
+              <div>
+                <div class="rt-title">AI Plant Identifier &amp; Doctor</div>
+                <p class="rt-desc" data-pi18n="ra_pl_d">Scan plant leaves, diagnose diseases &amp; use 8 farming tools.</p>
+              </div>
+            </div>
+            <div class="ra-btns">
+              <a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajm.plant.geniusai" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a>
+              <a class="ra-det" href="apps/ai-plant-identifier.html" data-pi18n="btn_det">Details</a>
+            </div>
+          </div>
+        </div>
+      </section>
     </section>
 
-    <section class="pm-faq" style="padding: 34px 0 60px;">
+    <section class="pm-faq" style="padding: 36px 0 60px;">
       <div class="section-head" style="text-align: center; margin-bottom: 20px;">
-        <h2>Frequently Asked Questions</h2>
-        <p>Print studio-sharp passport photos right from your phone camera.</p>
+        <h2 data-pi18n="faq_h2">Frequently Asked Questions</h2>
+        <p data-pi18n="faq_p">Print studio-sharp passport photos right from your phone camera.</p>
       </div>
       <div class="faq-list" style="margin: 0 auto;">
         <details class="faq">
-          <summary>Can I capture a photo directly with my phone camera?</summary>
-          <p>Yes! Tap <strong>Open Camera</strong> to launch your phone camera immediately (you can switch between front and rear cameras inside the camera app). Use <strong>Flip Mirror</strong> if your selfie looks mirrored.</p>
+          <summary data-pi18n="q1">Can I capture a photo directly with my phone camera?</summary>
+          <p data-pi18n="a1">Yes! Tap Open Camera to launch your phone camera immediately (you can switch front/rear inside the camera app). Use Flip Mirror if your selfie looks mirrored.</p>
         </details>
         <details class="faq">
-          <summary>Are my camera photos or selfies uploaded anywhere?</summary>
-          <p><strong>No! Never.</strong> Every crop, filter, and 300 DPI sheet is built 100% locally inside your browser — your photos never leave your device.</p>
+          <summary data-pi18n="q2">Are my camera photos or selfies uploaded anywhere?</summary>
+          <p data-pi18n="a2">No! Never. Every crop, filter, and 300 DPI sheet is built 100% locally inside your browser — your photos never leave your device.</p>
         </details>
         <details class="faq">
-          <summary>What should I tell the photo/print shop?</summary>
-          <p>Send the downloaded JPG on WhatsApp and ask them to print on <strong>4×6 inch glossy photo paper at 100% (no cropping)</strong> — or <strong>A4 photo paper at Actual Size</strong> for 20/25/30-photo sheets.</p>
+          <summary data-pi18n="q3">What should I tell the photo/print shop?</summary>
+          <p data-pi18n="a3">Send the downloaded JPG on WhatsApp and ask them to print on 4×6 inch glossy photo paper at 100% (no cropping) — or A4 photo paper at Actual Size for 20/25/30-photo sheets.</p>
         </details>
       </div>
     </section>
@@ -543,7 +680,7 @@
         <a href="https://ajmapps.github.io/">Home</a>
         <a href="image-compressor.html">20KB Photo Tool</a>
         <a href="jpg-to-pdf.html">JPG to PDF</a>
-        <a href="greeting-card-maker.html">Card Maker</a>
+        <a href="courses.html" data-i18n="nav_courses">Courses</a>
         <a href="privacy-policy.html" data-i18n="nav_privacy">Privacy Policy</a>
       </div>
       <p data-i18n="foot_copy">&copy; 2026 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
@@ -551,6 +688,386 @@
   </footer>
 
   <script>
+    // ── REAL-TIME FULL-PAGE 8-LANGUAGE DICTIONARY (incl. Roman Urdu & Arabic RTL!) ──
+    const PAGE_I18N = {
+      en: {
+        pill: '📸 Direct Camera + Gallery • 300 DPI • 100% Private',
+        h1_a: 'Passport Photo', h1_b: 'Print Sheet Studio',
+        subtitle: 'Capture directly with your phone camera or pick from gallery — create print-ready 4×6 (6 or 8 photos) & A4 (20 / 25 / 30 photos) sheets in seconds!',
+        step1: 'Capture or Choose Photo',
+        btn_cam: 'Open Camera', btn_gal: 'Choose Gallery',
+        src_note: 'Tip: Stand facing good light in front of a plain white or light-blue wall. Photo NEVER leaves your phone!',
+        step2: 'Framing, Rotate & Studio Filters',
+        btn_rot_l: '↺ Rotate -90°', btn_rot_r: '↻ Rotate +90°', btn_flip: '⇄ Flip Mirror', btn_reset: '🔄 Reset',
+        lbl_filter: '1-Tap Auto Studio Look:',
+        f_nat: 'Natural', f_bri: 'Studio Bright', f_cri: 'Crisp Sharp', f_war: 'Warm Glow', f_bw: 'Black & White',
+        lbl_zoom: 'Zoom', lbl_x: 'Left / Right', lbl_y: 'Up / Down', lbl_bri: 'Brightness', lbl_con: 'Contrast',
+        lbl_bg: 'Backdrop Fill Color (when zoomed out):',
+        bg_sky: 'Sky Blue', bg_wh: 'White', bg_visa: 'Visa Blue', bg_grey: 'Soft Grey',
+        step3: 'Passport Size & Print Sheet',
+        lbl_size: 'Photo Size:', lbl_sheet: 'Sheet Layout:',
+        sz_pk: '35 × 45 mm (PK / Visa / NADRA)', sz_us: '2 × 2 inch (US / Square)',
+        sz_ex: '1.5 × 2 inch (School / Exam)', sz_cn: '33 × 48 mm (Official / Visa)',
+        sh_8: '4×6 inch — 8 Photos (4×2)', sh_6: '4×6 inch — 6 Photos (3×2)',
+        sh_20: 'A4 Sheet — 20 Photos (4×5)', sh_25: 'A4 Sheet — 25 Photos (5×5)', sh_30: 'A4 Sheet — 30 Photos (5×6)',
+        lbl_cut: 'Scissor Cut Lines:', cut_d: 'Dashed Cut Guide', cut_s: 'Thin Solid Border', cut_n: 'Clean Borderless',
+        lbl_stamp: 'Name / Date Strip (Optional):',
+        chk_guide: 'Head Oval & Eye Line (preview)', chk_gap: 'Extra White Cutting Gap',
+        prev1: '1. Single Passport Preview (Align Eyes on Blue Line)',
+        prev2: '2. Full Print Sheet Preview (300 DPI)',
+        btn_dl_sheet: '⬇️ Download Print Sheet (JPG)', btn_dl_single: '👤 Single Photo JPG', btn_share: '💬 Share to Print Shop',
+        rel_tools_h2: '🧰 Related Free Web Tools', rel_tools_p: 'Compress, merge & prepare all your passport, job & exam documents free.',
+        rt_comp_t: 'Photo 20KB / 50KB Compressor', rt_comp_d: 'Shrink your single passport photo under 20KB for FPSC, PPSC, NTS & MDCAT.',
+        rt_pdf_t: 'JPG to PDF Converter', rt_pdf_d: 'Merge CNIC, degrees & passport copies into one clean A4/Letter PDF.',
+        rt_card_t: 'Greeting Card Maker', rt_card_d: 'Create luxury New Year 2027, Jummah, Birthday & Eid cards with photo.',
+        rt_email_t: 'AI Email & Application Writer', rt_email_d: 'Convert simple Roman Urdu into formal job emails & visa applications.',
+        open_tool: 'Open Tool →',
+        rel_apps_h2: '📱 Related Android Apps by Ajm Apps', rel_apps_p: 'Explore AI photo scanners, study helpers & productivity apps on Google Play.',
+        ra_hw_d: 'Scan homework photos, solve PDFs & study with 3D flashcards.',
+        ra_ai_d: 'Visual photo scanner, PDF chat, AI images & voice calls.',
+        ra_pl_d: 'Scan plant leaves, diagnose diseases & use 8 farming tools.',
+        btn_dl: 'Download', btn_det: 'Details',
+        faq_h2: 'Frequently Asked Questions', faq_p: 'Print studio-sharp passport photos right from your phone camera.',
+        q1: 'Can I capture a photo directly with my phone camera?',
+        a1: 'Yes! Tap Open Camera to launch your phone camera immediately (you can switch front/rear inside the camera app). Use Flip Mirror if your selfie looks mirrored.',
+        q2: 'Are my camera photos or selfies uploaded anywhere?',
+        a2: 'No! Never. Every crop, filter, and 300 DPI sheet is built 100% locally inside your browser — your photos never leave your device.',
+        q3: 'What should I tell the photo/print shop?',
+        a3: 'Send the downloaded JPG on WhatsApp and ask them to print on 4×6 inch glossy photo paper at 100% (no cropping) — or A4 photo paper at Actual Size for 20/25/30-photo sheets.'
+      },
+      'ur-Latn': {
+        pill: '📸 Direct Camera + Gallery • 300 DPI • 100% Private',
+        h1_a: 'Passport Photo', h1_b: 'Print Sheet Studio',
+        subtitle: 'Seedha phone camera se selfie lein ya gallery se chunein — 4×6 (6 ya 8 photos) aur A4 (20 / 25 / 30 photos) print-ready sheets 1 second mein banayein!',
+        step1: 'Camera Se Photo Lein Ya Gallery Se Chunein',
+        btn_cam: 'Camera Kholein', btn_gal: 'Gallery Se Chunein',
+        src_note: 'Tip: Saaf white ya halki blue diwar ke aage achi roshni mein khade hon. Photo kahin upload nahi hoti!',
+        step2: 'Framing, Rotate Aur Studio Filters',
+        btn_rot_l: '↺ Ghumayein -90°', btn_rot_r: '↻ Ghumayein +90°', btn_flip: '⇄ Mirror Seedha', btn_reset: '🔄 Reset',
+        lbl_filter: '1-Tap Auto Studio Look:',
+        f_nat: 'Natural', f_bri: 'Studio Bright', f_cri: 'Crisp Sharp', f_war: 'Warm Glow', f_bw: 'Black & White',
+        lbl_zoom: 'Zoom', lbl_x: 'Left / Right', lbl_y: 'Up / Down', lbl_bri: 'Brightness', lbl_con: 'Contrast',
+        lbl_bg: 'Peeche Ka Fill Color (zoom out par):',
+        bg_sky: 'Sky Blue', bg_wh: 'White', bg_visa: 'Visa Blue', bg_grey: 'Soft Grey',
+        step3: 'Passport Size Aur Print Sheet',
+        lbl_size: 'Photo Size:', lbl_sheet: 'Sheet Layout:',
+        sz_pk: '35 × 45 mm (PK / Visa / NADRA)', sz_us: '2 × 2 inch (US / Square)',
+        sz_ex: '1.5 × 2 inch (School / Exam)', sz_cn: '33 × 48 mm (Official / Visa)',
+        sh_8: '4×6 inch — 8 Photos (4×2)', sh_6: '4×6 inch — 6 Photos (3×2)',
+        sh_20: 'A4 Sheet — 20 Photos (4×5)', sh_25: 'A4 Sheet — 25 Photos (5×5)', sh_30: 'A4 Sheet — 30 Photos (5×6)',
+        lbl_cut: 'Qainchi Cut Lines:', cut_d: 'Dashed Cut Guide', cut_s: 'Patli Solid Border', cut_n: 'Bina Border',
+        lbl_stamp: 'Naam / Date Patti (Optional):',
+        chk_guide: 'Head Oval & Eye Line (sirf preview)', chk_gap: 'Extra White Cutting Gap',
+        prev1: '1. Single Passport Preview (Aankhein Blue Line Par Rakhein)',
+        prev2: '2. Poori Print Sheet Preview (300 DPI)',
+        btn_dl_sheet: '⬇️ Print Sheet Download (JPG)', btn_dl_single: '👤 Single Photo JPG', btn_share: '💬 Print Shop Ko Share',
+        rel_tools_h2: '🧰 Is Se Jude Mazeed Free Tools', rel_tools_p: 'Passport, job, visa aur exam documents ke saare kaam ek jagah poore karein.',
+        rt_comp_t: 'Photo 20KB / 50KB Compressor', rt_comp_d: 'FPSC, PPSC, NTS aur MDCAT ke liye single photo 20KB se kam banayein.',
+        rt_pdf_t: 'JPG to PDF Converter', rt_pdf_d: 'CNIC, degrees aur passport copies ko 1 clean A4/Letter PDF mein jorein.',
+        rt_card_t: 'Greeting Card Maker', rt_card_d: 'Apni photo ke sath New Year 2027, Jummah, Birthday aur Eid cards banayein.',
+        rt_email_t: 'AI Email & Application Writer', rt_email_d: 'Aam Roman Urdu se formal job email ya visa application banwayein.',
+        open_tool: 'Tool Kholein →',
+        rel_apps_h2: '📱 Is Tool Se Jude Ajm Apps (Play Store)', rel_apps_p: 'AI camera scan, PDF solver aur smart helpers apne phone par download karein.',
+        ra_hw_d: 'Homework scan karein, PDFs solve karein aur 3D flashcards se parhein.',
+        ra_ai_d: 'Photo scanner, PDF chat, AI images aur live voice calling ek app mein.',
+        ra_pl_d: 'Paudon ke patte scan karein, bimari pakrein aur 8 farming tools use karein.',
+        btn_dl: 'Download', btn_det: 'Details',
+        faq_h2: 'Aam Sawalat (FAQs)', faq_p: 'Apne phone camera se seedha studio-sharp passport photos print karein.',
+        q1: 'Kya direct phone camera se photo khinch kar add kar sakte hain?',
+        a1: 'Haan! Open Camera par tap karte hi camera khul jayega. Agar selfie ulti lage to Flip Mirror daba kar seedha kar lein.',
+        q2: 'Kya meri camera photos ya selfies kahin upload hoti hain?',
+        a2: 'Bilkul nahi! Har crop, filter aur 300 DPI sheet 100% aapke phone browser ke andar banti hai.',
+        q3: 'Print shop wale ko kya kehna hai?',
+        a3: 'Download JPG WhatsApp par bhej kar kahein: 4×6 glossy photo paper par 100% (no cropping) print karein — ya A4 sheet ko Actual Size par!'
+      },
+      ar: {
+        pill: '📸 كاميرا مباشرة + المعرض • 300 DPI • خاص 100%',
+        h1_a: 'استوديو', h1_b: 'صور جواز السفر للطباعة',
+        subtitle: 'التقط صورة مباشرة بالكاميرا أو اختر من المعرض — أنشئ ورقة 4×6 (6 أو 8 صور) أو A4 (20/25/30 صورة) جاهزة للطباعة فوراً!',
+        step1: 'التقط بالكاميرا أو اختر صورة',
+        btn_cam: 'افتح الكاميرا', btn_gal: 'اختر من المعرض',
+        src_note: 'نصيحة: قف أمام جدار أبيض أو أزرق فاتح بإضاءة جيدة. صورك لا تغادر جهازك!',
+        step2: 'القص والتدوير وفلاتر الاستوديو',
+        btn_rot_l: '↺ -90°', btn_rot_r: '↻ +90°', btn_flip: '⇄ عكس مرآة', btn_reset: '🔄 إعادة',
+        lbl_filter: 'فلاتر استوديو بنقرة واحدة:',
+        f_nat: 'طبيعي', f_bri: 'إضاءة استوديو', f_cri: 'واضح حاد', f_war: 'دافئ', f_bw: 'أبيض وأسود',
+        lbl_zoom: 'تكبير', lbl_x: 'يمين / يسار', lbl_y: 'أعلى / أسفل', lbl_bri: 'السطوع', lbl_con: 'التباين',
+        lbl_bg: 'لون الخلفية عند التصغير:',
+        bg_sky: 'أزرق سماوي', bg_wh: 'أبيض', bg_visa: 'أزرق فيزا', bg_grey: 'رمادي فاتح',
+        step3: 'مقاس الصورة وورقة الطباعة',
+        lbl_size: 'مقاس الصورة:', lbl_sheet: 'تخطيط الورقة:',
+        sz_pk: '35 × 45 مم (قياسي / فيزا)', sz_us: '2 × 2 إنش (أمريكي مربع)',
+        sz_ex: '1.5 × 2 إنش (دراسة / اختبارات)', sz_cn: '33 × 48 مم (رسمي)',
+        sh_8: '4×6 إنش — 8 صور (4×2)', sh_6: '4×6 إنش — 6 صور (3×2)',
+        sh_20: 'A4 — 20 صورة (4×5)', sh_25: 'A4 — 25 صورة (5×5)', sh_30: 'A4 — 30 صورة (5×6)',
+        lbl_cut: 'خطوط القص:', cut_d: 'خط متقطع للقص', cut_s: 'إطار رفيع', cut_n: 'بدون إطار',
+        lbl_stamp: 'شريط الاسم / التاريخ (اختياري):',
+        chk_guide: 'إرشاد الرأس والعين (للمعاينة فقط)', chk_gap: 'مسافة بيضاء إضافية للقص',
+        prev1: '1. معاينة صورة واحدة (ضع العينين على الخط الأزرق)',
+        prev2: '2. معاينة ورقة الطباعة الكاملة (300 DPI)',
+        btn_dl_sheet: '⬇️ تحميل ورقة الطباعة (JPG)', btn_dl_single: '👤 صورة واحدة JPG', btn_share: '💬 مشاركة للمطبعة',
+        rel_tools_h2: '🧰 أدوات مجانية ذات صلة', rel_tools_p: 'أنجز ضغط الصور وملفات PDF والطلبات من مكان واحد.',
+        rt_comp_t: 'ضغط الصور إلى 20KB / 50KB', rt_comp_d: 'قلّل حجم صورتك الشخصية لأقل من 20KB للنماذج الرسمية.',
+        rt_pdf_t: 'تحويل الصور إلى PDF', rt_pdf_d: 'ادمج الهوية والشهادات في ملف PDF واحد منظم.',
+        rt_card_t: 'صانع بطاقات التهنئة', rt_card_d: 'صمّم بطاقات السنة الجديدة 2027 وجمعة مباركة والعيد بصورتك.',
+        rt_email_t: 'كاتب الإيميلات والطلبات AI', rt_email_d: 'حوّل رسالتك البسيطة إلى طلب رسمي أو بريد احترافي.',
+        open_tool: 'افتح الأداة ←',
+        rel_apps_h2: '📱 تطبيقات Ajm Apps ذات الصلة', rel_apps_p: 'ماسحات ذكية وتطبيقات مساعدة على متجر Google Play.',
+        ra_hw_d: 'صوّر الواجبات وحل PDF وتعلّم بالبطاقات ثلاثية الأبعاد.',
+        ra_ai_d: 'ماسح صور ذكي ودردشة PDF وتوليد صور ومكالمات صوتية.',
+        ra_pl_d: 'تعرّف على النباتات وشخّص الأمراض مع 8 أدوات زراعية.',
+        btn_dl: 'تحميل', btn_det: 'التفاصيل',
+        faq_h2: 'الأسئلة الشائعة', faq_p: 'اطبع صور جواز السفر بدقة عالية من جوالك.',
+        q1: 'هل يمكنني التقاط الصورة مباشرة بالكاميرا؟',
+        a1: 'نعم! اضغط افتح الكاميرا للتصوير فوراً واستخدم عكس مرآة إذا لزم الأمر.',
+        q2: 'هل تُرفع صوري إلى أي خادم؟',
+        a2: 'لا أبداً! كل شيء يتم محلياً بالكامل داخل متصفح هاتفك.',
+        q3: 'ماذا أطلب من محل الطباعة؟',
+        a3: 'أرسل الصورة واطلب الطباعة على ورق صور لامع 4×6 بنسبة 100% بدون قص (أو A4 بالحجم الفعلي).'
+      },
+      hi: {
+        pill: '📸 डायरेक्ट कैमरा + गैलरी • 300 DPI • 100% प्राइवेट',
+        h1_a: 'पासपोर्ट फोटो', h1_b: 'प्रिंट शीट स्टूडियो',
+        subtitle: 'सीधे फोन कैमरा से सेल्फी लें या गैलरी से चुनें — 4×6 (6 या 8 फोटो) और A4 (20 / 25 / 30 फोटो) प्रिंट शीट सेकंडों में बनाएं!',
+        step1: 'कैमरा से लें या फोटो चुनें',
+        btn_cam: 'कैमरा खोलें', btn_gal: 'गैलरी से चुनें',
+        src_note: 'सलाह: अच्छी रोशनी में सादी सफेद या हल्की नीली दीवार के सामने खड़े हों। फोटो कभी अपलोड नहीं होती!',
+        step2: 'फ्रेमिंग, रोटेट और स्टूडियो फिल्टर',
+        btn_rot_l: '↺ -90°', btn_rot_r: '↻ +90°', btn_flip: '⇄ मिरर फ्लिप', btn_reset: '🔄 रीसेट',
+        lbl_filter: '1-टैप ऑटो स्टूडियो लुक:',
+        f_nat: 'नेचुरल', f_bri: 'स्टूडियो ब्राइट', f_cri: 'क्रिस्प शार्प', f_war: 'वॉर्म ग्लो', f_bw: 'ब्लैक & व्हाइट',
+        lbl_zoom: 'ज़ूम', lbl_x: 'बाएँ / दाएँ', lbl_y: 'ऊपर / नीचे', lbl_bri: 'ब्राइटनेस', lbl_con: 'कॉन्ट्रास्ट',
+        lbl_bg: 'बैकग्राउंड रंग (ज़ूम आउट पर):',
+        bg_sky: 'स्काई ब्लू', bg_wh: 'सफेद', bg_visa: 'वीज़ा ब्लू', bg_grey: 'सॉफ्ट ग्रे',
+        step3: 'पासपोर्ट साइज़ और प्रिंट शीट',
+        lbl_size: 'फोटो साइज़:', lbl_sheet: 'शीट लेआउट:',
+        sz_pk: '35 × 45 mm (स्टैंडर्ड / वीज़ा)', sz_us: '2 × 2 inch (US / चौकोर)',
+        sz_ex: '1.5 × 2 inch (स्कूल / परीक्षा)', sz_cn: '33 × 48 mm (आधिकारिक)',
+        sh_8: '4×6 inch — 8 फोटो (4×2)', sh_6: '4×6 inch — 6 फोटो (3×2)',
+        sh_20: 'A4 शीट — 20 फोटो (4×5)', sh_25: 'A4 शीट — 25 फोटो (5×5)', sh_30: 'A4 शीट — 30 फोटो (5×6)',
+        lbl_cut: 'कैंची कट लाइन:', cut_d: 'डैश्ड कट गाइड', cut_s: 'पतली बॉर्डर', cut_n: 'बिना बॉर्डर',
+        lbl_stamp: 'नाम / तारीख पट्टी (वैकल्पिक):',
+        chk_guide: 'हेड ओवल & आई लाइन (प्रिव्यू)', chk_gap: 'एक्स्ट्रा व्हाइट कटिंग गैप',
+        prev1: '1. सिंगल पासपोर्ट प्रिव्यू (आँखें नीली लाइन पर रखें)',
+        prev2: '2. फुल प्रिंट शीट प्रिव्यू (300 DPI)',
+        btn_dl_sheet: '⬇️ प्रिंट शीट डाउनलोड (JPG)', btn_dl_single: '👤 सिंगल फोटो JPG', btn_share: '💬 प्रिंट शॉप को शेयर',
+        rel_tools_h2: '🧰 जुड़े हुए अन्य फ्री टूल्स', rel_tools_p: 'पासपोर्ट, नौकरी और परीक्षा दस्तावेज़ एक ही जगह तैयार करें।',
+        rt_comp_t: 'फोटो 20KB / 50KB कंप्रेसर', rt_comp_d: 'ऑनलाइन फॉर्म के लिए फोटो को 20KB से कम करें।',
+        rt_pdf_t: 'JPG से PDF कन्वर्टर', rt_pdf_d: 'कई फोटो को एक साफ A4 PDF में जोड़ें।',
+        rt_card_t: 'ग्रीटिंग कार्ड मेकर', rt_card_d: 'फोटो और नाम के साथ New Year 2027, जन्मदिन और ईद कार्ड।',
+        rt_email_t: 'AI ईमेल और एप्लिकेशन राइटर', rt_email_d: 'आसान Roman Urdu से प्रोफेशनल ईमेल और आवेदन बनाएं।',
+        open_tool: 'टूल खोलें →',
+        rel_apps_h2: '📱 Ajm Apps के उपयोगी Android ऐप्स', rel_apps_p: 'Google Play से AI स्कैनर और स्टडी ऐप्स डाउनलोड करें।',
+        ra_hw_d: 'होमवर्क स्कैन करें, PDF सॉल्व करें और 3D कार्ड से पढ़ें।',
+        ra_ai_d: 'विज़ुअल स्कैनर, PDF चैट, AI इमेज और वॉइस कॉल।',
+        ra_pl_d: 'पौधे पहचानें, रोग जांचें और 8 फार्मिंग टूल्स पाएं।',
+        btn_dl: 'डाउनलोड', btn_det: 'विवरण',
+        faq_h2: 'अक्सर पूछे जाने वाले सवाल', faq_p: 'अपने फोन कैमरा से स्टूडियो जैसी पासपोर्ट फोटो बनाएं।',
+        q1: 'क्या मैं सीधे फोन कैमरा से फोटो ले सकता हूँ?',
+        a1: 'हाँ! Open Camera दबाएं और अगर सेल्फी उल्टी लगे तो मिरर फ्लिप करें।',
+        q2: 'क्या मेरी फोटो किसी सर्वर पर जाती है?',
+        a2: 'बिल्कुल नहीं! सारा काम 100% आपके ब्राउज़र में लोकली होता है।',
+        q3: 'प्रिंट शॉप वाले से क्या कहें?',
+        a3: 'JPG भेजकर 4×6 ग्लॉसी पेपर पर 100% (बिना क्रॉप) या A4 Actual Size प्रिंट करवाएं।'
+      },
+      es: {
+        pill: '📸 Cámara Directa + Galería • 300 DPI • 100% Privado',
+        h1_a: 'Estudio', h1_b: 'Fotos de Pasaporte',
+        subtitle: 'Toma una foto con tu cámara o elige de la galería — crea hojas 4×6 (6 u 8 fotos) y A4 (20/25/30 fotos) listas para imprimir.',
+        step1: 'Captura o Elige Foto',
+        btn_cam: 'Abrir Cámara', btn_gal: 'Elegir Galería',
+        src_note: 'Consejo: Usa buena luz y fondo liso blanco o azul claro. ¡Tu foto nunca sale del móvil!',
+        step2: 'Encuadre, Rotación y Filtros',
+        btn_rot_l: '↺ -90°', btn_rot_r: '↻ +90°', btn_flip: '⇄ Espejo', btn_reset: '🔄 Reiniciar',
+        lbl_filter: 'Filtros Automáticos de Estudio:',
+        f_nat: 'Natural', f_bri: 'Estudio Brillante', f_cri: 'Nítido', f_war: 'Cálido', f_bw: 'Blanco y Negro',
+        lbl_zoom: 'Zoom', lbl_x: 'Izq / Der', lbl_y: 'Arr / Aba', lbl_bri: 'Brillo', lbl_con: 'Contraste',
+        lbl_bg: 'Color de Fondo:',
+        bg_sky: 'Azul Cielo', bg_wh: 'Blanco', bg_visa: 'Azul Visa', bg_grey: 'Gris Suave',
+        step3: 'Tamaño y Hoja de Impresión',
+        lbl_size: 'Tamaño:', lbl_sheet: 'Hoja:',
+        sz_pk: '35 × 45 mm (Estándar / Visa)', sz_us: '2 × 2 pulg (EE.UU.)',
+        sz_ex: '1.5 × 2 pulg (Escolar)', sz_cn: '33 × 48 mm (Oficial)',
+        sh_8: '4×6 pulg — 8 Fotos (4×2)', sh_6: '4×6 pulg — 6 Fotos (3×2)',
+        sh_20: 'A4 — 20 Fotos (4×5)', sh_25: 'A4 — 25 Fotos (5×5)', sh_30: 'A4 — 30 Fotos (5×6)',
+        lbl_cut: 'Líneas de Corte:', cut_d: 'Guía Discontinua', cut_s: 'Borde Fino', cut_n: 'Sin Borde',
+        lbl_stamp: 'Nombre / Fecha (Opcional):',
+        chk_guide: 'Guía de Cabeza y Ojos (vista)', chk_gap: 'Espacio Blanco Extra',
+        prev1: '1. Vista Individual (Alinea ojos en línea azul)',
+        prev2: '2. Vista Previa de Hoja (300 DPI)',
+        btn_dl_sheet: '⬇️ Descargar Hoja (JPG)', btn_dl_single: '👤 Foto Única JPG', btn_share: '💬 Compartir a Imprenta',
+        rel_tools_h2: '🧰 Herramientas Gratis Relacionadas', rel_tools_p: 'Prepara tus trámites de pasaporte, empleo y documentos.',
+        rt_comp_t: 'Compresor Foto 20KB / 50KB', rt_comp_d: 'Reduce tu foto por debajo de 20KB para portales web.',
+        rt_pdf_t: 'Convertidor JPG a PDF', rt_pdf_d: 'Une documentos y fotos en un PDF A4 limpio.',
+        rt_card_t: 'Creador de Tarjetas', rt_card_d: 'Diseña tarjetas de Año Nuevo 2027, cumpleaños y fiestas.',
+        rt_email_t: 'Escritor IA de Correos', rt_email_d: 'Crea cartas y correos profesionales en segundos.',
+        open_tool: 'Abrir →',
+        rel_apps_h2: '📱 Apps Android de Ajm Apps', rel_apps_p: 'Escáneres IA y asistentes de estudio en Google Play.',
+        ra_hw_d: 'Escanea tareas, resuelve PDFs y estudia en 3D.',
+        ra_ai_d: 'Escáner visual, chat PDF, imágenes IA y llamadas.',
+        ra_pl_d: 'Identifica plantas y enfermedades con 8 herramientas.',
+        btn_dl: 'Descargar', btn_det: 'Detalles',
+        faq_h2: 'Preguntas Frecuentes', faq_p: 'Imprime fotos de pasaporte desde tu teléfono.',
+        q1: '¿Puedo tomar la foto directamente con la cámara?',
+        a1: 'Sí, pulsa Abrir Cámara y usa Espejo si tu selfie aparece invertida.',
+        q2: '¿Mis fotos se suben a algún servidor?',
+        a2: 'No. Todo ocurre 100% localmente en tu navegador.',
+        q3: '¿Qué digo en la tienda de impresión?',
+        a3: 'Pide imprimir en papel fotográfico 4×6 al 100% sin recortar (o A4 Tamaño Real).'
+      },
+      fr: {
+        pill: '📸 Caméra Directe + Galerie • 300 DPI • 100% Privé',
+        h1_a: 'Studio', h1_b: 'Photos d’Identité',
+        subtitle: 'Prenez une photo avec votre caméra ou la galerie — créez des planches 4×6 (6 ou 8 photos) et A4 (20/25/30 photos) prêtes à imprimer !',
+        step1: 'Capturer ou Choisir une Photo',
+        btn_cam: 'Ouvrir Caméra', btn_gal: 'Galerie',
+        src_note: 'Astuce : Placez-vous devant un mur clair avec une bonne lumière. Jamais envoyé !',
+        step2: 'Cadrage, Rotation & Filtres Studio',
+        btn_rot_l: '↺ -90°', btn_rot_r: '↻ +90°', btn_flip: '⇄ Miroir', btn_reset: '🔄 Réinitialiser',
+        lbl_filter: 'Filtres Studio 1-Clic :',
+        f_nat: 'Naturel', f_bri: 'Lumineux', f_cri: 'Net', f_war: 'Chaleureux', f_bw: 'Noir & Blanc',
+        lbl_zoom: 'Zoom', lbl_x: 'Gauche / Droite', lbl_y: 'Haut / Bas', lbl_bri: 'Luminosité', lbl_con: 'Contraste',
+        lbl_bg: 'Couleur de Fond :',
+        bg_sky: 'Bleu Ciel', bg_wh: 'Blanc', bg_visa: 'Bleu Visa', bg_grey: 'Gris Doux',
+        step3: 'Format Photo & Planche',
+        lbl_size: 'Taille :', lbl_sheet: 'Planche :',
+        sz_pk: '35 × 45 mm (Standard / Visa)', sz_us: '2 × 2 po (US / Carré)',
+        sz_ex: '1.5 × 2 po (Scolaire)', sz_cn: '33 × 48 mm (Officiel)',
+        sh_8: '4×6 po — 8 Photos (4×2)', sh_6: '4×6 po — 6 Photos (3×2)',
+        sh_20: 'A4 — 20 Photos (4×5)', sh_25: 'A4 — 25 Photos (5×5)', sh_30: 'A4 — 30 Photos (5×6)',
+        lbl_cut: 'Lignes de Découpe :', cut_d: 'Pointillés', cut_s: 'Bordure Fine', cut_n: 'Sans Bordure',
+        lbl_stamp: 'Nom / Date (Optionnel) :',
+        chk_guide: 'Guide Ovale & Yeux (aperçu)', chk_gap: 'Marge Blanche Extra',
+        prev1: '1. Aperçu Individuel (Alignez les yeux)',
+        prev2: '2. Aperçu Planche Complète (300 DPI)',
+        btn_dl_sheet: '⬇️ Télécharger la Planche (JPG)', btn_dl_single: '👤 Photo Unique JPG', btn_share: '💬 Envoyer à l’Imprimeur',
+        rel_tools_h2: '🧰 Autres Outils Gratuits', rel_tools_p: 'Compressez et préparez tous vos documents officiels.',
+        rt_comp_t: 'Compresseur Photo 20KB / 50KB', rt_comp_d: 'Réduisez votre photo d’identité sous 20KB.',
+        rt_pdf_t: 'Convertisseur JPG en PDF', rt_pdf_d: 'Fusionnez vos photos en un seul PDF A4 propre.',
+        rt_card_t: 'Créateur de Cartes', rt_card_d: 'Cartes Nouvel An 2027, anniversaire & fêtes avec photo.',
+        rt_email_t: 'Rédacteur IA d’E-mails', rt_email_d: 'Rédigez des lettres et e-mails formels en 1 seconde.',
+        open_tool: 'Ouvrir →',
+        rel_apps_h2: '📱 Apps Android par Ajm Apps', rel_apps_p: 'Scanners IA et outils d’étude sur Google Play.',
+        ra_hw_d: 'Scannez les devoirs, résolvez des PDF et révisez en 3D.',
+        ra_ai_d: 'Scanner photo, chat PDF, images IA et appels vocaux.',
+        ra_pl_d: 'Identifiez les plantes et maladies avec 8 outils.',
+        btn_dl: 'Télécharger', btn_det: 'Détails',
+        faq_h2: 'Questions Fréquentes', faq_p: 'Des photos d’identité nettes depuis votre téléphone.',
+        q1: 'Puis-je utiliser directement la caméra ?',
+        a1: 'Oui ! Appuyez sur Ouvrir Caméra et utilisez Miroir si besoin.',
+        q2: 'Mes photos sont-elles envoyées sur un serveur ?',
+        a2: 'Jamais ! Tout reste localement dans votre navigateur.',
+        q3: 'Que demander à l’imprimeur ?',
+        a3: 'Imprimer sur papier photo brillant 4×6 à 100% (sans recadrage) ou A4 taille réelle.'
+      },
+      tr: {
+        pill: '📸 Direkt Kamera + Galeri • 300 DPI • %100 Gizli',
+        h1_a: 'Vesikalık Fotoğraf', h1_b: 'Baskı Stüdyosu',
+        subtitle: 'Doğrudan kameranızla çekin veya galeriden seçin — 4×6 (6 veya 8 adet) ve A4 (20/25/30 adet) baskıya hazır sayfa oluşturun!',
+        step1: 'Kamera ile Çek veya Fotoğraf Seç',
+        btn_cam: 'Kamerayı Aç', btn_gal: 'Galeriden Seç',
+        src_note: 'İpucu: İyi ışıkta sade beyaz/açık mavi duvar önünde durun. Fotoğraf cihazınızdan çıkmaz!',
+        step2: 'Kadraj, Döndürme ve Stüdyo Filtreleri',
+        btn_rot_l: '↺ -90°', btn_rot_r: '↻ +90°', btn_flip: '⇄ Ayna Çevir', btn_reset: '🔄 Sıfırla',
+        lbl_filter: 'Tek Dokunuş Stüdyo Görünümü:',
+        f_nat: 'Doğal', f_bri: 'Parlak Stüdyo', f_cri: 'Keskin', f_war: 'Sıcak', f_bw: 'Siyah & Beyaz',
+        lbl_zoom: 'Yakınlaştır', lbl_x: 'Sol / Sağ', lbl_y: 'Yukarı / Aşağı', lbl_bri: 'Parlaklık', lbl_con: 'Kontrast',
+        lbl_bg: 'Arka Plan Dolgu Rengi:',
+        bg_sky: 'Gök Mavisi', bg_wh: 'Beyaz', bg_visa: 'Vize Mavisi', bg_grey: 'Açık Gri',
+        step3: 'Fotoğraf Boyutu ve Baskı Sayfası',
+        lbl_size: 'Boyut:', lbl_sheet: 'Sayfa Düzeni:',
+        sz_pk: '35 × 45 mm (Standart / Vize)', sz_us: '2 × 2 inç (ABD / Kare)',
+        sz_ex: '1.5 × 2 inç (Okul / Sınav)', sz_cn: '33 × 48 mm (Resmi)',
+        sh_8: '4×6 inç — 8 Fotoğraf (4×2)', sh_6: '4×6 inç — 6 Fotoğraf (3×2)',
+        sh_20: 'A4 — 20 Fotoğraf (4×5)', sh_25: 'A4 — 25 Fotoğraf (5×5)', sh_30: 'A4 — 30 Fotoğraf (5×6)',
+        lbl_cut: 'Kesim Çizgileri:', cut_d: 'Kesikli Kılavuz', cut_s: 'İnce Kenarlık', cut_n: 'Kenarlıksız',
+        lbl_stamp: 'İsim / Tarih Şeridi (İsteğe Bağlı):',
+        chk_guide: 'Baş Oval & Göz Çizgisi (önizleme)', chk_gap: 'Ekstra Beyaz Kesim Boşluğu',
+        prev1: '1. Tek Vesikalık Önizleme (Gözleri mavi çizgiye hizalayın)',
+        prev2: '2. Tam Baskı Sayfası Önizleme (300 DPI)',
+        btn_dl_sheet: '⬇️ Baskı Sayfasını İndir (JPG)', btn_dl_single: '👤 Tek Fotoğraf JPG', btn_share: '💬 Matbaaya Paylaş',
+        rel_tools_h2: '🧰 İlgili Ücretsiz Araçlar', rel_tools_p: 'Tüm başvuru, sınav ve belge işlemlerinizi tek yerde yapın.',
+        rt_comp_t: 'Fotoğraf 20KB / 50KB Sıkıştırıcı', rt_comp_d: 'Online portallar için fotoğrafı 20KB altına düşürün.',
+        rt_pdf_t: 'JPG to PDF Dönüştürücü', rt_pdf_d: 'Belgeleri ve kimlikleri tek temiz A4 PDF yapın.',
+        rt_card_t: 'Tebrik Kartı Oluşturucu', rt_card_d: 'Yeni Yıl 2027, Cuma, Doğum Günü ve Bayram kartları.',
+        rt_email_t: 'AI E-Posta & Dilekçe Yazıcı', rt_email_d: 'Kısa notları anında resmi e-postaya dönüştürün.',
+        open_tool: 'Aracı Aç →',
+        rel_apps_h2: '📱 Ajm Apps Android Uygulamaları', rel_apps_p: 'Google Play’de AI tarayıcı ve eğitim uygulamaları.',
+        ra_hw_d: 'Ödev tara, PDF çöz ve 3D kartlarla çalış.',
+        ra_ai_d: 'Görsel tarayıcı, PDF sohbet, AI görsel ve sesli arama.',
+        ra_pl_d: 'Bitkileri tanı, hastalıkları bul ve 8 tarım aracı kullan.',
+        btn_dl: 'İndir', btn_det: 'Detay',
+        faq_h2: 'Sıkça Sorulan Sorular', faq_p: 'Telefon kameranızdan stüdyo kalitesinde baskı.',
+        q1: 'Doğrudan telefon kamerasıyla çekim yapabilir miyim?',
+        a1: 'Evet! Kamerayı Aç’a dokunun ve ters selfie için Ayna Çevir’i kullanın.',
+        q2: 'Fotoğraflarım sunucuya yükleniyor mu?',
+        a2: 'Hayır! Tüm işlemler %100 tarayıcınızda yerel yapılır.',
+        q3: 'Fotoğrafçıya ne söylemeliyim?',
+        a3: '4×6 parlak kağıda %100 (kırpmadan) veya A4 Gerçek Boyut baskı isteyin.'
+      },
+      id: {
+        pill: '📸 Kamera Langsung + Galeri • 300 DPI • 100% Privat',
+        h1_a: 'Studio', h1_b: 'Lembar Pas Foto',
+        subtitle: 'Ambil langsung dari kamera HP atau galeri — buat lembar 4×6 (6 atau 8 foto) dan A4 (20/25/30 foto) siap cetak!',
+        step1: 'Ambil dari Kamera atau Pilih Foto',
+        btn_cam: 'Buka Kamera', btn_gal: 'Pilih Galeri',
+        src_note: 'Tips: Berdiri di depan dinding putih/biru muda dengan cahaya terang. Foto tidak pernah diunggah!',
+        step2: 'Potong, Putar & Filter Studio',
+        btn_rot_l: '↺ -90°', btn_rot_r: '↻ +90°', btn_flip: '⇄ Balik Cermin', btn_reset: '🔄 Reset',
+        lbl_filter: 'Filter Studio 1-Ketuk:',
+        f_nat: 'Natural', f_bri: 'Terang Studio', f_cri: 'Tajam', f_war: 'Hangat', f_bw: 'Hitam Putih',
+        lbl_zoom: 'Zoom', lbl_x: 'Kiri / Kanan', lbl_y: 'Atas / Bawah', lbl_bri: 'Kecerahan', lbl_con: 'Kontras',
+        lbl_bg: 'Warna Latar:',
+        bg_sky: 'Biru Langit', bg_wh: 'Putih', bg_visa: 'Biru Visa', bg_grey: 'Abu Lembut',
+        step3: 'Ukuran Pas Foto & Lembar Cetak',
+        lbl_size: 'Ukuran Foto:', lbl_sheet: 'Tata Letak:',
+        sz_pk: '35 × 45 mm (Standar / Visa)', sz_us: '2 × 2 inci (US / Kotak)',
+        sz_ex: '1.5 × 2 inci (Sekolah / Ujian)', sz_cn: '33 × 48 mm (Resmi)',
+        sh_8: '4×6 inci — 8 Foto (4×2)', sh_6: '4×6 inci — 6 Foto (3×2)',
+        sh_20: 'A4 — 20 Foto (4×5)', sh_25: 'A4 — 25 Foto (5×5)', sh_30: 'A4 — 30 Foto (5×6)',
+        lbl_cut: 'Garis Potong:', cut_d: 'Garis Putus-putus', cut_s: 'Garis Tipis', cut_n: 'Tanpa Garis',
+        lbl_stamp: 'Label Nama / Tanggal (Opsional):',
+        chk_guide: 'Panduan Wajah & Mata (pratinjau)', chk_gap: 'Jarak Putih Ekstra',
+        prev1: '1. Pratinjau 1 Foto (Sejajarkan mata di garis biru)',
+        prev2: '2. Pratinjau Lembar Cetak (300 DPI)',
+        btn_dl_sheet: '⬇️ Unduh Lembar Cetak (JPG)', btn_dl_single: '👤 1 Foto JPG', btn_share: '💬 Kirim ke Percetakan',
+        rel_tools_h2: '🧰 Alat Web Gratis Terkait', rel_tools_p: 'Siapkan foto, PDF & dokumen lamaran kerja di satu tempat.',
+        rt_comp_t: 'Kompresor Foto 20KB / 50KB', rt_comp_d: 'Kecilkan pas foto di bawah 20KB untuk formulir online.',
+        rt_pdf_t: 'Konverter JPG ke PDF', rt_pdf_d: 'Gabungkan KTP & ijazah menjadi 1 PDF A4 rapi.',
+        rt_card_t: 'Pembuat Kartu Ucapan', rt_card_d: 'Desain kartu Tahun Baru 2027, ulang tahun & Idul Fitri.',
+        rt_email_t: 'Penulis Email & Surat AI', rt_email_d: 'Ubah pesan singkat jadi email formal profesional.',
+        open_tool: 'Buka Alat →',
+        rel_apps_h2: '📱 Aplikasi Android Ajm Apps', rel_apps_p: 'Pemindai AI & asisten belajar gratis di Google Play.',
+        ra_hw_d: 'Pindai PR, selesaikan PDF & belajar dengan flashcard 3D.',
+        ra_ai_d: 'Pemindai foto, chat PDF, gambar AI & panggilan suara.',
+        ra_pl_d: 'Kenali tanaman, cek penyakit daun & 8 alat tani.',
+        btn_dl: 'Unduh', btn_det: 'Detail',
+        faq_h2: 'Pertanyaan Umum', faq_p: 'Cetak pas foto tajam langsung dari kamera HP.',
+        q1: 'Bisakah foto langsung dari kamera HP?',
+        a1: 'Ya! Ketuk Buka Kamera dan gunakan Balik Cermin jika selfie terbalik.',
+        q2: 'Apakah foto saya diunggah ke server?',
+        a2: 'Tidak pernah! Semua diproses 100% lokal di browser Anda.',
+        q3: 'Apa yang harus dikatakan ke percetakan?',
+        a3: 'Cetak di kertas foto glossy 4×6 skala 100% tanpa potong (atau A4 ukuran asli).'
+      }
+    };
+
+    let curLang = localStorage.getItem('ajm_lang') || 'en';
+    function applyPageLang(code) {
+      curLang = PAGE_I18N[code] ? code : 'en';
+      document.querySelectorAll('[data-pi18n]').forEach((el) => {
+        const k = el.getAttribute('data-pi18n');
+        if (PAGE_I18N[curLang][k]) el.textContent = PAGE_I18N[curLang][k];
+      });
+    }
+
+    const htmlLangObs = new MutationObserver(() => {
+      applyPageLang(document.documentElement.lang || 'en');
+    });
+    htmlLangObs.observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+    applyPageLang(curLang);
+
+    // ── PASSPORT STUDIO ENGINE ──
     const PHOTO_SIZES = {
       pk:   { w: 413, h: 531, label: '35×45 mm' },
       us:   { w: 600, h: 600, label: '2×2 inch' },
@@ -623,10 +1140,8 @@
 
     function renderSingle() {
       const p = PHOTO_SIZES[sizeSel.value];
-      singleCanvas.width = p.w;
-      singleCanvas.height = p.h;
+      singleCanvas.width = p.w; singleCanvas.height = p.h;
       const ctx = singleCanvas.getContext('2d');
-
       ctx.filter = 'none';
       ctx.fillStyle = bgFill;
       ctx.fillRect(0, 0, p.w, p.h);
@@ -634,8 +1149,7 @@
       if (!userImg) {
         ctx.fillStyle = '#475569';
         ctx.font = 'bold 28px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
-        ctx.textAlign = 'center';
-        ctx.textBaseline = 'middle';
+        ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
         ctx.fillText('Camera / Gallery', p.w / 2, p.h / 2 - 18);
         ctx.font = '500 22px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
         ctx.fillText(p.label, p.w / 2, p.h / 2 + 22);
@@ -645,20 +1159,15 @@
       const rotated90 = (rotDeg % 180) !== 0;
       const effW = rotated90 ? userImg.naturalHeight : userImg.naturalWidth;
       const effH = rotated90 ? userImg.naturalWidth : userImg.naturalHeight;
-
       const zoom = parseFloat(rZoom.value);
       const offX = (parseFloat(rX.value) / 100) * (p.w * 0.45);
       const offY = (parseFloat(rY.value) / 100) * (p.h * 0.45);
-      const baseScale = Math.max(p.w / effW, p.h / effH);
-      const scale = baseScale * zoom;
-
+      const scale = Math.max(p.w / effW, p.h / effH) * zoom;
       const dw = userImg.naturalWidth * scale;
       const dh = userImg.naturalHeight * scale;
 
       ctx.save();
-      try {
-        ctx.filter = `brightness(${rBright.value}%) contrast(${rContrast.value}%) saturate(${curSat}%)`;
-      } catch (_) {}
+      try { ctx.filter = `brightness(${rBright.value}%) contrast(${rContrast.value}%) saturate(${curSat}%)`; } catch (_) {}
       ctx.translate(p.w / 2 + offX, p.h / 2 + offY);
       ctx.rotate((rotDeg * Math.PI) / 180);
       if (flipH) ctx.scale(-1, 1);
@@ -666,7 +1175,6 @@
       ctx.restore();
       ctx.filter = 'none';
 
-      // Optional small Name/Date strip at bottom
       const stamp = stampInput.value.trim();
       if (stamp) {
         const barH = Math.round(p.h * 0.11);
@@ -674,8 +1182,7 @@
         ctx.fillRect(0, p.h - barH, p.w, barH);
         ctx.fillStyle = '#0f172a';
         ctx.font = `bold ${Math.round(barH * 0.48)}px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
-        ctx.textAlign = 'center';
-        ctx.textBaseline = 'middle';
+        ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
         ctx.fillText(stamp, p.w / 2, p.h - barH / 2 + 1, p.w - 16);
       }
     }
@@ -683,8 +1190,7 @@
     function renderSheet() {
       const p = PHOTO_SIZES[sizeSel.value];
       const s = SHEETS[sheetSel.value];
-      sheetCanvas.width = s.w;
-      sheetCanvas.height = s.h;
+      sheetCanvas.width = s.w; sheetCanvas.height = s.h;
       sheetMeta.textContent = s.label;
 
       const ctx = sheetCanvas.getContext('2d');
@@ -710,7 +1216,6 @@
           const x = startX + c * (drawW + gap);
           const y = startY + r * (drawH + gap);
           ctx.drawImage(singleCanvas, x, y, drawW, drawH);
-
           if (cutMode !== 'none') {
             ctx.save();
             ctx.strokeStyle = cutMode === 'dashed' ? '#64748b' : '#94a3b8';
@@ -723,11 +1228,7 @@
       }
     }
 
-    function renderAll() {
-      updateLabels();
-      renderSingle();
-      renderSheet();
-    }
+    function renderAll() { updateLabels(); renderSingle(); renderSheet(); }
 
     function handleImageFile(file) {
       if (!file || !file.type.startsWith('image/')) return;
@@ -735,13 +1236,9 @@
       userUrl = URL.createObjectURL(file);
       const img = new Image();
       img.onload = () => {
-        userImg = img;
-        rotDeg = 0;
-        flipH = false;
-        srcNote.textContent = `Loaded: ${file.name || 'Camera Photo'} (${img.naturalWidth}×${img.naturalHeight} px) — Ready!`;
-        dlSheet.disabled = false;
-        dlSingle.disabled = false;
-        shareSheet.disabled = false;
+        userImg = img; rotDeg = 0; flipH = false;
+        srcNote.textContent = `${file.name || 'Camera Photo'} (${img.naturalWidth}×${img.naturalHeight} px)`;
+        dlSheet.disabled = false; dlSingle.disabled = false; shareSheet.disabled = false;
         renderAll();
       };
       img.src = userUrl;
@@ -749,28 +1246,15 @@
 
     btnCamera.addEventListener('click', () => inpCamera.click());
     btnGallery.addEventListener('click', () => inpGallery.click());
-    inpCamera.addEventListener('change', () => {
-      if (inpCamera.files && inpCamera.files[0]) handleImageFile(inpCamera.files[0]);
-      inpCamera.value = '';
-    });
-    inpGallery.addEventListener('change', () => {
-      if (inpGallery.files && inpGallery.files[0]) handleImageFile(inpGallery.files[0]);
-      inpGallery.value = '';
-    });
+    inpCamera.addEventListener('change', () => { if (inpCamera.files && inpCamera.files[0]) handleImageFile(inpCamera.files[0]); inpCamera.value = ''; });
+    inpGallery.addEventListener('change', () => { if (inpGallery.files && inpGallery.files[0]) handleImageFile(inpGallery.files[0]); inpGallery.value = ''; });
 
     btnRotL.addEventListener('click', () => { rotDeg = (rotDeg + 270) % 360; renderAll(); });
     btnRotR.addEventListener('click', () => { rotDeg = (rotDeg + 90) % 360; renderAll(); });
     btnFlip.addEventListener('click', () => { flipH = !flipH; renderAll(); });
-
     btnReset.addEventListener('click', () => {
-      rotDeg = 0;
-      flipH = false;
-      rZoom.value = '1';
-      rX.value = '0';
-      rY.value = '0';
-      rBright.value = '105';
-      rContrast.value = '104';
-      curSat = 100;
+      rotDeg = 0; flipH = false; rZoom.value = '1'; rX.value = '0'; rY.value = '0';
+      rBright.value = '105'; rContrast.value = '104'; curSat = 100;
       document.querySelectorAll('#filter-chips .pm-chip').forEach((c) => c.classList.toggle('active', c.dataset.f === 'natural'));
       renderAll();
     });
@@ -780,9 +1264,7 @@
         document.querySelectorAll('#filter-chips .pm-chip').forEach((x) => x.classList.remove('active'));
         c.classList.add('active');
         const f = FILTERS[c.dataset.f];
-        rBright.value = String(f.bright);
-        rContrast.value = String(f.contrast);
-        curSat = f.sat;
+        rBright.value = String(f.bright); rContrast.value = String(f.contrast); curSat = f.sat;
         renderAll();
       });
     });
@@ -790,8 +1272,7 @@
     document.querySelectorAll('#bg-swatches .bg-dot').forEach((b) => {
       b.addEventListener('click', () => {
         document.querySelectorAll('#bg-swatches .bg-dot').forEach((x) => x.classList.remove('active'));
-        b.classList.add('active');
-        bgFill = b.dataset.bg;
+        b.classList.add('active'); bgFill = b.dataset.bg;
         renderAll();
       });
     });
@@ -802,26 +1283,21 @@
     });
 
     dlSheet.addEventListener('click', () => {
-      if (!userImg) return;
-      renderAll();
+      if (!userImg) return; renderAll();
       const a = document.createElement('a');
       a.download = `ajm-passport-sheet-${sheetSel.value}.jpg`;
-      a.href = sheetCanvas.toDataURL('image/jpeg', 0.95);
-      a.click();
+      a.href = sheetCanvas.toDataURL('image/jpeg', 0.95); a.click();
     });
 
     dlSingle.addEventListener('click', () => {
-      if (!userImg) return;
-      renderSingle();
+      if (!userImg) return; renderSingle();
       const a = document.createElement('a');
       a.download = `ajm-passport-single-${sizeSel.value}.jpg`;
-      a.href = singleCanvas.toDataURL('image/jpeg', 0.95);
-      a.click();
+      a.href = singleCanvas.toDataURL('image/jpeg', 0.95); a.click();
     });
 
     shareSheet.addEventListener('click', async () => {
-      if (!userImg) return;
-      renderAll();
+      if (!userImg) return; renderAll();
       const msg = 'Passport Photo Print Sheet (300 DPI) — created free at https://ajmapps.github.io/passport-photo-maker.html';
       if (navigator.share && sheetCanvas.toBlob) {
         sheetCanvas.toBlob(async (blob) => {
