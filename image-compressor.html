@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Compress Image to 20KB, 50KB &amp; 100KB Online Free (JPG) | Ajm Apps</title>
-  <meta name="description" content="Free online image compressor to reduce photo size to exact 20KB, 30KB, 50KB, or 100KB JPG. Perfect for FPSC, PPSC, NTS, MDCAT, NADRA, passport, and university admission portals. 100% private — works inside your browser." />
-  <meta name="keywords" content="compress image to 20kb, reduce photo size to 50kb online, fpsc photo size reducer, ppsc nts image compressor, mdcat photo 20kb, compress jpg to 100kb free, passport photo size reducer Pakistan, ajm apps" />
+  <title>Smart Image Compressor — 20KB, 50KB, 100KB JPG/WebP + Batch &amp; Camera | Ajm Apps</title>
+  <meta name="description" content="Compress single or multiple photos to exact 20KB, 30KB, 50KB, or 100KB JPG/WebP free online. Direct camera scan, rotate, B&amp;W CNIC/document boost, Before/After preview &amp; passport resize. 100% private — works inside your browser." />
+  <meta name="keywords" content="compress image to 20kb online, reduce photo size 50kb fpsc ppsc nts, mdcat photo compressor, batch image compressor free, jpg to webp compressor mobile, cnic photo size reducer bw scan, passport 413x531 resize, ajm apps" />
   <meta name="author" content="Ajm Apps &amp; Tech With Waqar" />
   <link rel="canonical" href="https://ajmapps.github.io/image-compressor.html" />
 
@@ -13,12 +13,12 @@
   <link rel="apple-touch-icon" href="icons/logo.png" />
 
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Free Photo Size Reducer — Compress Image to 20KB / 50KB / 100KB" />
-  <meta property="og:description" content="Instantly reduce mobile photos for FPSC, PPSC, NTS, MDCAT, and admission portals. 100% private — your photo never leaves your phone." />
+  <meta property="og:title" content="Smart Image Compressor Studio — 20KB / 50KB / Batch JPG &amp; WebP" />
+  <meta property="og:description" content="Camera capture, batch compression, B&amp;W document scan boost, rotate &amp; Before/After compare — 100% private &amp; free!" />
   <meta property="og:url" content="https://ajmapps.github.io/image-compressor.html" />
   <meta property="og:image" content="https://ajmapps.github.io/icons/logo.png" />
 
-  <!-- Instant Theme Follow Script (Prevents Flash) -->
+  <!-- Instant Theme Follow Script -->
   <script>
     const savedTheme = localStorage.getItem('ajm_theme');
     if (savedTheme === 'light') {
@@ -30,243 +30,298 @@
 
   <link rel="stylesheet" href="style.css" />
 
+  <!-- High-Contrast Self-Contained Dark & Light Tokens -->
   <style>
+    :root {
+      --ic-card: #0c1b14;
+      --ic-soft: #13281e;
+      --ic-border: rgba(255, 255, 255, 0.14);
+      --ic-heading: #f8fafc;
+      --ic-text: #dce8e2;
+      --ic-muted: #a6bfb3;
+      --ic-input-bg: #08130e;
+      --ic-input-text: #f8fafc;
+      --ic-chip-bg: #162e23;
+      --ic-chip-text: #e2f1ea;
+      --ic-accent: #2ecc71;
+      --ic-accent-text: #04140b;
+      --ic-badge-bg: rgba(46, 204, 113, 0.18);
+      --ic-badge-text: #86efac;
+      --ic-drop-bg: rgba(46, 204, 113, 0.06);
+      --ic-drop-border: rgba(46, 204, 113, 0.45);
+      --ic-info-bg: rgba(56, 189, 248, 0.14);
+      --ic-info-text: #7dd3fc;
+      --ic-warn-bg: rgba(244, 180, 0, 0.16);
+      --ic-warn-text: #fde047;
+      --ic-shadow: 0 18px 42px rgba(0, 0, 0, 0.34);
+    }
+    @media (prefers-color-scheme: light) {
+      :root:not([data-theme="dark"]) {
+        --ic-card: #ffffff;
+        --ic-soft: #f1f5f9;
+        --ic-border: #cbd5e1;
+        --ic-heading: #0f172a;
+        --ic-text: #1e293b;
+        --ic-muted: #475569;
+        --ic-input-bg: #f8fafc;
+        --ic-input-text: #0f172a;
+        --ic-chip-bg: #f1f5f9;
+        --ic-chip-text: #0f172a;
+        --ic-accent: #15803d;
+        --ic-accent-text: #ffffff;
+        --ic-badge-bg: #dcfce7;
+        --ic-badge-text: #166534;
+        --ic-drop-bg: #f0fdf4;
+        --ic-drop-border: #4ade80;
+        --ic-info-bg: #e0f2fe;
+        --ic-info-text: #075985;
+        --ic-warn-bg: #fef3c7;
+        --ic-warn-text: #92400e;
+        --ic-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      }
+    }
+    :root[data-theme="light"] {
+      --ic-card: #ffffff;
+      --ic-soft: #f1f5f9;
+      --ic-border: #cbd5e1;
+      --ic-heading: #0f172a;
+      --ic-text: #1e293b;
+      --ic-muted: #475569;
+      --ic-input-bg: #f8fafc;
+      --ic-input-text: #0f172a;
+      --ic-chip-bg: #f1f5f9;
+      --ic-chip-text: #0f172a;
+      --ic-accent: #15803d;
+      --ic-accent-text: #ffffff;
+      --ic-badge-bg: #dcfce7;
+      --ic-badge-text: #166534;
+      --ic-drop-bg: #f0fdf4;
+      --ic-drop-border: #4ade80;
+      --ic-info-bg: #e0f2fe;
+      --ic-info-text: #075985;
+      --ic-warn-bg: #fef3c7;
+      --ic-warn-text: #92400e;
+      --ic-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+    }
+
     .brand-mark { overflow: hidden; padding: 0; }
     .brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
 
-    .tool-hero { padding: 38px 0 24px; text-align: center; }
+    .ic-hero { padding: 34px 0 24px; text-align: center; }
+    .ic-hero h1 { font-size: clamp(1.7rem, 4.2vw, 2.55rem); margin: 10px 0 10px; line-height: 1.2; color: var(--ic-heading); }
+    .ic-hero > p { color: var(--ic-muted); max-width: 680px; margin: 0 auto 14px; font-size: 0.96rem; }
 
-    .tool-box {
-      max-width: 760px;
+    .ic-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: var(--ic-badge-bg); color: var(--ic-badge-text);
+      border: 1px solid var(--ic-border);
+      font-size: 0.8rem; font-weight: 700;
+    }
+
+    .portal-strip {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 6px;
+      margin-bottom: 22px;
+    }
+    .portal-tag {
+      padding: 4px 10px; border-radius: 999px;
+      background: var(--ic-soft); border: 1px solid var(--ic-border);
+      color: var(--ic-muted); font-size: 0.75rem; font-weight: 700;
+    }
+
+    .ic-box {
+      max-width: 880px;
       margin: 0 auto;
-      background: var(--surface);
-      border: 1px solid var(--border);
+      background: var(--ic-card);
+      border: 1px solid var(--ic-border);
       border-radius: 24px;
-      padding: 26px 20px;
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.22);
+      padding: 24px 20px;
+      box-shadow: var(--ic-shadow);
       text-align: left;
     }
 
-    :root[data-theme="light"] .tool-box {
-      background: #ffffff;
-      border-color: rgba(15, 23, 42, 0.1);
-      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    .step-title {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 0.92rem; font-weight: 800; color: var(--ic-heading);
+      margin: 18px 0 9px;
+    }
+    .step-title:first-child { margin-top: 0; }
+    .step-num {
+      width: 24px; height: 24px; border-radius: 50%;
+      background: var(--ic-accent); color: var(--ic-accent-text);
+      display: grid; place-items: center; font-size: 0.78rem; font-weight: 900;
+      flex-shrink: 0;
     }
 
-    .privacy-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: rgba(46, 204, 113, 0.13);
-      border: 1px solid rgba(46, 204, 113, 0.35);
-      color: #86efac;
-      font-size: 0.78rem;
-      font-weight: 700;
-      margin-bottom: 16px;
-    }
-    :root[data-theme="light"] .privacy-pill {
-      background: #dcfce7;
-      color: #15803d;
-      border-color: #bbf7d0;
-    }
-
-    .dropzone {
-      border: 2px dashed rgba(46, 204, 113, 0.45);
+    /* Camera + Batch Gallery Dropzone */
+    .source-box {
+      border: 2px dashed var(--ic-drop-border);
+      background: var(--ic-drop-bg);
       border-radius: 18px;
-      padding: 30px 18px;
+      padding: 16px;
       text-align: center;
-      cursor: pointer;
-      background: rgba(46, 204, 113, 0.05);
-      transition: all 0.2s ease;
+      transition: transform 0.15s ease;
     }
-    .dropzone:hover, .dropzone.dragover {
-      border-color: var(--green);
-      background: rgba(46, 204, 113, 0.12);
+    .source-box.dragover { transform: scale(1.01); }
+    .source-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .src-btn {
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px;
+      padding: 14px 10px; border-radius: 14px; border: none;
+      font-size: 0.88rem; font-weight: 800; cursor: pointer;
     }
-    :root[data-theme="light"] .dropzone {
-      background: #f0fdf4;
-      border-color: #86efac;
+    .src-btn .ico { font-size: 1.5rem; line-height: 1; }
+    .src-cam { background: linear-gradient(135deg, #0ea5e9, #2563eb); color: #ffffff; box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25); }
+    .src-gal { background: linear-gradient(135deg, #22c55e, #0d9488); color: #04140b; box-shadow: 0 8px 20px rgba(34, 197, 94, 0.22); }
+    .src-note { font-size: 0.78rem; color: var(--ic-muted); margin-top: 10px; }
+
+    /* Mode Segmented Switch */
+    .mode-switch {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+      background: var(--ic-soft); padding: 5px; border-radius: 14px;
+      border: 1px solid var(--ic-border);
     }
-    .dropzone strong {
-      display: block;
-      font-size: 1.05rem;
-      color: var(--text);
-      margin-top: 8px;
+    .mode-tab {
+      padding: 9px 10px; border-radius: 10px; border: none;
+      background: transparent; color: var(--ic-muted);
+      font-size: 0.84rem; font-weight: 800; cursor: pointer;
     }
-    .dropzone span {
-      font-size: 0.84rem;
-      color: var(--muted);
+    .mode-tab.active {
+      background: var(--ic-accent); color: var(--ic-accent-text);
     }
 
-    .presets-label {
-      font-size: 0.86rem;
-      font-weight: 700;
-      color: var(--text);
-      margin: 20px 0 8px;
+    .preset-row { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; align-items: center; }
+    .p-chip {
+      padding: 7px 13px; border-radius: 999px;
+      border: 1px solid var(--ic-border);
+      background: var(--ic-chip-bg); color: var(--ic-chip-text);
+      font-size: 0.82rem; font-weight: 700; cursor: pointer;
+    }
+    .p-chip.active { background: var(--ic-accent); color: var(--ic-accent-text); border-color: var(--ic-accent); }
+
+    .ic-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 12px; }
+    .ic-row-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 10px; }
+    .ic-label {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 0.81rem; font-weight: 700; color: var(--ic-heading); margin-bottom: 5px;
+    }
+    .ic-label span { color: var(--ic-muted); font-size: 0.76rem; }
+    .ic-input, .ic-select {
+      width: 100%; padding: 10px 12px; border-radius: 12px;
+      border: 1px solid var(--ic-border);
+      background: var(--ic-input-bg); color: var(--ic-input-text);
+      font-size: 0.9rem; outline: none;
+    }
+    .ic-range { width: 100%; accent-color: var(--ic-accent); cursor: pointer; }
+
+    .toggles-box {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px;
+      margin-top: 12px; padding: 12px; border-radius: 14px;
+      background: var(--ic-soft); border: 1px solid var(--ic-border);
+    }
+    .ic-check {
+      display: flex; align-items: center; gap: 7px;
+      font-size: 0.8rem; font-weight: 600; color: var(--ic-text); cursor: pointer;
+    }
+    .ic-check input { accent-color: #22c55e; width: 15px; height: 15px; }
+
+    .rot-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px; }
+    .ic-btn-sec {
+      padding: 10px 12px; border-radius: 12px;
+      border: 1px solid var(--ic-border);
+      background: var(--ic-soft); color: var(--ic-heading);
+      font-size: 0.83rem; font-weight: 700; cursor: pointer;
+      text-decoration: none; text-align: center;
+    }
+    .ic-btn-main {
+      width: 100%; margin-top: 14px; padding: 14px 20px;
+      border-radius: 14px; border: none;
+      background: linear-gradient(135deg, #2ecc71, #16a34a);
+      color: #04140b; font-size: 0.97rem; font-weight: 800; cursor: pointer;
+      box-shadow: 0 8px 22px rgba(46, 204, 113, 0.28);
+    }
+    .ic-btn-main:disabled { opacity: 0.55; cursor: not-allowed; }
+
+    .ic-status {
+      display: none; margin-top: 14px; padding: 11px 14px; border-radius: 12px;
+      background: var(--ic-info-bg); color: var(--ic-info-text);
+      font-size: 0.86rem; font-weight: 700;
+    }
+    .ic-status.warn { background: var(--ic-warn-bg); color: var(--ic-warn-text); }
+
+    /* Results Area */
+    .ic-results {
+      display: none; margin-top: 22px; padding-top: 18px;
+      border-top: 1px solid var(--ic-border);
+    }
+    .batch-bar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 10px; padding: 12px 14px; border-radius: 14px;
+      background: var(--ic-soft); border: 1px solid var(--ic-border);
+      margin-bottom: 14px;
+    }
+    .batch-bar strong { color: var(--ic-heading); font-size: 0.92rem; }
+    .save-pill {
+      display: inline-block; padding: 4px 10px; border-radius: 999px;
+      background: var(--ic-badge-bg); color: var(--ic-badge-text);
+      font-size: 0.78rem; font-weight: 800;
     }
 
-    .presets {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      align-items: center;
+    .res-card {
+      background: var(--ic-soft); border: 1px solid var(--ic-border);
+      border-radius: 18px; padding: 14px; margin-bottom: 12px;
+    }
+    .res-top {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 8px; margin-bottom: 10px;
+    }
+    .res-name { font-size: 0.88rem; font-weight: 800; color: var(--ic-heading); word-break: break-all; }
+    .res-stats {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 12px;
+    }
+    .r-stat {
+      background: var(--ic-card); border: 1px solid var(--ic-border);
+      border-radius: 11px; padding: 8px; text-align: center;
+    }
+    .r-stat small { display: block; font-size: 0.72rem; color: var(--ic-muted); }
+    .r-stat strong { font-size: 0.94rem; color: var(--ic-heading); }
+    .r-stat.good strong { color: var(--ic-accent); }
+
+    .cmp-pair {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px;
+    }
+    .cmp-box {
+      background: var(--ic-card); border: 1px solid var(--ic-border);
+      border-radius: 12px; padding: 8px; text-align: center;
+    }
+    .cmp-box span {
+      display: block; font-size: 0.72rem; font-weight: 700;
+      color: var(--ic-muted); margin-bottom: 6px;
+    }
+    .cmp-box img {
+      max-width: 100%; max-height: 200px; border-radius: 8px; display: inline-block;
     }
 
-    .preset-btn {
-      padding: 8px 14px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: rgba(255, 255, 255, 0.05);
-      color: var(--text);
-      font-size: 0.86rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.18s ease;
-    }
-    .preset-btn.active {
-      background: var(--green);
-      color: #04140b;
-      border-color: var(--green);
-    }
-    :root[data-theme="light"] .preset-btn {
-      background: #f1f5f9;
-      color: #0f172a;
-      border-color: #cbd5e1;
-    }
-    :root[data-theme="light"] .preset-btn.active {
-      background: #16a34a;
-      color: #ffffff;
-      border-color: #16a34a;
+    .res-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .res-dl {
+      flex: 1; min-width: 160px; padding: 10px 14px; border-radius: 11px;
+      background: var(--ic-accent); color: var(--ic-accent-text);
+      font-size: 0.85rem; font-weight: 800; text-decoration: none; text-align: center;
     }
 
-    .custom-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 12px;
-      align-items: center;
+    .ic-promo {
+      margin-top: 20px; background: var(--ic-soft); border: 1px solid var(--ic-border);
+      border-radius: 18px; padding: 16px;
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
     }
-    .kb-input {
-      width: 130px;
-      padding: 10px 12px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      background: rgba(255, 255, 255, 0.06);
-      color: var(--text);
-      font-size: 0.94rem;
-      font-weight: 700;
-      outline: none;
-    }
-    :root[data-theme="light"] .kb-input {
-      background: #f8fafc;
-      color: #0f172a;
-      border-color: #cbd5e1;
-    }
+    .ic-promo h3 { color: var(--ic-heading); font-size: 1rem; margin-bottom: 3px; }
+    .ic-promo p { color: var(--ic-muted); font-size: 0.84rem; margin: 0; }
 
-    .portal-chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      justify-content: center;
-      margin-bottom: 22px;
-    }
+    .ic-faq h2 { color: var(--ic-heading); }
+    .ic-faq p { color: var(--ic-muted); }
 
-    .status-msg {
-      display: none;
-      margin-top: 14px;
-      padding: 11px 14px;
-      border-radius: 12px;
-      font-size: 0.88rem;
-      font-weight: 600;
-      background: rgba(56, 189, 248, 0.14);
-      border: 1px solid rgba(56, 189, 248, 0.32);
-      color: #7dd3fc;
-    }
-    :root[data-theme="light"] .status-msg {
-      background: #e0f2fe;
-      color: #0369a1;
-      border-color: #bae6fd;
-    }
-
-    .result-box {
-      display: none;
-      margin-top: 24px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border);
-    }
-
-    .stats-pair {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
-      margin-bottom: 18px;
-    }
-    .mini-stat {
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 12px 10px;
-      text-align: center;
-    }
-    :root[data-theme="light"] .mini-stat {
-      background: #f8fafc;
-      border-color: #e2e8f0;
-    }
-    .mini-stat small {
-      display: block;
-      font-size: 0.74rem;
-      color: var(--muted);
-    }
-    .mini-stat strong {
-      font-size: 1.05rem;
-      color: var(--text);
-    }
-    .mini-stat.success strong {
-      color: var(--green);
-    }
-
-    .preview-wrap {
-      border-radius: 16px;
-      overflow: hidden;
-      border: 1px solid var(--border);
-      background: #0b1410;
-      text-align: center;
-      margin-bottom: 16px;
-      padding: 10px;
-    }
-    :root[data-theme="light"] .preview-wrap {
-      background: #f1f5f9;
-    }
-    .preview-wrap img {
-      max-width: 100%;
-      max-height: 360px;
-      border-radius: 10px;
-      display: inline-block;
-    }
-
-    .promo-card {
-      margin-top: 26px;
-      background: linear-gradient(135deg, rgba(46, 204, 113, 0.14), rgba(244, 180, 0, 0.10));
-      border: 1px solid rgba(46, 204, 113, 0.32);
-      border-radius: 18px;
-      padding: 20px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 14px;
-    }
-    :root[data-theme="light"] .promo-card {
-      background: linear-gradient(135deg, #f0fdf4, #fffbeb);
-      border-color: #86efac;
-    }
-    .promo-card h3 { font-size: 1.08rem; color: var(--text); margin-bottom: 4px; }
-    .promo-card p { font-size: 0.86rem; color: var(--muted); margin: 0; max-width: 440px; }
-
-    @media (max-width: 520px) {
-      .stats-pair { grid-template-columns: 1fr; }
+    @media (max-width: 640px) {
+      .ic-row, .ic-row-2, .source-btns, .toggles-box, .res-stats, .cmp-pair { grid-template-columns: 1fr; }
+      .rot-row { grid-template-columns: repeat(3, 1fr); }
     }
   </style>
 
@@ -274,152 +329,185 @@
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "name": "Free 20KB / 50KB Image Compressor",
+    "name": "Smart Image Compressor (20KB, 50KB, Batch JPG/WebP & Camera Scan)",
     "url": "https://ajmapps.github.io/image-compressor.html",
     "applicationCategory": "UtilityApplication",
     "operatingSystem": "All",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Ajm Apps",
-      "url": "https://ajmapps.github.io/"
-    }
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "publisher": { "@type": "Organization", "name": "Ajm Apps", "url": "https://ajmapps.github.io/" }
   }
   </script>
-  <script src="lang.js"></script>
 </head>
 <body>
 
-  <!-- Clean Mobile-Safe Header (Direct Back Button Outside nav-links) -->
   <header>
     <div class="container nav">
       <a class="brand" href="https://ajmapps.github.io/">
         <span class="brand-mark"><img src="icons/logo.png" alt="Ajm Apps Logo" onerror="this.parentNode.innerHTML='A'" /></span>
         <div>Ajm <span>Apps</span></div>
       </a>
-
-      <a class="btn" href="https://ajmapps.github.io/" style="padding: 6px 14px; font-size: 0.82rem; background: var(--surface); border: 1px solid var(--border); color: var(--text);">
+      <a class="btn" href="https://ajmapps.github.io/" data-i18n="back_home" style="padding: 6px 14px; font-size: 0.82rem; background: var(--ic-soft); border: 1px solid var(--ic-border); color: var(--ic-heading);">
         ← Back to Home
       </a>
     </div>
   </header>
 
   <main class="container">
-    <section class="tool-hero">
-      <span class="badge badge-star">&#x26A1; Free JPG Photo Size Reducer &bull; No Upload</span>
-      <h1 style="font-size: clamp(1.75rem, 4.2vw, 2.6rem); margin: 10px 0 10px; line-height: 1.2;">
-        Compress Photo to <span class="grad-text">20KB, 50KB or 100KB</span>
-      </h1>
-      <p style="color: var(--muted); max-width: 640px; margin: 0 auto 14px; font-size: 0.96rem;">
-        Reduce large mobile camera photos into clean, portal-ready <strong>JPG</strong> files in 1 second — built for students &amp; job applicants.
-      </p>
+    <section class="ic-hero">
+      <span class="ic-pill">&#x1F512; 100% Private &bull; Camera + Batch &bull; Zero Upload</span>
+      <h1>Smart <span class="grad-text">Image Compressor Studio</span></h1>
+      <p>Shrink camera photos or batch documents to exact <strong>20KB, 50KB, or 100KB</strong> in <strong>JPG / WebP / PNG</strong> — with <strong>B&amp;W CNIC scan boost</strong>, rotate &amp; Before/After preview!</p>
 
-      <div class="portal-chips">
-        <span class="chip">FPSC</span>
-        <span class="chip">PPSC</span>
-        <span class="chip">NTS</span>
-        <span class="chip">MDCAT</span>
-        <span class="chip">NADRA / Passport</span>
-        <span class="chip">University Admissions</span>
+      <div class="portal-strip">
+        <span class="portal-tag">FPSC</span>
+        <span class="portal-tag">PPSC</span>
+        <span class="portal-tag">NTS</span>
+        <span class="portal-tag">MDCAT</span>
+        <span class="portal-tag">NADRA / CNIC</span>
+        <span class="portal-tag">Passport 413×531</span>
       </div>
 
-      <div class="tool-box">
-        <div class="privacy-pill">&#x1F512; 100% Private — Your photo NEVER leaves your phone!</div>
+      <div class="ic-box">
+        <!-- Step 1: Camera or Multi-Photo Gallery -->
+        <div class="step-title"><span class="step-num">1</span> Capture or Pick 1 / Multiple Photos</div>
+        <input type="file" id="inp-cam" accept="image/*" capture="environment" style="display: none;" />
+        <input type="file" id="inp-gal" accept="image/*" multiple style="display: none;" />
 
-        <!-- Hidden file input -->
-        <input type="file" id="file-input" accept="image/*" style="display: none;" />
-
-        <div class="dropzone" id="dropzone" role="button" tabindex="0" aria-label="Choose photo to compress">
-          <div style="font-size: 2.2rem;">&#x1F4F7;</div>
-          <strong id="drop-title">Tap to Select Photo from Gallery</strong>
-          <span id="drop-sub">Supports JPG, PNG, WebP (Converts automatically to clean .JPG)</span>
+        <div class="source-box" id="dropzone">
+          <div class="source-btns">
+            <button type="button" id="btn-cam" class="src-btn src-cam">
+              <span class="ico">&#x1F4F8;</span>
+              <span>Open Camera (Scan)</span>
+            </button>
+            <button type="button" id="btn-gal" class="src-btn src-gal">
+              <span class="ico">&#x1F5BC;&#xFE0F;</span>
+              <span>Pick Gallery (Batch OK)</span>
+            </button>
+          </div>
+          <div class="src-note" id="src-note">Supports JPG, PNG, WebP &bull; Select multiple photos for batch compression &bull; Never uploaded!</div>
         </div>
 
-        <div class="presets-label">Select Target File Size:</div>
-        <div class="presets" id="presets">
-          <button type="button" class="preset-btn active" data-kb="20">20 KB</button>
-          <button type="button" class="preset-btn" data-kb="30">30 KB</button>
-          <button type="button" class="preset-btn" data-kb="50">50 KB</button>
-          <button type="button" class="preset-btn" data-kb="100">100 KB</button>
-          <button type="button" class="preset-btn" data-kb="200">200 KB</button>
+        <!-- Step 2: Compression Mode & Target -->
+        <div class="step-title"><span class="step-num">2</span> Compression Target &amp; Format</div>
+
+        <div class="mode-switch" role="tablist">
+          <button type="button" class="mode-tab active" data-cmode="target">&#x1F3AF; Exact Target KB</button>
+          <button type="button" class="mode-tab" data-cmode="manual">&#x2699;&#xFE0F; Manual Quality %</button>
         </div>
 
-        <div class="custom-row">
-          <label for="custom-kb" style="font-size: 0.86rem; color: var(--muted); font-weight: 600;">Custom KB:</label>
-          <input type="number" id="custom-kb" class="kb-input" min="5" max="2000" value="20" aria-label="Target size in KB" />
-          <button type="button" id="compress-btn" class="btn btn-primary" style="flex: 1; min-width: 180px;">Compress Photo Now</button>
+        <div id="panel-target">
+          <div class="preset-row" id="presets">
+            <button type="button" class="p-chip active" data-kb="20">20 KB</button>
+            <button type="button" class="p-chip" data-kb="30">30 KB</button>
+            <button type="button" class="p-chip" data-kb="50">50 KB</button>
+            <button type="button" class="p-chip" data-kb="100">100 KB</button>
+            <button type="button" class="p-chip" data-kb="200">200 KB</button>
+            <button type="button" class="p-chip" data-kb="500">500 KB</button>
+          </div>
+          <div class="ic-row-2">
+            <div>
+              <label class="ic-label" for="custom-kb">Custom Target (KB):</label>
+              <input type="number" id="custom-kb" class="ic-input" min="5" max="5000" value="20" />
+            </div>
+            <div>
+              <label class="ic-label" for="opt-format">Output Format:</label>
+              <select id="opt-format" class="ic-select">
+                <option value="image/jpeg" selected>JPG (Best for Govt Portals)</option>
+                <option value="image/webp">WebP (Smallest Web Size)</option>
+                <option value="image/png">PNG (Lossless / Graphics)</option>
+              </select>
+            </div>
+          </div>
         </div>
 
-        <div id="status-msg" class="status-msg"></div>
-
-        <!-- Output Preview & Download -->
-        <div id="result-box" class="result-box">
-          <div class="stats-pair">
-            <div class="mini-stat">
-              <small>Original Size</small>
-              <strong id="orig-size">—</strong>
-            </div>
-            <div class="mini-stat success">
-              <small>New Compressed Size</small>
-              <strong id="new-size">—</strong>
-            </div>
-            <div class="mini-stat">
-              <small>Output Dimensions</small>
-              <strong id="new-dims">—</strong>
-            </div>
+        <div id="panel-manual" style="display: none; margin-top: 10px;">
+          <label class="ic-label" for="r-quality">Compression Quality <span id="v-quality">75%</span></label>
+          <input type="range" id="r-quality" class="ic-range" min="10" max="95" step="1" value="75" />
+          <div style="margin-top: 8px;">
+            <label class="ic-label" for="opt-format-m">Output Format:</label>
+            <select id="opt-format-m" class="ic-select">
+              <option value="image/jpeg" selected>JPG (Standard)</option>
+              <option value="image/webp">WebP (Smallest)</option>
+              <option value="image/png">PNG (Lossless)</option>
+            </select>
           </div>
+        </div>
 
-          <div class="preview-wrap">
-            <img id="preview-img" src="" alt="Compressed photo preview" />
-          </div>
+        <!-- Step 3: Smart Resize, Rotate & Document Boost -->
+        <div class="step-title"><span class="step-num">3</span> Resize, Rotate &amp; Smart Scan Options</div>
 
-          <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-            <a id="download-btn" class="btn btn-primary" href="#" download="ajm-compressed.jpg" style="flex: 1; min-width: 200px;">&#x2B07;&#xFE0F; Download Compressed JPG</a>
-            <button type="button" id="reset-btn" class="btn btn-outline">Choose Another Photo</button>
+        <div>
+          <label class="ic-label" for="opt-resize">Resize Dimensions:</label>
+          <select id="opt-resize" class="ic-select">
+            <option value="auto" selected>Auto Smart Fit (Sharpest under KB)</option>
+            <option value="orig">Keep Original Size</option>
+            <option value="1200">Max 1200 px (Documents / Degrees)</option>
+            <option value="800">Max 800 px (Web / Portal)</option>
+            <option value="600">Max 600 px (Small Thumbnail)</option>
+            <option value="passport">Exact Passport 413×531 px (35×45mm)</option>
+          </select>
+        </div>
+
+        <div class="rot-row">
+          <button type="button" id="btn-rot-l" class="ic-btn-sec">&#x21BA; Rotate -90°</button>
+          <button type="button" id="btn-rot-r" class="ic-btn-sec">&#x21BB; Rotate +90°</button>
+          <button type="button" id="btn-clear" class="ic-btn-sec">&#x1F5D1;&#xFE0F; Clear</button>
+        </div>
+
+        <div class="toggles-box">
+          <label class="ic-check"><input type="checkbox" id="chk-bw" /><span>&#x1F4C4; B&amp;W CNIC / Doc Scan Boost</span></label>
+          <label class="ic-check"><input type="checkbox" id="chk-white" checked /><span>&#x2B1C; White Background for PNG</span></label>
+          <label class="ic-check"><input type="checkbox" id="chk-compare" checked /><span>&#x1F50D; Show Before / After Preview</span></label>
+          <label class="ic-check"><input type="checkbox" id="chk-auto" checked /><span>&#x26A1; Auto-Compress on Pick</span></label>
+        </div>
+
+        <button type="button" id="compress-btn" class="ic-btn-main">&#x1F5DC;&#xFE0F; Compress Photo(s) Now</button>
+
+        <div id="ic-status" class="ic-status"></div>
+
+        <!-- Results List -->
+        <div id="ic-results" class="ic-results">
+          <div class="batch-bar">
+            <div>
+              <strong id="batch-summary">0 photo(s) compressed</strong>
+              <span class="save-pill" id="batch-saved">-0%</span>
+            </div>
+            <button type="button" id="dl-all-btn" class="ic-btn-sec" style="display: none;">&#x2B07;&#xFE0F; Download All</button>
           </div>
+          <div id="results-list"></div>
         </div>
 
         <!-- Cross-Promotion -->
-        <div class="promo-card">
+        <div class="ic-promo">
           <div>
-            <h3>Need Help With Exams or Resumes?</h3>
-            <p>Try <strong>HW Buddy: AI Homework Helper</strong> or build your future skills with 26 free tutorials on <strong>Tech With Waqar</strong>.</p>
+            <h3>Applying for Jobs, Exams or Passports?</h3>
+            <p>Make <strong>4×6 printable passport sheets</strong> or merge documents into <strong>1 clean A4 PDF</strong> free!</p>
           </div>
           <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-            <a class="btn btn-primary" href="apps/hw-buddy.html" style="padding: 9px 14px; font-size: 0.84rem;">HW Buddy App</a>
-            <a class="btn btn-outline" href="courses.html" style="padding: 9px 14px; font-size: 0.84rem;">Free Courses</a>
+            <a class="ic-btn-sec" href="passport-photo-maker.html">Passport Sheet</a>
+            <a class="ic-btn-sec" href="jpg-to-pdf.html">JPG to PDF</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- FAQ Section for Google Search SEO -->
-    <section style="padding: 36px 0 60px;">
-      <div class="section-head" style="text-align: center; margin-bottom: 22px;">
+    <section class="ic-faq" style="padding: 34px 0 60px;">
+      <div class="section-head" style="text-align: center; margin-bottom: 20px;">
         <h2>Frequently Asked Questions</h2>
-        <p>Helpful tips for FPSC, PPSC, NTS, MDCAT, and online admission forms.</p>
+        <p>Fast, secure compression built for mobile forms, exams, and websites.</p>
       </div>
-
       <div class="faq-list" style="margin: 0 auto;">
         <details class="faq">
-          <summary>Are my CNIC, passport, or personal photos uploaded to any server?</summary>
-          <p><strong>No! Never.</strong> All compression runs 100% locally inside your phone or computer browser using HTML5 Canvas. Your photos never leave your device.</p>
+          <summary>Are my CNIC, passport, or degree photos uploaded to any server?</summary>
+          <p><strong>No! Never.</strong> Every scan, rotation, B&amp;W enhancement, and compression runs 100% locally inside your browser.</p>
         </details>
         <details class="faq">
-          <summary>Which size should I choose for FPSC, PPSC, NTS, or MDCAT?</summary>
-          <p>Most Pakistani job and exam portals ask for <strong>20 KB to 30 KB</strong> for passport-size photos and <strong>50 KB to 100 KB</strong> for CNIC or document scans. Always check the exact KB limit shown on the portal.</p>
+          <summary>What is B&amp;W CNIC / Doc Scan Boost?</summary>
+          <p>It turns dim phone-camera scans of CNIC cards, signatures, or paper forms into sharp, clean, high-contrast black &amp; white documents that compress even smaller while staying easy to read.</p>
         </details>
         <details class="faq">
-          <summary>Does this tool convert PNG screenshots to JPG automatically?</summary>
-          <p>Yes! It automatically outputs a clean, white-background <strong>.jpg</strong> file accepted by virtually every government and university online portal.</p>
-        </details>
-        <details class="faq">
-          <summary>My photo is still slightly larger than 10 KB — what should I do?</summary>
-          <p>Try cropping out extra background first in your phone Gallery, then select <strong>20 KB</strong> or type your exact target size above.</p>
+          <summary>Can I compress multiple photos together?</summary>
+          <p>Yes! Tap <strong>Pick Gallery (Batch OK)</strong> and select multiple photos at once — compress all of them under your exact target KB and download individually or all together.</p>
         </details>
       </div>
     </section>
@@ -429,238 +517,417 @@
     <div class="container">
       <div class="footer-links">
         <a href="https://ajmapps.github.io/">Home</a>
-        <a href="yt-thumbnail-downloader.html">Thumbnail Tool</a>
-        <a href="courses.html">Free Courses</a>
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="mailto:oaehoi398@gmail.com">oaehoi398@gmail.com</a>
+        <a href="passport-photo-maker.html">Passport Photo</a>
+        <a href="jpg-to-pdf.html">JPG to PDF</a>
+        <a href="privacy-policy.html" data-i18n="nav_privacy">Privacy Policy</a>
       </div>
-      <p>&copy; 2026 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
+      <p data-i18n="foot_copy">&copy; 2026 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
     </div>
   </footer>
 
   <script>
-    const fileInput = document.getElementById('file-input');
+    const inpCam = document.getElementById('inp-cam');
+    const inpGal = document.getElementById('inp-gal');
+    const btnCam = document.getElementById('btn-cam');
+    const btnGal = document.getElementById('btn-gal');
     const dropzone = document.getElementById('dropzone');
-    const dropTitle = document.getElementById('drop-title');
-    const dropSub = document.getElementById('drop-sub');
-    const presetBtns = document.querySelectorAll('.preset-btn');
-    const customKbInput = document.getElementById('custom-kb');
+    const srcNote = document.getElementById('src-note');
+
+    const modeTabs = document.querySelectorAll('.mode-tab');
+    const panelTarget = document.getElementById('panel-target');
+    const panelManual = document.getElementById('panel-manual');
+    const presetBtns = document.querySelectorAll('.p-chip');
+    const customKb = document.getElementById('custom-kb');
+    const optFormat = document.getElementById('opt-format');
+    const optFormatM = document.getElementById('opt-format-m');
+    const rQuality = document.getElementById('r-quality');
+    const vQuality = document.getElementById('v-quality');
+    const optResize = document.getElementById('opt-resize');
+    const btnRotL = document.getElementById('btn-rot-l');
+    const btnRotR = document.getElementById('btn-rot-r');
+    const btnClear = document.getElementById('btn-clear');
+    const chkBw = document.getElementById('chk-bw');
+    const chkWhite = document.getElementById('chk-white');
+    const chkCompare = document.getElementById('chk-compare');
+    const chkAuto = document.getElementById('chk-auto');
     const compressBtn = document.getElementById('compress-btn');
-    const statusMsg = document.getElementById('status-msg');
-    const resultBox = document.getElementById('result-box');
-    const origSizeEl = document.getElementById('orig-size');
-    const newSizeEl = document.getElementById('new-size');
-    const newDimsEl = document.getElementById('new-dims');
-    const previewImg = document.getElementById('preview-img');
-    const downloadBtn = document.getElementById('download-btn');
-    const resetBtn = document.getElementById('reset-btn');
+    const statusEl = document.getElementById('ic-status');
+    const resultsSec = document.getElementById('ic-results');
+    const batchSummary = document.getElementById('batch-summary');
+    const batchSaved = document.getElementById('batch-saved');
+    const dlAllBtn = document.getElementById('dl-all-btn');
+    const resultsList = document.getElementById('results-list');
 
-    let selectedFile = null;
-    let currentOutputUrl = null;
+    let selectedFiles = [];
+    let outputs = []; // { name, url, blob }
+    let origUrls = [];
+    let compMode = 'target';
+    let rotDeg = 0;
 
-    function formatBytes(bytes) {
-      if (bytes < 1024) return `${bytes} B`;
-      if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KB`;
-      return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
+    function fmtBytes(b) {
+      if (b < 1024) return `${b} B`;
+      if (b < 1048576) return `${(b / 1024).toFixed(1)} KB`;
+      return `${(b / 1048576).toFixed(2)} MB`;
     }
 
-    function showStatus(text) {
-      statusMsg.textContent = text;
-      statusMsg.style.display = 'block';
+    function showStatus(msg, isWarn = false) {
+      statusEl.textContent = msg;
+      statusEl.classList.toggle('warn', isWarn);
+      statusEl.style.display = 'block';
     }
 
-    // Preset clicks
+    function getMime() {
+      return compMode === 'target' ? optFormat.value : optFormatM.value;
+    }
+
+    function getExt(mime) {
+      if (mime === 'image/webp') return 'webp';
+      if (mime === 'image/png') return 'png';
+      return 'jpg';
+    }
+
+    function revokeUrls() {
+      outputs.forEach((o) => URL.revokeObjectURL(o.url));
+      origUrls.forEach((u) => URL.revokeObjectURL(u));
+      outputs = [];
+      origUrls = [];
+    }
+
+    modeTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        modeTabs.forEach((t) => t.classList.remove('active'));
+        tab.classList.add('active');
+        compMode = tab.dataset.cmode;
+        panelTarget.style.display = compMode === 'target' ? 'block' : 'none';
+        panelManual.style.display = compMode === 'manual' ? 'block' : 'none';
+      });
+    });
+
     presetBtns.forEach((btn) => {
       btn.addEventListener('click', () => {
         presetBtns.forEach((b) => b.classList.remove('active'));
         btn.classList.add('active');
-        customKbInput.value = btn.dataset.kb;
-        if (selectedFile) runCompression();
+        customKb.value = btn.dataset.kb;
+        if (selectedFiles.length && chkAuto.checked) runBatch();
       });
     });
 
-    customKbInput.addEventListener('input', () => {
-      const val = String(customKbInput.value);
-      presetBtns.forEach((b) => b.classList.toggle('active', b.dataset.kb === val));
+    customKb.addEventListener('input', () => {
+      const v = String(customKb.value);
+      presetBtns.forEach((b) => b.classList.toggle('active', b.dataset.kb === v));
     });
 
-    // Dropzone click & drag
-    dropzone.addEventListener('click', () => fileInput.click());
-    dropzone.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        fileInput.click();
-      }
-    });
+    rQuality.addEventListener('input', () => { vQuality.textContent = rQuality.value + '%'; });
 
-    ['dragenter', 'dragover'].forEach((evt) => {
-      dropzone.addEventListener(evt, (e) => {
-        e.preventDefault();
-        dropzone.classList.add('dragover');
-      });
-    });
+    btnCam.addEventListener('click', () => inpCam.click());
+    btnGal.addEventListener('click', () => inpGal.click());
 
-    ['dragleave', 'drop'].forEach((evt) => {
-      dropzone.addEventListener(evt, (e) => {
-        e.preventDefault();
-        dropzone.classList.remove('dragover');
-      });
+    ['dragenter', 'dragover'].forEach((ev) => {
+      dropzone.addEventListener(ev, (e) => { e.preventDefault(); dropzone.classList.add('dragover'); });
     });
-
+    ['dragleave', 'drop'].forEach((ev) => {
+      dropzone.addEventListener(ev, (e) => { e.preventDefault(); dropzone.classList.remove('dragover'); });
+    });
     dropzone.addEventListener('drop', (e) => {
-      if (e.dataTransfer.files && e.dataTransfer.files[0]) {
-        handleFile(e.dataTransfer.files[0]);
-      }
+      if (e.dataTransfer.files) addFiles(e.dataTransfer.files);
     });
 
-    fileInput.addEventListener('change', () => {
-      if (fileInput.files && fileInput.files[0]) {
-        handleFile(fileInput.files[0]);
-      }
+    inpCam.addEventListener('change', () => {
+      if (inpCam.files && inpCam.files.length) addFiles(inpCam.files);
+      inpCam.value = '';
+    });
+    inpGal.addEventListener('change', () => {
+      if (inpGal.files && inpGal.files.length) addFiles(inpGal.files);
+      inpGal.value = '';
     });
 
-    function handleFile(file) {
-      if (!file.type.startsWith('image/')) {
-        showStatus('Please choose a valid image file (JPG, PNG, or WebP).');
+    function addFiles(fileList) {
+      const valid = Array.from(fileList).filter((f) => f.type.startsWith('image/'));
+      if (!valid.length) {
+        showStatus('Please choose valid JPG, PNG, or WebP images.', true);
         return;
       }
-      selectedFile = file;
-      dropTitle.textContent = file.name;
-      dropSub.textContent = `Original size: ${formatBytes(file.size)} — Tap to change photo`;
-      runCompression();
+      selectedFiles = valid;
+      srcNote.textContent = `${valid.length} photo${valid.length === 1 ? '' : 's'} selected (${fmtBytes(valid.reduce((a, b) => a + b.size, 0))} total) — Rotation: ${rotDeg}°`;
+      if (chkAuto.checked) runBatch();
     }
 
-    function loadImageFromFile(file) {
+    btnRotL.addEventListener('click', () => {
+      rotDeg = (rotDeg + 270) % 360;
+      if (selectedFiles.length) runBatch();
+      else showStatus(`Rotation set to ${rotDeg}°. Now pick a photo.`);
+    });
+    btnRotR.addEventListener('click', () => {
+      rotDeg = (rotDeg + 90) % 360;
+      if (selectedFiles.length) runBatch();
+      else showStatus(`Rotation set to ${rotDeg}°. Now pick a photo.`);
+    });
+    btnClear.addEventListener('click', () => {
+      revokeUrls();
+      selectedFiles = [];
+      rotDeg = 0;
+      resultsSec.style.display = 'none';
+      statusEl.style.display = 'none';
+      srcNote.textContent = 'Supports JPG, PNG, WebP • Select multiple photos for batch compression • Never uploaded!';
+    });
+
+    function loadImg(file) {
       return new Promise((resolve, reject) => {
         const reader = new FileReader();
         reader.onload = () => {
           const img = new Image();
           img.onload = () => resolve(img);
-          img.onerror = () => reject(new Error('Could not read image.'));
+          img.onerror = () => reject(new Error('Could not read ' + file.name));
           img.src = reader.result;
         };
-        reader.onerror = () => reject(new Error('File read error.'));
+        reader.onerror = () => reject(new Error('Read error'));
         reader.readAsDataURL(file);
       });
     }
 
-    function canvasToJpegBlob(canvas, quality) {
-      return new Promise((resolve) => {
-        canvas.toBlob((blob) => resolve(blob), 'image/jpeg', quality);
-      });
+    function toBlob(canvas, mime, quality) {
+      return new Promise((resolve) => canvas.toBlob((b) => resolve(b), mime, quality));
     }
 
-    async function runCompression() {
-      if (!selectedFile) {
-        showStatus('Pehle Gallery se apni photo select karein!');
+    function drawTransformed(ctx, img, w, h, isPassportCover) {
+      if (chkWhite.checked || getMime() === 'image/jpeg') {
+        ctx.fillStyle = '#ffffff';
+        ctx.fillRect(0, 0, w, h);
+      } else {
+        ctx.clearRect(0, 0, w, h);
+      }
+
+      const rotated = (rotDeg % 180) !== 0;
+      const effW = rotated ? img.naturalHeight : img.naturalWidth;
+      const effH = rotated ? img.naturalWidth : img.naturalHeight;
+
+      let dw, dh;
+      if (isPassportCover) {
+        const cover = Math.max(w / effW, h / effH);
+        dw = img.naturalWidth * cover;
+        dh = img.naturalHeight * cover;
+      } else {
+        const fit = Math.min(w / effW, h / effH);
+        dw = img.naturalWidth * fit;
+        dh = img.naturalHeight * fit;
+      }
+
+      ctx.save();
+      if (chkBw.checked) {
+        try { ctx.filter = 'grayscale(100%) brightness(112%) contrast(142%)'; } catch (_) {}
+      }
+      ctx.translate(w / 2, h / 2);
+      ctx.rotate((rotDeg * Math.PI) / 180);
+      ctx.drawImage(img, -dw / 2, -dh / 2, dw, dh);
+      ctx.restore();
+      ctx.filter = 'none';
+    }
+
+    async function compressOne(file) {
+      const img = await loadImg(file);
+      const mime = getMime();
+      const resizeMode = optResize.value;
+      const isPassport = resizeMode === 'passport';
+      const rotated = (rotDeg % 180) !== 0;
+      const effW = rotated ? img.naturalHeight : img.naturalWidth;
+      const effH = rotated ? img.naturalWidth : img.naturalHeight;
+
+      const canvas = document.createElement('canvas');
+      const ctx = canvas.getContext('2d');
+
+      if (compMode === 'manual') {
+        const q = parseInt(rQuality.value, 10) / 100;
+        let w = effW, h = effH;
+        if (isPassport) {
+          w = 413; h = 531;
+        } else if (resizeMode !== 'orig' && resizeMode !== 'auto') {
+          const cap = parseInt(resizeMode, 10);
+          const sc = Math.min(1, cap / Math.max(effW, effH));
+          w = Math.max(1, Math.round(effW * sc));
+          h = Math.max(1, Math.round(effH * sc));
+        }
+        canvas.width = w; canvas.height = h;
+        drawTransformed(ctx, img, w, h, isPassport);
+        const blob = await toBlob(canvas, mime, q);
+        return { blob, w, h, mime };
+      }
+
+      // Auto Exact Target KB Mode
+      const targetKb = Math.max(5, Math.min(5000, parseInt(customKb.value, 10) || 20));
+      const targetBytes = targetKb * 1024;
+      customKb.value = targetKb;
+
+      let initCap = Math.max(effW, effH);
+      if (resizeMode === 'auto') {
+        initCap = targetKb <= 25 ? 850 : targetKb <= 60 ? 1150 : targetKb <= 150 ? 1450 : targetKb <= 300 ? 1750 : 2200;
+      } else if (resizeMode !== 'orig' && !isPassport) {
+        initCap = parseInt(resizeMode, 10);
+      }
+
+      let scale = isPassport ? 1 : Math.min(1, initCap / Math.max(effW, effH));
+      let bestBlob = null, bestW = effW, bestH = effH;
+
+      for (let step = 0; step < 11; step++) {
+        const w = isPassport ? Math.max(140, Math.round(413 * scale)) : Math.max(120, Math.round(effW * scale));
+        const h = isPassport ? Math.max(180, Math.round(531 * scale)) : Math.max(120, Math.round(effH * scale));
+        canvas.width = w; canvas.height = h;
+        drawTransformed(ctx, img, w, h, isPassport);
+
+        if (mime === 'image/png') {
+          const b = await toBlob(canvas, mime, 1);
+          if (b && (!bestBlob || b.size < bestBlob.size)) { bestBlob = b; bestW = w; bestH = h; }
+          if (b && b.size <= targetBytes) { bestBlob = b; bestW = w; bestH = h; break; }
+        } else {
+          let low = 0.10, high = 0.94, hit = null;
+          for (let qStep = 0; qStep < 8; qStep++) {
+            const mid = (low + high) / 2;
+            const b = await toBlob(canvas, mime, mid);
+            if (!b) break;
+            if (b.size <= targetBytes) { hit = b; low = mid; }
+            else { high = mid; }
+          }
+          if (hit) { bestBlob = hit; bestW = w; bestH = h; break; }
+          const smallest = await toBlob(canvas, mime, 0.10);
+          if (smallest && (!bestBlob || smallest.size < bestBlob.size)) { bestBlob = smallest; bestW = w; bestH = h; }
+        }
+
+        if (w <= 150 && h <= 150) break;
+        scale *= 0.80;
+      }
+
+      return { blob: bestBlob, w: bestW, h: bestH, mime };
+    }
+
+    async function runBatch() {
+      if (!selectedFiles.length) {
+        showStatus('Pehle Camera ya Gallery se photo select karein!', true);
         return;
       }
 
-      const targetKb = Math.max(5, Math.min(2000, parseInt(customKbInput.value, 10) || 20));
-      const targetBytes = targetKb * 1024;
-      customKbInput.value = targetKb;
-
+      revokeUrls();
+      resultsList.innerHTML = '';
       compressBtn.disabled = true;
-      showStatus(`Compressing photo under ${targetKb} KB...`);
+
+      let totalOrig = 0;
+      let totalNew = 0;
+      const showCmp = chkCompare.checked;
 
       try {
-        const img = await loadImageFromFile(selectedFile);
-        const canvas = document.createElement('canvas');
-        const ctx = canvas.getContext('2d');
+        for (let i = 0; i < selectedFiles.length; i++) {
+          const file = selectedFiles[i];
+          showStatus(`Compressing ${i + 1} of ${selectedFiles.length}: ${file.name}...`);
 
-        // Start with smart dimension cap so 4000px camera photos hit 20KB cleanly
-        const maxInitSide = targetKb <= 25 ? 800 : targetKb <= 60 ? 1100 : targetKb <= 150 ? 1400 : 1800;
-        let scale = Math.min(1, maxInitSide / Math.max(img.naturalWidth, img.naturalHeight));
+          const { blob, w, h, mime } = await compressOne(file);
+          if (!blob) continue;
 
-        let bestBlob = null;
-        let bestW = img.naturalWidth;
-        let bestH = img.naturalHeight;
+          const ext = getExt(mime);
+          const cleanBase = file.name.replace(/\.[^.]+$/, '').replace(/[^a-zA-Z0-9_-]+/g, '-').slice(0, 32) || 'photo';
+          const outName = `${cleanBase}-${Math.round(blob.size / 1024)}kb.${ext}`;
+          const outUrl = URL.createObjectURL(blob);
+          const origUrl = URL.createObjectURL(file);
 
-        for (let step = 0; step < 12; step++) {
-          const w = Math.max(120, Math.round(img.naturalWidth * scale));
-          const h = Math.max(120, Math.round(img.naturalHeight * scale));
-          canvas.width = w;
-          canvas.height = h;
+          outputs.push({ name: outName, url: outUrl, blob });
+          origUrls.push(origUrl);
+          totalOrig += file.size;
+          totalNew += blob.size;
 
-          // White background so transparent PNGs stay clean in JPG
-          ctx.fillStyle = '#ffffff';
-          ctx.fillRect(0, 0, w, h);
-          ctx.drawImage(img, 0, 0, w, h);
+          const savedPct = Math.max(0, Math.round((1 - blob.size / file.size) * 100));
 
-          // Binary search quality between 0.12 and 0.92 for sharpest possible result under targetBytes
-          let low = 0.12;
-          let high = 0.92;
-          let foundUnder = null;
+          const card = document.createElement('div');
+          card.className = 'res-card';
 
-          for (let qStep = 0; qStep < 7; qStep++) {
-            const mid = (low + high) / 2;
-            const blob = await canvasToJpegBlob(canvas, mid);
-            if (!blob) break;
-            if (blob.size <= targetBytes) {
-              foundUnder = blob;
-              low = mid; // try higher quality while staying under target
-            } else {
-              high = mid;
+          const top = document.createElement('div');
+          top.className = 'res-top';
+          const nm = document.createElement('div');
+          nm.className = 'res-name';
+          nm.textContent = outName;
+          const sp = document.createElement('span');
+          sp.className = 'save-pill';
+          sp.textContent = savedPct > 0 ? `-${savedPct}% Smaller` : 'Converted';
+          top.appendChild(nm); top.appendChild(sp);
+
+          const stats = document.createElement('div');
+          stats.className = 'res-stats';
+          stats.innerHTML = `
+            <div class="r-stat"><small>Original</small><strong>${fmtBytes(file.size)}</strong></div>
+            <div class="r-stat good"><small>New Size</small><strong>${fmtBytes(blob.size)}</strong></div>
+            <div class="r-stat"><small>Dimensions / Type</small><strong>${w}×${h} • ${ext.toUpperCase()}</strong></div>
+          `;
+
+          card.appendChild(top);
+          card.appendChild(stats);
+
+          if (showCmp) {
+            const cmp = document.createElement('div');
+            cmp.className = 'cmp-pair';
+            cmp.innerHTML = `
+              <div class="cmp-box"><span>Original (${fmtBytes(file.size)})</span><img src="${origUrl}" alt="Original photo" /></div>
+              <div class="cmp-box"><span>Compressed (${fmtBytes(blob.size)})</span><img src="${outUrl}" alt="Compressed photo" /></div>
+            `;
+            card.appendChild(cmp);
+          }
+
+          const actions = document.createElement('div');
+          actions.className = 'res-actions';
+
+          const dl = document.createElement('a');
+          dl.className = 'res-dl';
+          dl.href = outUrl;
+          dl.download = outName;
+          dl.textContent = `⬇️ Download ${ext.toUpperCase()}`;
+
+          const sh = document.createElement('button');
+          sh.type = 'button';
+          sh.className = 'ic-btn-sec';
+          sh.textContent = '💬 Share';
+          sh.onclick = async () => {
+            if (navigator.share) {
+              try {
+                const sf = new File([blob], outName, { type: mime });
+                if (navigator.canShare && navigator.canShare({ files: [sf] })) {
+                  await navigator.share({ title: outName, files: [sf] });
+                  return;
+                }
+              } catch (_) {}
             }
-          }
+            dl.click();
+          };
 
-          if (foundUnder) {
-            bestBlob = foundUnder;
-            bestW = w;
-            bestH = h;
-            break;
-          }
-
-          // Fallback: save smallest blob seen so far, then shrink dimensions
-          const smallest = await canvasToJpegBlob(canvas, 0.12);
-          if (smallest && (!bestBlob || smallest.size < bestBlob.size)) {
-            bestBlob = smallest;
-            bestW = w;
-            bestH = h;
-          }
-
-          if (w <= 140 && h <= 140) break;
-          scale *= 0.80;
+          actions.appendChild(dl);
+          actions.appendChild(sh);
+          card.appendChild(actions);
+          resultsList.appendChild(card);
         }
 
-        if (!bestBlob) throw new Error('Compression failed.');
+        const totalPct = totalOrig > 0 ? Math.max(0, Math.round((1 - totalNew / totalOrig) * 100)) : 0;
+        batchSummary.textContent = `${outputs.length} photo${outputs.length === 1 ? '' : 's'}: ${fmtBytes(totalOrig)} → ${fmtBytes(totalNew)}`;
+        batchSaved.textContent = `Saved ${totalPct}%`;
+        dlAllBtn.style.display = outputs.length > 1 ? 'inline-block' : 'none';
 
-        if (currentOutputUrl) URL.revokeObjectURL(currentOutputUrl);
-        currentOutputUrl = URL.createObjectURL(bestBlob);
-
-        origSizeEl.textContent = formatBytes(selectedFile.size);
-        newSizeEl.textContent = formatBytes(bestBlob.size);
-        newDimsEl.textContent = `${bestW} × ${bestH}`;
-        previewImg.src = currentOutputUrl;
-
-        downloadBtn.href = currentOutputUrl;
-        downloadBtn.download = `ajm-photo-${targetKb}kb.jpg`;
-
-        resultBox.style.display = 'block';
-        if (bestBlob.size <= targetBytes) {
-          showStatus(`Done! Photo successfully compressed to ${formatBytes(bestBlob.size)} (under ${targetKb} KB).`);
-        } else {
-          showStatus(`Compressed to smallest possible size: ${formatBytes(bestBlob.size)}. Try cropping background or selecting a slightly higher KB.`);
-        }
-        resultBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        resultsSec.style.display = 'block';
+        showStatus(`Done! ${outputs.length} photo${outputs.length === 1 ? '' : 's'} ready to download.`);
+        resultsSec.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       } catch (err) {
-        showStatus('Error processing photo. Please try a JPG or PNG image.');
+        showStatus('Error: ' + (err.message || 'Could not process image.'), true);
       } finally {
         compressBtn.disabled = false;
       }
     }
 
-    compressBtn.addEventListener('click', runCompression);
-
-    resetBtn.addEventListener('click', () => {
-      selectedFile = null;
-      fileInput.value = '';
-      resultBox.style.display = 'none';
-      statusMsg.style.display = 'none';
-      dropTitle.textContent = 'Tap to Select Photo from Gallery';
-      dropSub.textContent = 'Supports JPG, PNG, WebP (Converts automatically to clean .JPG)';
-      fileInput.click();
+    dlAllBtn.addEventListener('click', () => {
+      outputs.forEach((o, i) => {
+        setTimeout(() => {
+          const a = document.createElement('a');
+          a.href = o.url;
+          a.download = o.name;
+          a.click();
+        }, i * 260);
+      });
     });
+
+    compressBtn.addEventListener('click', runBatch);
   </script>
+
+  <script src="lang.js"></script>
 </body>
 </html>
