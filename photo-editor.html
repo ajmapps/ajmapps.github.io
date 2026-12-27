@@ -1,0 +1,1310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Pro Photo Editor Studio — Filters, Crop, Text, Privacy Blur &amp; Frames Free | Ajm Apps</title>
+  <meta name="description" content="Free modern online photo editor built for mobile &amp; desktop. Apply 12 live filters, pro sliders, social crop ratios, drag-and-drop Urdu/English text, mosaic privacy blur brush, Neon/Gold/Polaroid frames, Undo/Redo &amp; HD export. 100% private." />
+  <meta name="keywords" content="free online photo editor mobile, blur cnic face privacy brush online, neon dp frame maker, add text on photo urdu english, crop 9 16 16 9 youtube thumbnail editor, ajm apps photo studio" />
+  <meta name="author" content="Ajm Apps &amp; Tech With Waqar" />
+  <link rel="canonical" href="https://ajmapps.github.io/photo-editor.html" />
+
+  <link rel="icon" type="image/png" href="icons/logo.png" />
+  <link rel="apple-touch-icon" href="icons/logo.png" />
+
+  <script>
+    const initTheme = localStorage.getItem('ajm_theme');
+    if (initTheme === 'light') document.documentElement.setAttribute('data-theme', 'light');
+    else if (initTheme === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    :root {
+      --pe-bg: #050a08;
+      --pe-panel: #0b1611;
+      --pe-panel-2: #11221a;
+      --pe-stage: #070e0b;
+      --pe-border: rgba(255, 255, 255, 0.11);
+      --pe-heading: #f8fafc;
+      --pe-text: #dce8e2;
+      --pe-muted: #8ea89c;
+      --pe-accent: #2ecc71;
+      --pe-accent-2: #38bdf8;
+      --pe-accent-ink: #04140b;
+      --pe-chip: #162b21;
+      --pe-chip-active: #2ecc71;
+      --pe-input: #08120d;
+      --pe-shadow: 0 18px 46px rgba(0, 0, 0, 0.45);
+      --pe-grid-a: rgba(255, 255, 255, 0.035);
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root:not([data-theme="dark"]) {
+        --pe-bg: #f1f5f9;
+        --pe-panel: #ffffff;
+        --pe-panel-2: #f8fafc;
+        --pe-stage: #e2e8f0;
+        --pe-border: #cbd5e1;
+        --pe-heading: #0f172a;
+        --pe-text: #1e293b;
+        --pe-muted: #475569;
+        --pe-accent: #15803d;
+        --pe-accent-2: #0284c7;
+        --pe-accent-ink: #ffffff;
+        --pe-chip: #f1f5f9;
+        --pe-chip-active: #15803d;
+        --pe-input: #f8fafc;
+        --pe-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+        --pe-grid-a: rgba(15, 23, 42, 0.055);
+      }
+    }
+
+    :root[data-theme="light"] {
+      --pe-bg: #f1f5f9;
+      --pe-panel: #ffffff;
+      --pe-panel-2: #f8fafc;
+      --pe-stage: #e2e8f0;
+      --pe-border: #cbd5e1;
+      --pe-heading: #0f172a;
+      --pe-text: #1e293b;
+      --pe-muted: #475569;
+      --pe-accent: #15803d;
+      --pe-accent-2: #0284c7;
+      --pe-accent-ink: #ffffff;
+      --pe-chip: #f1f5f9;
+      --pe-chip-active: #15803d;
+      --pe-input: #f8fafc;
+      --pe-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+      --pe-grid-a: rgba(15, 23, 42, 0.055);
+    }
+
+    * { box-sizing: border-box; }
+    body { background: var(--pe-bg) !important; background-image: none !important; color: var(--pe-text); margin: 0; }
+
+    /* Compact Studio Header */
+    header {
+      position: sticky; top: 0; z-index: 120;
+      background: var(--pe-panel) !important;
+      border-bottom: 1px solid var(--pe-border) !important;
+    }
+    header::after {
+      content: ""; display: block; height: 2px; width: 100%;
+      background: linear-gradient(90deg, transparent, #2ecc71, #facc15, #38bdf8, #ec4899, transparent);
+      background-size: 220% 100%;
+      animation: peLaser 4s linear infinite;
+    }
+    @keyframes peLaser { 0% { background-position: -120% 0; } 100% { background-position: 120% 0; } }
+    .brand-mark { overflow: hidden; padding: 0; }
+    .brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
+
+    /* Studio Shell */
+    .pe-shell {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 12px 12px 0;
+    }
+
+    /* Action Bar directly above stage */
+    .pe-topbar {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 8px; flex-wrap: wrap;
+      background: var(--pe-panel);
+      border: 1px solid var(--pe-border);
+      border-radius: 16px;
+      padding: 8px 10px;
+      margin-bottom: 12px;
+      box-shadow: var(--pe-shadow);
+    }
+    .pe-tb-group { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .pe-icon-btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+      height: 34px; padding: 0 11px; border-radius: 10px;
+      border: 1px solid var(--pe-border);
+      background: var(--pe-chip); color: var(--pe-heading);
+      font-size: 0.78rem; font-weight: 700; cursor: pointer;
+      transition: transform 0.12s ease, border-color 0.15s ease;
+    }
+    .pe-icon-btn:hover { border-color: var(--pe-accent); transform: translateY(-1px); }
+    .pe-icon-btn:disabled { opacity: 0.35; cursor: not-allowed; transform: none; }
+    .pe-icon-btn.active { background: var(--pe-accent-2); color: #031525; border-color: var(--pe-accent-2); }
+    .pe-export-pill {
+      height: 34px; padding: 0 14px; border-radius: 10px; border: none;
+      background: linear-gradient(135deg, #2ecc71, #16a34a);
+      color: #04140b; font-size: 0.8rem; font-weight: 800; cursor: pointer;
+      box-shadow: 0 4px 14px rgba(46, 204, 113, 0.32);
+    }
+    .pe-export-pill:disabled { opacity: 0.4; cursor: not-allowed; box-shadow: none; }
+
+    /* Main Workspace Grid */
+    .pe-workspace {
+      display: grid;
+      grid-template-columns: 1fr 370px;
+      gap: 14px;
+      align-items: start;
+    }
+
+    /* Stage */
+    .pe-stage-card {
+      position: relative;
+      background-color: var(--pe-stage);
+      background-image:
+        linear-gradient(45deg, var(--pe-grid-a) 25%, transparent 25%),
+        linear-gradient(-45deg, var(--pe-grid-a) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, var(--pe-grid-a) 75%),
+        linear-gradient(-45deg, transparent 75%, var(--pe-grid-a) 75%);
+      background-size: 20px 20px;
+      background-position: 0 0, 0 10px, 10px -10px, -10px 0;
+      border: 1px solid var(--pe-border);
+      border-radius: 22px;
+      min-height: 440px;
+      display: flex; align-items: center; justify-content: center;
+      padding: 16px;
+      overflow: hidden;
+      box-shadow: var(--pe-shadow);
+    }
+
+    #pe-canvas {
+      display: none;
+      max-width: 100%;
+      max-height: 62vh;
+      width: auto; height: auto;
+      border-radius: 10px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+      touch-action: none;
+      cursor: default;
+    }
+    #pe-canvas.draw-mode { cursor: crosshair; }
+    #pe-canvas.text-mode { cursor: grab; }
+
+    .stage-badge {
+      display: none;
+      position: absolute; top: 12px; left: 12px;
+      padding: 4px 10px; border-radius: 999px;
+      background: rgba(0, 0, 0, 0.65); color: #f8fafc;
+      font-size: 0.72rem; font-weight: 700; pointer-events: none;
+      backdrop-filter: blur(8px);
+    }
+
+    /* Stylish Empty State */
+    .pe-empty {
+      width: 100%; max-width: 500px;
+      text-align: center;
+      background: var(--pe-panel);
+      border: 1.5px dashed rgba(46, 204, 113, 0.48);
+      border-radius: 22px;
+      padding: 28px 20px;
+    }
+    .pe-empty-ico {
+      width: 68px; height: 68px; margin: 0 auto 12px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #2ecc71, #0ea5e9, #8b5cf6);
+      display: grid; place-items: center; font-size: 2rem;
+      box-shadow: 0 10px 26px rgba(46, 204, 113, 0.30);
+    }
+    .pe-empty h1 { font-size: clamp(1.3rem, 3vw, 1.75rem); color: var(--pe-heading); margin: 0 0 6px; }
+    .pe-empty p { font-size: 0.88rem; color: var(--pe-muted); margin: 0 0 18px; }
+    .pe-src-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .pe-src-btn {
+      display: flex; flex-direction: column; align-items: center; gap: 4px;
+      padding: 14px 10px; border-radius: 14px; border: none;
+      font-size: 0.88rem; font-weight: 800; cursor: pointer;
+    }
+    .pe-src-cam { background: linear-gradient(135deg, #0ea5e9, #2563eb); color: #ffffff; }
+    .pe-src-gal { background: linear-gradient(135deg, #22c55e, #0d9488); color: #04140b; }
+    .pe-demo-btn {
+      margin-top: 10px; width: 100%; padding: 10px 14px;
+      border-radius: 12px; border: 1px solid var(--pe-border);
+      background: var(--pe-chip); color: var(--pe-heading);
+      font-size: 0.84rem; font-weight: 700; cursor: pointer;
+    }
+    .pe-priv { font-size: 0.75rem; color: var(--pe-muted); margin-top: 10px; }
+
+    /* Right Inspector Panel (Desktop) / Below Stage (Mobile) */
+    .pe-inspector {
+      background: var(--pe-panel);
+      border: 1px solid var(--pe-border);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: var(--pe-shadow);
+      display: flex; flex-direction: column;
+    }
+
+    /* App-Style Tab Bar */
+    .pe-tabs {
+      display: flex;
+      overflow-x: auto;
+      scrollbar-width: none;
+      gap: 4px;
+      padding: 8px;
+      background: var(--pe-panel-2);
+      border-bottom: 1px solid var(--pe-border);
+    }
+    .pe-tabs::-webkit-scrollbar { display: none; }
+    .pe-tab {
+      flex: 1 0 auto;
+      display: flex; flex-direction: column; align-items: center; gap: 2px;
+      padding: 7px 10px; border-radius: 12px; border: none;
+      background: transparent; color: var(--pe-muted);
+      font-size: 0.72rem; font-weight: 700; cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.16s ease;
+    }
+    .pe-tab .ti { font-size: 1.05rem; line-height: 1.1; }
+    .pe-tab.active {
+      background: var(--pe-chip-active);
+      color: var(--pe-accent-ink);
+    }
+
+    .pe-pane-wrap {
+      padding: 14px;
+      max-height: 540px;
+      overflow-y: auto;
+    }
+    .pe-pane { display: none; }
+    .pe-pane.active { display: block; }
+
+    /* Filter Mini-Thumbnails */
+    .filter-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+    .flt-card {
+      display: flex; flex-direction: column; align-items: center; gap: 4px;
+      padding: 5px; border-radius: 12px;
+      border: 2px solid transparent;
+      background: var(--pe-chip); color: var(--pe-heading);
+      font-size: 0.72rem; font-weight: 700; cursor: pointer;
+    }
+    .flt-card.active { border-color: var(--pe-accent); }
+    .flt-thumb {
+      width: 100%; aspect-ratio: 1 / 1; border-radius: 8px;
+      object-fit: cover; background: var(--pe-stage); display: block;
+    }
+
+    /* Sliders & Controls */
+    .pe-slider-row { margin-bottom: 12px; }
+    .pe-lbl {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 0.8rem; font-weight: 700; color: var(--pe-heading);
+      margin-bottom: 4px;
+    }
+    .pe-lbl span { color: var(--pe-accent); font-size: 0.76rem; }
+    .pe-range { width: 100%; accent-color: var(--pe-accent); cursor: pointer; }
+
+    .pe-chip-grid { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .pe-chip {
+      padding: 7px 11px; border-radius: 10px;
+      border: 1px solid var(--pe-border);
+      background: var(--pe-chip); color: var(--pe-heading);
+      font-size: 0.78rem; font-weight: 700; cursor: pointer;
+    }
+    .pe-chip.active { background: var(--pe-accent); color: var(--pe-accent-ink); border-color: var(--pe-accent); }
+
+    .pe-btn-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 10px; }
+    .pe-btn-sec {
+      padding: 9px 10px; border-radius: 11px;
+      border: 1px solid var(--pe-border);
+      background: var(--pe-chip); color: var(--pe-heading);
+      font-size: 0.8rem; font-weight: 700; cursor: pointer;
+      text-align: center; text-decoration: none;
+    }
+    .pe-btn-main {
+      width: 100%; padding: 12px 16px; border-radius: 13px; border: none;
+      background: linear-gradient(135deg, #2ecc71, #16a34a);
+      color: #04140b; font-size: 0.92rem; font-weight: 800; cursor: pointer;
+    }
+    .pe-btn-main:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    .pe-input, .pe-select {
+      width: 100%; padding: 9px 11px; border-radius: 10px;
+      border: 1px solid var(--pe-border);
+      background: var(--pe-input); color: var(--pe-heading);
+      font-size: 0.86rem; font-family: inherit; outline: none; margin-bottom: 8px;
+    }
+    .swatch-row { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; margin-bottom: 10px; }
+    .sw { width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--pe-border); cursor: pointer; }
+    .sw-pick { width: 34px; height: 28px; border: 1px solid var(--pe-border); border-radius: 8px; padding: 1px; background: transparent; cursor: pointer; }
+
+    .layer-item {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 7px 10px; border-radius: 10px; margin-bottom: 6px;
+      border: 1px solid var(--pe-border); background: var(--pe-panel-2);
+      font-size: 0.8rem; color: var(--pe-heading); cursor: pointer;
+    }
+    .layer-item.active { border-color: var(--pe-accent); }
+    .layer-del {
+      border: none; background: rgba(239,68,68,0.18); color: #f87171;
+      border-radius: 7px; padding: 3px 8px; font-weight: 800; cursor: pointer;
+    }
+    .hint-note {
+      font-size: 0.76rem; color: var(--pe-muted);
+      background: var(--pe-panel-2); border: 1px solid var(--pe-border);
+      border-radius: 10px; padding: 8px 10px; margin-bottom: 10px; line-height: 1.4;
+    }
+
+    /* Compact Related Strip Below Studio */
+    .pe-below {
+      max-width: 1280px; margin: 22px auto 0; padding: 0 12px 44px;
+    }
+    .pe-rel-title { font-size: 1.05rem; font-weight: 800; color: var(--pe-heading); margin: 0 0 10px; }
+    .pe-rel-row {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 18px;
+    }
+    .pe-rel-card {
+      background: var(--pe-panel); border: 1px solid var(--pe-border);
+      border-radius: 15px; padding: 12px; text-decoration: none;
+      display: flex; align-items: center; gap: 10px;
+      color: var(--pe-heading); transition: border-color 0.16s ease, transform 0.16s ease;
+    }
+    .pe-rel-card:hover { border-color: var(--pe-accent); transform: translateY(-2px); }
+    .pe-rel-card .ri {
+      width: 38px; height: 38px; border-radius: 10px; flex-shrink: 0;
+      display: grid; place-items: center; font-size: 1.2rem; overflow: hidden;
+      background: var(--pe-panel-2);
+    }
+    .pe-rel-card .ri img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .pe-rel-card strong { display: block; font-size: 0.84rem; line-height: 1.2; }
+    .pe-rel-card small { font-size: 0.72rem; color: var(--pe-muted); }
+
+    @media (max-width: 920px) {
+      .pe-workspace { grid-template-columns: 1fr; }
+      .pe-stage-card { min-height: 310px; padding: 10px; }
+      #pe-canvas { max-height: 46vh; }
+      .pe-pane-wrap { max-height: 340px; }
+      .pe-rel-row { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 520px) {
+      .pe-src-grid, .pe-rel-row { grid-template-columns: 1fr; }
+      .filter-grid { grid-template-columns: repeat(3, 1fr); }
+      .pe-icon-btn span.lbl-hide { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) { header::after { animation: none !important; } }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="https://ajmapps.github.io/">
+        <span class="brand-mark"><img src="icons/logo.png" alt="Ajm Apps Logo" onerror="this.parentNode.innerHTML='A'" /></span>
+        <div>Ajm <span>Apps</span></div>
+      </a>
+      <a class="btn" href="https://ajmapps.github.io/" data-i18n="back_home" style="padding: 6px 14px; font-size: 0.82rem; background: var(--pe-chip); border: 1px solid var(--pe-border); color: var(--pe-heading);">
+        ← Back to Home
+      </a>
+    </div>
+  </header>
+
+  <main class="pe-shell">
+    <!-- Hidden File Inputs -->
+    <input type="file" id="inp-cam" accept="image/*" capture="environment" style="display: none;" />
+    <input type="file" id="inp-gal" accept="image/*" style="display: none;" />
+
+    <!-- Compact Top Studio Toolbar -->
+    <div class="pe-topbar">
+      <div class="pe-tb-group">
+        <button type="button" id="btn-new-cam" class="pe-icon-btn">&#x1F4F8; <span class="lbl-hide" data-pi18n="tb_cam">Camera</span></button>
+        <button type="button" id="btn-new-gal" class="pe-icon-btn">&#x1F5BC;&#xFE0F; <span class="lbl-hide" data-pi18n="tb_gal">Open</span></button>
+        <button type="button" id="btn-undo" class="pe-icon-btn" disabled title="Undo">&#x21A9;&#xFE0F;</button>
+        <button type="button" id="btn-redo" class="pe-icon-btn" disabled title="Redo">&#x21AA;&#xFE0F;</button>
+      </div>
+      <div class="pe-tb-group">
+        <button type="button" id="btn-compare" class="pe-icon-btn" disabled>&#x1F441; <span class="lbl-hide" data-pi18n="tb_cmp">Original</span></button>
+        <button type="button" id="btn-jump-export" class="pe-export-pill" disabled data-pi18n="tb_exp">Export ↓</button>
+      </div>
+    </div>
+
+    <!-- Main Studio Split Workspace -->
+    <div class="pe-workspace">
+      <!-- Live Stage -->
+      <div class="pe-stage-card" id="stage-drop">
+        <div class="stage-badge" id="stage-badge">ORIGINAL</div>
+
+        <div class="pe-empty" id="pe-empty">
+          <div class="pe-empty-ico">&#x1F3A8;</div>
+          <h1 data-pi18n="empty_h1">Pro Photo Editor Studio</h1>
+          <p data-pi18n="empty_p">12 Live Filters, Pro Sliders, Social Crops, Draggable Text, Privacy Blur Brush &amp; Luxury Frames — 100% Free &amp; Private!</p>
+          <div class="pe-src-grid">
+            <button type="button" id="empty-cam" class="pe-src-btn pe-src-cam">
+              <span style="font-size:1.5rem;">&#x1F4F8;</span>
+              <span data-pi18n="btn_cam">Open Camera</span>
+            </button>
+            <button type="button" id="empty-gal" class="pe-src-btn pe-src-gal">
+              <span style="font-size:1.5rem;">&#x1F5BC;&#xFE0F;</span>
+              <span data-pi18n="btn_gal">Choose Gallery</span>
+            </button>
+          </div>
+          <button type="button" id="empty-demo" class="pe-demo-btn" data-pi18n="btn_demo">&#x2728; Try Instant Demo Photo</button>
+          <div class="pe-priv" data-pi18n="priv_note">&#x1F512; Your photos stay 100% inside your phone browser — zero upload!</div>
+        </div>
+
+        <canvas id="pe-canvas" aria-label="Live photo editor canvas"></canvas>
+      </div>
+
+      <!-- Inspector Dock -->
+      <aside class="pe-inspector">
+        <nav class="pe-tabs" role="tablist">
+          <button type="button" class="pe-tab active" data-tab="filters"><span class="ti">&#x2728;</span><span data-pi18n="tab_flt">Filters</span></button>
+          <button type="button" class="pe-tab" data-tab="adjust"><span class="ti">&#x1F39A;&#xFE0F;</span><span data-pi18n="tab_adj">Adjust</span></button>
+          <button type="button" class="pe-tab" data-tab="crop"><span class="ti">&#x2702;&#xFE0F;</span><span data-pi18n="tab_crp">Crop</span></button>
+          <button type="button" class="pe-tab" data-tab="text"><span class="ti">&#x1F524;</span><span data-pi18n="tab_txt">Text</span></button>
+          <button type="button" class="pe-tab" data-tab="draw"><span class="ti">&#x1F58C;&#xFE0F;</span><span data-pi18n="tab_drw">Blur/Draw</span></button>
+          <button type="button" class="pe-tab" data-tab="frame"><span class="ti">&#x1F5BC;&#xFE0F;</span><span data-pi18n="tab_frm">Frames</span></button>
+          <button type="button" class="pe-tab" data-tab="export"><span class="ti">&#x2B07;&#xFE0F;</span><span data-pi18n="tab_exp">Export</span></button>
+        </nav>
+
+        <div class="pe-pane-wrap">
+          <!-- 1. FILTERS -->
+          <div class="pe-pane active" id="pane-filters">
+            <div class="filter-grid" id="filter-grid"></div>
+          </div>
+
+          <!-- 2. ADJUST -->
+          <div class="pe-pane" id="pane-adjust">
+            <div class="pe-slider-row"><div class="pe-lbl"><b data-pi18n="s_bri">Brightness</b><span id="val-bri">100%</span></div><input type="range" class="pe-range" id="sl-bri" min="40" max="170" value="100" /></div>
+            <div class="pe-slider-row"><div class="pe-lbl"><b data-pi18n="s_con">Contrast</b><span id="val-con">100%</span></div><input type="range" class="pe-range" id="sl-con" min="40" max="180" value="100" /></div>
+            <div class="pe-slider-row"><div class="pe-lbl"><b data-pi18n="s_sat">Saturation</b><span id="val-sat">100%</span></div><input type="range" class="pe-range" id="sl-sat" min="0" max="220" value="100" /></div>
+            <div class="pe-slider-row"><div class="pe-lbl"><b data-pi18n="s_war">Warmth</b><span id="val-war">0</span></div><input type="range" class="pe-range" id="sl-war" min="0" max="100" value="0" /></div>
+            <div class="pe-slider-row"><div class="pe-lbl"><b data-pi18n="s_hue">Hue Shift</b><span id="val-hue">0°</span></div><input type="range" class="pe-range" id="sl-hue" min="-180" max="180" value="0" /></div>
+            <div class="pe-slider-row"><div class="pe-lbl"><b data-pi18n="s_vig">Vignette</b><span id="val-vig">0%</span></div><input type="range" class="pe-range" id="sl-vig" min="0" max="90" value="0" /></div>
+            <div class="pe-slider-row"><div class="pe-lbl"><b data-pi18n="s_fad">Matte Fade</b><span id="val-fad">0%</span></div><input type="range" class="pe-range" id="sl-fad" min="0" max="45" value="0" /></div>
+            <div class="pe-slider-row"><div class="pe-lbl"><b data-pi18n="s_blr">Soft Blur</b><span id="val-blr">0px</span></div><input type="range" class="pe-range" id="sl-blr" min="0" max="12" step="0.5" value="0" /></div>
+            <button type="button" id="btn-reset-adj" class="pe-btn-sec" style="width:100%;" data-pi18n="btn_reset_adj">&#x1F504; Reset Adjustments</button>
+          </div>
+
+          <!-- 3. CROP & TRANSFORM -->
+          <div class="pe-pane" id="pane-crop">
+            <div class="pe-lbl"><b data-pi18n="lbl_ratio">Aspect Ratio Preset</b></div>
+            <div class="pe-chip-grid" id="ratio-chips">
+              <button type="button" class="pe-chip active" data-r="orig">Original</button>
+              <button type="button" class="pe-chip" data-r="1:1">1:1 DP</button>
+              <button type="button" class="pe-chip" data-r="9:16">9:16 Status</button>
+              <button type="button" class="pe-chip" data-r="16:9">16:9 YT Thumb</button>
+              <button type="button" class="pe-chip" data-r="4:5">4:5 Insta</button>
+              <button type="button" class="pe-chip" data-r="3:2">3:2 Print</button>
+              <button type="button" class="pe-chip" data-r="35:45">Passport</button>
+            </div>
+            <div class="pe-lbl"><b data-pi18n="lbl_xform">Rotate &amp; Flip</b></div>
+            <div class="pe-btn-grid">
+              <button type="button" id="rot-l" class="pe-btn-sec">&#x21BA; -90°</button>
+              <button type="button" id="rot-r" class="pe-btn-sec">&#x21BB; +90°</button>
+              <button type="button" id="flip-h" class="pe-btn-sec">&#x21C4; Flip H</button>
+              <button type="button" id="flip-v" class="pe-btn-sec">&#x21C5; Flip V</button>
+            </div>
+            <div class="pe-slider-row"><div class="pe-lbl"><b data-pi18n="lbl_zoom">Crop Zoom</b><span id="val-zoom">1.00×</span></div><input type="range" class="pe-range" id="sl-zoom" min="1" max="2.5" step="0.02" value="1" /></div>
+          </div>
+
+          <!-- 4. TEXT & BADGES -->
+          <div class="pe-pane" id="pane-text">
+            <div class="hint-note" data-pi18n="txt_hint">&#x1F446; Drag any text directly on the photo with your finger or mouse!</div>
+            <input type="text" id="txt-val" class="pe-input" placeholder="Write caption (English / Roman Urdu / Arabic)..." />
+            <div class="pe-btn-grid">
+              <select id="txt-style" class="pe-select" style="margin:0;">
+                <option value="pill">Pill Badge</option>
+                <option value="outline">YouTube Outline</option>
+                <option value="shadow">Soft Shadow</option>
+                <option value="clean">Clean Text</option>
+              </select>
+              <select id="txt-font" class="pe-select" style="margin:0;">
+                <option value="modern">Modern Bold</option>
+                <option value="serif">Luxury Serif</option>
+                <option value="impact">Impact Display</option>
+              </select>
+            </div>
+            <div class="pe-slider-row"><div class="pe-lbl"><b data-pi18n="lbl_tsize">Text Size</b><span id="val-tsize">56</span></div><input type="range" class="pe-range" id="sl-tsize" min="22" max="130" value="56" /></div>
+            <div class="swatch-row">
+              <input type="color" id="txt-color" class="sw-pick" value="#ffffff" />
+              <button type="button" class="sw" data-tc="#ffffff" style="background:#ffffff"></button>
+              <button type="button" class="sw" data-tc="#facc15" style="background:#facc15"></button>
+              <button type="button" class="sw" data-tc="#2ecc71" style="background:#2ecc71"></button>
+              <button type="button" class="sw" data-tc="#38bdf8" style="background:#38bdf8"></button>
+              <button type="button" class="sw" data-tc="#ff1f4b" style="background:#ff1f4b"></button>
+              <button type="button" class="sw" data-tc="#0f172a" style="background:#0f172a"></button>
+            </div>
+            <button type="button" id="btn-add-txt" class="pe-btn-main" style="margin-bottom:10px;" data-pi18n="btn_add_txt">+ Add Text to Photo</button>
+            <div class="pe-lbl"><b data-pi18n="lbl_badges">1-Tap Creator Badges</b></div>
+            <div class="pe-chip-grid" id="badge-chips">
+              <button type="button" class="pe-chip" data-b="NEW">NEW</button>
+              <button type="button" class="pe-chip" data-b="FREE">FREE</button>
+              <button type="button" class="pe-chip" data-b="SALE">SALE</button>
+              <button type="button" class="pe-chip" data-b="2027">2027</button>
+              <button type="button" class="pe-chip" data-b="SUBSCRIBE">SUBSCRIBE</button>
+              <button type="button" class="pe-chip" data-b="JUMMAH">JUMMAH</button>
+            </div>
+            <div id="layers-list"></div>
+          </div>
+
+          <!-- 5. PRIVACY BLUR / DRAW -->
+          <div class="pe-pane" id="pane-draw">
+            <div class="hint-note" data-pi18n="drw_hint">&#x1F512; Paint directly over CNIC numbers, faces, phone numbers or screenshots to hide them!</div>
+            <div class="pe-chip-grid" id="brush-chips">
+              <button type="button" class="pe-chip active" data-br="pixel" data-pi18n="br_pix">&#x1F9E9; Privacy Blur</button>
+              <button type="button" class="pe-chip" data-br="black" data-pi18n="br_blk">&#x2B1B; Blackout</button>
+              <button type="button" class="pe-chip" data-br="color" data-pi18n="br_col">&#x1F58C;&#xFE0F; Color Marker</button>
+            </div>
+            <div class="pe-slider-row"><div class="pe-lbl"><b data-pi18n="lbl_bsize">Brush Size</b><span id="val-bsize">34px</span></div><input type="range" class="pe-range" id="sl-bsize" min="12" max="90" value="34" /></div>
+            <div class="swatch-row">
+              <input type="color" id="br-color" class="sw-pick" value="#ff1f4b" />
+              <button type="button" class="sw" data-bc="#ff1f4b" style="background:#ff1f4b"></button>
+              <button type="button" class="sw" data-bc="#facc15" style="background:#facc15"></button>
+              <button type="button" class="sw" data-bc="#2ecc71" style="background:#2ecc71"></button>
+              <button type="button" class="sw" data-bc="#38bdf8" style="background:#38bdf8"></button>
+              <button type="button" class="sw" data-bc="#ffffff" style="background:#ffffff"></button>
+            </div>
+            <button type="button" id="btn-clear-draw" class="pe-btn-sec" style="width:100%;" data-pi18n="btn_clr_drw">&#x1F5D1;&#xFE0F; Clear All Brush Strokes</button>
+          </div>
+
+          <!-- 6. FRAMES -->
+          <div class="pe-pane" id="pane-frame">
+            <div class="pe-chip-grid" id="frame-chips">
+              <button type="button" class="pe-chip active" data-fr="none">None</button>
+              <button type="button" class="pe-chip" data-fr="white">Gallery White</button>
+              <button type="button" class="pe-chip" data-fr="polaroid">Polaroid</button>
+              <button type="button" class="pe-chip" data-fr="gold">Gold Luxury</button>
+              <button type="button" class="pe-chip" data-fr="rounded">Rounded</button>
+              <button type="button" class="pe-chip" data-fr="neon">Neon Ring DP</button>
+              <button type="button" class="pe-chip" data-fr="circle">Circle DP</button>
+            </div>
+            <div class="pe-slider-row"><div class="pe-lbl"><b data-pi18n="lbl_fthick">Frame Thickness</b><span id="val-fthick">24px</span></div><input type="range" class="pe-range" id="sl-fthick" min="6" max="70" value="24" /></div>
+            <div class="pe-lbl"><b data-pi18n="lbl_fcol">Frame Accent Color</b></div>
+            <div class="swatch-row">
+              <input type="color" id="fr-color" class="sw-pick" value="#2ecc71" />
+              <button type="button" class="sw" data-fc="#2ecc71" style="background:#2ecc71"></button>
+              <button type="button" class="sw" data-fc="#f4b400" style="background:#f4b400"></button>
+              <button type="button" class="sw" data-fc="#38bdf8" style="background:#38bdf8"></button>
+              <button type="button" class="sw" data-fc="#ec4899" style="background:#ec4899"></button>
+              <button type="button" class="sw" data-fc="#ffffff" style="background:#ffffff"></button>
+            </div>
+          </div>
+
+          <!-- 7. EXPORT -->
+          <div class="pe-pane" id="pane-export">
+            <div class="pe-lbl"><b data-pi18n="lbl_fmt">Output Format</b></div>
+            <select id="exp-fmt" class="pe-select">
+              <option value="image/jpeg">JPG (Best Compatibility)</option>
+              <option value="image/png">PNG (Sharp / Transparent Circle DP)</option>
+              <option value="image/webp">WebP (Smallest Web File)</option>
+            </select>
+            <div class="pe-lbl"><b data-pi18n="lbl_res">Output Resolution</b></div>
+            <select id="exp-res" class="pe-select">
+              <option value="1920">Full HD (Max 1920 px)</option>
+              <option value="1280" selected>Balanced HD (Max 1280 px)</option>
+              <option value="800">Compact Fast (Max 800 px)</option>
+            </select>
+            <div class="pe-slider-row"><div class="pe-lbl"><b data-pi18n="lbl_eq">Quality</b><span id="val-eq">92%</span></div><input type="range" class="pe-range" id="sl-eq" min="40" max="100" value="92" /></div>
+            <div class="hint-note" id="exp-info">—</div>
+            <button type="button" id="btn-download" class="pe-btn-main" disabled data-pi18n="btn_dl">&#x2B07;&#xFE0F; Download Edited Photo</button>
+            <button type="button" id="btn-share" class="pe-btn-sec" style="width:100%; margin-top:8px;" disabled data-pi18n="btn_share">&#x1F4AC; Share via WhatsApp / Apps</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Compact Related Tools & Ajm Apps Strip -->
+  <section class="pe-below">
+    <h2 class="pe-rel-title" data-pi18n="rel_tools">&#x1F9F0; Related Free Tools</h2>
+    <div class="pe-rel-row">
+      <a class="pe-rel-card" href="image-compressor.html"><span class="ri" style="background:linear-gradient(135deg,#22c55e,#0d9488);">&#x1F5DC;&#xFE0F;</span><div><strong>20KB Photo Compressor</strong><small>FPSC / PPSC / NTS</small></div></a>
+      <a class="pe-rel-card" href="passport-photo-maker.html"><span class="ri" style="background:linear-gradient(135deg,#0ea5e9,#10b981);">&#x1F933;</span><div><strong>Passport Photo Sheet</strong><small>4×6 &amp; A4 • 300 DPI</small></div></a>
+      <a class="pe-rel-card" href="greeting-card-maker.html"><span class="ri" style="background:linear-gradient(135deg,#facc15,#db2777);">&#x1F389;</span><div><strong>Greeting Card Studio</strong><small>New Year 2027 &amp; Eid</small></div></a>
+      <a class="pe-rel-card" href="jpg-to-pdf.html"><span class="ri" style="background:linear-gradient(135deg,#f97316,#dc2626);">&#x1F4C4;</span><div><strong>JPG to PDF Converter</strong><small>Multi-Page A4 PDF</small></div></a>
+    </div>
+
+    <h2 class="pe-rel-title" data-pi18n="rel_apps">&#x1F4F1; Ajm Apps on Google Play</h2>
+    <div class="pe-rel-row">
+      <a class="pe-rel-card" href="apps/ai-assistant.html"><span class="ri"><img src="icons/ai-assistant.png" alt="AI Assistant" onerror="this.parentNode.innerHTML='&#x1F916;'" /></span><div><strong>AI Assistant</strong><small>AI Images &amp; Voice</small></div></a>
+      <a class="pe-rel-card" href="apps/hw-buddy.html"><span class="ri"><img src="icons/hw-buddy.png" alt="HW Buddy" onerror="this.parentNode.innerHTML='&#x1F393;'" /></span><div><strong>HW Buddy AI</strong><small>Scan &amp; Solve PDFs</small></div></a>
+      <a class="pe-rel-card" href="apps/ai-plant-identifier.html"><span class="ri"><img src="icons/plant-doctor.png" alt="Plant Doctor" onerror="this.parentNode.innerHTML='&#x1F331;'" /></span><div><strong>AI Plant Doctor</strong><small>8 Smart Farm Tools</small></div></a>
+      <a class="pe-rel-card" href="apps/kids-abc.html"><span class="ri"><img src="icons/kids-abc.png" alt="Kids ABC" onerror="this.parentNode.innerHTML='&#x1F4DA;'" /></span><div><strong>Kids ABC &amp; Urdu Qaida</strong><small>7 Kids Arcade Games</small></div></a>
+    </div>
+  </section>
+
+  <script>
+    // ── REAL-TIME 8-LANGUAGE DICTIONARY (incl. Roman Urdu & Arabic RTL) ──
+    const I18N = {
+      en: { tb_cam:'Camera', tb_gal:'Open', tb_cmp:'Original', tb_exp:'Export ↓', empty_h1:'Pro Photo Editor Studio', empty_p:'12 Live Filters, Pro Sliders, Social Crops, Draggable Text, Privacy Blur Brush & Luxury Frames — 100% Free & Private!', btn_cam:'Open Camera', btn_gal:'Choose Gallery', btn_demo:'✨ Try Instant Demo Photo', priv_note:'🔒 Your photos stay 100% inside your phone browser — zero upload!', tab_flt:'Filters', tab_adj:'Adjust', tab_crp:'Crop', tab_txt:'Text', tab_drw:'Blur/Draw', tab_frm:'Frames', tab_exp:'Export', s_bri:'Brightness', s_con:'Contrast', s_sat:'Saturation', s_war:'Warmth', s_hue:'Hue Shift', s_vig:'Vignette', s_fad:'Matte Fade', s_blr:'Soft Blur', btn_reset_adj:'🔄 Reset Adjustments', lbl_ratio:'Aspect Ratio Preset', lbl_xform:'Rotate & Flip', lbl_zoom:'Crop Zoom', txt_hint:'👆 Drag any text directly on the photo with your finger or mouse!', lbl_tsize:'Text Size', btn_add_txt:'+ Add Text to Photo', lbl_badges:'1-Tap Creator Badges', drw_hint:'🔒 Paint directly over CNIC numbers, faces, phone numbers or screenshots to hide them!', br_pix:'🧩 Privacy Blur', br_blk:'⬛ Blackout', br_col:'🖌️ Color Marker', lbl_bsize:'Brush Size', btn_clr_drw:'🗑️ Clear All Brush Strokes', lbl_fthick:'Frame Thickness', lbl_fcol:'Frame Accent Color', lbl_fmt:'Output Format', lbl_res:'Output Resolution', lbl_eq:'Quality', btn_dl:'⬇️ Download Edited Photo', btn_share:'💬 Share via WhatsApp / Apps', rel_tools:'🧰 Related Free Tools', rel_apps:'📱 Ajm Apps on Google Play' },
+      'ur-Latn': { tb_cam:'Camera', tb_gal:'Open', tb_cmp:'Asli', tb_exp:'Save ↓', empty_h1:'Pro Photo Editor Studio', empty_p:'12 Live Filters, Pro Sliders, Social Crop, Drag Text, Privacy Blur Brush aur Luxury Frames — 100% Free & Private!', btn_cam:'Camera Kholein', btn_gal:'Gallery Chunein', btn_demo:'✨ Demo Photo Test Karein', priv_note:'🔒 Aapki photo phone se bahar kahin upload nahi hoti!', tab_flt:'Filters', tab_adj:'Adjust', tab_crp:'Crop', tab_txt:'Text', tab_drw:'Blur/Draw', tab_frm:'Frames', tab_exp:'Export', s_bri:'Brightness', s_con:'Contrast', s_sat:'Saturation', s_war:'Warmth', s_hue:'Hue Shift', s_vig:'Vignette', s_fad:'Matte Fade', s_blr:'Soft Blur', btn_reset_adj:'🔄 Sliders Reset Karein', lbl_ratio:'Aspect Ratio Chunein', lbl_xform:'Rotate & Flip', lbl_zoom:'Crop Zoom', txt_hint:'👆 Kisi bhi text ko ungli ya mouse se photo par drag karein!', lbl_tsize:'Text Size', btn_add_txt:'+ Photo Par Text Lagayein', lbl_badges:'1-Tap Creator Badges', drw_hint:'🔒 CNIC number, face ya phone number chhupane ke liye ungli pherein!', br_pix:'🧩 Privacy Blur', br_blk:'⬛ Blackout', br_col:'🖌️ Marker', lbl_bsize:'Brush Size', btn_clr_drw:'🗑️ Sab Strokes Saaf Karein', lbl_fthick:'Frame Motai', lbl_fcol:'Frame Color', lbl_fmt:'File Format', lbl_res:'Resolution', lbl_eq:'Quality', btn_dl:'⬇️ Photo Download Karein', btn_share:'💬 WhatsApp / Share', rel_tools:'🧰 Mazeed Free Tools', rel_apps:'📱 Play Store Par Ajm Apps' },
+      ar: { tb_cam:'كاميرا', tb_gal:'فتح', tb_cmp:'الأصل', tb_exp:'حفظ ↓', empty_h1:'استوديو تعديل الصور الاحترافي', empty_p:'12 فلتراً مباشراً، قص اجتماعي، نصوص متحركة، فرشاة طمس الخصوصية وإطارات فاخرة — مجاناً وخاص 100%!', btn_cam:'افتح الكاميرا', btn_gal:'اختر من المعرض', btn_demo:'✨ جرّب صورة تجريبية', priv_note:'🔒 صورك تبقى داخل متصفح هاتفك ولا تُرفع أبداً!', tab_flt:'فلاتر', tab_adj:'ضبط', tab_crp:'قص', tab_txt:'نص', tab_drw:'طمس/رسم', tab_frm:'إطارات', tab_exp:'تصدير', s_bri:'السطوع', s_con:'التباين', s_sat:'التشبع', s_war:'الدفء', s_hue:'درجة اللون', s_vig:'تظليل الحواف', s_fad:'تلاشي ناعم', s_blr:'ضبابية', btn_reset_adj:'🔄 إعادة الضبط', lbl_ratio:'نسبة الأبعاد', lbl_xform:'تدوير وقلب', lbl_zoom:'تكبير القص', txt_hint:'👆 اسحب أي نص مباشرة على الصورة بإصبعك!', lbl_tsize:'حجم النص', btn_add_txt:'+ إضافة نص', lbl_badges:'شارات سريعة', drw_hint:'🔒 ارسم فوق الأرقام أو الوجوه لطمسها وحماية خصوصيتك!', br_pix:'🧩 طمس', br_blk:'⬛ إخفاء أسود', br_col:'🖌️ قلم ملون', lbl_bsize:'حجم الفرشاة', btn_clr_drw:'🗑️ مسح الرسم', lbl_fthick:'سمك الإطار', lbl_fcol:'لون الإطار', lbl_fmt:'الصيغة', lbl_res:'الدقة', lbl_eq:'الجودة', btn_dl:'⬇️ تحميل الصورة', btn_share:'💬 مشاركة', rel_tools:'🧰 أدوات مجانية ذات صلة', rel_apps:'📱 تطبيقات Ajm Apps' },
+      hi: { tb_cam:'कैमरा', tb_gal:'खोलें', tb_cmp:'ओरिजिनल', tb_exp:'सेव ↓', empty_h1:'प्रो फोटो एडिटर स्टूडियो', empty_p:'12 लाइव फिल्टर, प्रो स्लाइडर, सोशल क्रॉप, ड्रैग टेक्स्ट, प्राइवेसी ब्लर ब्रश और फ्रेम्स — 100% फ्री और प्राइवेट!', btn_cam:'कैमरा खोलें', btn_gal:'गैलरी चुनें', btn_demo:'✨ डेमो फोटो आज़माएँ', priv_note:'🔒 आपकी फोटो ब्राउज़र से बाहर कभी नहीं जाती!', tab_flt:'फिल्टर', tab_adj:'एडजस्ट', tab_crp:'क्रॉप', tab_txt:'टेक्स्ट', tab_drw:'ब्लर/ड्रॉ', tab_frm:'फ्रेम', tab_exp:'एक्सपोर्ट', s_bri:'ब्राइटनेस', s_con:'कॉन्ट्रास्ट', s_sat:'सैचुरेशन', s_war:'वॉर्मथ', s_hue:'ह्यू शिफ्ट', s_vig:'विनेट', s_fad:'मैट फेड', s_blr:'सॉफ्ट ब्लर', btn_reset_adj:'🔄 रीसेट करें', lbl_ratio:'रेशियो चुनें', lbl_xform:'रोटेट और फ्लिप', lbl_zoom:'क्रॉप ज़ूम', txt_hint:'👆 उंगली से टेक्स्ट को फोटो पर ड्रैग करें!', lbl_tsize:'टेक्स्ट साइज़', btn_add_txt:'+ टेक्स्ट जोड़ें', lbl_badges:'1-टैप बैज', drw_hint:'🔒 ID नंबर, चेहरा या फोन नंबर छिपाने के लिए पेंट करें!', br_pix:'🧩 प्राइवेसी ब्लर', br_blk:'⬛ ब्लैकआउट', br_col:'🖌️ मार्कर', lbl_bsize:'ब्रश साइज़', btn_clr_drw:'🗑️ स्ट्रोक साफ करें', lbl_fthick:'फ्रेम मोटाई', lbl_fcol:'फ्रेम रंग', lbl_fmt:'फॉर्मेट', lbl_res:'रेज़ोल्यूशन', lbl_eq:'क्वालिटी', btn_dl:'⬇️ फोटो डाउनलोड करें', btn_share:'💬 शेयर करें', rel_tools:'🧰 अन्य फ्री टूल्स', rel_apps:'📱 Ajm Apps ऐप्स' },
+      es: { tb_cam:'Cámara', tb_gal:'Abrir', tb_cmp:'Original', tb_exp:'Exportar ↓', empty_h1:'Estudio Editor de Fotos', empty_p:'12 Filtros en vivo, ajustes pro, recortes, texto arrastrable, pincel de desenfoque y marcos — ¡100% gratis!', btn_cam:'Abrir Cámara', btn_gal:'Galería', btn_demo:'✨ Probar Foto Demo', priv_note:'🔒 ¡Tus fotos nunca salen de tu navegador!', tab_flt:'Filtros', tab_adj:'Ajustar', tab_crp:'Recorte', tab_txt:'Texto', tab_drw:'Desenfocar', tab_frm:'Marcos', tab_exp:'Exportar', s_bri:'Brillo', s_con:'Contraste', s_sat:'Saturación', s_war:'Calidez', s_hue:'Matiz', s_vig:'Viñeta', s_fad:'Mate', s_blr:'Desenfoque', btn_reset_adj:'🔄 Reiniciar', lbl_ratio:'Proporción', lbl_xform:'Rotar y Voltear', lbl_zoom:'Zoom', txt_hint:'👆 ¡Arrastra cualquier texto con tu dedo!', lbl_tsize:'Tamaño', btn_add_txt:'+ Añadir Texto', lbl_badges:'Etiquetas 1-Clic', drw_hint:'🔒 ¡Pinta sobre datos o rostros para ocultarlos!', br_pix:'🧩 Desenfoque', br_blk:'⬛ Ocultar', br_col:'🖌️ Marcador', lbl_bsize:'Pincel', btn_clr_drw:'🗑️ Borrar Trazos', lbl_fthick:'Grosor', lbl_fcol:'Color', lbl_fmt:'Formato', lbl_res:'Resolución', lbl_eq:'Calidad', btn_dl:'⬇️ Descargar Foto', btn_share:'💬 Compartir', rel_tools:'🧰 Otras Herramientas', rel_apps:'📱 Apps Ajm Apps' },
+      fr: { tb_cam:'Caméra', tb_gal:'Ouvrir', tb_cmp:'Original', tb_exp:'Export ↓', empty_h1:'Studio Éditeur Photo', empty_p:'12 Filtres en direct, réglages pro, recadrage, texte déplaçable, flou vie privée & cadres — 100% gratuit !', btn_cam:'Ouvrir Caméra', btn_gal:'Galerie', btn_demo:'✨ Essayer Photo Démo', priv_note:'🔒 Vos photos restent localement sur votre téléphone !', tab_flt:'Filtres', tab_adj:'Régler', tab_crp:'Recadrer', tab_txt:'Texte', tab_drw:'Flou/Dessin', tab_frm:'Cadres', tab_exp:'Export', s_bri:'Luminosité', s_con:'Contraste', s_sat:'Saturation', s_war:'Chaleur', s_hue:'Teinte', s_vig:'Vignette', s_fad:'Mat', s_blr:'Flou doux', btn_reset_adj:'🔄 Réinitialiser', lbl_ratio:'Format', lbl_xform:'Rotation & Miroir', lbl_zoom:'Zoom', txt_hint:'👆 Faites glisser le texte au doigt sur la photo !', lbl_tsize:'Taille', btn_add_txt:'+ Ajouter Texte', lbl_badges:'Badges Rapides', drw_hint:'🔒 Peignez sur les visages ou numéros pour les masquer !', br_pix:'🧩 Flou Privé', br_blk:'⬛ Noir', br_col:'🖌️ Marqueur', lbl_bsize:'Taille Pinceau', btn_clr_drw:'🗑️ Effacer Traits', lbl_fthick:'Épaisseur', lbl_fcol:'Couleur', lbl_fmt:'Format', lbl_res:'Résolution', lbl_eq:'Qualité', btn_dl:'⬇️ Télécharger', btn_share:'💬 Partager', rel_tools:'🧰 Autres Outils', rel_apps:'📱 Apps Ajm Apps' },
+      tr: { tb_cam:'Kamera', tb_gal:'Aç', tb_cmp:'Orijinal', tb_exp:'Kaydet ↓', empty_h1:'Pro Fotoğraf Düzenleyici', empty_p:'12 Canlı Filtre, Pro Ayar, Kırpma, Sürüklenebilir Yazı, Gizlilik Bulanıklaştırma & Çerçeveler — %100 Ücretsiz!', btn_cam:'Kamerayı Aç', btn_gal:'Galeri Seç', btn_demo:'✨ Demo Fotoğraf Dene', priv_note:'🔒 Fotoğraflarınız cihazınızdan asla çıkmaz!', tab_flt:'Filtre', tab_adj:'Ayar', tab_crp:'Kırp', tab_txt:'Yazı', tab_drw:'Gizle/Çiz', tab_frm:'Çerçeve', tab_exp:'Dışa Aktar', s_bri:'Parlaklık', s_con:'Kontrast', s_sat:'Doygunluk', s_war:'Sıcaklık', s_hue:'Ton', s_vig:'Vinyet', s_fad:'Mat', s_blr:'Bulanık', btn_reset_adj:'🔄 Sıfırla', lbl_ratio:'Oran Seç', lbl_xform:'Döndür & Çevir', lbl_zoom:'Yakınlaştır', txt_hint:'👆 Yazıyı parmağınızla fotoğraf üzerinde sürükleyin!', lbl_tsize:'Boyut', btn_add_txt:'+ Yazı Ekle', lbl_badges:'Tek Tık Rozet', drw_hint:'🔒 Kimlik veya yüzleri gizlemek için üzerine boyayın!', br_pix:'🧩 Gizlilik Bulanık', br_blk:'⬛ Karart', br_col:'🖌️ Kalem', lbl_bsize:'Fırça', btn_clr_drw:'🗑️ Çizimleri Sil', lbl_fthick:'Kalınlık', lbl_fcol:'Renk', lbl_fmt:'Format', lbl_res:'Çözünürlük', lbl_eq:'Kalite', btn_dl:'⬇️ Fotoğrafı İndir', btn_share:'💬 Paylaş', rel_tools:'🧰 Diğer Ücretsiz Araçlar', rel_apps:'📱 Ajm Apps Uygulamaları' },
+      id: { tb_cam:'Kamera', tb_gal:'Buka', tb_cmp:'Asli', tb_exp:'Simpan ↓', empty_h1:'Studio Editor Foto Pro', empty_p:'12 Filter Live, Slider Pro, Potong Rasio, Teks Geser, Kuas Blur Privasi & Bingkai Mewah — 100% Gratis!', btn_cam:'Buka Kamera', btn_gal:'Pilih Galeri', btn_demo:'✨ Coba Foto Demo', priv_note:'🔒 Foto Anda tetap 100% di browser HP — tanpa unggah!', tab_flt:'Filter', tab_adj:'Atur', tab_crp:'Potong', tab_txt:'Teks', tab_drw:'Blur/Gambar', tab_frm:'Bingkai', tab_exp:'Ekspor', s_bri:'Kecerahan', s_con:'Kontras', s_sat:'Saturasi', s_war:'Hangat', s_hue:'Hue', s_vig:'Vinyet', s_fad:'Fade Matte', s_blr:'Blur Lembut', btn_reset_adj:'🔄 Reset', lbl_ratio:'Rasio', lbl_xform:'Putar & Balik', lbl_zoom:'Zoom', txt_hint:'👆 Geser teks langsung di atas foto dengan jari!', lbl_tsize:'Ukuran Teks', btn_add_txt:'+ Tambah Teks', lbl_badges:'Lencana Cepat', drw_hint:'🔒 Usap di atas wajah atau nomor KTP untuk menyembunyikan!', br_pix:'🧩 Blur Privasi', br_blk:'⬛ Blok Hitam', br_col:'🖌️ Spidol', lbl_bsize:'Ukuran Kuas', btn_clr_drw:'🗑️ Hapus Coretan', lbl_fthick:'Ketebalan', lbl_fcol:'Warna Bingkai', lbl_fmt:'Format', lbl_res:'Resolusi', lbl_eq:'Kualitas', btn_dl:'⬇️ Unduh Foto', btn_share:'💬 Bagikan', rel_tools:'🧰 Alat Gratis Terkait', rel_apps:'📱 Aplikasi Ajm Apps' }
+    };
+
+    function applyPageLang(code) {
+      const d = I18N[code] || I18N.en;
+      document.querySelectorAll('[data-pi18n]').forEach((el) => {
+        const k = el.getAttribute('data-pi18n');
+        if (d[k]) el.textContent = d[k];
+      });
+    }
+    new MutationObserver(() => applyPageLang(document.documentElement.lang || 'en'))
+      .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+    applyPageLang(localStorage.getItem('ajm_lang') || 'en');
+
+    // ── PRESET FILTERS (12 Studio Looks) ──
+    const FILTER_PRESETS = [
+      { id:'none',    name:'Original', css:'none', adj:{} },
+      { id:'vivid',   name:'Vivid',    css:'contrast(1.16) saturate(1.42) brightness(1.04)', adj:{bri:104,con:116,sat:142,war:8,vig:10,fad:0} },
+      { id:'golden',  name:'Golden',   css:'brightness(1.06) contrast(1.08) saturate(1.22) sepia(0.28)', adj:{bri:106,con:108,sat:122,war:28,vig:18,fad:0} },
+      { id:'cinema',  name:'Cinema',   css:'contrast(1.28) saturate(0.86) brightness(0.95)', adj:{bri:95,con:128,sat:86,war:12,vig:42,fad:6} },
+      { id:'moody',   name:'Moody',    css:'brightness(0.88) contrast(1.22) saturate(0.75)', adj:{bri:88,con:122,sat:75,war:0,vig:52,fad:10} },
+      { id:'vintage', name:'Vintage',  css:'sepia(0.42) contrast(0.94) brightness(1.06)', adj:{bri:106,con:94,sat:88,war:42,vig:26,fad:18} },
+      { id:'sepia',   name:'Sepia',    css:'sepia(0.85) contrast(1.08)', adj:{bri:102,con:108,sat:90,war:85,vig:20,fad:6} },
+      { id:'bw',      name:'B&W Pro',  css:'grayscale(1) contrast(1.22)', adj:{bri:104,con:122,sat:0,war:0,vig:22,fad:0} },
+      { id:'noir',    name:'Noir',     css:'grayscale(1) contrast(1.55) brightness(0.92)', adj:{bri:92,con:155,sat:0,war:0,vig:55,fad:0} },
+      { id:'cool',    name:'Cool Ice', css:'brightness(1.05) contrast(1.10) hue-rotate(-14deg) saturate(1.12)', adj:{bri:105,con:110,sat:112,war:0,hue:-14,vig:12,fad:0} },
+      { id:'rose',    name:'Rose Soft',css:'brightness(1.07) saturate(1.18) hue-rotate(-10deg) sepia(0.14)', adj:{bri:107,con:102,sat:118,war:14,hue:-10,vig:10,fad:10} },
+      { id:'emerald', name:'Emerald',  css:'contrast(1.14) saturate(1.28) hue-rotate(12deg)', adj:{bri:100,con:114,sat:128,war:0,hue:12,vig:18,fad:0} }
+    ];
+
+    // ── STATE & HISTORY ──
+    function defaultState() {
+      return {
+        filterId: 'none',
+        bri: 100, con: 100, sat: 100, war: 0, hue: 0, vig: 0, fad: 0, blr: 0,
+        ratio: 'orig', rot: 0, flipH: false, flipV: false, zoom: 1,
+        frame: 'none', fThick: 24, fColor: '#2ecc71',
+        texts: [], // { id, text, x, y, size, color, style, font }
+        strokes: [] // { type, size, color, pts:[{x,y}] }
+      };
+    }
+
+    let state = defaultState();
+    let history = [];
+    let histIdx = -1;
+    let sourceImg = null;
+    let activeTab = 'filters';
+    let showOriginal = false;
+    let selTextId = null;
+    let nextId = 1;
+    let thumbDataUrl = '';
+    let brushType = 'pixel';
+    let dragging = false;
+    let dragMode = null; // 'text' | 'draw'
+    let dragOffX = 0, dragOffY = 0;
+    let activeStroke = null;
+    let textBoxes = []; // screen-canvas hitboxes
+
+    const canvas = document.getElementById('pe-canvas');
+    const ctx = canvas.getContext('2d');
+    const emptyBox = document.getElementById('pe-empty');
+    const stageBadge = document.getElementById('stage-badge');
+    const inpCam = document.getElementById('inp-cam');
+    const inpGal = document.getElementById('inp-gal');
+    const btnUndo = document.getElementById('btn-undo');
+    const btnRedo = document.getElementById('btn-redo');
+    const btnCompare = document.getElementById('btn-compare');
+    const btnJumpExp = document.getElementById('btn-jump-export');
+    const btnDownload = document.getElementById('btn-download');
+    const btnShare = document.getElementById('btn-share');
+    const expInfo = document.getElementById('exp-info');
+
+    function pushHistory() {
+      history = history.slice(0, histIdx + 1);
+      history.push(JSON.parse(JSON.stringify(state)));
+      if (history.length > 18) history.shift();
+      histIdx = history.length - 1;
+      syncUndoBtns();
+    }
+    function syncUndoBtns() {
+      btnUndo.disabled = histIdx <= 0;
+      btnRedo.disabled = histIdx >= history.length - 1;
+    }
+
+    function rr(c, x, y, w, h, r) {
+      c.beginPath();
+      if (c.roundRect) c.roundRect(x, y, w, h, r);
+      else {
+        c.moveTo(x+r, y); c.lineTo(x+w-r, y); c.quadraticCurveTo(x+w, y, x+w, y+r);
+        c.lineTo(x+w, y+h-r); c.quadraticCurveTo(x+w, y+h, x+w-r, y+h);
+        c.lineTo(x+r, y+h); c.quadraticCurveTo(x, y+h, x, y+h-r);
+        c.lineTo(x, y+r); c.quadraticCurveTo(x, y, x+r, y); c.closePath();
+      }
+    }
+
+    function hasRtl(s) { return /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/.test(s || ''); }
+
+    // ── COMPUTE TARGET CANVAS SIZE ──
+    function computeSize(maxSide) {
+      if (!sourceImg) return { w: 800, h: 600 };
+      const rot90 = (state.rot % 180) !== 0;
+      const iw = rot90 ? sourceImg.naturalHeight : sourceImg.naturalWidth;
+      const ih = rot90 ? sourceImg.naturalWidth : sourceImg.naturalHeight;
+      let ar = iw / ih;
+      if (state.ratio !== 'orig') {
+        const [a, b] = state.ratio.split(':').map(Number);
+        if (a && b) ar = a / b;
+      }
+      let w, h;
+      if (ar >= 1) { w = Math.min(maxSide, Math.round(maxSide)); h = Math.round(w / ar); }
+      else { h = Math.min(maxSide, Math.round(maxSide)); w = Math.round(h * ar); }
+      return { w: Math.max(120, w), h: Math.max(120, h) };
+    }
+
+    function buildFilterString() {
+      return `brightness(${state.bri}%) contrast(${state.con}%) saturate(${state.sat}%) sepia(${state.war}%) hue-rotate(${state.hue}deg) blur(${state.blr}px)`;
+    }
+
+    // ── MASTER RENDER PIPELINE (Used for BOTH Live Preview & Full-Res Export!) ──
+    function renderInto(targetCanvas, maxSide, isOriginalOnly, recordHitboxes) {
+      if (!sourceImg) return;
+      const { w: baseW, h: baseH } = computeSize(maxSide);
+      const isPol = !isOriginalOnly && state.frame === 'polaroid';
+      const isGal = !isOriginalOnly && (state.frame === 'white' || state.frame === 'gold');
+      const pad = isOriginalOnly ? 0 : (isPol ? Math.round(state.fThick * 1.1) : isGal ? state.fThick : 0);
+      const botExtra = isPol ? Math.round(baseH * 0.14) : 0;
+
+      const W = baseW + pad * 2;
+      const H = baseH + pad * 2 + botExtra;
+      targetCanvas.width = W;
+      targetCanvas.height = H;
+      const c = targetCanvas.getContext('2d');
+      c.clearRect(0, 0, W, H);
+
+      // Frame Outer BG
+      if (!isOriginalOnly && (state.frame === 'white' || state.frame === 'polaroid')) {
+        c.fillStyle = '#ffffff'; c.fillRect(0, 0, W, H);
+      } else if (!isOriginalOnly && state.frame === 'gold') {
+        const gg = c.createLinearGradient(0, 0, W, H);
+        gg.addColorStop(0, '#facc15'); gg.addColorStop(0.5, '#b45309'); gg.addColorStop(1, '#fde047');
+        c.fillStyle = gg; c.fillRect(0, 0, W, H);
+      }
+
+      // Clip inside inner photo region for rounded/circle/neon DP frames
+      c.save();
+      if (!isOriginalOnly && state.frame === 'rounded') {
+        rr(0, 0, W, H, Math.round(Math.min(W, H) * 0.08)); c.clip();
+      } else if (!isOriginalOnly && (state.frame === 'circle' || state.frame === 'neon')) {
+        const r = Math.min(W, H) / 2;
+        c.beginPath(); c.arc(W / 2, H / 2, r, 0, Math.PI * 2); c.closePath(); c.clip();
+      }
+
+      // Draw transformed photo onto offscreen inner canvas (clean pixelation source!)
+      const inner = document.createElement('canvas');
+      inner.width = baseW; inner.height = baseH;
+      const ic = inner.getContext('2d');
+      const rot90 = !isOriginalOnly && (state.rot % 180) !== 0;
+      const effW = rot90 ? sourceImg.naturalHeight : sourceImg.naturalWidth;
+      const effH = rot90 ? sourceImg.naturalWidth : sourceImg.naturalHeight;
+      const z = isOriginalOnly ? 1 : state.zoom;
+      const sc = Math.max(baseW / effW, baseH / effH) * z;
+      const dw = sourceImg.naturalWidth * sc;
+      const dh = sourceImg.naturalHeight * sc;
+
+      ic.save();
+      if (!isOriginalOnly) {
+        try { ic.filter = buildFilterString(); } catch (_) {}
+      }
+      ic.translate(baseW / 2, baseH / 2);
+      if (!isOriginalOnly) {
+        ic.rotate((state.rot * Math.PI) / 180);
+        ic.scale(state.flipH ? -1 : 1, state.flipV ? -1 : 1);
+      }
+      ic.drawImage(sourceImg, -dw / 2, -dh / 2, dw, dh);
+      ic.restore();
+      ic.filter = 'none';
+
+      // Matte Fade & Vignette
+      if (!isOriginalOnly && state.fad > 0) {
+        ic.fillStyle = `rgba(240, 240, 245, ${state.fad / 140})`;
+        ic.fillRect(0, 0, baseW, baseH);
+      }
+      if (!isOriginalOnly && state.vig > 0) {
+        const vg = ic.createRadialGradient(baseW / 2, baseH / 2, Math.min(baseW, baseH) * 0.25, baseW / 2, baseH / 2, Math.max(baseW, baseH) * 0.72);
+        vg.addColorStop(0, 'rgba(0,0,0,0)');
+        vg.addColorStop(1, `rgba(0,0,0,${state.vig / 100})`);
+        ic.fillStyle = vg; ic.fillRect(0, 0, baseW, baseH);
+      }
+
+      // Apply Privacy Blur / Blackout / Color Marker Strokes (Normalized!)
+      if (!isOriginalOnly && state.strokes.length) {
+        let imgDataCache = null;
+        const needPix = state.strokes.some((s) => s.type === 'pixel');
+        if (needPix) {
+          try { imgDataCache = ic.getImageData(0, 0, baseW, baseH).data; } catch (_) {}
+        }
+        const scaleRatio = baseW / 800;
+
+        state.strokes.forEach((st) => {
+          const rad = Math.max(6, (st.size * scaleRatio) / 2);
+          if (st.type === 'pixel' && imgDataCache) {
+            const block = Math.max(8, Math.round(14 * scaleRatio));
+            const seen = new Set();
+            st.pts.forEach((p) => {
+              const cx = p.x * baseW, cy = p.y * baseH;
+              const bx0 = Math.max(0, Math.floor((cx - rad) / block));
+              const bx1 = Math.min(Math.ceil(baseW / block), Math.ceil((cx + rad) / block));
+              const by0 = Math.max(0, Math.floor((cy - rad) / block));
+              const by1 = Math.min(Math.ceil(baseH / block), Math.ceil((cy + rad) / block));
+              for (let by = by0; by < by1; by++) {
+                for (let bx = bx0; bx < bx1; bx++) {
+                  const key = bx + '_' + by;
+                  if (seen.has(key)) continue;
+                  const px = bx * block + Math.floor(block / 2);
+                  const py = by * block + Math.floor(block / 2);
+                  if ((px - cx) ** 2 + (py - cy) ** 2 > rad * rad * 1.15) continue;
+                  seen.add(key);
+                  const sx = Math.min(baseW - 1, Math.max(0, px));
+                  const sy = Math.min(baseH - 1, Math.max(0, py));
+                  const idx = (sy * baseW + sx) * 4;
+                  ic.fillStyle = `rgb(${imgDataCache[idx]},${imgDataCache[idx+1]},${imgDataCache[idx+2]})`;
+                  ic.fillRect(bx * block, by * block, block, block);
+                }
+              }
+            });
+          } else {
+            ic.save();
+            ic.strokeStyle = st.type === 'black' ? '#000000' : st.color;
+            ic.lineWidth = rad * 2;
+            ic.lineCap = 'round'; ic.lineJoin = 'round';
+            ic.beginPath();
+            st.pts.forEach((p, i) => {
+              const x = p.x * baseW, y = p.y * baseH;
+              if (i === 0) ic.moveTo(x, y); else ic.lineTo(x, y);
+            });
+            if (st.pts.length === 1) ic.lineTo(st.pts[0].x * baseW + 0.1, st.pts[0].y * baseH);
+            ic.stroke(); ic.restore();
+          }
+        });
+      }
+
+      c.drawImage(inner, pad, pad, baseW, baseH);
+
+      // Text / Badge Layers
+      if (recordHitboxes) textBoxes = [];
+      if (!isOriginalOnly) {
+        const sFactor = baseW / 900;
+        state.texts.forEach((tl) => {
+          const tx = pad + tl.x * baseW;
+          const ty = pad + tl.y * baseH;
+          const fs = Math.max(16, Math.round(tl.size * sFactor));
+          const ff = tl.font === 'serif'
+            ? 'Georgia, "Times New Roman", serif'
+            : tl.font === 'impact'
+              ? 'Impact, "Arial Black", sans-serif'
+              : '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+
+          c.save();
+          c.font = `800 ${fs}px ${ff}`;
+          c.textAlign = 'center'; c.textBaseline = 'middle';
+          c.direction = hasRtl(tl.text) ? 'rtl' : 'ltr';
+          const tw = c.measureText(tl.text).width;
+          const th = fs * 1.25;
+
+          if (tl.style === 'pill') {
+            c.fillStyle = 'rgba(0,0,0,0.68)';
+            rr(c, tx - tw / 2 - fs * 0.45, ty - th / 2 - fs * 0.16, tw + fs * 0.9, th + fs * 0.32, fs * 0.55);
+            c.fill();
+            c.fillStyle = tl.color; c.fillText(tl.text, tx, ty);
+          } else if (tl.style === 'outline') {
+            c.lineWidth = Math.max(4, fs * 0.14);
+            c.strokeStyle = '#000000'; c.lineJoin = 'round';
+            c.strokeText(tl.text, tx, ty);
+            c.fillStyle = tl.color; c.fillText(tl.text, tx, ty);
+          } else if (tl.style === 'shadow') {
+            c.shadowColor = 'rgba(0,0,0,0.75)'; c.shadowBlur = 14; c.shadowOffsetY = 4;
+            c.fillStyle = tl.color; c.fillText(tl.text, tx, ty);
+          } else {
+            c.fillStyle = tl.color; c.fillText(tl.text, tx, ty);
+          }
+
+          // Active selection highlight on preview only
+          if (recordHitboxes && activeTab === 'text' && tl.id === selTextId) {
+            c.strokeStyle = '#38bdf8'; c.lineWidth = 2; c.setLineDash([6, 4]);
+            c.strokeRect(tx - tw / 2 - 12, ty - th / 2 - 8, tw + 24, th + 16);
+          }
+          c.restore();
+
+          if (recordHitboxes) {
+            textBoxes.push({ id: tl.id, x1: tx - tw / 2 - 18, y1: ty - th / 2 - 14, x2: tx + tw / 2 + 18, y2: ty + th / 2 + 14 });
+          }
+        });
+      }
+
+      c.restore();
+
+      // Neon Ring DP outer glow ring
+      if (!isOriginalOnly && state.frame === 'neon') {
+        const r = Math.min(W, H) / 2 - Math.max(4, state.fThick * 0.45);
+        c.save();
+        c.lineWidth = Math.max(6, state.fThick * 0.65);
+        c.strokeStyle = state.fColor;
+        c.shadowColor = state.fColor; c.shadowBlur = 24;
+        c.beginPath(); c.arc(W / 2, H / 2, r, 0, Math.PI * 2); c.stroke();
+        c.restore();
+      }
+      if (!isOriginalOnly && state.frame === 'gold') {
+        c.save(); c.strokeStyle = 'rgba(255,255,255,0.65)'; c.lineWidth = 3;
+        c.strokeRect(pad - 6, pad - 6, baseW + 12, baseH + 12); c.restore();
+      }
+    }
+
+    function render() {
+      if (!sourceImg) return;
+      renderInto(canvas, 960, showOriginal, true);
+      stageBadge.style.display = showOriginal ? 'block' : 'none';
+      canvas.classList.toggle('draw-mode', activeTab === 'draw');
+      canvas.classList.toggle('text-mode', activeTab === 'text');
+      if (activeTab === 'export') updateExportEstimate();
+    }
+
+    function buildFilterThumbnails() {
+      const grid = document.getElementById('filter-grid');
+      grid.innerHTML = '';
+      FILTER_PRESETS.forEach((p) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'flt-card' + (state.filterId === p.id ? ' active' : '');
+        const img = document.createElement('img');
+        img.className = 'flt-thumb';
+        img.alt = p.name;
+        img.style.filter = p.css;
+        if (thumbDataUrl) img.src = thumbDataUrl;
+        const lbl = document.createElement('span');
+        lbl.textContent = p.name;
+        btn.appendChild(img); btn.appendChild(lbl);
+        btn.onclick = () => {
+          state.filterId = p.id;
+          state.bri = 100; state.con = 100; state.sat = 100; state.war = 0; state.hue = 0; state.vig = 0; state.fad = 0; state.blr = 0;
+          Object.assign(state, p.adj);
+          syncSliders();
+          document.querySelectorAll('.flt-card').forEach((c) => c.classList.remove('active'));
+          btn.classList.add('active');
+          pushHistory(); render();
+        };
+        grid.appendChild(btn);
+      });
+    }
+
+    function makeThumbUrl(img) {
+      const tc = document.createElement('canvas');
+      tc.width = 120; tc.height = 120;
+      const tctx = tc.getContext('2d');
+      const sc = Math.max(120 / img.naturalWidth, 120 / img.naturalHeight);
+      tctx.drawImage(img, 60 - (img.naturalWidth * sc) / 2, 60 - (img.naturalHeight * sc) / 2, img.naturalWidth * sc, img.naturalHeight * sc);
+      return tc.toDataURL('image/jpeg', 0.75);
+    }
+
+    function loadSourceImage(img) {
+      sourceImg = img;
+      thumbDataUrl = makeThumbUrl(img);
+      state = defaultState();
+      history = []; histIdx = -1; selTextId = null;
+      emptyBox.style.display = 'none';
+      canvas.style.display = 'block';
+      btnCompare.disabled = false; btnJumpExp.disabled = false;
+      btnDownload.disabled = false; btnShare.disabled = false;
+      syncSliders(); renderLayers(); buildFilterThumbnails();
+      pushHistory(); render();
+    }
+
+    function handleFile(file) {
+      if (!file || !file.type.startsWith('image/')) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        const img = new Image();
+        img.onload = () => loadSourceImage(img);
+        img.src = reader.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    // Instant Procedural Sunset Demo Photo (0 KB download!)
+    function createDemoPhoto() {
+      const dc = document.createElement('canvas');
+      dc.width = 1080; dc.height = 1080;
+      const d = dc.getContext('2d');
+      const sky = d.createLinearGradient(0, 0, 0, 700);
+      sky.addColorStop(0, '#0f172a'); sky.addColorStop(0.45, '#be185d'); sky.addColorStop(0.82, '#fb923c'); sky.addColorStop(1, '#fef08a');
+      d.fillStyle = sky; d.fillRect(0, 0, 1080, 1080);
+      const sun = d.createRadialGradient(540, 560, 20, 540, 560, 240);
+      sun.addColorStop(0, '#ffffff'); sun.addColorStop(0.4, '#fde047'); sun.addColorStop(1, 'rgba(251,146,60,0)');
+      d.fillStyle = sun; d.fillRect(0, 0, 1080, 1080);
+      d.fillStyle = '#fef9c3'; d.beginPath(); d.arc(540, 560, 95, 0, Math.PI * 2); d.fill();
+      // Mountains
+      d.fillStyle = '#1e1b4b';
+      d.beginPath(); d.moveTo(0, 720); d.lineTo(240, 500); d.lineTo(480, 660); d.lineTo(740, 460); d.lineTo(1080, 680); d.lineTo(1080, 1080); d.lineTo(0, 1080); d.closePath(); d.fill();
+      // Water
+      const sea = d.createLinearGradient(0, 680, 0, 1080);
+      sea.addColorStop(0, '#312e81'); sea.addColorStop(1, '#090d1e');
+      d.fillStyle = sea; d.fillRect(0, 680, 1080, 400);
+      for (let i = 0; i < 18; i++) {
+        d.fillStyle = `rgba(253, 224, 71, ${0.42 - i * 0.018})`;
+        d.fillRect(540 - (70 - i * 2), 695 + i * 20, (140 - i * 4), 7);
+      }
+      // Palm silhouette
+      d.fillStyle = '#070a18';
+      d.beginPath(); d.moveTo(140, 1080); d.quadraticCurveTo(175, 720, 260, 520); d.lineTo(286, 520); d.quadraticCurveTo(215, 740, 185, 1080); d.closePath(); d.fill();
+      for (let a = -2.4; a <= 0.6; a += 0.55) {
+        d.save(); d.translate(272, 522); d.rotate(a);
+        d.beginPath(); d.moveTo(0, 0); d.quadraticCurveTo(95, -40, 180, 24); d.quadraticCurveTo(85, -5, 0, 12); d.fill(); d.restore();
+      }
+      const img = new Image();
+      img.onload = () => loadSourceImage(img);
+      img.src = dc.toDataURL('image/jpeg', 0.92);
+    }
+
+    function syncSliders() {
+      const map = [['sl-bri','val-bri','bri','%'],['sl-con','val-con','con','%'],['sl-sat','val-sat','sat','%'],['sl-war','val-war','war',''],['sl-hue','val-hue','hue','°'],['sl-vig','val-vig','vig','%'],['sl-fad','val-fad','fad','%'],['sl-blr','val-blr','blr','px'],['sl-zoom','val-zoom','zoom','×'],['sl-fthick','val-fthick','fThick','px']];
+      map.forEach(([sid, vid, key, suf]) => {
+        const el = document.getElementById(sid);
+        if (el) el.value = state[key];
+        const ve = document.getElementById(vid);
+        if (ve) ve.textContent = (key === 'zoom' ? Number(state[key]).toFixed(2) : state[key]) + suf;
+      });
+      document.querySelectorAll('#ratio-chips .pe-chip').forEach((c) => c.classList.toggle('active', c.dataset.r === state.ratio));
+      document.querySelectorAll('#frame-chips .pe-chip').forEach((c) => c.classList.toggle('active', c.dataset.fr === state.frame));
+    }
+
+    function renderLayers() {
+      const list = document.getElementById('layers-list');
+      list.innerHTML = '';
+      state.texts.forEach((tl) => {
+        const row = document.createElement('div');
+        row.className = 'layer-item' + (tl.id === selTextId ? ' active' : '');
+        const sp = document.createElement('span');
+        sp.textContent = tl.text;
+        const del = document.createElement('button');
+        del.type = 'button'; del.className = 'layer-del'; del.textContent = '✕';
+        del.onclick = (e) => {
+          e.stopPropagation();
+          state.texts = state.texts.filter((x) => x.id !== tl.id);
+          if (selTextId === tl.id) selTextId = null;
+          renderLayers(); pushHistory(); render();
+        };
+        row.onclick = () => { selTextId = tl.id; renderLayers(); render(); };
+        row.appendChild(sp); row.appendChild(del);
+        list.appendChild(row);
+      });
+    }
+
+    // Wire Sliders
+    [['sl-bri','val-bri','bri','%'],['sl-con','val-con','con','%'],['sl-sat','val-sat','sat','%'],['sl-war','val-war','war',''],['sl-hue','val-hue','hue','°'],['sl-vig','val-vig','vig','%'],['sl-fad','val-fad','fad','%'],['sl-blr','val-blr','blr','px'],['sl-zoom','val-zoom','zoom','×'],['sl-fthick','val-fthick','fThick','px']].forEach(([sid, vid, key, suf]) => {
+      const el = document.getElementById(sid);
+      el.addEventListener('input', () => {
+        state[key] = parseFloat(el.value);
+        document.getElementById(vid).textContent = (key === 'zoom' ? Number(state[key]).toFixed(2) : state[key]) + suf;
+        render();
+      });
+      el.addEventListener('change', pushHistory);
+    });
+
+    document.getElementById('btn-reset-adj').onclick = () => {
+      state.filterId = 'none'; state.bri = 100; state.con = 100; state.sat = 100;
+      state.war = 0; state.hue = 0; state.vig = 0; state.fad = 0; state.blr = 0;
+      syncSliders(); buildFilterThumbnails(); pushHistory(); render();
+    };
+
+    // Tabs
+    function openTab(name) {
+      activeTab = name;
+      document.querySelectorAll('.pe-tab').forEach((t) => t.classList.toggle('active', t.dataset.tab === name));
+      document.querySelectorAll('.pe-pane').forEach((p) => p.classList.toggle('active', p.id === 'pane-' + name));
+      render();
+    }
+    document.querySelectorAll('.pe-tab').forEach((t) => t.addEventListener('click', () => openTab(t.dataset.tab)));
+    btnJumpExp.onclick = () => openTab('export');
+
+    // Sources & Drag/Drop
+    document.getElementById('empty-cam').onclick = document.getElementById('btn-new-cam').onclick = () => inpCam.click();
+    document.getElementById('empty-gal').onclick = document.getElementById('btn-new-gal').onclick = () => inpGal.click();
+    document.getElementById('empty-demo').onclick = createDemoPhoto;
+    inpCam.onchange = () => { if (inpCam.files[0]) handleFile(inpCam.files[0]); inpCam.value = ''; };
+    inpGal.onchange = () => { if (inpGal.files[0]) handleFile(inpGal.files[0]); inpGal.value = ''; };
+    const stDrop = document.getElementById('stage-drop');
+    stDrop.addEventListener('dragover', (e) => e.preventDefault());
+    stDrop.addEventListener('drop', (e) => { e.preventDefault(); if (e.dataTransfer.files[0]) handleFile(e.dataTransfer.files[0]); });
+
+    // Undo / Redo / Compare
+    btnUndo.onclick = () => { if (histIdx > 0) { histIdx--; state = JSON.parse(JSON.stringify(history[histIdx])); syncSliders(); renderLayers(); syncUndoBtns(); render(); } };
+    btnRedo.onclick = () => { if (histIdx < history.length - 1) { histIdx++; state = JSON.parse(JSON.stringify(history[histIdx])); syncSliders(); renderLayers(); syncUndoBtns(); render(); } };
+    btnCompare.onclick = () => { showOriginal = !showOriginal; btnCompare.classList.toggle('active', showOriginal); render(); };
+
+    // Crop & Transform
+    document.querySelectorAll('#ratio-chips .pe-chip').forEach((c) => c.onclick = () => { state.ratio = c.dataset.r; syncSliders(); pushHistory(); render(); });
+    document.getElementById('rot-l').onclick = () => { state.rot = (state.rot + 270) % 360; pushHistory(); render(); };
+    document.getElementById('rot-r').onclick = () => { state.rot = (state.rot + 90) % 360; pushHistory(); render(); };
+    document.getElementById('flip-h').onclick = () => { state.flipH = !state.flipH; pushHistory(); render(); };
+    document.getElementById('flip-v').onclick = () => { state.flipV = !state.flipV; pushHistory(); render(); };
+
+    // Text & Badges
+    const slTsize = document.getElementById('sl-tsize');
+    const txtColor = document.getElementById('txt-color');
+    slTsize.oninput = () => {
+      document.getElementById('val-tsize').textContent = slTsize.value;
+      const cur = state.texts.find((x) => x.id === selTextId);
+      if (cur) { cur.size = parseInt(slTsize.value, 10); render(); }
+    };
+    document.querySelectorAll('[data-tc]').forEach((s) => s.onclick = () => {
+      txtColor.value = s.dataset.tc;
+      const cur = state.texts.find((x) => x.id === selTextId);
+      if (cur) { cur.color = s.dataset.tc; pushHistory(); render(); }
+    });
+    txtColor.oninput = () => {
+      const cur = state.texts.find((x) => x.id === selTextId);
+      if (cur) { cur.color = txtColor.value; render(); }
+    };
+    function addTextLayer(textStr) {
+      const clean = String(textStr || '').trim();
+      if (!clean || !sourceImg) return;
+      const item = {
+        id: nextId++, text: clean,
+        x: 0.5, y: 0.22 + (state.texts.length % 4) * 0.14,
+        size: parseInt(slTsize.value, 10),
+        color: txtColor.value,
+        style: document.getElementById('txt-style').value,
+        font: document.getElementById('txt-font').value
+      };
+      state.texts.push(item); selTextId = item.id;
+      renderLayers(); pushHistory(); render();
+    }
+    document.getElementById('btn-add-txt').onclick = () => {
+      const inp = document.getElementById('txt-val');
+      addTextLayer(inp.value || 'Ajm Apps');
+      inp.value = '';
+    };
+    document.querySelectorAll('#badge-chips .pe-chip').forEach((b) => b.onclick = () => addTextLayer(b.dataset.b));
+
+    // Draw / Privacy Blur
+    const slBsize = document.getElementById('sl-bsize');
+    const brColor = document.getElementById('br-color');
+    slBsize.oninput = () => { document.getElementById('val-bsize').textContent = slBsize.value + 'px'; };
+    document.querySelectorAll('#brush-chips .pe-chip').forEach((c) => c.onclick = () => {
+      document.querySelectorAll('#brush-chips .pe-chip').forEach((x) => x.classList.remove('active'));
+      c.classList.add('active'); brushType = c.dataset.br;
+    });
+    document.querySelectorAll('[data-bc]').forEach((s) => s.onclick = () => { brColor.value = s.dataset.bc; });
+    document.getElementById('btn-clear-draw').onclick = () => { state.strokes = []; pushHistory(); render(); };
+
+    // Frames
+    document.querySelectorAll('#frame-chips .pe-chip').forEach((c) => c.onclick = () => {
+      state.frame = c.dataset.fr; syncSliders(); pushHistory(); render();
+    });
+    document.getElementById('fr-color').oninput = (e) => { state.fColor = e.target.value; render(); };
+    document.querySelectorAll('[data-fc]').forEach((s) => s.onclick = () => {
+      document.getElementById('fr-color').value = s.dataset.fc;
+      state.fColor = s.dataset.fc; pushHistory(); render();
+    });
+
+    // Pointer Events for Dragging Text & Painting Privacy Blur/Draw
+    function canvasPos(e) {
+      const rect = canvas.getBoundingClientRect();
+      return {
+        px: (e.clientX - rect.left) * (canvas.width / rect.width),
+        py: (e.clientY - rect.top) * (canvas.height / rect.height)
+      };
+    }
+
+    canvas.addEventListener('pointerdown', (e) => {
+      if (!sourceImg || showOriginal) return;
+      const { px, py } = canvasPos(e);
+      if (activeTab === 'draw') {
+        dragging = true; dragMode = 'draw';
+        canvas.setPointerCapture(e.pointerId);
+        activeStroke = {
+          type: brushType, size: parseInt(slBsize.value, 10), color: brColor.value,
+          pts: [{ x: Math.min(1, Math.max(0, px / canvas.width)), y: Math.min(1, Math.max(0, py / canvas.height)) }]
+        };
+        state.strokes.push(activeStroke);
+        render();
+      } else if (activeTab === 'text' && textBoxes.length) {
+        for (let i = textBoxes.length - 1; i >= 0; i--) {
+          const b = textBoxes[i];
+          if (px >= b.x1 && px <= b.x2 && py >= b.y1 && py <= b.y2) {
+            const tl = state.texts.find((x) => x.id === b.id);
+            if (!tl) continue;
+            selTextId = tl.id; dragging = true; dragMode = 'text';
+            dragOffX = px / canvas.width - tl.x; dragOffY = py / canvas.height - tl.y;
+            canvas.setPointerCapture(e.pointerId);
+            renderLayers(); render();
+            break;
+          }
+        }
+      }
+    });
+
+    canvas.addEventListener('pointermove', (e) => {
+      if (!dragging) return;
+      const { px, py } = canvasPos(e);
+      const nx = Math.min(1, Math.max(0, px / canvas.width));
+      const ny = Math.min(1, Math.max(0, py / canvas.height));
+      if (dragMode === 'draw' && activeStroke) {
+        activeStroke.pts.push({ x: nx, y: ny });
+        render();
+      } else if (dragMode === 'text') {
+        const tl = state.texts.find((x) => x.id === selTextId);
+        if (tl) { tl.x = Math.min(0.95, Math.max(0.05, nx - dragOffX)); tl.y = Math.min(0.95, Math.max(0.05, ny - dragOffY)); render(); }
+      }
+    });
+
+    function endDrag() {
+      if (!dragging) return;
+      dragging = false; dragMode = null; activeStroke = null;
+      pushHistory();
+    }
+    canvas.addEventListener('pointerup', endDrag);
+    canvas.addEventListener('pointercancel', endDrag);
+
+    // Export Controls
+    const expFmt = document.getElementById('exp-fmt');
+    const expRes = document.getElementById('exp-res');
+    const slEq = document.getElementById('sl-eq');
+    slEq.oninput = () => { document.getElementById('val-eq').textContent = slEq.value + '%'; updateExportEstimate(); };
+    expFmt.onchange = expRes.onchange = updateExportEstimate;
+
+    function buildExportBlob(cb) {
+      const ec = document.createElement('canvas');
+      renderInto(ec, parseInt(expRes.value, 10), false, false);
+      ec.toBlob((blob) => cb(blob, ec.width, ec.height), expFmt.value, parseInt(slEq.value, 10) / 100);
+    }
+    function fmtSz(b) { return b < 1048576 ? (b / 1024).toFixed(1) + ' KB' : (b / 1048576).toFixed(2) + ' MB'; }
+    function updateExportEstimate() {
+      if (!sourceImg) { expInfo.textContent = '—'; return; }
+      buildExportBlob((blob, w, h) => {
+        if (blob) expInfo.textContent = `Output: ${w} × ${h} px • ≈ ${fmtSz(blob.size)}`;
+      });
+    }
+
+    btnDownload.onclick = () => {
+      if (!sourceImg) return;
+      buildExportBlob((blob) => {
+        if (!blob) return;
+        const ext = expFmt.value === 'image/png' ? 'png' : expFmt.value === 'image/webp' ? 'webp' : 'jpg';
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url; a.download = `ajm-studio-edit.${ext}`; a.click();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      });
+    };
+
+    btnShare.onclick = () => {
+      if (!sourceImg) return;
+      buildExportBlob(async (blob) => {
+        if (!blob) return;
+        const ext = expFmt.value === 'image/png' ? 'png' : expFmt.value === 'image/webp' ? 'webp' : 'jpg';
+        const name = `ajm-studio-edit.${ext}`;
+        if (navigator.share) {
+          try {
+            const f = new File([blob], name, { type: expFmt.value });
+            if (navigator.canShare && navigator.canShare({ files: [f] })) {
+              await navigator.share({ title: 'Edited with Ajm Apps Photo Studio', files: [f] });
+              return;
+            }
+          } catch (_) {}
+        }
+        btnDownload.click();
+      });
+    };
+
+    buildFilterThumbnails();
+  </script>
+
+  <script src="lang.js"></script>
+</body>
+</html>
