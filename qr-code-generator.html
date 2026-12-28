@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Free QR Code Generator (No Expiry) — Link, WhatsApp, Wi-Fi &amp; HD PNG | Ajm Apps</title>
-  <meta name="description" content="Create permanent, never-expiring QR codes free online. Generate HD PNG QR codes for websites, WhatsApp chat, Wi-Fi login, phone calls, and text with custom colors &amp; labels. 100% free &amp; private." />
-  <meta name="keywords" content="free qr code generator no expiry, whatsapp qr code maker, wifi qr code generator free, download hd qr code png, custom label qr code online, business qr code Pakistan, ajm apps" />
+  <title>Free Payment QR Code Generator — Raast P2P (IBAN), UPI, WhatsApp &amp; Wi-Fi | Ajm Apps</title>
+  <meta name="description" content="Create permanent, never-expiring QR codes free online: Pakistan Raast P2P IBAN payment QR (with CRC16 &amp; bank detect), UPI, PayPal/NayaPay links, WhatsApp, Wi-Fi &amp; printable Shop Counter Standee HD PNG. 100% private." />
+  <meta name="keywords" content="raast qr code generator pakistan, iban to raast qr code free, static payment qr code maker, upi qr code generator, shop scan to pay standee maker, whatsapp wifi qr code no expiry, ajm apps" />
   <meta name="author" content="Ajm Apps &amp; Tech With Waqar" />
   <link rel="canonical" href="https://ajmapps.github.io/qr-code-generator.html" />
 
@@ -13,311 +13,234 @@
   <link rel="apple-touch-icon" href="icons/logo.png" />
 
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Free QR Code Generator (No Expiry) — Link, WhatsApp &amp; Wi-Fi" />
-  <meta property="og:description" content="Generate crisp, print-ready HD PNG QR codes that never expire. Supports Links, WhatsApp, Wi-Fi, Phone &amp; Text!" />
+  <meta property="og:title" content="Free Payment &amp; Business QR Studio — Raast P2P, UPI, WhatsApp &amp; Wi-Fi" />
+  <meta property="og:description" content="Generate permanent Raast IBAN payment QRs, UPI QRs, WhatsApp &amp; Wi-Fi codes with printable Shop Standee layout — 100% private &amp; free!" />
   <meta property="og:url" content="https://ajmapps.github.io/qr-code-generator.html" />
   <meta property="og:image" content="https://ajmapps.github.io/icons/logo.png" />
 
-  <!-- Instant Theme Follow Script -->
   <script>
-    const savedTheme = localStorage.getItem('ajm_theme');
-    if (savedTheme === 'light') {
-      document.documentElement.setAttribute('data-theme', 'light');
-    } else if (savedTheme === 'dark') {
-      document.documentElement.setAttribute('data-theme', 'dark');
-    }
+    const initTheme = localStorage.getItem('ajm_theme');
+    if (initTheme === 'light') document.documentElement.setAttribute('data-theme', 'light');
+    else if (initTheme === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
   </script>
 
   <link rel="stylesheet" href="style.css" />
 
-  <!-- High-Contrast Self-Contained Dark & Light Tokens -->
   <style>
     :root {
-      --qr-card: #0c1b14;
-      --qr-soft: #12261d;
-      --qr-border: rgba(255, 255, 255, 0.14);
-      --qr-heading: #f8fafc;
-      --qr-text: #dce8e2;
-      --qr-muted: #a6bfb3;
-      --qr-input-bg: #08130e;
-      --qr-input-text: #f8fafc;
-      --qr-placeholder: #7a9488;
-      --qr-chip-bg: #162e23;
-      --qr-chip-text: #e2f1ea;
-      --qr-accent: #2ecc71;
-      --qr-accent-text: #04140b;
-      --qr-badge-bg: rgba(46, 204, 113, 0.18);
-      --qr-badge-text: #86efac;
-      --qr-err-bg: rgba(239, 68, 68, 0.16);
-      --qr-err-text: #fca5a5;
-      --qr-shadow: 0 16px 40px rgba(0, 0, 0, 0.30);
+      --qr-card: #0c1d15; --qr-soft: #132a20; --qr-border: rgba(255,255,255,0.14);
+      --qr-heading: #f8fafc; --qr-text: #dce8e2; --qr-muted: #9eb8ac;
+      --qr-input-bg: #08130e; --qr-input-text: #f8fafc; --qr-placeholder: #7a9488;
+      --qr-chip-bg: #162e23; --qr-chip-text: #e2f1ea;
+      --qr-accent: #2ecc71; --qr-accent-text: #04140b;
+      --qr-badge-bg: rgba(46,204,113,0.18); --qr-badge-text: #86efac;
+      --qr-warn-bg: rgba(244,180,0,0.15); --qr-warn-border: rgba(244,180,0,0.42); --qr-warn-text: #fde047;
+      --qr-err-bg: rgba(239,68,68,0.16); --qr-err-text: #fca5a5;
+      --qr-ok-bg: rgba(46,204,113,0.16); --qr-ok-text: #86efac;
+      --qr-orb: rgba(46,204,113,0.16); --qr-shadow: 0 18px 44px rgba(0,0,0,0.34);
     }
     @media (prefers-color-scheme: light) {
       :root:not([data-theme="dark"]) {
-        --qr-card: #ffffff;
-        --qr-soft: #f1f5f9;
-        --qr-border: #cbd5e1;
-        --qr-heading: #0f172a;
-        --qr-text: #1e293b;
-        --qr-muted: #475569;
-        --qr-input-bg: #f8fafc;
-        --qr-input-text: #0f172a;
-        --qr-placeholder: #64748b;
-        --qr-chip-bg: #f1f5f9;
-        --qr-chip-text: #0f172a;
-        --qr-accent: #15803d;
-        --qr-accent-text: #ffffff;
-        --qr-badge-bg: #dcfce7;
-        --qr-badge-text: #166534;
-        --qr-err-bg: #fee2e2;
-        --qr-err-text: #991b1b;
-        --qr-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+        --qr-card: #ffffff; --qr-soft: #f1f5f9; --qr-border: #cbd5e1;
+        --qr-heading: #0f172a; --qr-text: #1e293b; --qr-muted: #475569;
+        --qr-input-bg: #f8fafc; --qr-input-text: #0f172a; --qr-placeholder: #64748b;
+        --qr-chip-bg: #f1f5f9; --qr-chip-text: #0f172a;
+        --qr-accent: #15803d; --qr-accent-text: #ffffff;
+        --qr-badge-bg: #dcfce7; --qr-badge-text: #166534;
+        --qr-warn-bg: #fef3c7; --qr-warn-border: #f59e0b; --qr-warn-text: #92400e;
+        --qr-err-bg: #fee2e2; --qr-err-text: #991b1b;
+        --qr-ok-bg: #dcfce7; --qr-ok-text: #166534;
+        --qr-orb: rgba(22,163,74,0.11); --qr-shadow: 0 12px 32px rgba(15,23,42,0.08);
       }
     }
     :root[data-theme="light"] {
-      --qr-card: #ffffff;
-      --qr-soft: #f1f5f9;
-      --qr-border: #cbd5e1;
-      --qr-heading: #0f172a;
-      --qr-text: #1e293b;
-      --qr-muted: #475569;
-      --qr-input-bg: #f8fafc;
-      --qr-input-text: #0f172a;
-      --qr-placeholder: #64748b;
-      --qr-chip-bg: #f1f5f9;
-      --qr-chip-text: #0f172a;
-      --qr-accent: #15803d;
-      --qr-accent-text: #ffffff;
-      --qr-badge-bg: #dcfce7;
-      --qr-badge-text: #166534;
-      --qr-err-bg: #fee2e2;
-      --qr-err-text: #991b1b;
-      --qr-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      --qr-card: #ffffff; --qr-soft: #f1f5f9; --qr-border: #cbd5e1;
+      --qr-heading: #0f172a; --qr-text: #1e293b; --qr-muted: #475569;
+      --qr-input-bg: #f8fafc; --qr-input-text: #0f172a; --qr-placeholder: #64748b;
+      --qr-chip-bg: #f1f5f9; --qr-chip-text: #0f172a;
+      --qr-accent: #15803d; --qr-accent-text: #ffffff;
+      --qr-badge-bg: #dcfce7; --qr-badge-text: #166534;
+      --qr-warn-bg: #fef3c7; --qr-warn-border: #f59e0b; --qr-warn-text: #92400e;
+      --qr-err-bg: #fee2e2; --qr-err-text: #991b1b;
+      --qr-ok-bg: #dcfce7; --qr-ok-text: #166534;
+      --qr-orb: rgba(22,163,74,0.11); --qr-shadow: 0 12px 32px rgba(15,23,42,0.08);
     }
 
     .brand-mark { overflow: hidden; padding: 0; }
     .brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
 
-    .qr-hero { padding: 36px 0 24px; text-align: center; }
-    .qr-hero h1 { font-size: clamp(1.75rem, 4.2vw, 2.55rem); margin: 10px 0 10px; line-height: 1.2; color: var(--qr-heading); }
-    .qr-hero > p { color: var(--qr-muted); max-width: 650px; margin: 0 auto 22px; font-size: 0.96rem; }
+    header { position: sticky; top: 0; z-index: 100; }
+    header::after {
+      content: ""; display: block; height: 2.5px; width: 100%;
+      background: linear-gradient(90deg, transparent, #2ecc71, #38bdf8, #facc15, #2ecc71, transparent);
+      background-size: 220% 100%; animation: laserSlide 3.8s linear infinite;
+    }
+    @keyframes laserSlide { 0% { background-position: -120% 0; } 100% { background-position: 120% 0; } }
 
+    .qr-hero { position: relative; overflow: hidden; padding: 34px 0 24px; text-align: center; }
+    .qr-hero::before {
+      content: ""; position: absolute; top: -80px; left: 50%; transform: translateX(-50%);
+      width: 490px; height: 260px; background: radial-gradient(circle, var(--qr-orb), transparent 70%);
+      pointer-events: none; z-index: 0;
+    }
+    .qr-hero > * { position: relative; z-index: 1; }
+    .grad-text { background-size: 240% auto !important; animation: shimmerTxt 4.2s ease-in-out infinite; }
+    @keyframes shimmerTxt { 0%, 100% { background-position: 0% center; } 50% { background-position: 100% center; } }
+
+    .qr-hero h1 { font-size: clamp(1.7rem, 4.2vw, 2.55rem); margin: 10px 0 10px; line-height: 1.2; color: var(--qr-heading); }
+    .qr-hero > p { color: var(--qr-muted); max-width: 690px; margin: 0 auto 22px; font-size: 0.96rem; }
     .qr-pill {
-      display: inline-flex; align-items: center; gap: 6px;
-      padding: 6px 14px; border-radius: 999px;
-      background: var(--qr-badge-bg); color: var(--qr-badge-text);
-      border: 1px solid var(--qr-border);
+      display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 999px;
+      background: var(--qr-badge-bg); color: var(--qr-badge-text); border: 1px solid var(--qr-border);
       font-size: 0.8rem; font-weight: 700;
     }
 
     .qr-layout {
-      max-width: 960px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 20px;
-      align-items: start;
-      text-align: left;
+      max-width: 1060px; margin: 0 auto;
+      display: grid; grid-template-columns: 1.12fr 0.88fr;
+      gap: 20px; align-items: start; text-align: start;
     }
-
     .qr-box {
-      background: var(--qr-card);
-      border: 1px solid var(--qr-border);
-      border-radius: 24px;
-      padding: 24px 20px;
-      box-shadow: var(--qr-shadow);
+      background: var(--qr-card); border: 1px solid var(--qr-border);
+      border-radius: 24px; padding: 22px 18px; box-shadow: var(--qr-shadow);
     }
 
-    .qr-tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 16px;
-    }
+    .qr-tabs { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 16px; }
     .qr-tab {
-      padding: 8px 13px;
-      border-radius: 999px;
-      border: 1px solid var(--qr-border);
-      background: var(--qr-chip-bg);
-      color: var(--qr-chip-text);
-      font-size: 0.83rem;
-      font-weight: 700;
-      cursor: pointer;
+      padding: 8px 12px; border-radius: 999px; border: 1px solid var(--qr-border);
+      background: var(--qr-chip-bg); color: var(--qr-chip-text);
+      font-size: 0.8rem; font-weight: 700; cursor: pointer;
     }
-    .qr-tab.active {
-      background: var(--qr-accent);
-      color: var(--qr-accent-text);
-      border-color: var(--qr-accent);
-    }
+    .qr-tab.active { background: var(--qr-accent); color: var(--qr-accent-text); border-color: var(--qr-accent); }
 
-    .qr-label {
-      display: block;
-      font-size: 0.84rem;
-      font-weight: 700;
-      color: var(--qr-heading);
-      margin: 12px 0 6px;
-    }
+    .qr-label { display: block; font-size: 0.82rem; font-weight: 700; color: var(--qr-heading); margin: 12px 0 5px; }
     .qr-input, .qr-select, .qr-textarea {
-      width: 100%;
-      padding: 11px 13px;
-      border-radius: 12px;
-      border: 1px solid var(--qr-border);
-      background: var(--qr-input-bg);
-      color: var(--qr-input-text);
-      font-size: 0.94rem;
-      font-family: inherit;
-      outline: none;
+      width: 100%; padding: 10px 12px; border-radius: 12px;
+      border: 1px solid var(--qr-border); background: var(--qr-input-bg); color: var(--qr-input-text);
+      font-size: 0.91rem; font-family: inherit; outline: none;
     }
     .qr-input::placeholder, .qr-textarea::placeholder { color: var(--qr-placeholder); }
     .qr-input:focus, .qr-select:focus, .qr-textarea:focus { border-color: var(--qr-accent); }
-    .qr-textarea { min-height: 92px; resize: vertical; }
-
-    .qr-row {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-    }
-
-    .color-pick-row {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-    .color-input {
-      width: 44px;
-      height: 36px;
-      border: 1px solid var(--qr-border);
-      border-radius: 10px;
-      background: transparent;
-      cursor: pointer;
-      padding: 2px;
-    }
-    .swatch {
-      width: 26px;
-      height: 26px;
-      border-radius: 50%;
-      border: 2px solid var(--qr-border);
-      cursor: pointer;
-    }
+    .qr-textarea { min-height: 86px; resize: vertical; }
+    .qr-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
 
     .qr-mode-panel { display: none; }
     .qr-mode-panel.active { display: block; }
 
+    .iban-status {
+      display: none; margin-top: 8px; padding: 8px 12px; border-radius: 10px;
+      font-size: 0.8rem; font-weight: 700;
+    }
+    .iban-status.ok { display: block; background: var(--qr-ok-bg); color: var(--qr-ok-text); }
+    .iban-status.err { display: block; background: var(--qr-err-bg); color: var(--qr-err-text); }
+
+    .qr-warn {
+      margin-top: 10px; padding: 10px 12px; border-radius: 12px;
+      background: var(--qr-warn-bg); border: 1px solid var(--qr-warn-border);
+      color: var(--qr-warn-text); font-size: 0.79rem; font-weight: 600; line-height: 1.45;
+    }
+
+    .qr-divider { height: 1px; background: var(--qr-border); margin: 16px 0 8px; }
+    .color-row { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; }
+    .color-input { width: 42px; height: 34px; border: 1px solid var(--qr-border); border-radius: 10px; background: transparent; cursor: pointer; padding: 2px; }
+    .swatch { width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--qr-border); cursor: pointer; }
+
     .qr-err {
-      display: none;
-      margin-top: 12px;
-      padding: 10px 13px;
-      border-radius: 12px;
-      background: var(--qr-err-bg);
-      color: var(--qr-err-text);
-      font-size: 0.86rem;
-      font-weight: 700;
+      display: none; margin-top: 12px; padding: 10px 13px; border-radius: 12px;
+      background: var(--qr-err-bg); color: var(--qr-err-text); font-size: 0.85rem; font-weight: 700;
     }
 
-    .qr-preview-card {
-      text-align: center;
-      position: sticky;
-      top: 84px;
-    }
+    /* Live Preview Column */
+    .qr-preview-card { text-align: center; position: sticky; top: 82px; }
     .canvas-stage {
-      display: inline-block;
-      background: #ffffff;
-      border: 1px solid var(--qr-border);
-      border-radius: 18px;
-      padding: 14px;
-      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.14);
-      max-width: 100%;
+      display: inline-block; background: #ffffff;
+      border: 1px solid var(--qr-border); border-radius: 18px;
+      padding: 12px; box-shadow: 0 12px 30px rgba(0,0,0,0.22); max-width: 100%;
     }
-    #qr-canvas {
-      display: block;
-      width: 250px;
-      height: auto;
-      max-width: 100%;
-      border-radius: 8px;
-    }
-    .qr-note {
-      font-size: 0.8rem;
-      color: var(--qr-muted);
-      margin: 12px 0 14px;
-    }
+    #qr-canvas { display: block; width: 290px; height: auto; max-width: 100%; border-radius: 10px; }
+    .qr-note { font-size: 0.79rem; color: var(--qr-muted); margin: 12px 0; }
     .qr-btn-main {
-      width: 100%;
-      padding: 13px 18px;
-      border-radius: 13px;
-      border: none;
-      background: var(--qr-accent);
-      color: var(--qr-accent-text);
-      font-size: 0.96rem;
-      font-weight: 800;
-      cursor: pointer;
-      display: inline-flex;
-      justify-content: center;
-      align-items: center;
-      gap: 6px;
-      text-decoration: none;
+      width: 100%; padding: 13px 18px; border-radius: 13px; border: none;
+      background: linear-gradient(135deg, #2ecc71, #16a34a); color: #04140b;
+      font-size: 0.96rem; font-weight: 800; cursor: pointer;
     }
+    .qr-btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
     .qr-btn-sec {
-      width: 100%;
-      margin-top: 8px;
-      padding: 10px 14px;
-      border-radius: 12px;
-      border: 1px solid var(--qr-border);
-      background: var(--qr-soft);
-      color: var(--qr-heading);
-      font-size: 0.86rem;
-      font-weight: 700;
-      cursor: pointer;
+      width: 100%; padding: 10px 12px; border-radius: 12px;
+      border: 1px solid var(--qr-border); background: var(--qr-soft); color: var(--qr-heading);
+      font-size: 0.82rem; font-weight: 700; cursor: pointer;
+      text-decoration: none; text-align: center;
+      display: inline-flex; justify-content: center; align-items: center; gap: 5px;
     }
+    .qr-btn-sec:hover { border-color: var(--qr-accent); }
 
+    /* Related Tools & Apps */
+    .rel-section { max-width: 1060px; margin: 34px auto 0; text-align: start; }
+    .rel-head { margin-bottom: 14px; }
+    .rel-head h2 { font-size: clamp(1.25rem, 3vw, 1.55rem); color: var(--qr-heading); margin-bottom: 4px; }
+    .rel-head p { font-size: 0.9rem; color: var(--qr-muted); margin: 0; }
+    .rel-tools-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .rel-tool-card {
+      background: var(--qr-card); border: 1px solid var(--qr-border);
+      border-radius: 18px; padding: 16px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 12px; box-shadow: var(--qr-shadow);
+    }
+    .rt-top { display: flex; align-items: center; gap: 12px; }
+    .rt-ico { width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0; display: grid; place-items: center; font-size: 1.3rem; }
+    .rt-title { font-size: 0.98rem; font-weight: 800; color: var(--qr-heading); margin: 0 0 2px; }
+    .rt-desc { font-size: 0.82rem; color: var(--qr-muted); margin: 0; line-height: 1.45; }
+
+    .rel-apps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .rel-app-card {
+      background: var(--qr-card); border: 1px solid var(--qr-border);
+      border-radius: 18px; padding: 16px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 12px; box-shadow: var(--qr-shadow);
+    }
+    .ra-top { display: flex; align-items: center; gap: 11px; }
+    .ra-icon { width: 48px; height: 48px; border-radius: 13px; overflow: hidden; flex-shrink: 0; background: var(--qr-soft); display: grid; place-items: center; font-size: 1.4rem; }
+    .ra-icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .ra-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+    .ra-play { padding: 8px 10px; border-radius: 10px; background: var(--qr-accent); color: var(--qr-accent-text); font-size: 0.78rem; font-weight: 800; text-decoration: none; text-align: center; }
+    .ra-det { padding: 8px 10px; border-radius: 10px; border: 1px solid var(--qr-border); background: var(--qr-soft); color: var(--qr-heading); font-size: 0.78rem; font-weight: 700; text-decoration: none; text-align: center; }
+
+    .qr-faq { max-width: 1060px; margin: 0 auto; }
     .qr-faq h2 { color: var(--qr-heading); }
     .qr-faq p { color: var(--qr-muted); }
 
-    @media (max-width: 820px) {
-      .qr-layout { grid-template-columns: 1fr; }
+    @media (max-width: 860px) {
+      .qr-layout, .rel-apps-grid { grid-template-columns: 1fr; }
       .qr-preview-card { position: static; }
     }
-    @media (max-width: 520px) {
-      .qr-row { grid-template-columns: 1fr; }
+    @media (max-width: 560px) {
+      .qr-row, .qr-btn-row, .rel-tools-grid { grid-template-columns: 1fr; }
     }
+    @media (prefers-reduced-motion: reduce) { header::after, .grad-text { animation: none !important; } }
   </style>
 
-  <!-- QR Generator Library (12 KB, official jsDelivr CDN, zero tracking) -->
   <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "name": "Free QR Code Generator (No Expiry)",
+    "name": "Free Payment QR Code Generator (Raast P2P IBAN, UPI, WhatsApp & Wi-Fi)",
     "url": "https://ajmapps.github.io/qr-code-generator.html",
-    "applicationCategory": "UtilityApplication",
+    "applicationCategory": "FinanceApplication",
     "operatingSystem": "All",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Ajm Apps",
-      "url": "https://ajmapps.github.io/"
-    }
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "publisher": { "@type": "Organization", "name": "Ajm Apps", "url": "https://ajmapps.github.io/" }
   }
   </script>
-  <script src="lang.js"></script>
 </head>
 <body>
 
-  <!-- Clean Mobile-Safe Header -->
   <header>
     <div class="container nav">
       <a class="brand" href="https://ajmapps.github.io/">
         <span class="brand-mark"><img src="icons/logo.png" alt="Ajm Apps Logo" onerror="this.parentNode.innerHTML='A'" /></span>
         <div>Ajm <span>Apps</span></div>
       </a>
-
-      <a class="btn" href="https://ajmapps.github.io/" style="padding: 6px 14px; font-size: 0.82rem; background: var(--qr-soft); border: 1px solid var(--qr-border); color: var(--qr-heading);">
+      <a class="btn" href="https://ajmapps.github.io/" data-i18n="back_home" style="padding: 6px 14px; font-size: 0.82rem; background: var(--qr-soft); border: 1px solid var(--qr-border); color: var(--qr-heading);">
         ← Back to Home
       </a>
     </div>
@@ -325,91 +248,171 @@
 
   <main class="container">
     <section class="qr-hero">
-      <span class="qr-pill">&#x1F517; Never Expires &bull; 100% Free &bull; HD PNG Download</span>
-      <h1>Free <span class="grad-text">QR Code Generator</span></h1>
-      <p>Create permanent, scan-ready QR codes for your <strong>website, WhatsApp, shop Wi-Fi, phone number, or text</strong> — add custom colors and a printed label in seconds!</p>
+      <span class="qr-pill" data-pi18n="pill">&#x1F4B3; Permanent Static QR &bull; Raast P2P, UPI &amp; Business Standee</span>
+      <h1><span data-pi18n="h1_a">Payment &amp; Business</span> <span class="grad-text" data-pi18n="h1_b">QR Code Studio</span></h1>
+      <p data-pi18n="subtitle">Create never-expiring QR codes for Pakistan Raast P2P (IBAN), UPI, PayPal/NayaPay links, WhatsApp, shop Wi-Fi, or re-style official bank QRs into 2048px printable standees — 100% private!</p>
 
       <div class="qr-layout">
         <!-- Left Controls -->
         <div class="qr-box">
           <div class="qr-tabs" id="qr-tabs" role="tablist">
-            <button type="button" class="qr-tab active" data-mode="url">&#x1F310; Link</button>
-            <button type="button" class="qr-tab" data-mode="whatsapp">&#x1F4AC; WhatsApp</button>
-            <button type="button" class="qr-tab" data-mode="wifi">&#x1F4F6; Wi-Fi</button>
-            <button type="button" class="qr-tab" data-mode="phone">&#x1F4DE; Phone</button>
-            <button type="button" class="qr-tab" data-mode="text">&#x1F4DD; Text</button>
+            <button type="button" class="qr-tab active" data-mode="raast" data-pi18n="tab_raast">&#x1F1F5;&#x1F1F0; Raast Pay</button>
+            <button type="button" class="qr-tab" data-mode="upi" data-pi18n="tab_upi">&#x1F4B8; UPI</button>
+            <button type="button" class="qr-tab" data-mode="url" data-pi18n="tab_url">&#x1F310; Link / Pay</button>
+            <button type="button" class="qr-tab" data-mode="whatsapp" data-pi18n="tab_wa">&#x1F4AC; WhatsApp</button>
+            <button type="button" class="qr-tab" data-mode="wifi" data-pi18n="tab_wifi">&#x1F4F6; Wi-Fi</button>
+            <button type="button" class="qr-tab" data-mode="phone" data-pi18n="tab_ph">&#x1F4DE; Phone</button>
+            <button type="button" class="qr-tab" data-mode="text" data-pi18n="tab_txt">&#x1F4DD; Text / Bank QR</button>
           </div>
 
-          <!-- URL -->
-          <div class="qr-mode-panel active" id="panel-url">
-            <label class="qr-label" for="inp-url">Website / YouTube / Play Store Link:</label>
-            <input type="text" id="inp-url" class="qr-input" value="https://ajmapps.github.io/" placeholder="https://example.com" />
+          <!-- 1. Pakistan Raast P2P Static QR -->
+          <div class="qr-mode-panel active" id="panel-raast">
+            <label class="qr-label" for="inp-iban" data-pi18n="lbl_iban">Pakistani IBAN (24 characters, starts with PK):</label>
+            <input type="text" id="inp-iban" class="qr-input" maxlength="30" placeholder="PK36 MEZN 0001 2345 6789 0102" style="text-transform:uppercase;" />
+            <div id="iban-status" class="iban-status"></div>
+
+            <div class="qr-row">
+              <div>
+                <label class="qr-label" for="inp-bank" data-pi18n="lbl_bank">Bank / Wallet Name (Auto-Detected):</label>
+                <input type="text" id="inp-bank" class="qr-input" maxlength="25" placeholder="e.g. Meezan Bank" />
+              </div>
+              <div>
+                <label class="qr-label" for="inp-scheme" data-pi18n="lbl_scheme">Scheme Tag (Compatibility):</label>
+                <select id="inp-scheme" class="qr-select">
+                  <option value="00" selected>00 — Banking Apps (Recommended)</option>
+                  <option value="30">30 — SBP Doc Spec</option>
+                </select>
+              </div>
+            </div>
+
+            <label class="qr-label" for="inp-part" data-pi18n="lbl_part">Account Title / Reference (Optional, max 25 chars):</label>
+            <input type="text" id="inp-part" class="qr-input" maxlength="25" placeholder="e.g. Waqar Electronics" />
+
+            <div class="qr-warn" data-pi18n="raast_warn">
+              &#x26A0;&#xFE0F; Static Raast P2P QR: Customer enters the amount in their bank app. Before printing a shop standee, ALWAYS test-scan with a small Rs. 1–10 transfer to verify your bank accepts it!
+            </div>
           </div>
 
-          <!-- WhatsApp -->
+          <!-- 2. UPI Payment QR -->
+          <div class="qr-mode-panel" id="panel-upi">
+            <label class="qr-label" for="inp-upi-id" data-pi18n="lbl_upi_id">UPI ID (VPA):</label>
+            <input type="text" id="inp-upi-id" class="qr-input" placeholder="yourname@okaxis" />
+            <div class="qr-row">
+              <div>
+                <label class="qr-label" for="inp-upi-name" data-pi18n="lbl_upi_name">Payee / Shop Name:</label>
+                <input type="text" id="inp-upi-name" class="qr-input" maxlength="40" placeholder="My Store" />
+              </div>
+              <div>
+                <label class="qr-label" for="inp-upi-amt" data-pi18n="lbl_upi_amt">Fixed Amount INR (Optional):</label>
+                <input type="number" id="inp-upi-amt" class="qr-input" min="1" step="0.01" placeholder="Leave blank for any" />
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. URL / Payment Link -->
+          <div class="qr-mode-panel" id="panel-url">
+            <label class="qr-label" for="inp-url" data-pi18n="lbl_url">Website, PayPal.me, NayaPay/SadaPay or YouTube Link:</label>
+            <input type="text" id="inp-url" class="qr-input" value="https://ajmapps.github.io/" placeholder="https://paypal.me/yourname" />
+          </div>
+
+          <!-- 4. WhatsApp -->
           <div class="qr-mode-panel" id="panel-whatsapp">
-            <label class="qr-label" for="inp-wa-num">WhatsApp Number (with country code, e.g. 923001234567):</label>
-            <input type="tel" id="inp-wa-num" class="qr-input" placeholder="923001234567" />
-            <label class="qr-label" for="inp-wa-msg">Pre-filled Message (Optional):</label>
+            <label class="qr-label" for="inp-wa-num" data-pi18n="lbl_wa_num">WhatsApp Number (auto adds 92 for PK):</label>
+            <input type="tel" id="inp-wa-num" class="qr-input" placeholder="03001234567 or 923001234567" />
+            <label class="qr-label" for="inp-wa-msg" data-pi18n="lbl_wa_msg">Pre-filled Message (Optional):</label>
             <input type="text" id="inp-wa-msg" class="qr-input" placeholder="Assalam-o-Alaikum, I want to order..." />
           </div>
 
-          <!-- Wi-Fi -->
+          <!-- 5. Wi-Fi -->
           <div class="qr-mode-panel" id="panel-wifi">
-            <label class="qr-label" for="inp-wifi-ssid">Wi-Fi Name (SSID):</label>
+            <label class="qr-label" for="inp-wifi-ssid" data-pi18n="lbl_ssid">Wi-Fi Name (SSID):</label>
             <input type="text" id="inp-wifi-ssid" class="qr-input" placeholder="MyShop_WiFi" />
             <div class="qr-row">
               <div>
-                <label class="qr-label" for="inp-wifi-pass">Password:</label>
+                <label class="qr-label" for="inp-wifi-pass" data-pi18n="lbl_wpass">Password:</label>
                 <input type="text" id="inp-wifi-pass" class="qr-input" placeholder="Wi-Fi Password" />
               </div>
               <div>
-                <label class="qr-label" for="inp-wifi-enc">Security Type:</label>
+                <label class="qr-label" for="inp-wifi-enc" data-pi18n="lbl_wenc">Security Type:</label>
                 <select id="inp-wifi-enc" class="qr-select">
-                  <option value="WPA">WPA / WPA2 (Normal)</option>
+                  <option value="WPA">WPA / WPA2</option>
                   <option value="WEP">WEP</option>
-                  <option value="nopass">No Password (Open)</option>
+                  <option value="nopass">Open (No Password)</option>
                 </select>
               </div>
             </div>
           </div>
 
-          <!-- Phone -->
+          <!-- 6. Phone -->
           <div class="qr-mode-panel" id="panel-phone">
-            <label class="qr-label" for="inp-phone">Phone Number:</label>
+            <label class="qr-label" for="inp-phone" data-pi18n="lbl_phone">Phone Number:</label>
             <input type="tel" id="inp-phone" class="qr-input" placeholder="+923001234567" />
           </div>
 
-          <!-- Text -->
+          <!-- 7. Text / Official Bank QR Re-Styler -->
           <div class="qr-mode-panel" id="panel-text">
-            <label class="qr-label" for="inp-text">Any Text (English, Urdu, Address, Payment Info):</label>
-            <textarea id="inp-text" class="qr-textarea" placeholder="Write your shop address, message, or instructions..."></textarea>
+            <label class="qr-label" for="inp-text" data-pi18n="lbl_text">Paste Official Bank/JazzCash/EasyPaisa QR String or Any Text:</label>
+            <textarea id="inp-text" class="qr-textarea" placeholder="Paste your bank-issued QR payload string here to re-style it as a crisp HD Standee..."></textarea>
           </div>
 
-          <!-- Customization -->
-          <div class="qr-row" style="margin-top: 8px;">
+          <div class="qr-divider"></div>
+
+          <!-- Design & Shop Standee Studio Controls -->
+          <div class="qr-row">
             <div>
-              <label class="qr-label" for="inp-label">Bottom Label (Optional for Print):</label>
-              <input type="text" id="inp-label" class="qr-input" maxlength="32" placeholder="e.g. Scan for Wi-Fi" />
+              <label class="qr-label" for="inp-card-style" data-pi18n="lbl_layout">Print Layout:</label>
+              <select id="inp-card-style" class="qr-select">
+                <option value="standee" selected>Shop Counter Standee</option>
+                <option value="classic">Classic Clean QR</option>
+              </select>
             </div>
             <div>
-              <label class="qr-label" for="inp-size">Download Size (PNG):</label>
-              <select id="inp-size" class="qr-select">
-                <option value="512">512 × 512 px (Web / Mobile)</option>
-                <option value="1024" selected>1024 × 1024 px (Print HD)</option>
-                <option value="2048">2048 × 2048 px (Poster HD)</option>
+              <label class="qr-label" for="inp-dots" data-pi18n="lbl_dots">QR Dot Style:</label>
+              <select id="inp-dots" class="qr-select">
+                <option value="rounded" selected>Modern Rounded</option>
+                <option value="square">Classic Sharp Square</option>
               </select>
             </div>
           </div>
 
-          <label class="qr-label">QR Color (Keep Dark for Fast Scanning):</label>
-          <div class="color-pick-row">
-            <input type="color" id="inp-fg" class="color-input" value="#0f172a" aria-label="QR code color" />
-            <button type="button" class="swatch" data-color="#0f172a" style="background:#0f172a" aria-label="Black"></button>
-            <button type="button" class="swatch" data-color="#15803d" style="background:#15803d" aria-label="Green"></button>
-            <button type="button" class="swatch" data-color="#1d4ed8" style="background:#1d4ed8" aria-label="Blue"></button>
-            <button type="button" class="swatch" data-color="#b91c1c" style="background:#b91c1c" aria-label="Red"></button>
-            <button type="button" class="swatch" data-color="#6d28d9" style="background:#6d28d9" aria-label="Purple"></button>
+          <div class="qr-row">
+            <div>
+              <label class="qr-label" for="inp-label" data-pi18n="lbl_label">Bottom Shop / Label Text:</label>
+              <input type="text" id="inp-label" class="qr-input" maxlength="32" placeholder="e.g. Scan to Pay — Ajm Store" />
+            </div>
+            <div>
+              <label class="qr-label" for="inp-badge" data-pi18n="lbl_badge">Center Badge (Auto High Recovery):</label>
+              <select id="inp-badge" class="qr-select">
+                <option value="none">None (Pure QR)</option>
+                <option value="Rs" selected>Rs (Payment)</option>
+                <option value="PKR">PKR</option>
+                <option value="💳">Card Icon</option>
+                <option value="💬">WhatsApp</option>
+                <option value="📶">Wi-Fi</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="qr-row">
+            <div>
+              <label class="qr-label" for="inp-size" data-pi18n="lbl_size">Download Resolution:</label>
+              <select id="inp-size" class="qr-select">
+                <option value="512">512 px (Web / Mobile)</option>
+                <option value="1024" selected>1024 px (Print HD)</option>
+                <option value="2048">2048 px (Counter Standee HD)</option>
+              </select>
+            </div>
+            <div>
+              <span class="qr-label" data-pi18n="lbl_color">QR Color:</span>
+              <div class="color-row">
+                <input type="color" id="inp-fg" class="color-input" value="#0f172a" />
+                <button type="button" class="swatch" data-color="#0f172a" style="background:#0f172a" aria-label="Black"></button>
+                <button type="button" class="swatch" data-color="#14532d" style="background:#14532d" aria-label="Raast Green"></button>
+                <button type="button" class="swatch" data-color="#1d4ed8" style="background:#1d4ed8" aria-label="Royal Blue"></button>
+                <button type="button" class="swatch" data-color="#b91c1c" style="background:#b91c1c" aria-label="Crimson"></button>
+                <button type="button" class="swatch" data-color="#5b21b6" style="background:#5b21b6" aria-label="Purple"></button>
+              </div>
+            </div>
           </div>
 
           <div id="qr-err" class="qr-err"></div>
@@ -418,34 +421,75 @@
         <!-- Right Live Preview -->
         <div class="qr-box qr-preview-card">
           <div class="canvas-stage">
-            <canvas id="qr-canvas" width="512" height="512" aria-label="Generated QR Code"></canvas>
+            <canvas id="qr-canvas" width="600" height="720" aria-label="Generated QR code preview"></canvas>
           </div>
-          <p class="qr-note">Point your phone camera at this preview to test it live before printing!</p>
-          <button type="button" id="download-qr" class="qr-btn-main">&#x2B07;&#xFE0F; Download HD PNG</button>
-          <button type="button" id="reset-qr" class="qr-btn-sec">Reset to Classic Black</button>
+          <p class="qr-note" data-pi18n="preview_note">Test-scan with your phone camera or banking app before printing!</p>
+          <button type="button" id="download-qr" class="qr-btn-main" data-pi18n="btn_dl_png">&#x2B07;&#xFE0F; Download HD PNG</button>
+          <div class="qr-btn-row">
+            <button type="button" id="copy-payload" class="qr-btn-sec" data-pi18n="btn_copy">&#x1F4CB; Copy Payload</button>
+            <button type="button" id="share-qr" class="qr-btn-sec" data-pi18n="btn_share">&#x1F4AC; Share QR</button>
+          </div>
         </div>
       </div>
+
+      <!-- Related Tools -->
+      <section class="rel-section">
+        <div class="rel-head">
+          <h2 data-pi18n="rel_tools_h2">&#x1F9F0; Related Free Web Tools</h2>
+          <p data-pi18n="rel_tools_p">Print shop posters, design promo cards &amp; write business emails free.</p>
+        </div>
+        <div class="rel-tools-grid">
+          <div class="rel-tool-card">
+            <div class="rt-top"><div class="rt-ico" style="background:linear-gradient(135deg,#0ea5e9,#6366f1);">&#x2709;&#xFE0F;</div><div><div class="rt-title" data-pi18n="rt_em_t">AI Email &amp; Application Writer</div><p class="rt-desc" data-pi18n="rt_em_d">Turn simple Roman Urdu into formal business emails &amp; letters.</p></div></div>
+            <a class="qr-btn-sec" href="email-writer.html" data-pi18n="open_tool">Open Tool →</a>
+          </div>
+          <div class="rel-tool-card">
+            <div class="rt-top"><div class="rt-ico" style="background:linear-gradient(135deg,#f97316,#dc2626);">&#x1F4C4;</div><div><div class="rt-title" data-pi18n="rt_pdf_t">JPG to PDF Converter</div><p class="rt-desc" data-pi18n="rt_pdf_d">Turn your QR standee &amp; invoices into a clean printable A4 PDF.</p></div></div>
+            <a class="qr-btn-sec" href="jpg-to-pdf.html" data-pi18n="open_tool">Open Tool →</a>
+          </div>
+          <div class="rel-tool-card">
+            <div class="rt-top"><div class="rt-ico" style="background:linear-gradient(135deg,#facc15,#db2777);">&#x1F389;</div><div><div class="rt-title" data-pi18n="rt_gc_t">Greeting Card Studio</div><p class="rt-desc" data-pi18n="rt_gc_d">Create New Year 2027, Eid, Jummah &amp; shop greeting cards.</p></div></div>
+            <a class="qr-btn-sec" href="greeting-card-maker.html" data-pi18n="open_tool">Open Tool →</a>
+          </div>
+          <div class="rel-tool-card">
+            <div class="rt-top"><div class="rt-ico" style="background:linear-gradient(135deg,#22c55e,#0d9488);">&#x1F5DC;&#xFE0F;</div><div><div class="rt-title" data-pi18n="rt_cp_t">Photo 20KB / 50KB Compressor</div><p class="rt-desc" data-pi18n="rt_cp_d">Compress business logos &amp; portal photos instantly.</p></div></div>
+            <a class="qr-btn-sec" href="image-compressor.html" data-pi18n="open_tool">Open Tool →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Related Apps -->
+      <section class="rel-section">
+        <div class="rel-head">
+          <h2 data-pi18n="rel_apps_h2">&#x1F4F1; Related Android Apps by Ajm Apps</h2>
+          <p data-pi18n="rel_apps_p">Explore smart AI tools, study helpers &amp; farming apps on Google Play.</p>
+        </div>
+        <div class="rel-apps-grid">
+          <div class="rel-app-card">
+            <div class="ra-top"><div class="ra-icon"><img src="icons/ai-assistant.png" alt="AI Assistant" onerror="this.parentNode.innerHTML='&#x1F916;'" /></div><div><div class="rt-title">AI Assistant: Smart Chatbot</div><p class="rt-desc" data-pi18n="ra_ai_d">Visual scanner, PDF chat, AI images &amp; voice calls.</p></div></div>
+            <div class="ra-btns"><a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajmappslabs.aiassistant" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a><a class="ra-det" href="apps/ai-assistant.html" data-pi18n="btn_det">Details</a></div>
+          </div>
+          <div class="rel-app-card">
+            <div class="ra-top"><div class="ra-icon"><img src="icons/hw-buddy.png" alt="HW Buddy" onerror="this.parentNode.innerHTML='&#x1F393;'" /></div><div><div class="rt-title">HW Buddy: AI Homework Helper</div><p class="rt-desc" data-pi18n="ra_hw_d">Scan homework, solve PDFs &amp; study in 12+ languages.</p></div></div>
+            <div class="ra-btns"><a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajm.studywithai" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a><a class="ra-det" href="apps/hw-buddy.html" data-pi18n="btn_det">Details</a></div>
+          </div>
+          <div class="rel-app-card">
+            <div class="ra-top"><div class="ra-icon"><img src="icons/plant-doctor.png" alt="Plant Doctor" onerror="this.parentNode.innerHTML='&#x1F331;'" /></div><div><div class="rt-title">AI Plant Identifier &amp; Doctor</div><p class="rt-desc" data-pi18n="ra_pl_d">Scan leaves, cure diseases &amp; use 8 smart farm tools.</p></div></div>
+            <div class="ra-btns"><a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajm.plant.geniusai" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a><a class="ra-det" href="apps/ai-plant-identifier.html" data-pi18n="btn_det">Details</a></div>
+          </div>
+        </div>
+      </section>
     </section>
 
-    <!-- FAQ Section -->
     <section class="qr-faq" style="padding: 36px 0 60px;">
-      <div class="section-head" style="text-align: center; margin-bottom: 22px;">
-        <h2>Frequently Asked Questions</h2>
-        <p>Permanent QR codes built for shops, restaurants, cards, and online sharing.</p>
+      <div class="section-head" style="text-align: center; margin-bottom: 20px;">
+        <h2 data-pi18n="faq_h2">Frequently Asked Questions</h2>
+        <p data-pi18n="faq_p">Permanent QR codes built for Pakistani shops, freelancers &amp; global businesses.</p>
       </div>
       <div class="faq-list" style="margin: 0 auto;">
-        <details class="faq">
-          <summary>Do these QR codes ever expire?</summary>
-          <p><strong>No! Never.</strong> These are static QR codes that store your link, Wi-Fi, or WhatsApp details directly inside the image—they work forever with zero subscription.</p>
-        </details>
-        <details class="faq">
-          <summary>How does the Wi-Fi QR code work?</summary>
-          <p>Enter your Wi-Fi name and password, print the PNG, and place it in your shop or home. Customers simply scan it with their phone camera to connect automatically without typing the password.</p>
-        </details>
-        <details class="faq">
-          <summary>Are my passwords or WhatsApp numbers saved anywhere?</summary>
-          <p>No. Everything is generated 100% locally inside your browser — nothing is uploaded to any server.</p>
-        </details>
+        <details class="faq"><summary data-pi18n="q1">Do these Raast and business QR codes ever expire?</summary><p data-pi18n="a1">No! Static QR codes store your IBAN, UPI, Wi-Fi, or link directly inside the image—they work permanently with zero fees.</p></details>
+        <details class="faq"><summary data-pi18n="q2">Why should I test Rs. 1–10 before printing a Raast payment QR?</summary><p data-pi18n="a2">Different banking apps validate Tag 02 (00 vs 30) and bank name slightly differently. Always run a tiny test transfer first to confirm your customer&rsquo;s bank scans it smoothly. You can also paste your official bank-app QR string into the Text / Bank QR tab to safely re-style it!</p></details>
+        <details class="faq"><summary data-pi18n="q3">Are my IBAN or Wi-Fi passwords saved anywhere?</summary><p data-pi18n="a3">Never! Every QR code and CRC16 checksum is generated 100% locally inside your browser.</p></details>
       </div>
     </section>
   </main>
@@ -455,45 +499,258 @@
       <div class="footer-links">
         <a href="https://ajmapps.github.io/">Home</a>
         <a href="image-compressor.html">20KB Photo Tool</a>
-        <a href="email-writer.html">AI Email Writer</a>
-        <a href="yt-thumbnail-downloader.html">Thumbnail Tool</a>
-        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="jpg-to-pdf.html">JPG to PDF</a>
+        <a href="courses.html" data-i18n="nav_courses">Courses</a>
+        <a href="privacy-policy.html" data-i18n="nav_privacy">Privacy Policy</a>
       </div>
-      <p>&copy; 2026 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
+      <p data-i18n="foot_copy">&copy; 2026 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
     </div>
   </footer>
 
   <script>
+    const PAGE_I18N = {
+      en: {
+        pill:'💳 Permanent Static QR • Raast P2P, UPI & Business Standee', h1_a:'Payment & Business', h1_b:'QR Code Studio',
+        subtitle:'Create never-expiring QR codes for Pakistan Raast P2P (IBAN), UPI, PayPal/NayaPay links, WhatsApp, shop Wi-Fi, or re-style official bank QRs into 2048px printable standees — 100% private!',
+        tab_raast:'🇵🇰 Raast Pay', tab_upi:'💸 UPI', tab_url:'🌐 Link / Pay', tab_wa:'💬 WhatsApp', tab_wifi:'📶 Wi-Fi', tab_ph:'📞 Phone', tab_txt:'📝 Text / Bank QR',
+        lbl_iban:'Pakistani IBAN (24 characters, starts with PK):', lbl_bank:'Bank / Wallet Name (Auto-Detected):', lbl_scheme:'Scheme Tag (Compatibility):', lbl_part:'Account Title / Reference (Optional, max 25 chars):',
+        raast_warn:'⚠️ Static Raast P2P QR: Customer enters the amount in their bank app. Before printing a shop standee, ALWAYS test-scan with a small Rs. 1–10 transfer to verify your bank accepts it!',
+        lbl_upi_id:'UPI ID (VPA):', lbl_upi_name:'Payee / Shop Name:', lbl_upi_amt:'Fixed Amount INR (Optional):',
+        lbl_url:'Website, PayPal.me, NayaPay/SadaPay or YouTube Link:', lbl_wa_num:'WhatsApp Number (auto adds 92 for PK):', lbl_wa_msg:'Pre-filled Message (Optional):',
+        lbl_ssid:'Wi-Fi Name (SSID):', lbl_wpass:'Password:', lbl_wenc:'Security Type:', lbl_phone:'Phone Number:', lbl_text:'Paste Official Bank/JazzCash/EasyPaisa QR String or Any Text:',
+        lbl_layout:'Print Layout:', lbl_dots:'QR Dot Style:', lbl_label:'Bottom Shop / Label Text:', lbl_badge:'Center Badge (Auto High Recovery):', lbl_size:'Download Resolution:', lbl_color:'QR Color:',
+        preview_note:'Test-scan with your phone camera or banking app before printing!', btn_dl_png:'⬇️ Download HD PNG', btn_copy:'📋 Copy Payload', btn_share:'💬 Share QR',
+        rel_tools_h2:'🧰 Related Free Web Tools', rel_tools_p:'Print shop posters, design promo cards & write business emails free.',
+        rt_em_t:'AI Email & Application Writer', rt_em_d:'Turn simple Roman Urdu into formal business emails & letters.', rt_pdf_t:'JPG to PDF Converter', rt_pdf_d:'Turn your QR standee & invoices into a clean printable A4 PDF.',
+        rt_gc_t:'Greeting Card Studio', rt_gc_d:'Create New Year 2027, Eid, Jummah & shop greeting cards.', rt_cp_t:'Photo 20KB / 50KB Compressor', rt_cp_d:'Compress business logos & portal photos instantly.', open_tool:'Open Tool →',
+        rel_apps_h2:'📱 Related Android Apps by Ajm Apps', rel_apps_p:'Explore smart AI tools, study helpers & farming apps on Google Play.',
+        ra_ai_d:'Visual scanner, PDF chat, AI images & voice calls.', ra_hw_d:'Scan homework, solve PDFs & study in 12+ languages.', ra_pl_d:'Scan leaves, cure diseases & use 8 smart farm tools.', btn_dl:'Download', btn_det:'Details',
+        faq_h2:'Frequently Asked Questions', faq_p:'Permanent QR codes built for Pakistani shops, freelancers & global businesses.',
+        q1:'Do these Raast and business QR codes ever expire?', a1:'No! Static QR codes store your IBAN, UPI, Wi-Fi, or link directly inside the image—they work permanently with zero fees.',
+        q2:'Why should I test Rs. 1–10 before printing a Raast payment QR?', a2:'Different banking apps validate Tag 02 (00 vs 30) and bank name slightly differently. Always run a tiny test transfer first. You can also paste your official bank-app QR string into Text / Bank QR to safely re-style it!',
+        q3:'Are my IBAN or Wi-Fi passwords saved anywhere?', a3:'Never! Every QR code and CRC16 checksum is generated 100% locally inside your browser.'
+      },
+      'ur-Latn': {
+        pill:'💳 Permanent Static QR • Raast P2P, UPI & Shop Standee', h1_a:'Payment & Business', h1_b:'QR Code Studio',
+        subtitle:'Pakistan Raast P2P (IBAN), UPI, PayPal/NayaPay links, WhatsApp, dukaan ka Wi-Fi ya official bank QR ko 2048px printable standee mein banayein — 100% private aur free!',
+        tab_raast:'🇵🇰 Raast Pay', tab_upi:'💸 UPI', tab_url:'🌐 Link / Pay', tab_wa:'💬 WhatsApp', tab_wifi:'📶 Wi-Fi', tab_ph:'📞 Phone', tab_txt:'📝 Text / Bank QR',
+        lbl_iban:'Pakistani IBAN (24 haroof, PK se shuru):', lbl_bank:'Bank / Wallet Naam (Auto Detect):', lbl_scheme:'Scheme Tag (Compatibility):', lbl_part:'Account / Shop Name (Optional, max 25):',
+        raast_warn:'⚠️ Static Raast P2P QR: Customer apni bank app mein amount khud likhega. Standee print karwane se pehle Rs. 1–10 ka test transfer zaroor check karein!',
+        lbl_upi_id:'UPI ID (VPA):', lbl_upi_name:'Dukaan / Naam:', lbl_upi_amt:'Fixed Amount INR (Optional):',
+        lbl_url:'Website, PayPal.me, NayaPay/SadaPay ya YouTube Link:', lbl_wa_num:'WhatsApp Number (PK ke liye auto 92):', lbl_wa_msg:'Tayyar Message (Optional):',
+        lbl_ssid:'Wi-Fi Naam (SSID):', lbl_wpass:'Password:', lbl_wenc:'Security Type:', lbl_phone:'Phone Number:', lbl_text:'Official Bank/JazzCash/EasyPaisa QR String ya Text paste karein:',
+        lbl_layout:'Print Layout:', lbl_dots:'QR Dot Style:', lbl_label:'Neeche Dukaan / Label Text:', lbl_badge:'Center Badge (Auto High Recovery):', lbl_size:'Download Quality:', lbl_color:'QR Color:',
+        preview_note:'Print karwane se pehle camera ya bank app se scan test zaroor karein!', btn_dl_png:'⬇️ HD PNG Download Karein', btn_copy:'📋 Payload Copy', btn_share:'💬 Share QR',
+        rel_tools_h2:'🧰 Mazeed Free Tools', rel_tools_p:'Dukaan posters, greeting cards aur business emails free banayein.',
+        rt_em_t:'AI Email & Application Writer', rt_em_d:'Aam Roman Urdu se formal business emails aur letters banayein.', rt_pdf_t:'JPG to PDF Converter', rt_pdf_d:'Apna QR standee aur bills ko clean printable A4 PDF banayein.',
+        rt_gc_t:'Greeting Card Studio', rt_gc_d:'New Year 2027, Eid, Jummah aur shop wishes cards banayein.', rt_cp_t:'Photo 20KB / 50KB Compressor', rt_cp_d:'Logos aur portal photos ko 1 second mein chhota karein.', open_tool:'Tool Kholein →',
+        rel_apps_h2:'📱 Ajm Apps (Play Store)', rel_apps_p:'Smart AI tools, study helpers aur farming apps Google Play par.',
+        ra_ai_d:'Photo scanner, PDF chat, AI images aur voice calling.', ra_hw_d:'Homework scan aur PDF solving 12+ zubaanon mein.', ra_pl_d:'Paudon ki bimari aur 8 smart farming tools.', btn_dl:'Download', btn_det:'Details',
+        faq_h2:'Aam Sawalat (FAQs)', faq_p:'Pakistani dukandaron aur online sellers ke liye permanent QR codes.',
+        q1:'Kya yeh Raast aur business QR codes kabhi expire hote hain?', a1:'Bilkul nahi! Yeh static QR codes hain — bina kisi fees ke hamesha kaam karte hain.',
+        q2:'Print karne se pehle Rs. 1–10 ka test kyun zaroori hai?', a2:'Kuch bank apps Tag 02 (00 vs 30) alag validate karti hain — pehle chhota test karein. Ya apni bank app ka official QR string Text/Bank QR tab mein paste karke style karein!',
+        q3:'Kya mera IBAN ya Wi-Fi password kahin save hota hai?', a3:'Kabhi nahi! Saara QR aur CRC16 code 100% aapke phone browser ke andar banta hai.'
+      },
+      ar: {
+        pill:'💳 رمز QR ثابت دائم • دفع Raast و UPI وبطاقة متجر', h1_a:'استوديو', h1_b:'رموز QR للدفع والأعمال',
+        subtitle:'أنشئ رموز QR دائمة لمدفوعات Raast IBAN و UPI و PayPal وواتساب وواي فاي المتجر بجودة طباعة 2048px — خاص 100%!',
+        tab_raast:'🇵🇰 Raast', tab_upi:'💸 UPI', tab_url:'🌐 رابط / دفع', tab_wa:'💬 واتساب', tab_wifi:'📶 واي فاي', tab_ph:'📞 هاتف', tab_txt:'📝 نص / QR بنك',
+        lbl_iban:'رقم IBAN الباكستاني (24 خانة يبدأ بـ PK):', lbl_bank:'اسم البنك (تلقائي):', lbl_scheme:'وسم التوافق:', lbl_part:'اسم الحساب / المتجر (اختياري):',
+        raast_warn:'⚠️ رمز Raast P2P ثابت: العميل يدخل المبلغ. اختبر دائماً بتحويل تجريبي صغير قبل الطباعة!',
+        lbl_upi_id:'معرّف UPI:', lbl_upi_name:'اسم المتجر:', lbl_upi_amt:'المبلغ (اختياري):',
+        lbl_url:'رابط موقع أو PayPal أو يوتيوب:', lbl_wa_num:'رقم واتساب:', lbl_wa_msg:'رسالة جاهزة (اختياري):',
+        lbl_ssid:'اسم الشبكة (SSID):', lbl_wpass:'كلمة المرور:', lbl_wenc:'نوع الحماية:', lbl_phone:'رقم الهاتف:', lbl_text:'الصق نص QR الرسمي من البنك أو أي نص:',
+        lbl_layout:'تخطيط الطباعة:', lbl_dots:'نمط النقاط:', lbl_label:'نص أسفل الرمز:', lbl_badge:'شعار الوسط:', lbl_size:'دقة التحميل:', lbl_color:'لون QR:',
+        preview_note:'جرّب المسح بالكاميرا أو تطبيق البنك قبل الطباعة!', btn_dl_png:'⬇️ تحميل PNG HD', btn_copy:'📋 نسخ النص', btn_share:'💬 مشاركة',
+        rel_tools_h2:'🧰 أدوات مجانية ذات صلة', rel_tools_p:'ملفات PDF، بطاقات تهنئة وكتابة إيميلات احترافية.',
+        rt_em_t:'كاتب الإيميلات AI', rt_em_d:'اكتب إيميلات رسمية خلال ثانية.', rt_pdf_t:'تحويل الصور إلى PDF', rt_pdf_d:'اجمع الفواتير والرموز في ملف A4 واحد.', rt_gc_t:'استوديو بطاقات التهنئة', rt_gc_d:'بطاقات 2027 والعيد وجمعة مباركة.', rt_cp_t:'ضغط الصور 20KB', rt_cp_d:'قلّل حجم الشعارات والصور فوراً.', open_tool:'افتح ←',
+        rel_apps_h2:'📱 تطبيقات Ajm Apps', rel_apps_p:'أدوات ذكية مجانية على Google Play.', ra_ai_d:'ماسح بصري وصور AI ومكالمات صوتية.', ra_hw_d:'حل الواجبات وملفات PDF.', ra_pl_d:'تعرّف على النباتات مع 8 أدوات زراعية.', btn_dl:'تحميل', btn_det:'التفاصيل',
+        faq_h2:'الأسئلة الشائعة', faq_p:'رموز QR دائمة وآمنة للمتاجر والأعمال.', q1:'هل تنتهي صلاحية الرمز؟', a1:'لا أبداً، يعمل بشكل دائم مجاناً.', q2:'لماذا أختبر الرمز قبل الطباعة؟', a2:'للتأكد من قبول تطبيق البنك للوسم المستخدم.', q3:'هل تُحفظ بياناتي؟', a3:'لا، كل شيء يُنشأ محلياً داخل متصفحك.'
+      },
+      hi: {
+        pill:'💳 परमानेंट पेमेंट QR • Raast, UPI & शॉप स्टैंडी', h1_a:'पेमेंट & बिज़नेस', h1_b:'QR कोड स्टूडियो',
+        subtitle:'Raast P2P (IBAN), UPI, PayPal लिंक, WhatsApp, Wi-Fi और 2048px प्रिंट स्टैंडी QR कोड फ्री बनाएं — 100% प्राइवेट!',
+        tab_raast:'🇵🇰 Raast', tab_upi:'💸 UPI', tab_url:'🌐 लिंक / पे', tab_wa:'💬 WhatsApp', tab_wifi:'📶 Wi-Fi', tab_ph:'📞 फोन', tab_txt:'📝 टेक्स्ट / बैंक QR',
+        lbl_iban:'पाकिस्तानी IBAN (24 अक्षर):', lbl_bank:'बैंक का नाम:', lbl_scheme:'स्कीम टैग:', lbl_part:'अकाउंट / दुकान नाम:', raast_warn:'⚠️ प्रिंट से पहले छोटे अमाउंट से टेस्ट ट्रांसफर ज़रूर करें!',
+        lbl_upi_id:'UPI ID (VPA):', lbl_upi_name:'दुकान का नाम:', lbl_upi_amt:'राशि INR (वैकल्पिक):', lbl_url:'वेबसाइट या पेमेंट लिंक:', lbl_wa_num:'WhatsApp नंबर:', lbl_wa_msg:'मैसेज (वैकल्पिक):',
+        lbl_ssid:'Wi-Fi नाम:', lbl_wpass:'पासवर्ड:', lbl_wenc:'सिक्योरिटी:', lbl_phone:'फोन नंबर:', lbl_text:'कोई भी टेक्स्ट या बैंक QR स्ट्रिंग पेस्ट करें:',
+        lbl_layout:'प्रिंट लेआउट:', lbl_dots:'डॉट स्टाइल:', lbl_label:'नीचे दुकान का नाम:', lbl_badge:'सेंटर बैज:', lbl_size:'डाउनलोड साइज़:', lbl_color:'QR रंग:',
+        preview_note:'प्रिंट से पहले कैमरा या बैंक ऐप से स्कैन टेस्ट करें!', btn_dl_png:'⬇️ HD PNG डाउनलोड', btn_copy:'📋 कॉपी करें', btn_share:'💬 शेयर करें',
+        rel_tools_h2:'🧰 अन्य फ्री टूल्स', rel_tools_p:'PDF, ग्रीटिंग कार्ड और AI ईमेल टूल्स।', rt_em_t:'AI ईमेल राइटर', rt_em_d:'आसान शब्दों से प्रोफेशनल ईमेल बनाएं।', rt_pdf_t:'JPG से PDF', rt_pdf_d:'QR और बिल को A4 PDF में जोड़ें।', rt_gc_t:'ग्रीटिंग कार्ड स्टूडियो', rt_gc_d:'2027, जन्मदिन और ईद कार्ड बनाएं।', rt_cp_t:'फोटो 20KB कंप्रेसर', rt_cp_d:'फोटो और लोगो का साइज़ तुरंत कम करें।', open_tool:'खोलें →',
+        rel_apps_h2:'📱 Ajm Apps ऐप्स', rel_apps_p:'Google Play पर फ्री AI ऐप्स।', ra_ai_d:'फोटो स्कैनर और वॉइस कॉल।', ra_hw_d:'होमवर्क और PDF सॉल्वर।', ra_pl_d:'पौधे पहचानें और 8 टूल्स पाएं।', btn_dl:'डाउनलोड', btn_det:'विवरण',
+        faq_h2:'अक्सर पूछे जाने वाले सवाल', faq_p:'दुकानों और ऑनलाइन बिज़नेस के लिए स्थायी QR।', q1:'क्या यह QR एक्सपायर होता है?', a1:'नहीं, यह हमेशा के लिए फ्री चलता है।', q2:'प्रिंट से पहले टेस्ट क्यों करें?', a2:'कुछ बैंक ऐप अलग टैग चेक करती हैं।', q3:'क्या मेरा डेटा सेव होता है?', a3:'बिल्कुल नहीं, सब कुछ लोकल ब्राउज़र में बनता है।'
+      },
+      es: {
+        pill:'💳 QR Permanente • Raast, UPI y Negocios', h1_a:'Estudio QR de', h1_b:'Pagos y Negocios',
+        subtitle:'Crea códigos QR permanentes para Raast P2P, UPI, enlaces de pago, WhatsApp, Wi-Fi y carteles HD 2048px — 100% privado.',
+        tab_raast:'🇵🇰 Raast', tab_upi:'💸 UPI', tab_url:'🌐 Enlace', tab_wa:'💬 WhatsApp', tab_wifi:'📶 Wi-Fi', tab_ph:'📞 Tel', tab_txt:'📝 Texto / Banco',
+        lbl_iban:'IBAN (PK, 24 caracteres):', lbl_bank:'Banco:', lbl_scheme:'Tag:', lbl_part:'Nombre / Referencia:', raast_warn:'⚠️ Prueba siempre con un monto pequeño antes de imprimir.',
+        lbl_upi_id:'ID UPI:', lbl_upi_name:'Nombre:', lbl_upi_amt:'Monto INR:', lbl_url:'Enlace web o pago:', lbl_wa_num:'Número WhatsApp:', lbl_wa_msg:'Mensaje:', lbl_ssid:'Nombre Wi-Fi:', lbl_wpass:'Contraseña:', lbl_wenc:'Seguridad:', lbl_phone:'Teléfono:', lbl_text:'Texto o cadena QR oficial:',
+        lbl_layout:'Diseño:', lbl_dots:'Estilo Puntos:', lbl_label:'Etiqueta Inferior:', lbl_badge:'Icono Central:', lbl_size:'Resolución:', lbl_color:'Color:', preview_note:'¡Escanea para probar antes de imprimir!', btn_dl_png:'⬇️ Descargar PNG HD', btn_copy:'📋 Copiar', btn_share:'💬 Compartir',
+        rel_tools_h2:'🧰 Herramientas Relacionadas', rel_tools_p:'PDFs, tarjetas y correos IA gratis.', rt_em_t:'Escritor Correos IA', rt_em_d:'Correos formales al instante.', rt_pdf_t:'JPG a PDF', rt_pdf_d:'Crea un PDF A4 imprimible.', rt_gc_t:'Estudio Tarjetas', rt_gc_d:'Tarjetas 2027 y fiestas.', rt_cp_t:'Compresor 20KB', rt_cp_d:'Reduce logos e imágenes.', open_tool:'Abrir →',
+        rel_apps_h2:'📱 Apps Ajm Apps', rel_apps_p:'Apps IA en Google Play.', ra_ai_d:'Escáner visual y voz.', ra_hw_d:'Tareas y PDFs.', ra_pl_d:'Identifica plantas.', btn_dl:'Descargar', btn_det:'Detalles',
+        faq_h2:'Preguntas Frecuentes', faq_p:'Códigos QR permanentes sin suscripción.', q1:'¿Caducan los QR?', a1:'No, son estáticos y permanentes.', q2:'¿Por qué probar antes?', a2:'Cada app bancaria puede validar distinto.', q3:'¿Se guarda mi IBAN?', a3:'Nunca, todo es 100% local.'
+      },
+      fr: {
+        pill:'💳 QR Permanent • Raast, UPI & Commerce', h1_a:'Studio QR', h1_b:'Paiement & Business',
+        subtitle:'Créez des QR codes permanents pour Raast P2P, UPI, liens de paiement, WhatsApp, Wi-Fi et présentoirs 2048px — 100% privé.',
+        tab_raast:'🇵🇰 Raast', tab_upi:'💸 UPI', tab_url:'🌐 Lien', tab_wa:'💬 WhatsApp', tab_wifi:'📶 Wi-Fi', tab_ph:'📞 Tél', tab_txt:'📝 Texte / Banque',
+        lbl_iban:'IBAN (PK, 24 caract.):', lbl_bank:'Banque:', lbl_scheme:'Tag:', lbl_part:'Nom / Référence:', raast_warn:'⚠️ Testez toujours un petit montant avant d’imprimer.',
+        lbl_upi_id:'ID UPI:', lbl_upi_name:'Nom:', lbl_upi_amt:'Montant:', lbl_url:'Lien web ou paiement:', lbl_wa_num:'Numéro WhatsApp:', lbl_wa_msg:'Message:', lbl_ssid:'Nom Wi-Fi:', lbl_wpass:'Mot de passe:', lbl_wenc:'Sécurité:', lbl_phone:'Téléphone:', lbl_text:'Texte ou QR bancaire:',
+        lbl_layout:'Mise en page:', lbl_dots:'Style Points:', lbl_label:'Texte du bas:', lbl_badge:'Badge central:', lbl_size:'Résolution:', lbl_color:'Couleur:', preview_note:'Testez avec votre caméra avant impression !', btn_dl_png:'⬇️ Télécharger PNG HD', btn_copy:'📋 Copier', btn_share:'💬 Partager',
+        rel_tools_h2:'🧰 Outils Liés', rel_tools_p:'PDF, cartes et e-mails IA.', rt_em_t:'Rédacteur IA', rt_em_d:'E-mails pros rapides.', rt_pdf_t:'JPG en PDF', rt_pdf_d:'PDF A4 imprimable.', rt_gc_t:'Cartes de Vœux', rt_gc_d:'Cartes 2027 & fêtes.', rt_cp_t:'Compresseur 20KB', rt_cp_d:'Allégez vos images.', open_tool:'Ouvrir →',
+        rel_apps_h2:'📱 Apps Ajm Apps', rel_apps_p:'Apps IA sur Google Play.', ra_ai_d:'Scanner & appels vocaux.', ra_hw_d:'Devoirs & PDF.', ra_pl_d:'Plantes & maladies.', btn_dl:'Télécharger', btn_det:'Détails',
+        faq_h2:'Questions Fréquentes', faq_p:'QR codes permanents gratuits.', q1:'Les QR expirent-ils ?', a1:'Jamais.', q2:'Pourquoi tester avant ?', a2:'Les banques valident différemment.', q3:'Mes données sont-elles sauvées ?', a3:'Non, tout est local.'
+      },
+      tr: {
+        pill:'💳 Kalıcı QR • Raast, UPI & İşletme Standı', h1_a:'Ödeme & İşletme', h1_b:'QR Kod Stüdyosu',
+        subtitle:'Raast P2P, UPI, ödeme linkleri, WhatsApp, Wi-Fi ve 2048px baskı standları için süresiz QR kodlar oluşturun!',
+        tab_raast:'🇵🇰 Raast', tab_upi:'💸 UPI', tab_url:'🌐 Link', tab_wa:'💬 WhatsApp', tab_wifi:'📶 Wi-Fi', tab_ph:'📞 Tel', tab_txt:'📝 Metin / Banka',
+        lbl_iban:'IBAN (PK, 24 hane):', lbl_bank:'Banka:', lbl_scheme:'Tag:', lbl_part:'Hesap / Mağaza:', raast_warn:'⚠️ Baskıdan önce küçük bir test transferi yapın.',
+        lbl_upi_id:'UPI ID:', lbl_upi_name:'Ad:', lbl_upi_amt:'Tutar:', lbl_url:'Web / Ödeme Linki:', lbl_wa_num:'WhatsApp No:', lbl_wa_msg:'Mesaj:', lbl_ssid:'Wi-Fi Adı:', lbl_wpass:'Şifre:', lbl_wenc:'Güvenlik:', lbl_phone:'Telefon:', lbl_text:'Metin veya banka QR kodu:',
+        lbl_layout:'Düzen:', lbl_dots:'Nokta Stili:', lbl_label:'Alt Yazı:', lbl_badge:'Orta Rozet:', lbl_size:'Çözünürlük:', lbl_color:'Renk:', preview_note:'Baskıdan önce kameranızla test edin!', btn_dl_png:'⬇️ HD PNG İndir', btn_copy:'📋 Kopyala', btn_share:'💬 Paylaş',
+        rel_tools_h2:'🧰 İlgili Araçlar', rel_tools_p:'PDF, kart ve AI e-posta araçları.', rt_em_t:'AI E-Posta Yazıcı', rt_em_d:'Resmi e-postalar.', rt_pdf_t:'JPG to PDF', rt_pdf_d:'Baskıya hazır A4 PDF.', rt_gc_t:'Tebrik Kartı', rt_gc_d:'2027 ve bayram kartları.', rt_cp_t:'20KB Sıkıştırıcı', rt_cp_d:'Fotoğrafları küçültün.', open_tool:'Aç →',
+        rel_apps_h2:'📱 Ajm Apps', rel_apps_p:'Google Play’de ücretsiz AI araçları.', ra_ai_d:'Görsel tarayıcı & ses.', ra_hw_d:'Ödev & PDF.', ra_pl_d:'Bitki tanıma.', btn_dl:'İndir', btn_det:'Detay',
+        faq_h2:'Sıkça Sorulanlar', faq_p:'İşletmeler için süresiz QR kodlar.', q1:'QR kodlar sona erer mi?', a1:'Hayır, kalıcıdır.', q2:'Neden test etmeliyim?', a2:'Banka uygulamaları farklı doğrulayabilir.', q3:'IBAN kaydediliyor mu?', a3:'Hayır, %100 yereldir.'
+      },
+      id: {
+        pill:'💳 QR Permanen • Raast, UPI & Standee Toko', h1_a:'Studio QR', h1_b:'Pembayaran & Bisnis',
+        subtitle:'Buat kode QR permanen untuk Raast P2P, UPI, link bayar, WhatsApp, Wi-Fi & standee cetak 2048px — 100% privat!',
+        tab_raast:'🇵🇰 Raast', tab_upi:'💸 UPI', tab_url:'🌐 Link', tab_wa:'💬 WhatsApp', tab_wifi:'📶 Wi-Fi', tab_ph:'📞 Telp', tab_txt:'📝 Teks / Bank',
+        lbl_iban:'IBAN (PK, 24 karakter):', lbl_bank:'Nama Bank:', lbl_scheme:'Tag:', lbl_part:'Nama Akun / Toko:', raast_warn:'⚠️ Selalu uji transfer kecil sebelum mencetak standee.',
+        lbl_upi_id:'ID UPI:', lbl_upi_name:'Nama:', lbl_upi_amt:'Jumlah:', lbl_url:'Link web atau bayar:', lbl_wa_num:'Nomor WhatsApp:', lbl_wa_msg:'Pesan:', lbl_ssid:'Nama Wi-Fi:', lbl_wpass:'Kata Sandi:', lbl_wenc:'Keamanan:', lbl_phone:'Telepon:', lbl_text:'Teks atau string QR bank:',
+        lbl_layout:'Tata Letak:', lbl_dots:'Gaya Titik:', lbl_label:'Label Bawah:', lbl_badge:'Ikon Tengah:', lbl_size:'Resolusi:', lbl_color:'Warna:', preview_note:'Uji pindai sebelum dicetak!', btn_dl_png:'⬇️ Unduh PNG HD', btn_copy:'📋 Salin', btn_share:'💬 Bagikan',
+        rel_tools_h2:'🧰 Alat Terkait', rel_tools_p:'PDF, kartu ucapan & email AI gratis.', rt_em_t:'Penulis Email AI', rt_em_d:'Email formal cepat.', rt_pdf_t:'JPG ke PDF', rt_pdf_d:'PDF A4 siap cetak.', rt_gc_t:'Kartu Ucapan', rt_gc_d:'Kartu 2027 & perayaan.', rt_cp_t:'Kompresor 20KB', rt_cp_d:'Kecilkan logo & foto.', open_tool:'Buka →',
+        rel_apps_h2:'📱 Ajm Apps', rel_apps_p:'Aplikasi AI gratis di Google Play.', ra_ai_d:'Pemindai & suara.', ra_hw_d:'PR & PDF.', ra_pl_d:'Kenali tanaman.', btn_dl:'Unduh', btn_det:'Detail',
+        faq_h2:'Pertanyaan Umum', faq_p:'Kode QR permanen tanpa biaya.', q1:'Apakah QR bisa kedaluwarsa?', a1:'Tidak, permanen selamanya.', q2:'Mengapa harus diuji dulu?', a2:'Validasi tiap bank berbeda.', q3:'Apakah IBAN disimpan?', a3:'Tidak, 100% lokal di browser.'
+      }
+    };
+
+    function applyPageLang(code) {
+      const d = PAGE_I18N[code] || PAGE_I18N.en;
+      document.querySelectorAll('[data-pi18n]').forEach((el) => {
+        const k = el.getAttribute('data-pi18n');
+        if (d[k]) el.textContent = d[k];
+      });
+    }
+    new MutationObserver(() => applyPageLang(document.documentElement.lang || 'en'))
+      .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+    applyPageLang(localStorage.getItem('ajm_lang') || 'en');
+
+    // ── QR ENGINE + PK RAAST P2P (SBP TLV + CRC16/CCITT-FALSE + MOD-97 IBAN) ──
     if (typeof qrcode !== 'undefined' && qrcode.stringToBytesFuncs && qrcode.stringToBytesFuncs['UTF-8']) {
       qrcode.stringToBytes = qrcode.stringToBytesFuncs['UTF-8'];
     }
 
+    const PK_BANKS = {
+      MEZN: 'Meezan Bank', HABB: 'HBL', ALFH: 'Bank Alfalah', UNIL: 'UBL',
+      MUCB: 'MCB Bank', ABPA: 'Allied Bank', BAHL: 'Bank AL Habib', SCBL: 'Standard Chartered',
+      FAYS: 'Faysal Bank', ASCM: 'Askari Bank', NBPA: 'NBP', JSBL: 'JS Bank',
+      BKIP: 'BankIslami', DUIB: 'Dubai Islamic', JCMA: 'JazzCash', TMFB: 'Easypaisa',
+      NAYA: 'NayaPay', SADA: 'SadaPay', BOKP: 'Bank of Khyber', BOPB: 'Bank of Punjab'
+    };
+
+    function isValidIbanMod97(raw) {
+      const iban = raw.replace(/\s+/g, '').toUpperCase();
+      if (!/^PK\d{2}[A-Z0-9]{20}$/.test(iban)) return false;
+      const rearranged = iban.slice(4) + iban.slice(0, 4);
+      let rem = 0;
+      for (let i = 0; i < rearranged.length; i++) {
+        const ch = rearranged[i];
+        const digits = ch >= 'A' && ch <= 'Z' ? String(ch.charCodeAt(0) - 55) : ch;
+        for (let j = 0; j < digits.length; j++) {
+          rem = (rem * 10 + Number(digits[j])) % 97;
+        }
+      }
+      return rem === 1;
+    }
+
+    function tlv(id, val) {
+      const s = String(val);
+      return id + String(s.length).padStart(2, '0') + s;
+    }
+
+    function crc16Ccitt(str) {
+      let crc = 0xFFFF;
+      const bytes = new TextEncoder().encode(str);
+      for (let i = 0; i < bytes.length; i++) {
+        crc ^= (bytes[i] << 8);
+        for (let j = 0; j < 8; j++) {
+          crc = (crc & 0x8000) !== 0 ? ((crc << 1) ^ 0x1021) & 0xFFFF : (crc << 1) & 0xFFFF;
+        }
+      }
+      return crc.toString(16).toUpperCase().padStart(4, '0');
+    }
+
+    function escapeWifi(s) { return String(s).replace(/([\\;,:"])/g, '\\$1'); }
+
     const tabs = document.querySelectorAll('.qr-tab');
     const panels = document.querySelectorAll('.qr-mode-panel');
     const canvas = document.getElementById('qr-canvas');
-    const ctx = canvas.getContext('2d');
     const errBox = document.getElementById('qr-err');
+    const ibanInp = document.getElementById('inp-iban');
+    const bankInp = document.getElementById('inp-bank');
+    const ibanStatus = document.getElementById('iban-status');
     const fgInput = document.getElementById('inp-fg');
     const labelInput = document.getElementById('inp-label');
+    const layoutSel = document.getElementById('inp-card-style');
+    const dotsSel = document.getElementById('inp-dots');
+    const badgeSel = document.getElementById('inp-badge');
     const sizeSelect = document.getElementById('inp-size');
     const downloadBtn = document.getElementById('download-qr');
-    const resetBtn = document.getElementById('reset-qr');
+    const copyBtn = document.getElementById('copy-payload');
+    const shareBtn = document.getElementById('share-qr');
 
-    let activeMode = 'url';
+    let activeMode = 'raast';
+    let lastPayload = '';
 
-    function showErr(msg) {
-      errBox.textContent = msg;
-      errBox.style.display = 'block';
-    }
-    function clearErr() {
-      errBox.style.display = 'none';
-    }
+    function showErr(m) { errBox.textContent = m; errBox.style.display = 'block'; }
+    function clearErr() { errBox.style.display = 'none'; }
 
-    function escapeWifi(str) {
-      return String(str).replace(/([\\;,:"])/g, '\\$1');
-    }
+    ibanInp.addEventListener('input', () => {
+      const clean = ibanInp.value.replace(/\s+/g, '').toUpperCase();
+      if (!clean) { ibanStatus.style.display = 'none'; ibanStatus.className = 'iban-status'; return; }
+      const code = clean.slice(4, 8);
+      if (PK_BANKS[code] && !bankInp.dataset.manual) {
+        bankInp.value = PK_BANKS[code];
+      }
+      if (clean.length < 24) {
+        ibanStatus.className = 'iban-status err';
+        ibanStatus.textContent = `IBAN length: ${clean.length}/24 characters`;
+      } else if (isValidIbanMod97(clean)) {
+        ibanStatus.className = 'iban-status ok';
+        ibanStatus.textContent = `✓ Valid Pakistani IBAN${PK_BANKS[code] ? ' • ' + PK_BANKS[code] : ''}`;
+      } else {
+        ibanStatus.className = 'iban-status err';
+        ibanStatus.textContent = '✕ Invalid IBAN checksum — please double-check digits!';
+      }
+    });
+    bankInp.addEventListener('input', () => { bankInp.dataset.manual = bankInp.value.trim() ? '1' : ''; });
 
     function buildPayload() {
+      if (activeMode === 'raast') {
+        const iban = ibanInp.value.replace(/\s+/g, '').toUpperCase();
+        if (!iban || !/^PK\d{2}[A-Z0-9]{20}$/.test(iban)) return '';
+        const scheme = document.getElementById('inp-scheme').value || '00';
+        const bank = bankInp.value.trim().slice(0, 25);
+        const part = document.getElementById('inp-part').value.trim().slice(0, 25);
+        let p = tlv('00', '02') + tlv('01', '11') + tlv('02', scheme);
+        if (bank) p += tlv('03', bank);
+        p += tlv('04', iban);
+        if (part) p += tlv('06', part);
+        const forCrc = p + '1004';
+        return forCrc + crc16Ccitt(forCrc);
+      }
+      if (activeMode === 'upi') {
+        const pa = document.getElementById('inp-upi-id').value.trim();
+        if (!pa) return '';
+        const pn = document.getElementById('inp-upi-name').value.trim();
+        const am = document.getElementById('inp-upi-amt').value.trim();
+        let u = `upi://pay?pa=${encodeURIComponent(pa)}&cu=INR`;
+        if (pn) u += `&pn=${encodeURIComponent(pn)}`;
+        if (am && Number(am) > 0) u += `&am=${encodeURIComponent(am)}`;
+        return u;
+      }
       if (activeMode === 'url') {
         let val = document.getElementById('inp-url').value.trim();
         if (!val) return '';
@@ -505,15 +762,13 @@
         if (!num) return '';
         if (num.startsWith('0') && num.length >= 10) num = '92' + num.slice(1);
         const msg = document.getElementById('inp-wa-msg').value.trim();
-        return msg
-          ? `https://wa.me/${num}?text=${encodeURIComponent(msg)}`
-          : `https://wa.me/${num}`;
+        return msg ? `https://wa.me/${num}?text=${encodeURIComponent(msg)}` : `https://wa.me/${num}`;
       }
       if (activeMode === 'wifi') {
         const ssid = document.getElementById('inp-wifi-ssid').value.trim();
+        if (!ssid) return '';
         const pass = document.getElementById('inp-wifi-pass').value;
         const enc = document.getElementById('inp-wifi-enc').value;
-        if (!ssid) return '';
         return `WIFI:T:${enc};S:${escapeWifi(ssid)};P:${enc === 'nopass' ? '' : escapeWifi(pass)};;`;
       }
       if (activeMode === 'phone') {
@@ -523,78 +778,127 @@
       return document.getElementById('inp-text').value.trim();
     }
 
+    function rr(c, x, y, w, h, r) {
+      c.beginPath();
+      if (c.roundRect) c.roundRect(x, y, w, h, r);
+      else { c.moveTo(x+r,y); c.lineTo(x+w-r,y); c.quadraticCurveTo(x+w,y,x+w,y+r); c.lineTo(x+w,y+h-r); c.quadraticCurveTo(x+w,y+h,x+w-r,y+h); c.lineTo(x+r,y+h); c.quadraticCurveTo(x,y+h,x,y+h-r); c.lineTo(x,y+r); c.quadraticCurveTo(x,y,x+r,y); c.closePath(); }
+    }
+
+    function isFinder(r, c, count) {
+      return (r < 7 && c < 7) || (r < 7 && c >= count - 7) || (r >= count - 7 && c < 7);
+    }
+
     function renderToCanvas(targetCanvas, pxSize) {
       const payload = buildPayload();
-      if (!payload) {
-        return false;
-      }
-      const byteLen = new TextEncoder().encode(payload).length;
-      if (byteLen > 1800) {
-        showErr('Text is too long for a scannable QR code. Please keep it shorter.');
-        return false;
-      }
-      if (typeof qrcode === 'undefined') {
-        showErr('QR library failed to load. Please check your internet and refresh.');
-        return false;
-      }
-
+      lastPayload = payload;
+      if (!payload || typeof qrcode === 'undefined') return false;
+      if (new TextEncoder().encode(payload).length > 1800) { showErr('Content is too long for a scannable QR code.'); return false; }
       clearErr();
-      const qr = qrcode(0, 'M');
+
+      const badge = badgeSel.value;
+      const ecLevel = badge !== 'none' ? 'H' : 'M';
+      const qr = qrcode(0, ecLevel);
       qr.addData(payload);
       qr.make();
 
       const count = qr.getModuleCount();
-      const marginModules = 4;
-      const totalModules = count + marginModules * 2;
-      const scale = Math.floor(pxSize / totalModules);
-      const qrPixelSize = totalModules * scale;
+      const isStandee = layoutSel.value === 'standee';
+      const qrColor = fgInput.value || '#0f172a';
+      const topH = isStandee ? Math.round(pxSize * 0.17) : 0;
+      const botH = (isStandee || labelInput.value.trim()) ? Math.round(pxSize * 0.18) : 0;
+      const outerPad = isStandee ? Math.round(pxSize * 0.06) : 0;
 
-      const labelText = labelInput.value.trim();
-      const labelHeight = labelText ? Math.round(pxSize * 0.12) : 0;
+      const innerQrSize = pxSize - outerPad * 2;
+      const marginMod = 3;
+      const totalMod = count + marginMod * 2;
+      const scale = Math.max(2, Math.floor(innerQrSize / totalMod));
+      const drawnQr = totalMod * scale;
+      const W = drawnQr + outerPad * 2;
+      const H = drawnQr + outerPad * 2 + topH + botH;
 
-      targetCanvas.width = qrPixelSize;
-      targetCanvas.height = qrPixelSize + labelHeight;
+      targetCanvas.width = W; targetCanvas.height = H;
+      const c = targetCanvas.getContext('2d');
+      c.fillStyle = '#ffffff'; c.fillRect(0, 0, W, H);
 
-      const tctx = targetCanvas.getContext('2d');
-      tctx.fillStyle = '#ffffff';
-      tctx.fillRect(0, 0, targetCanvas.width, targetCanvas.height);
+      if (isStandee) {
+        c.fillStyle = qrColor;
+        rr(c, 0, 0, W, topH, 0); c.fill();
+        c.fillStyle = '#ffffff';
+        const headerTxt = (activeMode === 'raast' || activeMode === 'upi') ? 'SCAN TO PAY' : activeMode === 'wifi' ? 'FREE WI-FI' : activeMode === 'whatsapp' ? 'CHAT ON WHATSAPP' : 'SCAN ME';
+        c.font = `900 ${Math.round(topH * 0.42)}px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
+        c.textAlign = 'center'; c.textBaseline = 'middle';
+        c.fillText(headerTxt, W / 2, topH / 2 + 2);
+        // Subtle inner card border
+        c.strokeStyle = qrColor; c.lineWidth = Math.max(2, Math.round(W * 0.008));
+        c.strokeRect(outerPad * 0.45, topH + outerPad * 0.45, W - outerPad * 0.9, drawnQr + outerPad * 1.1);
+      }
 
-      tctx.fillStyle = fgInput.value || '#0f172a';
+      const ox = outerPad;
+      const oy = topH + outerPad;
+      c.fillStyle = qrColor;
+      const rounded = dotsSel.value === 'rounded';
+
       for (let r = 0; r < count; r++) {
-        for (let c = 0; c < count; c++) {
-          if (qr.isDark(r, c)) {
-            tctx.fillRect(
-              (c + marginModules) * scale,
-              (r + marginModules) * scale,
-              scale,
-              scale
-            );
+        for (let col = 0; col < count; col++) {
+          if (!qr.isDark(r, col)) continue;
+          const x = ox + (col + marginMod) * scale;
+          const y = oy + (r + marginMod) * scale;
+          if (rounded && !isFinder(r, col, count)) {
+            c.beginPath();
+            c.arc(x + scale / 2, y + scale / 2, scale * 0.46, 0, Math.PI * 2);
+            c.fill();
+          } else {
+            c.fillRect(x, y, scale, scale);
           }
         }
       }
 
-      if (labelText) {
-        tctx.fillStyle = fgInput.value || '#0f172a';
-        const fontSize = Math.max(18, Math.round(qrPixelSize * 0.068));
-        tctx.font = `bold ${fontSize}px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif`;
-        tctx.textAlign = 'center';
-        tctx.textBaseline = 'middle';
-        tctx.fillText(labelText, qrPixelSize / 2, qrPixelSize + labelHeight * 0.42, qrPixelSize * 0.9);
+      // Optional Center Badge (Safe under High Error Correction H)
+      if (badge !== 'none') {
+        const bw = Math.round(drawnQr * 0.19);
+        const bx = ox + drawnQr / 2 - bw / 2;
+        const by = oy + drawnQr / 2 - bw / 2;
+        c.fillStyle = '#ffffff';
+        rr(c, bx - 4, by - 4, bw + 8, bw + 8, Math.round(bw * 0.28)); c.fill();
+        c.fillStyle = qrColor;
+        rr(c, bx, by, bw, bw, Math.round(bw * 0.24)); c.fill();
+        c.fillStyle = '#ffffff';
+        const fsz = badge.length >= 3 ? Math.round(bw * 0.34) : Math.round(bw * 0.48);
+        c.font = `900 ${fsz}px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
+        c.textAlign = 'center'; c.textBaseline = 'middle';
+        c.fillText(badge, ox + drawnQr / 2, oy + drawnQr / 2 + 1);
       }
 
+      // Bottom Label / Subtitle
+      if (botH > 0) {
+        const customLbl = labelInput.value.trim();
+        const fallbackLbl = activeMode === 'raast'
+          ? (document.getElementById('inp-part').value.trim() || bankInp.value.trim() || 'Raast Instant Payment')
+          : activeMode === 'upi' ? (document.getElementById('inp-upi-name').value.trim() || 'UPI Payment')
+          : activeMode === 'wifi' ? (document.getElementById('inp-wifi-ssid').value.trim() || 'Scan to Connect')
+          : 'ajmapps.github.io';
+        const mainText = customLbl || fallbackLbl;
+        c.fillStyle = qrColor;
+        c.font = `800 ${Math.round(botH * 0.30)}px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
+        c.textAlign = 'center'; c.textBaseline = 'middle';
+        c.fillText(mainText, W / 2, topH + drawnQr + outerPad * 2 + botH * 0.34, W * 0.88);
+        if (isStandee) {
+          c.fillStyle = '#64748b';
+          c.font = `600 ${Math.round(botH * 0.16)}px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
+          c.fillText(activeMode === 'raast' ? 'Raast P2P • Created at ajmapps.github.io' : 'Created free at ajmapps.github.io', W / 2, topH + drawnQr + outerPad * 2 + botH * 0.72);
+        }
+      }
       return true;
     }
 
     function updatePreview() {
-      const ok = renderToCanvas(canvas, 512);
-      if (!ok) {
-        ctx.fillStyle = '#ffffff';
-        ctx.fillRect(0, 0, canvas.width, canvas.height);
-        ctx.fillStyle = '#64748b';
-        ctx.font = 'bold 20px sans-serif';
-        ctx.textAlign = 'center';
-        ctx.textBaseline = 'middle';
-        ctx.fillText('Enter details to generate QR', canvas.width / 2, canvas.height / 2);
+      if (!renderToCanvas(canvas, 560)) {
+        canvas.width = 560; canvas.height = 560;
+        const c = canvas.getContext('2d');
+        c.fillStyle = '#ffffff'; c.fillRect(0, 0, 560, 560);
+        c.fillStyle = '#64748b'; c.font = 'bold 22px -apple-system, sans-serif';
+        c.textAlign = 'center'; c.textBaseline = 'middle';
+        c.fillText(activeMode === 'raast' ? 'Enter valid 24-char PK IBAN' : 'Enter details to generate QR', 280, 280);
       }
     }
 
@@ -605,46 +909,59 @@
         tab.classList.add('active');
         activeMode = tab.dataset.mode;
         document.getElementById('panel-' + activeMode).classList.add('active');
-        clearErr();
-        updatePreview();
+        if (activeMode === 'raast' && badgeSel.value === 'none') badgeSel.value = 'Rs';
+        if (activeMode === 'wifi') badgeSel.value = '📶';
+        if (activeMode === 'whatsapp') badgeSel.value = '💬';
+        clearErr(); updatePreview();
       });
     });
 
-    document.querySelectorAll('.swatch').forEach((sw) => {
-      sw.addEventListener('click', () => {
-        fgInput.value = sw.dataset.color;
-        updatePreview();
-      });
-    });
-
+    document.querySelectorAll('.swatch').forEach((sw) => sw.addEventListener('click', () => { fgInput.value = sw.dataset.color; updatePreview(); }));
     document.querySelectorAll('.qr-input, .qr-select, .qr-textarea, #inp-fg').forEach((el) => {
-      el.addEventListener('input', updatePreview);
-      el.addEventListener('change', updatePreview);
+      el.addEventListener('input', updatePreview); el.addEventListener('change', updatePreview);
     });
 
     downloadBtn.addEventListener('click', () => {
-      const payload = buildPayload();
-      if (!payload) {
-        showErr('Pehle link, WhatsApp number, Wi-Fi ya text likhein!');
-        return;
-      }
+      if (!buildPayload()) { showErr('Pehle sahi IBAN / details enter karein!'); return; }
       const size = parseInt(sizeSelect.value, 10) || 1024;
-      const exportCanvas = document.createElement('canvas');
-      if (!renderToCanvas(exportCanvas, size)) return;
-
+      const ec = document.createElement('canvas');
+      if (!renderToCanvas(ec, size)) return;
       const a = document.createElement('a');
       a.download = `ajm-qr-${activeMode}-${size}px.png`;
-      a.href = exportCanvas.toDataURL('image/png');
-      a.click();
+      a.href = ec.toDataURL('image/png'); a.click();
     });
 
-    resetBtn.addEventListener('click', () => {
-      fgInput.value = '#0f172a';
-      labelInput.value = '';
-      updatePreview();
+    copyBtn.addEventListener('click', async () => {
+      const p = buildPayload();
+      if (!p) { showErr('Nothing to copy yet.'); return; }
+      try {
+        await navigator.clipboard.writeText(p);
+        const old = copyBtn.textContent; copyBtn.textContent = '✅ Copied!';
+        setTimeout(() => { copyBtn.textContent = old; }, 1400);
+      } catch { showErr('Copy failed — please copy manually.'); }
+    });
+
+    shareBtn.addEventListener('click', () => {
+      if (!buildPayload()) { showErr('Generate a QR first!'); return; }
+      const ec = document.createElement('canvas');
+      if (!renderToCanvas(ec, 1024)) return;
+      ec.toBlob(async (blob) => {
+        if (navigator.share && blob) {
+          try {
+            const f = new File([blob], `ajm-qr-${activeMode}.png`, { type: 'image/png' });
+            if (navigator.canShare && navigator.canShare({ files: [f] })) {
+              await navigator.share({ title: 'Payment QR Code', files: [f] });
+              return;
+            }
+          } catch (_) {}
+        }
+        downloadBtn.click();
+      }, 'image/png');
     });
 
     updatePreview();
   </script>
+
+  <script src="lang.js"></script>
 </body>
 </html>
