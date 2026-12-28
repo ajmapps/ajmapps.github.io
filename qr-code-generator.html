@@ -730,10 +730,14 @@
     function buildPayload() {
       if (activeMode === 'raast') {
         const iban = ibanInp.value.replace(/\s+/g, '').toUpperCase();
-        if (!iban || !/^PK\d{2}[A-Z0-9]{20}$/.test(iban)) return '';
+        // STRICT LOCK: Block invalid format OR failed ISO MOD-97 checksum!
+        if (!iban || !/^PK\d{2}[A-Z0-9]{20}$/.test(iban) || !isValidIbanMod97(iban)) {
+          return '';
+        }
         const scheme = document.getElementById('inp-scheme').value || '00';
-        const bank = bankInp.value.trim().slice(0, 25);
-        const part = document.getElementById('inp-part').value.trim().slice(0, 25);
+        // ASCII-only sanitize so TLV lengths stay 100% exact
+        const bank = bankInp.value.replace(/[^\x20-\x7E]/g, '').trim().slice(0, 25);
+        const part = document.getElementById('inp-part').value.replace(/[^\x20-\x7E]/g, '').trim().slice(0, 25);
         let p = tlv('00', '02') + tlv('01', '11') + tlv('02', scheme);
         if (bank) p += tlv('03', bank);
         p += tlv('04', iban);
