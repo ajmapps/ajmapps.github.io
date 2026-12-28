@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI Image Studio &amp; 3D Cartoon Prompt Maker (FLUX + DeepSeek) | Ajm Apps</title>
-  <meta name="description" content="Turn simple Roman Urdu or English into cinema-grade 3D Cartoon and Video prompts with DeepSeek AI, and generate real FLUX.1 AI images free. 12 styles, camera lens controls, prompt history, PNG/JPG/WebP crop export &amp; 8 live languages." />
-  <meta name="keywords" content="free ai image generator no login, 3d cartoon prompt generator, ai video prompt generator free, gemini veo flow prompt maker, roman urdu to ai prompt, flux 1 schnell free generator, youtube thumbnail ai prompt, ajm apps" />
+  <title>Free AI Image Generator &amp; 3D Prompt Maker | Ajm Apps</title>
+  <meta name="description" content="Turn any simple idea in Roman Urdu or English into HD AI images and pro 3D cartoon or video prompts free online. 12 styles, camera lens controls, prompt history, PNG/JPG/WebP crop export and 8 live languages." />
+  <meta name="keywords" content="free ai image generator no login, 3d cartoon prompt generator, ai video prompt generator free, roman urdu to ai image, youtube thumbnail ai studio, ajm apps" />
   <meta name="author" content="Ajm Apps &amp; Tech With Waqar" />
   <link rel="canonical" href="https://ajmapps.github.io/ai-image-studio.html" />
 
@@ -13,8 +13,8 @@
   <link rel="apple-touch-icon" href="icons/logo.png" />
 
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="AI Image Studio &amp; 3D Cartoon Prompt Maker — 12 Styles + 8 Languages" />
-  <meta property="og:description" content="Roman Urdu to pro 3D Pixar &amp; Veo/Flow video prompts + real FLUX.1 AI images with local crop export &amp; prompt history!" />
+  <meta property="og:title" content="Free AI Image Generator &amp; 3D Prompt Studio" />
+  <meta property="og:description" content="Turn simple ideas in Roman Urdu or English into HD AI images and pro 3D cartoon or video prompts — free and instant!" />
   <meta property="og:url" content="https://ajmapps.github.io/ai-image-studio.html" />
   <meta property="og:image" content="https://ajmapps.github.io/icons/logo.png" />
 
@@ -88,7 +88,7 @@
     @keyframes shimmerTxt { 0%, 100% { background-position: 0% center; } 50% { background-position: 100% center; } }
 
     .st-hero h1 { font-size: clamp(1.72rem, 4.2vw, 2.55rem); margin: 10px 0 10px; line-height: 1.2; color: var(--st-heading); }
-    .st-hero > p { color: var(--st-muted); max-width: 690px; margin: 0 auto 22px; font-size: 0.96rem; }
+    .st-hero > p { color: var(--st-muted); max-width: 680px; margin: 0 auto 22px; font-size: 0.96rem; }
     .st-pill {
       display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 999px;
       background: var(--st-badge-bg); color: var(--st-badge-text); border: 1px solid var(--st-border);
@@ -119,7 +119,6 @@
       box-shadow: 0 6px 16px rgba(139,92,246,0.32);
     }
 
-    .st-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 4px; }
     .st-row-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 4px; }
     .st-select, .st-textarea {
       width: 100%; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--st-border);
@@ -130,7 +129,6 @@
     .st-textarea::placeholder { color: var(--st-placeholder); }
     .st-textarea:focus, .st-select:focus { border-color: var(--st-accent); }
 
-    /* Prompt Power Meter */
     .meter-wrap { display: flex; align-items: center; gap: 10px; margin-top: 6px; }
     .meter-track { flex: 1; height: 6px; border-radius: 999px; background: rgba(128,128,128,0.22); overflow: hidden; }
     .meter-fill { height: 100%; width: 0%; background: #ef4444; transition: width 0.25s ease, background 0.25s ease; }
@@ -173,17 +171,13 @@
     }
     .st-alert.info { background: var(--st-info-bg); color: var(--st-info-text); }
 
-    /* Results */
     .st-results { display: none; margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--st-border); }
     .st-img-wrap {
       display: none; text-align: center; margin-bottom: 16px;
       padding: 16px; border-radius: 18px; background: var(--st-soft); border: 1px solid var(--st-border);
     }
     .st-img-wrap img { max-width: 100%; max-height: 440px; border-radius: 14px; display: inline-block; box-shadow: 0 12px 28px rgba(0,0,0,0.35); }
-    .export-bar {
-      display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px;
-      margin-top: 14px;
-    }
+    .export-bar { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; margin-top: 14px; }
     .mini-sel {
       padding: 8px 10px; border-radius: 10px; border: 1px solid var(--st-border);
       background: var(--st-card); color: var(--st-heading); font-size: 0.8rem; font-weight: 700;
@@ -207,7 +201,6 @@
     .st-copy { padding: 5px 11px; border-radius: 9px; border: 1px solid var(--st-border); background: var(--st-card); color: var(--st-heading); font-size: 0.77rem; font-weight: 700; cursor: pointer; }
     .st-out { background: var(--st-out-bg); border: 1px solid var(--st-border); border-radius: 11px; padding: 12px; color: var(--st-text); font-size: 0.89rem; line-height: 1.55; white-space: pre-wrap; }
 
-    /* Local Prompt History */
     .hist-box { display: none; max-width: 960px; margin: 22px auto 0; background: var(--st-card); border: 1px solid var(--st-border); border-radius: 20px; padding: 18px; text-align: start; box-shadow: var(--st-shadow); }
     .hist-item {
       display: flex; justify-content: space-between; align-items: center; gap: 10px;
@@ -216,7 +209,6 @@
     }
     .hist-txt { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
-    /* Related Tools & Apps */
     .rel-section { max-width: 960px; margin: 34px auto 0; text-align: start; }
     .rel-head { margin-bottom: 14px; }
     .rel-head h2 { font-size: clamp(1.25rem, 3vw, 1.55rem); color: var(--st-heading); margin-bottom: 4px; }
@@ -256,7 +248,7 @@
     }
     @media (max-width: 560px) {
       .style-grid { grid-template-columns: repeat(2, 1fr); }
-      .st-row, .st-row-4, .st-btn-row, .rel-tools-grid { grid-template-columns: 1fr; }
+      .st-row-4, .st-btn-row, .rel-tools-grid { grid-template-columns: 1fr; }
     }
     @media (prefers-reduced-motion: reduce) { header::after, .grad-text, .st-btn-img::after { animation: none !important; } }
   </style>
@@ -265,7 +257,7 @@
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "name": "AI Image Studio & 3D Cartoon Prompt Maker",
+    "name": "Free AI Image Generator & 3D Prompt Studio",
     "url": "https://ajmapps.github.io/ai-image-studio.html",
     "applicationCategory": "MultimediaApplication",
     "operatingSystem": "All",
@@ -290,9 +282,9 @@
 
   <main class="container">
     <section class="st-hero">
-      <span class="st-pill" data-pi18n="pill">&#x2728; DeepSeek AI + Cloudflare FLUX.1 &bull; 12 Styles &bull; Crop Export</span>
+      <span class="st-pill" data-pi18n="pill">&#x2728; Free AI Studio &bull; 12 Styles &bull; No Login</span>
       <h1><span data-pi18n="h1_a">AI</span> <span class="grad-text" data-pi18n="h1_b">Image &amp; 3D Prompt Studio</span></h1>
-      <p data-pi18n="subtitle">Type a simple idea in Roman Urdu or English — craft cinema-grade 3D Cartoon / Veo / Flow prompts, or generate real FLUX.1 AI images with PNG/JPG/WebP crop export!</p>
+      <p data-pi18n="subtitle">Turn any simple idea in Roman Urdu or English into HD AI images and pro 3D cartoon or video prompts — free and instant!</p>
 
       <div class="st-box">
         <div class="st-label"><span data-pi18n="l_style">1. Pick Art / 3D Style (12 Presets):</span></div>
@@ -313,10 +305,10 @@
 
         <div class="st-row-4">
           <div>
-            <label class="st-label" for="st-media" data-pi18n="l_mode">2. Prompt Type:</label>
+            <label class="st-label" for="st-media" data-pi18n="l_mode">2. Output Mode:</label>
             <select id="st-media" class="st-select">
               <option value="Image Prompt">Image Prompt</option>
-              <option value="Video Scene Prompt with Camera Motion">Video (Veo / Flow)</option>
+              <option value="Video Scene Prompt with Camera Motion">Video Scene + Motion</option>
               <option value="3-Scene Consistent Story Prompt">3-Scene Story</option>
               <option value="YouTube Thumbnail Scene Composition">YT Thumbnail</option>
               <option value="Minimalist Modern Logo / App Icon Concept">Logo / App Icon</option>
@@ -353,7 +345,7 @@
           </div>
         </div>
 
-        <label class="st-label" for="st-idea"><span data-pi18n="l_idea">6. Apna Idea Likhein (Roman Urdu / English):</span> <small id="idea-len">0 / 340</small></label>
+        <label class="st-label" for="st-idea"><span data-pi18n="l_idea">6. Your Idea (Roman Urdu / English):</span> <small id="idea-len">0 / 340</small></label>
         <textarea id="st-idea" class="st-textarea" maxlength="340" placeholder="Example: ek pyari desi murghi aur 3 chhote chuje subah farm mein dana chug rahe hain..."></textarea>
 
         <div class="meter-wrap">
@@ -415,7 +407,7 @@
 
           <div class="st-block">
             <div class="st-head">
-              <h3 data-pi18n="out_n_h3">&#x1F6AB; Negative Prompt (For Video/Image Tools)</h3>
+              <h3 data-pi18n="out_n_h3">&#x1F6AB; Negative Prompt (Optional)</h3>
               <button type="button" class="st-copy" id="copy-neg" data-pi18n="btn_copy">Copy</button>
             </div>
             <div id="st-out-neg" class="st-out"></div>
@@ -487,7 +479,7 @@
         <p data-pi18n="faq_p">Built for YouTube 3D cartoon creators, Shorts makers, and AI designers.</p>
       </div>
       <div class="faq-list" style="margin: 0 auto;">
-        <details class="faq"><summary data-pi18n="q1">Can I write my idea in Roman Urdu and get a pro English prompt?</summary><p data-pi18n="a1">Yes! DeepSeek AI understands Roman Urdu, Urdu, Hindi, and English and turns simple ideas into rich cinema-grade prompts ready for FLUX, Gemini, Veo, Flow, or ChatGPT.</p></details>
+        <details class="faq"><summary data-pi18n="q1">Can I write my idea in Roman Urdu and get a pro English prompt?</summary><p data-pi18n="a1">Yes! Our smart AI understands Roman Urdu, Urdu, Hindi, and English and turns simple ideas into rich HD images and cinema-grade prompts.</p></details>
         <details class="faq"><summary data-pi18n="q2">Can I crop my generated image to 9:16 Shorts or 16:9 YouTube?</summary><p data-pi18n="a2">Yes! Use the Crop &amp; Format dropdowns right under the generated image to download PNG, JPG, or WebP locally.</p></details>
         <details class="faq"><summary data-pi18n="q3">Where is my prompt history stored?</summary><p data-pi18n="a3">Only inside your own phone browser&rsquo;s localStorage — nothing is stored in our public site database, and you can tap Clear anytime.</p></details>
       </div>
@@ -508,20 +500,149 @@
   </footer>
 
   <script>
-    // ⚠️ PASTE YOUR EXISTING Back4App CLIENT KEYS FROM OLD ai-image-studio.html (NEVER Master / DeepSeek / Cloudflare keys!)
+    // ⚠️ PASTE YOUR EXISTING 2 CLIENT KEYS HERE (NEVER Master / Secret API keys!)
     const B4A_APP_ID = "1HZA2HosILTC0m78w0giXSpFhzox63FWubYLzdf2";
     const B4A_REST_KEY = "9rTen9cgtAegTgDXzfH1sOoJkm37p2mwMRdRKV1q";
     const B4A_URL = "https://parseapi.back4app.com/functions/aiStudio";
 
     const PAGE_I18N = {
-      en: { pill:'✨ DeepSeek AI + Cloudflare FLUX.1 • 12 Styles • Crop Export', h1_a:'AI', h1_b:'Image & 3D Prompt Studio', subtitle:'Type a simple idea in Roman Urdu or English — craft cinema-grade 3D Cartoon / Veo / Flow prompts, or generate real FLUX.1 AI images with PNG/JPG/WebP crop export!', l_style:'1. Pick Art / 3D Style (12 Presets):', l_mode:'2. Prompt Type:', l_mood:'3. Lighting / Mood:', l_lens:'4. Camera Shot:', l_ratio:'5. Ratio:', l_idea:'6. Your Idea (Roman Urdu / English):', m_empty:'Type idea', chk_lock:'🔒 Character Consistency Lock', chk_notext:'🚫 Clean Frame (No Text Inside)', chk_detail:'💎 Ultra Detail & Texture Boost', btn_prompt:'📝 Generate Pro Prompt Only', btn_image:'🎨 Enhance + Generate Image', btn_dl_img:'⬇️ Download Image', btn_share:'💬 Share', out_p_h3:'✨ Enhanced Master Prompt', out_n_h3:'🚫 Negative Prompt (For Video/Image Tools)', btn_copy:'Copy', btn_copy_all:'Copy Full Kit', hist_h3:'🕒 Recent Prompts (Saved Only on Your Phone)', btn_clr_h:'Clear', rel_tools_h2:'🧰 Related Free Web Tools', rel_tools_p:'Edit your AI image, remove its background, or write viral YouTube SEO tags.', rt_pe_t:'Pro Photo Editor Studio', rt_pe_d:'Add glowing YouTube text, 12 filters, crops & Neon frames.', rt_bg_t:'Free AI Background Remover', rt_bg_d:'Cut out subjects free in browser — Transparent PNG or DSLR Blur.', rt_seo_t:'AI YouTube Title, Desc & Tags', rt_seo_d:'Generate 5 viral titles, SEO descriptions & ready Studio tags.', rt_gc_t:'Luxury Greeting Card Studio', rt_gc_d:'Create New Year 2027, Jummah, Birthday, Eid & Nikah cards.', open_tool:'Open Tool →', rel_apps_h2:'📱 Related Android Apps by Ajm Apps', rel_apps_p:'Generate AI images, voice-chat & learn on the go with Google Play apps.', ra_ai_d:'In-chat AI images in 5 ratios, PDF chat & live voice calls.', ra_kids_d:'3D preschool playground with AI Buddy & 7 kids arcade games.', ra_pl_d:'Scan plants, cure leaf issues & use 8 smart farming tools.', btn_dl:'Download', btn_det:'Details', faq_h2:'Frequently Asked Questions', faq_p:'Built for YouTube 3D cartoon creators, Shorts makers, and AI designers.', q1:'Can I write my idea in Roman Urdu and get a pro English prompt?', a1:'Yes! DeepSeek AI understands Roman Urdu, Urdu, Hindi, and English and turns simple ideas into rich cinema-grade prompts ready for FLUX, Gemini, Veo, Flow, or ChatGPT.', q2:'Can I crop my generated image to 9:16 Shorts or 16:9 YouTube?', a2:'Yes! Use the Crop & Format dropdowns right under the generated image to download PNG, JPG, or WebP locally.', q3:'Where is my prompt history stored?', a3:'Only inside your own phone browser localStorage — nothing is saved on our public site database, and you can tap Clear anytime.' },
-      'ur-Latn': { pill:'✨ DeepSeek AI + Cloudflare FLUX.1 • 12 Styles • Crop Export', h1_a:'AI', h1_b:'Image & 3D Prompt Studio', subtitle:'Simple Roman Urdu ya English idea likhein — pro 3D Cartoon / Veo / Flow prompts banwayein ya asli FLUX.1 AI picture generate karke PNG/JPG/WebP mein download karein!', l_style:'1. Art / 3D Style Chunein (12 Presets):', l_mode:'2. Prompt Type:', l_mood:'3. Lighting / Mood:', l_lens:'4. Camera Shot:', l_ratio:'5. Ratio:', l_idea:'6. Apna Idea Likhein (Roman Urdu / English):', m_empty:'Idea likhein', chk_lock:'🔒 Character Consistency Lock', chk_notext:'🚫 Clean Frame (No Text Inside)', chk_detail:'💎 Ultra Detail & Texture Boost', btn_prompt:'📝 Sirf Pro Prompt Banayein', btn_image:'🎨 Enhance + Image Banayein', btn_dl_img:'⬇️ Image Download Karein', btn_share:'💬 Share', out_p_h3:'✨ Enhanced Master Prompt', out_n_h3:'🚫 Negative Prompt (Video/Image Tools Ke Liye)', btn_copy:'Copy', btn_copy_all:'Poora Kit Copy', hist_h3:'🕒 Pichle Prompts (Sirf Aapke Phone Mein Save)', btn_clr_h:'Saaf', rel_tools_h2:'🧰 Mazeed Free Tools', rel_tools_p:'Apni AI photo edit karein, background hatayein ya YouTube SEO tags banayein.', rt_pe_t:'Pro Photo Editor Studio', rt_pe_d:'Glowing YouTube text, 12 filters, crop aur Neon frames lagayein.', rt_bg_t:'Free AI Background Remover', rt_bg_d:'Free browser AI se background hatayein — Transparent PNG ya DSLR Blur.', rt_seo_t:'AI YouTube Title, Desc & Tags', rt_seo_d:'5 viral titles, SEO description aur ready Studio tags banayein.', rt_gc_t:'Luxury Greeting Card Studio', rt_gc_d:'New Year 2027, Jummah, Birthday, Eid aur Nikah cards banayein.', open_tool:'Tool Kholein →', rel_apps_h2:'📱 Ajm Apps (Play Store)', rel_apps_p:'Mobile par AI images, voice-chat aur learning apps download karein.', ra_ai_d:'Chat mein 5 ratios AI images, PDF chat aur live voice calling.', ra_kids_d:'Urdu Qaida, AI Buddy aur 7 kids games wala 3D playground.', ra_pl_d:'Paudon ke patte scan karein aur 8 smart farming tools use karein.', btn_dl:'Download', btn_det:'Details', faq_h2:'Aam Sawalat (FAQs)', faq_p:'YouTube 3D cartoon creators aur Shorts makers ke liye banaya gaya.', q1:'Kya Roman Urdu idea se pro English prompt mil jayega?', a1:'Haan! DeepSeek AI Roman Urdu, Hindi aur English samajh kar FLUX, Gemini, Veo, Flow aur ChatGPT ke liye best prompt bana deta hai.', q2:'Kya bani hui image 9:16 Shorts ya 16:9 YouTube crop ho sakti hai?', a2:'Haan! Image ke neeche Crop aur Format dropdown se PNG/JPG/WebP download kar lein.', q3:'Prompt history kahan save hoti hai?', a3:'Sirf aapke apne phone browser mein — jab chahein Clear daba kar delete kar sakte hain.' },
-      ar: { pill:'✨ DeepSeek AI + FLUX.1 • 12 نمطاً • قص وتصدير', h1_a:'استوديو', h1_b:'صور AI وبرومبت 3D', subtitle:'اكتب فكرتك البسيطة واحصل على برومبت 3D سينمائي أو ولّد صورة FLUX.1 حقيقية مع تصدير PNG/JPG/WebP!', l_style:'1. اختر النمط (12 خياراً):', l_mode:'2. نوع البرومبت:', l_mood:'3. الإضاءة:', l_lens:'4. زاوية الكاميرا:', l_ratio:'5. الأبعاد:', l_idea:'6. اكتب فكرتك:', m_empty:'اكتب فكرة', chk_lock:'🔒 ثبات الشخصية', chk_notext:'🚫 صورة نظيفة بدون نص', chk_detail:'💎 تعزيز التفاصيل', btn_prompt:'📝 توليد برومبت احترافي فقط', btn_image:'🎨 تحسين + توليد صورة', btn_dl_img:'⬇️ تحميل الصورة', btn_share:'💬 مشاركة', out_p_h3:'✨ البرومبت الاحترافي', out_n_h3:'🚫 البرومبت السلبي', btn_copy:'نسخ', btn_copy_all:'نسخ الكل', hist_h3:'🕒 آخر البرومبتات (على جهازك فقط)', btn_clr_h:'مسح', rel_tools_h2:'🧰 أدوات مجانية ذات صلة', rel_tools_p:'عدّل صورتك أو أزل الخلفية أو أنشئ وسوم يوتيوب.', rt_pe_t:'استوديو تعديل الصور', rt_pe_d:'نصوص، 12 فلتراً وإطارات نيون.', rt_bg_t:'مزيل الخلفية AI', rt_bg_d:'شفاف أو أزرق أو ضبابية DSLR.', rt_seo_t:'مولد عناوين ووصف يوتيوب AI', rt_seo_d:'5 عناوين جذابة ووسوم جاهزة.', rt_gc_t:'صانع بطاقات التهنئة', rt_gc_d:'بطاقات 2027 والعيد والزواج.', open_tool:'افتح ←', rel_apps_h2:'📱 تطبيقات Ajm Apps', rel_apps_p:'تطبيقات AI مجانية على Google Play.', ra_ai_d:'صور AI بـ 5 مقاسات ودردشة PDF وصوت.', ra_kids_d:'ملعب تعليمي 3D مع 7 ألعاب.', ra_pl_d:'تعرّف على النباتات مع 8 أدوات.', btn_dl:'تحميل', btn_det:'التفاصيل', faq_h2:'الأسئلة الشائعة', faq_p:'مصمم لصناع محتوى 3D واليوتيوب.', q1:'هل يفهم الأفكار المكتوبة بلغات متعددة؟', a1:'نعم، يحولها لبرومبت إنجليزي احترافي.', q2:'هل يمكن قص الصورة لـ 9:16 أو 16:9؟', a2:'نعم من القائمة أسفل الصورة.', q3:'أين يُحفظ السجل؟', a3:'محلياً داخل متصفحك فقط.' },
-      hi: { pill:'✨ DeepSeek AI + FLUX.1 • 12 स्टाइल्स • क्रॉप एक्सपोर्ट', h1_a:'AI', h1_b:'इमेज & 3D प्रॉम्प्ट स्टूडियो', subtitle:'सरल Roman Urdu या English आइडिया लिखें — प्रो 3D कार्टून / Veo प्रॉम्प्ट बनाएं या असली FLUX.1 AI इमेज डाउनलोड करें!', l_style:'1. स्टाइल चुनें (12 प्रीसेट):', l_mode:'2. प्रॉम्प्ट प्रकार:', l_mood:'3. लाइटिंग:', l_lens:'4. कैमरा शॉट:', l_ratio:'5. रेशियो:', l_idea:'6. अपना आइडिया लिखें:', m_empty:'आइडिया लिखें', chk_lock:'🔒 कैरेक्टर लॉक', chk_notext:'🚫 बिना टेक्स्ट क्लीन फ्रेम', chk_detail:'💎 अल्ट्रा डिटेल बूस्ट', btn_prompt:'📝 सिर्फ प्रॉम्प्ट बनाएं', btn_image:'🎨 एन्हांस + इमेज बनाएं', btn_dl_img:'⬇️ इमेज डाउनलोड', btn_share:'💬 शेयर', out_p_h3:'✨ मास्टर प्रॉम्प्ट', out_n_h3:'🚫 नेगेटिव प्रॉम्प्ट', btn_copy:'कॉपी', btn_copy_all:'सब कॉपी', hist_h3:'🕒 हाल के प्रॉम्प्ट्स (सिर्फ फोन में)', btn_clr_h:'साफ', rel_tools_h2:'🧰 अन्य फ्री टूल्स', rel_tools_p:'इमेज एडिट, बैकग्राउंड रिमूव या YouTube SEO बनाएं।', rt_pe_t:'प्रो फोटो एडिटर', rt_pe_d:'12 फिल्टर, टेक्स्ट और Neon फ्रेम्स।', rt_bg_t:'AI बैकग्राउंड रिमूवर', rt_bg_d:'फ्री PNG या DSLR ब्लर।', rt_seo_t:'YouTube SEO जनरेटर', rt_seo_d:'5 टाइटल और रेडी टैग्स।', rt_gc_t:'ग्रीटिंग कार्ड स्टूडियो', rt_gc_d:'2027, जन्मदिन और ईद कार्ड।', open_tool:'खोलें →', rel_apps_h2:'📱 Ajm Apps ऐप्स', rel_apps_p:'Google Play पर फ्री AI ऐप्स।', ra_ai_d:'5 रेशियो में AI इमेज और वॉइस कॉल।', ra_kids_d:'7 किड्स गेम्स वाला 3D ऐप।', ra_pl_d:'पौधे पहचानें और 8 टूल्स पाएं।', btn_dl:'डाउनलोड', btn_det:'विवरण', faq_h2:'अक्सर पूछे जाने वाले सवाल', faq_p:'3D कार्टून और Shorts क्रिएटर्स के लिए।', q1:'क्या Roman Urdu से इंग्लिश प्रॉम्प्ट बनेगा?', a1:'हाँ! DeepSeek AI तुरंत प्रो प्रॉम्प्ट बनाता है।', q2:'क्या 9:16 या 16:9 क्रॉप कर सकते हैं?', a2:'हाँ, इमेज के नीचे ड्रॉपडाउन से चुनें।', q3:'हिस्ट्री कहाँ सेव होती है?', a3:'सिर्फ आपके ब्राउज़र में।' },
-      es: { pill:'✨ DeepSeek AI + FLUX.1 • 12 Estilos', h1_a:'Estudio AI', h1_b:'Imágenes y Prompts 3D', subtitle:'Convierte ideas simples en prompts 3D profesionales o genera imágenes FLUX.1 con recorte PNG/JPG/WebP.', l_style:'1. Estilo (12 opciones):', l_mode:'2. Tipo:', l_mood:'3. Luz:', l_lens:'4. Cámara:', l_ratio:'5. Ratio:', l_idea:'6. Tu idea:', m_empty:'Escribe idea', chk_lock:'🔒 Consistencia', chk_notext:'🚫 Sin texto', chk_detail:'💎 Detalle Ultra', btn_prompt:'📝 Solo Prompt Pro', btn_image:'🎨 Generar Imagen AI', btn_dl_img:'⬇️ Descargar Imagen', btn_share:'💬 Compartir', out_p_h3:'✨ Prompt Maestro', out_n_h3:'🚫 Prompt Negativo', btn_copy:'Copiar', btn_copy_all:'Copiar Todo', hist_h3:'🕒 Recientes (Solo en tu móvil)', btn_clr_h:'Limpiar', rel_tools_h2:'🧰 Herramientas Relacionadas', rel_tools_p:'Edita fotos, quita fondos o crea SEO de YouTube.', rt_pe_t:'Editor Pro', rt_pe_d:'12 filtros y marcos neón.', rt_bg_t:'Quitar Fondo IA', rt_bg_d:'PNG transparente o DSLR blur.', rt_seo_t:'YouTube SEO IA', rt_seo_d:'5 títulos y etiquetas.', rt_gc_t:'Tarjetas de Saludo', rt_gc_d:'Tarjetas 2027 y fiestas.', open_tool:'Abrir →', rel_apps_h2:'📱 Apps Ajm Apps', rel_apps_p:'Apps IA en Google Play.', ra_ai_d:'Imágenes IA y voz.', ra_kids_d:'Aprendizaje 3D y 7 juegos.', ra_pl_d:'Plantas y 8 herramientas.', btn_dl:'Descargar', btn_det:'Detalles', faq_h2:'Preguntas Frecuentes', faq_p:'Para creadores 3D y Shorts.', q1:'¿Funciona con ideas simples?', a1:'Sí, genera prompts detallados en inglés.', q2:'¿Puedo recortar a 9:16 o 16:9?', a2:'Sí, bajo la imagen generada.', q3:'¿Dónde se guarda el historial?', a3:'Solo en tu navegador.' },
-      fr: { pill:'✨ DeepSeek AI + FLUX.1 • 12 Styles', h1_a:'Studio IA', h1_b:'Images & Prompts 3D', subtitle:'Transformez vos idées en prompts 3D cinéma ou générez des images FLUX.1 avec export recadré PNG/JPG/WebP.', l_style:'1. Style (12 choix) :', l_mode:'2. Type :', l_mood:'3. Lumière :', l_lens:'4. Caméra :', l_ratio:'5. Ratio :', l_idea:'6. Votre idée :', m_empty:'Écrire idée', chk_lock:'🔒 Cohérence', chk_notext:'🚫 Sans texte', chk_detail:'💎 Ultra Détail', btn_prompt:'📝 Prompt Pro Seulement', btn_image:'🎨 Générer Image IA', btn_dl_img:'⬇️ Télécharger', btn_share:'💬 Partager', out_p_h3:'✨ Prompt Maître', out_n_h3:'🚫 Prompt Négatif', btn_copy:'Copier', btn_copy_all:'Tout Copier', hist_h3:'🕒 Récents (Local seulement)', btn_clr_h:'Effacer', rel_tools_h2:'🧰 Outils Liés', rel_tools_p:'Retouche, détourage ou SEO YouTube.', rt_pe_t:'Éditeur Pro', rt_pe_d:'12 filtres & cadres néon.', rt_bg_t:'Suppresseur Fond IA', rt_bg_d:'PNG transparent ou flou DSLR.', rt_seo_t:'YouTube SEO IA', rt_seo_d:'5 titres & tags prêts.', rt_gc_t:'Cartes de Vœux', rt_gc_d:'Cartes 2027 & fêtes.', open_tool:'Ouvrir →', rel_apps_h2:'📱 Apps Ajm Apps', rel_apps_p:'Apps IA sur Google Play.', ra_ai_d:'Images IA & voix.', ra_kids_d:'Aire 3D & 7 jeux.', ra_pl_d:'Plantes & 8 outils.', btn_dl:'Télécharger', btn_det:'Détails', faq_h2:'Questions Fréquentes', faq_p:'Pour créateurs 3D et Shorts.', q1:'Comprend-il plusieurs langues ?', a1:'Oui, il crée un prompt pro en anglais.', q2:'Recadrage 9:16 ou 16:9 ?', a2:'Oui, sous l’image.', q3:'Où est l’historique ?', a3:'Localement dans votre navigateur.' },
-      tr: { pill:'✨ DeepSeek AI + FLUX.1 • 12 Stil', h1_a:'AI', h1_b:'Görsel & 3D Prompt Stüdyosu', subtitle:'Kısa fikrinizi sinematik 3D promptlara çevirin veya FLUX.1 görseller üretip PNG/JPG/WebP olarak indirin!', l_style:'1. Stil Seçin (12):', l_mode:'2. Tür:', l_mood:'3. Işık:', l_lens:'4. Kamera:', l_ratio:'5. Oran:', l_idea:'6. Fikriniz:', m_empty:'Fikir yazın', chk_lock:'🔒 Karakter Kilidi', chk_notext:'🚫 Yazısız Temiz Kare', chk_detail:'💎 Ultra Detay', btn_prompt:'📝 Sadece Prompt Üret', btn_image:'🎨 Geliştir + Görsel Üret', btn_dl_img:'⬇️ Görseli İndir', btn_share:'💬 Paylaş', out_p_h3:'✨ Gelişmiş Ana Prompt', out_n_h3:'🚫 Negatif Prompt', btn_copy:'Kopyala', btn_copy_all:'Hepsini Kopyala', hist_h3:'🕒 Son Promptlar (Yalnızca Cihazda)', btn_clr_h:'Temizle', rel_tools_h2:'🧰 İlgili Araçlar', rel_tools_p:'Görseli düzenleyin, arka plan silin veya YouTube SEO üretin.', rt_pe_t:'Pro Fotoğraf Editörü', rt_pe_d:'12 filtre ve Neon çerçeve.', rt_bg_t:'AI Arka Plan Silici', rt_bg_d:'Şeffaf PNG veya DSLR bulanık.', rt_seo_t:'YouTube SEO AI', rt_seo_d:'5 başlık ve etiket.', rt_gc_t:'Tebrik Kartı Stüdyosu', rt_gc_d:'2027, bayram ve düğün kartları.', open_tool:'Aç →', rel_apps_h2:'📱 Ajm Apps', rel_apps_p:'Google Play’de AI uygulamaları.', ra_ai_d:'AI görsel ve sesli arama.', ra_kids_d:'7 oyunlu 3D öğrenme.', ra_pl_d:'Bitki tanıma & 8 araç.', btn_dl:'İndir', btn_det:'Detay', faq_h2:'Sıkça Sorulanlar', faq_p:'3D animasyon ve Shorts üreticileri için.', q1:'Birden fazla dilde yazabilir miyim?', a1:'Evet, profesyonel İngilizce prompt üretir.', q2:'9:16 veya 16:9 kırpma var mı?', a2:'Evet, görselin altından seçin.', q3:'Geçmiş nerede tutulur?', a3:'Yalnızca tarayıcınızda.' },
-      id: { pill:'✨ DeepSeek AI + FLUX.1 • 12 Gaya', h1_a:'Studio', h1_b:'Gambar AI & Prompt 3D', subtitle:'Ubah ide sederhana jadi prompt 3D sinematik atau buat gambar FLUX.1 dengan ekspor potong PNG/JPG/WebP!', l_style:'1. Pilih Gaya (12):', l_mode:'2. Tipe:', l_mood:'3. Cahaya:', l_lens:'4. Kamera:', l_ratio:'5. Rasio:', l_idea:'6. Ide Anda:', m_empty:'Ketik ide', chk_lock:'🔒 Konsistensi Karakter', chk_notext:'🚫 Frame Bersih Tanpa Teks', chk_detail:'💎 Ultra Detail', btn_prompt:'📝 Buat Prompt Saja', btn_image:'🎨 Tingkatkan + Buat Gambar', btn_dl_img:'⬇️ Unduh Gambar', btn_share:'💬 Bagikan', out_p_h3:'✨ Prompt Utama', out_n_h3:'🚫 Prompt Negatif', btn_copy:'Salin', btn_copy_all:'Salin Semua', hist_h3:'🕒 Riwayat Prompt (Hanya di HP)', btn_clr_h:'Hapus', rel_tools_h2:'🧰 Alat Terkait', rel_tools_p:'Edit gambar AI, hapus latar, atau buat tag SEO YouTube.', rt_pe_t:'Studio Editor Foto Pro', rt_pe_d:'12 filter dan bingkai Neon.', rt_bg_t:'Penghapus Latar AI', rt_bg_d:'PNG transparan atau Blur DSLR.', rt_seo_t:'YouTube SEO AI', rt_seo_d:'5 judul & tag siap tempel.', rt_gc_t:'Kartu Ucapan Mewah', rt_gc_d:'Kartu 2027, ulang tahun & Idul Fitri.', open_tool:'Buka →', rel_apps_h2:'📱 Ajm Apps', rel_apps_p:'Aplikasi AI gratis di Google Play.', ra_ai_d:'Gambar AI & panggilan suara.', ra_kids_d:'Belajar 3D & 7 game anak.', ra_pl_d:'Tanaman & 8 alat tani.', btn_dl:'Unduh', btn_det:'Detail', faq_h2:'Pertanyaan Umum', faq_p:'Untuk kreator kartun 3D dan Shorts.', q1:'Bisa tulis ide santai?', a1:'Ya, otomatis jadi prompt Inggris profesional.', q2:'Bisa potong 9:16 atau 16:9?', a2:'Ya, di menu bawah gambar.', q3:'Riwayat disimpan di mana?', a3:'Hanya di localStorage browser Anda.' }
+      en: {
+        pill:'✨ Free AI Studio • 12 Styles • No Login',
+        h1_a:'AI', h1_b:'Image & 3D Prompt Studio',
+        subtitle:'Turn any simple idea in Roman Urdu or English into HD AI images and pro 3D cartoon or video prompts — free and instant!',
+        l_style:'1. Pick Art / 3D Style (12 Presets):', l_mode:'2. Output Mode:', l_mood:'3. Lighting / Mood:', l_lens:'4. Camera Shot:', l_ratio:'5. Ratio:',
+        l_idea:'6. Your Idea (Roman Urdu / English):', m_empty:'Type idea',
+        chk_lock:'🔒 Character Consistency Lock', chk_notext:'🚫 Clean Frame (No Text Inside)', chk_detail:'💎 Ultra Detail & Texture Boost',
+        btn_prompt:'📝 Generate Pro Prompt Only', btn_image:'🎨 Enhance + Generate Image',
+        btn_dl_img:'⬇️ Download Image', btn_share:'💬 Share',
+        out_p_h3:'✨ Enhanced Master Prompt', out_n_h3:'🚫 Negative Prompt (Optional)',
+        btn_copy:'Copy', btn_copy_all:'Copy Full Kit', hist_h3:'🕒 Recent Prompts (Saved Only on Your Phone)', btn_clr_h:'Clear',
+        rel_tools_h2:'🧰 Related Free Web Tools', rel_tools_p:'Edit your AI image, remove its background, or write viral YouTube SEO tags.',
+        rt_pe_t:'Pro Photo Editor Studio', rt_pe_d:'Add glowing YouTube text, 12 filters, crops & Neon frames.',
+        rt_bg_t:'Free AI Background Remover', rt_bg_d:'Cut out subjects free in browser — Transparent PNG or DSLR Blur.',
+        rt_seo_t:'AI YouTube Title, Desc & Tags', rt_seo_d:'Generate 5 viral titles, SEO descriptions & ready Studio tags.',
+        rt_gc_t:'Luxury Greeting Card Studio', rt_gc_d:'Create New Year 2027, Jummah, Birthday, Eid & Nikah cards.',
+        open_tool:'Open Tool →', rel_apps_h2:'📱 Related Android Apps by Ajm Apps', rel_apps_p:'Generate AI images, voice-chat & learn on the go with Google Play apps.',
+        ra_ai_d:'In-chat AI images in 5 ratios, PDF chat & live voice calls.',
+        ra_kids_d:'3D preschool playground with AI Buddy & 7 kids arcade games.',
+        ra_pl_d:'Scan plants, cure leaf issues & use 8 smart farming tools.',
+        btn_dl:'Download', btn_det:'Details',
+        faq_h2:'Frequently Asked Questions', faq_p:'Built for YouTube 3D cartoon creators, Shorts makers, and AI designers.',
+        q1:'Can I write my idea in Roman Urdu and get a pro English prompt?',
+        a1:'Yes! Our smart AI understands Roman Urdu, Urdu, Hindi, and English and turns simple ideas into rich HD images and cinema-grade prompts.',
+        q2:'Can I crop my generated image to 9:16 Shorts or 16:9 YouTube?',
+        a2:'Yes! Use the Crop & Format dropdowns right under the generated image to download PNG, JPG, or WebP locally.',
+        q3:'Where is my prompt history stored?',
+        a3:'Only inside your own phone browser localStorage — nothing is saved on our public site database, and you can tap Clear anytime.'
+      },
+      'ur-Latn': {
+        pill:'✨ Free AI Studio • 12 Styles • No Login',
+        h1_a:'AI', h1_b:'Image & 3D Prompt Studio',
+        subtitle:'Roman Urdu ya English mein simple idea likhein — HD AI photos aur pro 3D cartoon ya video prompts 1 second mein banayein!',
+        l_style:'1. Art / 3D Style Chunein (12 Presets):', l_mode:'2. Output Mode:', l_mood:'3. Lighting / Mood:', l_lens:'4. Camera Shot:', l_ratio:'5. Ratio:',
+        l_idea:'6. Apna Idea Likhein (Roman Urdu / English):', m_empty:'Idea likhein',
+        chk_lock:'🔒 Character Consistency Lock', chk_notext:'🚫 Clean Frame (No Text Inside)', chk_detail:'💎 Ultra Detail & Texture Boost',
+        btn_prompt:'📝 Sirf Pro Prompt Banayein', btn_image:'🎨 Enhance + Image Banayein',
+        btn_dl_img:'⬇️ Image Download Karein', btn_share:'💬 Share',
+        out_p_h3:'✨ Enhanced Master Prompt', out_n_h3:'🚫 Negative Prompt (Optional)',
+        btn_copy:'Copy', btn_copy_all:'Poora Kit Copy', hist_h3:'🕒 Pichle Prompts (Sirf Aapke Phone Mein Save)', btn_clr_h:'Saaf',
+        rel_tools_h2:'🧰 Mazeed Free Tools', rel_tools_p:'Apni AI photo edit karein, background hatayein ya YouTube SEO tags banayein.',
+        rt_pe_t:'Pro Photo Editor Studio', rt_pe_d:'Glowing YouTube text, 12 filters, crop aur Neon frames lagayein.',
+        rt_bg_t:'Free AI Background Remover', rt_bg_d:'Free browser AI se background hatayein — Transparent PNG ya DSLR Blur.',
+        rt_seo_t:'AI YouTube Title, Desc & Tags', rt_seo_d:'5 viral titles, SEO description aur ready Studio tags banayein.',
+        rt_gc_t:'Luxury Greeting Card Studio', rt_gc_d:'New Year 2027, Jummah, Birthday, Eid aur Nikah cards banayein.',
+        open_tool:'Tool Kholein →', rel_apps_h2:'📱 Ajm Apps (Play Store)', rel_apps_p:'Mobile par AI images, voice-chat aur learning apps download karein.',
+        ra_ai_d:'Chat mein 5 ratios AI images, PDF chat aur live voice calling.',
+        ra_kids_d:'Urdu Qaida, AI Buddy aur 7 kids games wala 3D playground.',
+        ra_pl_d:'Paudon ke patte scan karein aur 8 smart farming tools use karein.',
+        btn_dl:'Download', btn_det:'Details',
+        faq_h2:'Aam Sawalat (FAQs)', faq_p:'YouTube 3D cartoon creators aur Shorts makers ke liye banaya gaya.',
+        q1:'Kya Roman Urdu idea se pro English prompt mil jayega?',
+        a1:'Haan! Hamara AI Roman Urdu, Hindi aur English samajh kar crisp HD images aur pro English prompts bana deta hai.',
+        q2:'Kya bani hui image 9:16 Shorts ya 16:9 YouTube crop ho sakti hai?',
+        a2:'Haan! Image ke neeche Crop aur Format dropdown se PNG/JPG/WebP download kar lein.',
+        q3:'Prompt history kahan save hoti hai?',
+        a3:'Sirf aapke apne phone browser mein — jab chahein Clear daba kar delete kar sakte hain.'
+      },
+      ar: {
+        pill:'✨ استوديو AI مجاني • 12 نمطاً • بدون تسجيل', h1_a:'استوديو', h1_b:'صور AI وبرومبت 3D',
+        subtitle:'حوّل فكرتك البسيطة إلى صور AI عالية الدقة وبرومبتات كرتون وفيديو 3D احترافية مجاناً وفوراً!',
+        l_style:'1. اختر النمط (12 خياراً):', l_mode:'2. نوع الإخراج:', l_mood:'3. الإضاءة:', l_lens:'4. زاوية الكاميرا:', l_ratio:'5. الأبعاد:', l_idea:'6. اكتب فكرتك:', m_empty:'اكتب فكرة',
+        chk_lock:'🔒 ثبات الشخصية', chk_notext:'🚫 صورة نظيفة بدون نص', chk_detail:'💎 تعزيز التفاصيل',
+        btn_prompt:'📝 توليد برومبت احترافي فقط', btn_image:'🎨 تحسين + توليد صورة', btn_dl_img:'⬇️ تحميل الصورة', btn_share:'💬 مشاركة',
+        out_p_h3:'✨ البرومبت الاحترافي', out_n_h3:'🚫 البرومبت السلبي', btn_copy:'نسخ', btn_copy_all:'نسخ الكل',
+        hist_h3:'🕒 آخر البرومبتات (على جهازك فقط)', btn_clr_h:'مسح', rel_tools_h2:'🧰 أدوات مجانية ذات صلة', rel_tools_p:'عدّل صورتك أو أزل الخلفية أو أنشئ وسوم يوتيوب.',
+        rt_pe_t:'استوديو تعديل الصور', rt_pe_d:'نصوص، 12 فلتراً وإطارات نيون.', rt_bg_t:'مزيل الخلفية AI', rt_bg_d:'شفاف أو أزرق أو ضبابية DSLR.', rt_seo_t:'مولد عناوين ووصف يوتيوب AI', rt_seo_d:'5 عناوين جذابة ووسوم جاهزة.', rt_gc_t:'صانع بطاقات التهنئة', rt_gc_d:'بطاقات 2027 والعيد والزواج.',
+        open_tool:'افتح ←', rel_apps_h2:'📱 تطبيقات Ajm Apps', rel_apps_p:'تطبيقات AI مجانية على Google Play.', ra_ai_d:'صور AI بـ 5 مقاسات ودردشة PDF وصوت.', ra_kids_d:'ملعب تعليمي 3D مع 7 ألعاب.', ra_pl_d:'تعرّف على النباتات مع 8 أدوات.',
+        btn_dl:'تحميل', btn_det:'التفاصيل', faq_h2:'الأسئلة الشائعة', faq_p:'مصمم لصناع محتوى 3D واليوتيوب.',
+        q1:'هل يفهم الأفكار المكتوبة بلغات متعددة؟', a1:'نعم، يحولها لصور عالية الدقة وبرومبت إنجليزي احترافي.',
+        q2:'هل يمكن قص الصورة لـ 9:16 أو 16:9؟', a2:'نعم من القائمة أسفل الصورة.', q3:'أين يُحفظ السجل؟', a3:'محلياً داخل متصفحك فقط.'
+      },
+      hi: {
+        pill:'✨ फ्री AI स्टूडियो • 12 स्टाइल्स • बिना लॉगिन', h1_a:'AI', h1_b:'इमेज & 3D प्रॉम्प्ट स्टूडियो',
+        subtitle:'सरल Roman Urdu या English आइडिया से तुरंत HD AI तस्वीरें और प्रो 3D कार्टून या वीडियो प्रॉम्प्ट बनाएं!',
+        l_style:'1. स्टाइल चुनें (12 प्रीसेट):', l_mode:'2. आउटपुट मोड:', l_mood:'3. लाइटिंग:', l_lens:'4. कैमरा शॉट:', l_ratio:'5. रेशियो:', l_idea:'6. अपना आइडिया लिखें:', m_empty:'आइडिया लिखें',
+        chk_lock:'🔒 कैरेक्टर लॉक', chk_notext:'🚫 बिना टेक्स्ट क्लीन फ्रेम', chk_detail:'💎 अल्ट्रा डिटेल बूस्ट',
+        btn_prompt:'📝 सिर्फ प्रॉम्प्ट बनाएं', btn_image:'🎨 एन्हांस + इमेज बनाएं', btn_dl_img:'⬇️ इमेज डाउनलोड', btn_share:'💬 शेयर',
+        out_p_h3:'✨ मास्टर प्रॉम्प्ट', out_n_h3:'🚫 नेगेटिव प्रॉम्प्ट', btn_copy:'कॉपी', btn_copy_all:'सब कॉपी',
+        hist_h3:'🕒 हाल के प्रॉम्प्ट्स (सिर्फ फोन में)', btn_clr_h:'साफ', rel_tools_h2:'🧰 अन्य फ्री टूल्स', rel_tools_p:'इमेज एडिट, बैकग्राउंड रिमूव या YouTube SEO बनाएं।',
+        rt_pe_t:'प्रो फोटो एडिटर', rt_pe_d:'12 फिल्टर, टेक्स्ट और Neon फ्रेम्स।', rt_bg_t:'AI बैकग्राउंड रिमूवर', rt_bg_d:'फ्री PNG या DSLR ब्लर।', rt_seo_t:'YouTube SEO जनरेटर', rt_seo_d:'5 टाइटल और रेडी टैग्स।', rt_gc_t:'ग्रीटिंग कार्ड स्टूडियो', rt_gc_d:'2027, जन्मदिन और ईद कार्ड।',
+        open_tool:'खोलें →', rel_apps_h2:'📱 Ajm Apps ऐप्स', rel_apps_p:'Google Play पर फ्री AI ऐप्स।', ra_ai_d:'5 रेशियो में AI इमेज और वॉइस कॉल।', ra_kids_d:'7 किड्स गेम्स वाला 3D ऐप।', ra_pl_d:'पौधे पहचानें और 8 टूल्स पाएं।',
+        btn_dl:'डाउनलोड', btn_det:'विवरण', faq_h2:'अक्सर पूछे जाने वाले सवाल', faq_p:'3D कार्टून और Shorts क्रिएटर्स के लिए।',
+        q1:'क्या Roman Urdu से इंग्लिश प्रॉम्प्ट बनेगा?', a1:'हाँ! हमारा AI तुरंत HD इमेज और प्रो प्रॉम्प्ट बनाता है।', q2:'क्या 9:16 या 16:9 क्रॉप कर सकते हैं?', a2:'हाँ, इमेज के नीचे ड्रॉपडाउन से चुनें।', q3:'हिस्ट्री कहाँ सेव होती है?', a3:'सिर्फ आपके ब्राउज़र में।'
+      },
+      es: {
+        pill:'✨ Estudio AI Gratis • 12 Estilos • Sin Registro', h1_a:'Estudio AI', h1_b:'Imágenes y Prompts 3D',
+        subtitle:'Convierte cualquier idea simple en imágenes HD de IA y prompts profesionales de animación 3D al instante.',
+        l_style:'1. Estilo (12 opciones):', l_mode:'2. Modo:', l_mood:'3. Luz:', l_lens:'4. Cámara:', l_ratio:'5. Ratio:', l_idea:'6. Tu idea:', m_empty:'Escribe idea',
+        chk_lock:'🔒 Consistencia', chk_notext:'🚫 Sin texto', chk_detail:'💎 Detalle Ultra',
+        btn_prompt:'📝 Solo Prompt Pro', btn_image:'🎨 Generar Imagen AI', btn_dl_img:'⬇️ Descargar Imagen', btn_share:'💬 Compartir',
+        out_p_h3:'✨ Prompt Maestro', out_n_h3:'🚫 Prompt Negativo', btn_copy:'Copiar', btn_copy_all:'Copiar Todo',
+        hist_h3:'🕒 Recientes (Solo en tu móvil)', btn_clr_h:'Limpiar', rel_tools_h2:'🧰 Herramientas Relacionadas', rel_tools_p:'Edita fotos, quita fondos o crea SEO de YouTube.',
+        rt_pe_t:'Editor Pro', rt_pe_d:'12 filtros y marcos neón.', rt_bg_t:'Quitar Fondo IA', rt_bg_d:'PNG transparente o DSLR blur.', rt_seo_t:'YouTube SEO IA', rt_seo_d:'5 títulos y etiquetas.', rt_gc_t:'Tarjetas de Saludo', rt_gc_d:'Tarjetas 2027 y fiestas.',
+        open_tool:'Abrir →', rel_apps_h2:'📱 Apps Ajm Apps', rel_apps_p:'Apps IA en Google Play.', ra_ai_d:'Imágenes IA y voz.', ra_kids_d:'Aprendizaje 3D y 7 juegos.', ra_pl_d:'Plantas y 8 herramientas.',
+        btn_dl:'Descargar', btn_det:'Detalles', faq_h2:'Preguntas Frecuentes', faq_p:'Para creadores 3D y Shorts.',
+        q1:'¿Funciona con ideas simples?', a1:'Sí, genera imágenes HD y prompts detallados.', q2:'¿Puedo recortar a 9:16 o 16:9?', a2:'Sí, bajo la imagen generada.', q3:'¿Dónde se guarda el historial?', a3:'Solo en tu navegador.'
+      },
+      fr: {
+        pill:'✨ Studio IA Gratuit • 12 Styles • Sans Inscription', h1_a:'Studio IA', h1_b:'Images & Prompts 3D',
+        subtitle:'Transformez vos idées simples en images IA HD et en prompts 3D cinéma gratuits et instantanés.',
+        l_style:'1. Style (12 choix) :', l_mode:'2. Mode :', l_mood:'3. Lumière :', l_lens:'4. Caméra :', l_ratio:'5. Ratio :', l_idea:'6. Votre idée :', m_empty:'Écrire idée',
+        chk_lock:'🔒 Cohérence', chk_notext:'🚫 Sans texte', chk_detail:'💎 Ultra Détail',
+        btn_prompt:'📝 Prompt Pro Seulement', btn_image:'🎨 Générer Image IA', btn_dl_img:'⬇️ Télécharger', btn_share:'💬 Partager',
+        out_p_h3:'✨ Prompt Maître', out_n_h3:'🚫 Prompt Négatif', btn_copy:'Copier', btn_copy_all:'Tout Copier',
+        hist_h3:'🕒 Récents (Local seulement)', btn_clr_h:'Effacer', rel_tools_h2:'🧰 Outils Liés', rel_tools_p:'Retouche, détourage ou SEO YouTube.',
+        rt_pe_t:'Éditeur Pro', rt_pe_d:'12 filtres & cadres néon.', rt_bg_t:'Suppresseur Fond IA', rt_bg_d:'PNG transparent ou flou DSLR.', rt_seo_t:'YouTube SEO IA', rt_seo_d:'5 titres & tags prêts.', rt_gc_t:'Cartes de Vœux', rt_gc_d:'Cartes 2027 & fêtes.',
+        open_tool:'Ouvrir →', rel_apps_h2:'📱 Apps Ajm Apps', rel_apps_p:'Apps IA sur Google Play.', ra_ai_d:'Images IA & voix.', ra_kids_d:'Aire 3D & 7 jeux.', ra_pl_d:'Plantes & 8 outils.',
+        btn_dl:'Télécharger', btn_det:'Détails', faq_h2:'Questions Fréquentes', faq_p:'Pour créateurs 3D et Shorts.',
+        q1:'Comprend-il plusieurs langues ?', a1:'Oui, il crée des images HD et un prompt pro.', q2:'Recadrage 9:16 ou 16:9 ?', a2:'Oui, sous l’image.', q3:'Où est l’historique ?', a3:'Localement dans votre navigateur.'
+      },
+      tr: {
+        pill:'✨ Ücretsiz AI Stüdyosu • 12 Stil • Girişsiz', h1_a:'AI', h1_b:'Görsel & 3D Prompt Stüdyosu',
+        subtitle:'Basit fikrinizi anında HD AI görsellere ve profesyonel 3D çizgi film veya video promptlarına dönüştürün!',
+        l_style:'1. Stil Seçin (12):', l_mode:'2. Mod:', l_mood:'3. Işık:', l_lens:'4. Kamera:', l_ratio:'5. Oran:', l_idea:'6. Fikriniz:', m_empty:'Fikir yazın',
+        chk_lock:'🔒 Karakter Kilidi', chk_notext:'🚫 Yazısız Temiz Kare', chk_detail:'💎 Ultra Detay',
+        btn_prompt:'📝 Sadece Prompt Üret', btn_image:'🎨 Geliştir + Görsel Üret', btn_dl_img:'⬇️ Görseli İndir', btn_share:'💬 Paylaş',
+        out_p_h3:'✨ Gelişmiş Ana Prompt', out_n_h3:'🚫 Negatif Prompt', btn_copy:'Kopyala', btn_copy_all:'Hepsini Kopyala',
+        hist_h3:'🕒 Son Promptlar (Yalnızca Cihazda)', btn_clr_h:'Temizle', rel_tools_h2:'🧰 İlgili Araçlar', rel_tools_p:'Görseli düzenleyin, arka plan silin veya YouTube SEO üretin.',
+        rt_pe_t:'Pro Fotoğraf Editörü', rt_pe_d:'12 filtre ve Neon çerçeve.', rt_bg_t:'AI Arka Plan Silici', rt_bg_d:'Şeffaf PNG veya DSLR bulanık.', rt_seo_t:'YouTube SEO AI', rt_seo_d:'5 başlık ve etiket.', rt_gc_t:'Tebrik Kartı Stüdyosu', rt_gc_d:'2027, bayram ve düğün kartları.',
+        open_tool:'Aç →', rel_apps_h2:'📱 Ajm Apps', rel_apps_p:'Google Play’de AI uygulamaları.', ra_ai_d:'AI görsel ve sesli arama.', ra_kids_d:'7 oyunlu 3D öğrenme.', ra_pl_d:'Bitki tanıma & 8 araç.',
+        btn_dl:'İndir', btn_det:'Detay', faq_h2:'Sıkça Sorulanlar', faq_p:'3D animasyon ve Shorts üreticileri için.',
+        q1:'Birden fazla dilde yazabilir miyim?', a1:'Evet, HD görseller ve profesyonel İngilizce prompt üretir.', q2:'9:16 veya 16:9 kırpma var mı?', a2:'Evet, görselin altından seçin.', q3:'Geçmiş nerede tutulur?', a3:'Yalnızca tarayıcınızda.'
+      },
+      id: {
+        pill:'✨ Studio AI Gratis • 12 Gaya • Tanpa Login', h1_a:'Studio', h1_b:'Gambar AI & Prompt 3D',
+        subtitle:'Ubah ide sederhana jadi gambar AI HD dan prompt animasi 3D atau video profesional secara gratis dan instan!',
+        l_style:'1. Pilih Gaya (12):', l_mode:'2. Mode:', l_mood:'3. Cahaya:', l_lens:'4. Kamera:', l_ratio:'5. Rasio:', l_idea:'6. Ide Anda:', m_empty:'Ketik ide',
+        chk_lock:'🔒 Konsistensi Karakter', chk_notext:'🚫 Frame Bersih Tanpa Teks', chk_detail:'💎 Ultra Detail',
+        btn_prompt:'📝 Buat Prompt Saja', btn_image:'🎨 Tingkatkan + Buat Gambar', btn_dl_img:'⬇️ Unduh Gambar', btn_share:'💬 Bagikan',
+        out_p_h3:'✨ Prompt Utama', out_n_h3:'🚫 Prompt Negatif', btn_copy:'Salin', btn_copy_all:'Salin Semua',
+        hist_h3:'🕒 Riwayat Prompt (Hanya di HP)', btn_clr_h:'Hapus', rel_tools_h2:'🧰 Alat Terkait', rel_tools_p:'Edit gambar AI, hapus latar, atau buat tag SEO YouTube.',
+        rt_pe_t:'Studio Editor Foto Pro', rt_pe_d:'12 filter dan bingkai Neon.', rt_bg_t:'Penghapus Latar AI', rt_bg_d:'PNG transparan atau Blur DSLR.', rt_seo_t:'YouTube SEO AI', rt_seo_d:'5 judul & tag siap tempel.', rt_gc_t:'Kartu Ucapan Mewah', rt_gc_d:'Kartu 2027, ulang tahun & Idul Fitri.',
+        open_tool:'Buka →', rel_apps_h2:'📱 Ajm Apps', rel_apps_p:'Aplikasi AI gratis di Google Play.', ra_ai_d:'Gambar AI & panggilan suara.', ra_kids_d:'Belajar 3D & 7 game anak.', ra_pl_d:'Tanaman & 8 alat tani.',
+        btn_dl:'Unduh', btn_det:'Detail', faq_h2:'Pertanyaan Umum', faq_p:'Untuk kreator kartun 3D dan Shorts.',
+        q1:'Bisa tulis ide santai?', a1:'Ya, otomatis jadi gambar HD dan prompt Inggris profesional.', q2:'Bisa potong 9:16 atau 16:9?', a2:'Ya, di menu bawah gambar.', q3:'Riwayat disimpan di mana?', a3:'Hanya di localStorage browser Anda.'
+      }
     };
 
     function applyPageLang(code) {
@@ -535,7 +656,6 @@
       .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
     applyPageLang(localStorage.getItem('ajm_lang') || 'en');
 
-    // ── STUDIO LOGIC ──
     const styleChips = document.querySelectorAll('#style-grid .st-chip');
     const mediaSel = document.getElementById('st-media');
     const moodSel = document.getElementById('st-mood');
@@ -586,15 +706,10 @@
       const s = ideaInput.value.trim();
       ideaLen.textContent = `${ideaInput.value.length} / 340`;
       const words = s ? s.split(/\s+/).length : 0;
-      if (!words) {
-        meterFill.style.width = '0%'; meterTxt.textContent = 'Type idea';
-      } else if (words < 5) {
-        meterFill.style.width = '32%'; meterFill.style.background = '#f59e0b'; meterTxt.textContent = 'Basic';
-      } else if (words < 11) {
-        meterFill.style.width = '68%'; meterFill.style.background = '#38bdf8'; meterTxt.textContent = 'Good';
-      } else {
-        meterFill.style.width = '100%'; meterFill.style.background = '#2ecc71'; meterTxt.textContent = 'Pro Idea ★';
-      }
+      if (!words) { meterFill.style.width = '0%'; meterTxt.textContent = 'Type idea'; }
+      else if (words < 5) { meterFill.style.width = '32%'; meterFill.style.background = '#f59e0b'; meterTxt.textContent = 'Basic'; }
+      else if (words < 11) { meterFill.style.width = '68%'; meterFill.style.background = '#38bdf8'; meterTxt.textContent = 'Good'; }
+      else { meterFill.style.width = '100%'; meterFill.style.background = '#2ecc71'; meterTxt.textContent = 'Pro Idea ★'; }
     }
     ideaInput.addEventListener('input', updateMeter);
 
@@ -606,10 +721,7 @@
       ideaInput.value = b.dataset.s; updateMeter(); alertBox.style.display = 'none';
     }));
 
-    // Private Local Prompt History
-    function loadHist() {
-      try { return JSON.parse(localStorage.getItem(HIST_KEY) || '[]'); } catch { return []; }
-    }
+    function loadHist() { try { return JSON.parse(localStorage.getItem(HIST_KEY) || '[]'); } catch { return []; } }
     function saveHist(promptText, styleName) {
       try {
         const list = loadHist().filter((x) => x.p !== promptText);
@@ -621,8 +733,7 @@
     function renderHist() {
       const list = loadHist();
       if (!list.length) { histBox.style.display = 'none'; return; }
-      histBox.style.display = 'block';
-      histList.innerHTML = '';
+      histBox.style.display = 'block'; histList.innerHTML = '';
       list.forEach((it) => {
         const row = document.createElement('div'); row.className = 'hist-item';
         const txt = document.createElement('div'); txt.className = 'hist-txt'; txt.textContent = it.p;
@@ -649,7 +760,7 @@
       const raw = ideaInput.value.trim();
       if (raw.length < 4) { showAlert('Pehle apna short idea likhein (kam az kam 4 haroof).'); return; }
       if (!B4A_APP_ID || !B4A_REST_KEY) {
-        showAlert('Setup Pending: ai-image-studio.html ke <script> mein apni Back4App Application ID & REST API Key paste karein.', true);
+        showAlert('Setup Pending: ai-image-studio.html ke <script> mein B4A_APP_ID & B4A_REST_KEY paste karein.', true);
         return;
       }
 
@@ -697,7 +808,7 @@
         } else {
           lastImageDataUrl = '';
           imgWrap.style.display = 'none';
-          if (r.quotaReached) showAlert('Daily free image limit reached — your Pro Prompt is ready above! Copy it into Gemini, Flow, or ChatGPT.', true);
+          if (r.quotaReached) showAlert('Daily free image limit reached — your Pro Prompt is ready above!', true);
         }
 
         resultsBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
@@ -709,7 +820,6 @@
       }
     }
 
-    // Local Crop + Format Conversion Export (0 extra API cost!)
     function buildExportBlob(cb) {
       if (!lastImageDataUrl) return;
       const im = new Image();
@@ -717,13 +827,9 @@
         const sw = im.naturalWidth, sh = im.naturalHeight;
         let sx = 0, sy = 0, cw = sw, ch = sh;
         const crop = expCrop.value;
-        if (crop === '9:16') {
-          cw = Math.round(sh * (9 / 16)); sx = Math.round((sw - cw) / 2);
-        } else if (crop === '16:9') {
-          ch = Math.round(sw * (9 / 16)); sy = Math.round((sh - ch) / 2);
-        }
-        const c = document.createElement('canvas');
-        c.width = cw; c.height = ch;
+        if (crop === '9:16') { cw = Math.round(sh * (9 / 16)); sx = Math.round((sw - cw) / 2); }
+        else if (crop === '16:9') { ch = Math.round(sw * (9 / 16)); sy = Math.round((sh - ch) / 2); }
+        const c = document.createElement('canvas'); c.width = cw; c.height = ch;
         c.getContext('2d').drawImage(im, sx, sy, cw, ch, 0, 0, cw, ch);
         c.toBlob((blob) => cb(blob), expFmt.value, 0.94);
       };
@@ -734,8 +840,7 @@
       if (!blob) return;
       const ext = expFmt.value === 'image/jpeg' ? 'jpg' : expFmt.value === 'image/webp' ? 'webp' : 'png';
       const u = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = u; a.download = `ajm-ai-studio.${ext}`; a.click();
+      const a = document.createElement('a'); a.href = u; a.download = `ajm-ai-studio.${ext}`; a.click();
       setTimeout(() => URL.revokeObjectURL(u), 1000);
     });
 
