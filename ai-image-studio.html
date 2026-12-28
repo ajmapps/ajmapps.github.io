@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Free AI Image Generator &amp; 3D Cartoon Prompt Maker (FLUX + DeepSeek) | Ajm Apps</title>
-  <meta name="description" content="Type Roman Urdu or English — DeepSeek AI crafts a pro 3D cartoon/video prompt and Cloudflare FLUX.1 generates a stunning image free right inside your browser!" />
-  <meta name="keywords" content="free ai image generator no login, 3d cartoon prompt generator, ai video prompt generator free, gemini image prompt maker, roman urdu to ai prompt, flux 1 schnell free generator, ajm apps, tech with waqar" />
+  <title>AI Image Studio &amp; 3D Cartoon Prompt Maker (FLUX + DeepSeek) | Ajm Apps</title>
+  <meta name="description" content="Turn simple Roman Urdu or English into cinema-grade 3D Cartoon and Video prompts with DeepSeek AI, and generate real FLUX.1 AI images free. 12 styles, camera lens controls, prompt history, PNG/JPG/WebP crop export &amp; 8 live languages." />
+  <meta name="keywords" content="free ai image generator no login, 3d cartoon prompt generator, ai video prompt generator free, gemini veo flow prompt maker, roman urdu to ai prompt, flux 1 schnell free generator, youtube thumbnail ai prompt, ajm apps" />
   <meta name="author" content="Ajm Apps &amp; Tech With Waqar" />
   <link rel="canonical" href="https://ajmapps.github.io/ai-image-studio.html" />
 
@@ -13,211 +13,259 @@
   <link rel="apple-touch-icon" href="icons/logo.png" />
 
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="AI Image Studio &amp; 3D Cartoon Prompt Generator — Free" />
-  <meta property="og:description" content="Turn simple Roman Urdu into pro 3D Pixar prompts &amp; real AI pictures powered by DeepSeek AI + Cloudflare FLUX.1." />
+  <meta property="og:title" content="AI Image Studio &amp; 3D Cartoon Prompt Maker — 12 Styles + 8 Languages" />
+  <meta property="og:description" content="Roman Urdu to pro 3D Pixar &amp; Veo/Flow video prompts + real FLUX.1 AI images with local crop export &amp; prompt history!" />
   <meta property="og:url" content="https://ajmapps.github.io/ai-image-studio.html" />
   <meta property="og:image" content="https://ajmapps.github.io/icons/logo.png" />
 
   <script>
-    const savedTheme = localStorage.getItem('ajm_theme');
-    if (savedTheme === 'light') {
-      document.documentElement.setAttribute('data-theme', 'light');
-    } else if (savedTheme === 'dark') {
-      document.documentElement.setAttribute('data-theme', 'dark');
-    }
+    const initTheme = localStorage.getItem('ajm_theme');
+    if (initTheme === 'light') document.documentElement.setAttribute('data-theme', 'light');
+    else if (initTheme === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
   </script>
 
   <link rel="stylesheet" href="style.css" />
 
-  <!-- Self-Contained High-Contrast Dark & Light Tokens -->
   <style>
     :root {
-      --st-card: #0c1b14;
-      --st-soft: #12261d;
-      --st-border: rgba(255, 255, 255, 0.14);
-      --st-heading: #f8fafc;
-      --st-text: #e2eee8;
-      --st-muted: #a6bfb3;
-      --st-input-bg: #08130e;
-      --st-input-text: #f8fafc;
-      --st-placeholder: #7a9488;
-      --st-chip-bg: #162e23;
-      --st-chip-text: #e2f1ea;
-      --st-accent: #8b5cf6;
-      --st-accent-2: #2ecc71;
-      --st-accent-text: #ffffff;
-      --st-badge-bg: rgba(139, 92, 246, 0.2);
-      --st-badge-text: #ddd6fe;
-      --st-out-bg: #07120d;
-      --st-err-bg: rgba(239, 68, 68, 0.16);
-      --st-err-text: #fca5a5;
-      --st-info-bg: rgba(244, 180, 0, 0.16);
-      --st-info-text: #fde047;
-      --st-shadow: 0 16px 42px rgba(0, 0, 0, 0.32);
+      --st-card: #0c1d15; --st-soft: #132a20; --st-border: rgba(255,255,255,0.14);
+      --st-heading: #f8fafc; --st-text: #dce8e2; --st-muted: #9eb8ac;
+      --st-input-bg: #08130e; --st-input-text: #f8fafc; --st-placeholder: #7a9488;
+      --st-chip-bg: #162e23; --st-chip-text: #e2f1ea;
+      --st-accent: #8b5cf6; --st-accent-2: #2ecc71; --st-accent-text: #ffffff;
+      --st-green-ink: #04140b;
+      --st-badge-bg: rgba(139,92,246,0.2); --st-badge-text: #ddd6fe;
+      --st-out-bg: #07120d; --st-err-bg: rgba(239,68,68,0.16); --st-err-text: #fca5a5;
+      --st-info-bg: rgba(244,180,0,0.16); --st-info-text: #fde047;
+      --st-orb: rgba(139,92,246,0.20); --st-shadow: 0 18px 44px rgba(0,0,0,0.34);
     }
     @media (prefers-color-scheme: light) {
       :root:not([data-theme="dark"]) {
-        --st-card: #ffffff;
-        --st-soft: #f1f5f9;
-        --st-border: #cbd5e1;
-        --st-heading: #0f172a;
-        --st-text: #1e293b;
-        --st-muted: #475569;
-        --st-input-bg: #f8fafc;
-        --st-input-text: #0f172a;
-        --st-placeholder: #64748b;
-        --st-chip-bg: #f1f5f9;
-        --st-chip-text: #0f172a;
-        --st-accent: #6d28d9;
-        --st-accent-2: #15803d;
-        --st-accent-text: #ffffff;
-        --st-badge-bg: #ede9fe;
-        --st-badge-text: #5b21b6;
-        --st-out-bg: #f8fafc;
-        --st-err-bg: #fee2e2;
-        --st-err-text: #991b1b;
-        --st-info-bg: #fef3c7;
-        --st-info-text: #92400e;
-        --st-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+        --st-card: #ffffff; --st-soft: #f1f5f9; --st-border: #cbd5e1;
+        --st-heading: #0f172a; --st-text: #1e293b; --st-muted: #475569;
+        --st-input-bg: #f8fafc; --st-input-text: #0f172a; --st-placeholder: #64748b;
+        --st-chip-bg: #f1f5f9; --st-chip-text: #0f172a;
+        --st-accent: #6d28d9; --st-accent-2: #15803d; --st-accent-text: #ffffff;
+        --st-green-ink: #ffffff;
+        --st-badge-bg: #ede9fe; --st-badge-text: #5b21b6;
+        --st-out-bg: #f8fafc; --st-err-bg: #fee2e2; --st-err-text: #991b1b;
+        --st-info-bg: #fef3c7; --st-info-text: #92400e;
+        --st-orb: rgba(139,92,246,0.13); --st-shadow: 0 12px 32px rgba(15,23,42,0.08);
       }
     }
     :root[data-theme="light"] {
-      --st-card: #ffffff;
-      --st-soft: #f1f5f9;
-      --st-border: #cbd5e1;
-      --st-heading: #0f172a;
-      --st-text: #1e293b;
-      --st-muted: #475569;
-      --st-input-bg: #f8fafc;
-      --st-input-text: #0f172a;
-      --st-placeholder: #64748b;
-      --st-chip-bg: #f1f5f9;
-      --st-chip-text: #0f172a;
-      --st-accent: #6d28d9;
-      --st-accent-2: #15803d;
-      --st-accent-text: #ffffff;
-      --st-badge-bg: #ede9fe;
-      --st-badge-text: #5b21b6;
-      --st-out-bg: #f8fafc;
-      --st-err-bg: #fee2e2;
-      --st-err-text: #991b1b;
-      --st-info-bg: #fef3c7;
-      --st-info-text: #92400e;
-      --st-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      --st-card: #ffffff; --st-soft: #f1f5f9; --st-border: #cbd5e1;
+      --st-heading: #0f172a; --st-text: #1e293b; --st-muted: #475569;
+      --st-input-bg: #f8fafc; --st-input-text: #0f172a; --st-placeholder: #64748b;
+      --st-chip-bg: #f1f5f9; --st-chip-text: #0f172a;
+      --st-accent: #6d28d9; --st-accent-2: #15803d; --st-accent-text: #ffffff;
+      --st-green-ink: #ffffff;
+      --st-badge-bg: #ede9fe; --st-badge-text: #5b21b6;
+      --st-out-bg: #f8fafc; --st-err-bg: #fee2e2; --st-err-text: #991b1b;
+      --st-info-bg: #fef3c7; --st-info-text: #92400e;
+      --st-orb: rgba(139,92,246,0.13); --st-shadow: 0 12px 32px rgba(15,23,42,0.08);
     }
 
     .brand-mark { overflow: hidden; padding: 0; }
     .brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
 
-    .st-hero { padding: 36px 0 24px; text-align: center; }
-    .st-hero h1 { font-size: clamp(1.75rem, 4.2vw, 2.55rem); margin: 10px 0 10px; line-height: 1.2; color: var(--st-heading); }
-    .st-hero > p { color: var(--st-muted); max-width: 670px; margin: 0 auto 22px; font-size: 0.96rem; }
+    header { position: sticky; top: 0; z-index: 100; }
+    header::after {
+      content: ""; display: block; height: 2.5px; width: 100%;
+      background: linear-gradient(90deg, transparent, #8b5cf6, #ec4899, #facc15, #2ecc71, transparent);
+      background-size: 220% 100%; animation: laserSlide 3.8s linear infinite;
+    }
+    @keyframes laserSlide { 0% { background-position: -120% 0; } 100% { background-position: 120% 0; } }
 
+    .st-hero { position: relative; overflow: hidden; padding: 34px 0 24px; text-align: center; }
+    .st-hero::before {
+      content: ""; position: absolute; top: -80px; left: 50%; transform: translateX(-50%);
+      width: 520px; height: 270px; background: radial-gradient(circle, var(--st-orb), transparent 70%);
+      pointer-events: none; z-index: 0;
+    }
+    .st-hero > * { position: relative; z-index: 1; }
+    .grad-text { background-size: 240% auto !important; animation: shimmerTxt 4.2s ease-in-out infinite; }
+    @keyframes shimmerTxt { 0%, 100% { background-position: 0% center; } 50% { background-position: 100% center; } }
+
+    .st-hero h1 { font-size: clamp(1.72rem, 4.2vw, 2.55rem); margin: 10px 0 10px; line-height: 1.2; color: var(--st-heading); }
+    .st-hero > p { color: var(--st-muted); max-width: 690px; margin: 0 auto 22px; font-size: 0.96rem; }
     .st-pill {
-      display: inline-flex; align-items: center; gap: 6px;
-      padding: 6px 14px; border-radius: 999px;
-      background: var(--st-badge-bg); color: var(--st-badge-text);
-      border: 1px solid var(--st-border);
+      display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 999px;
+      background: var(--st-badge-bg); color: var(--st-badge-text); border: 1px solid var(--st-border);
       font-size: 0.8rem; font-weight: 700;
     }
 
     .st-box {
-      max-width: 820px;
-      margin: 0 auto;
-      background: var(--st-card);
-      border: 1px solid var(--st-border);
-      border-radius: 24px;
-      padding: 24px 20px;
-      box-shadow: var(--st-shadow);
-      text-align: left;
+      max-width: 960px; margin: 0 auto; background: var(--st-card);
+      border: 1px solid var(--st-border); border-radius: 24px;
+      padding: 24px 20px; box-shadow: var(--st-shadow); text-align: start;
     }
 
-    .st-label { display: block; font-size: 0.85rem; font-weight: 700; color: var(--st-heading); margin: 14px 0 7px; }
-    .st-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .st-label { display: flex; justify-content: space-between; align-items: center; font-size: 0.84rem; font-weight: 800; color: var(--st-heading); margin: 14px 0 7px; }
+    .st-label:first-child { margin-top: 0; }
+    .st-label small { font-size: 0.76rem; color: var(--st-muted); font-weight: 600; }
+
+    .style-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
     .st-chip {
-      padding: 7px 12px; border-radius: 999px;
-      border: 1px solid var(--st-border);
+      padding: 9px 10px; border-radius: 12px; border: 1px solid var(--st-border);
       background: var(--st-chip-bg); color: var(--st-chip-text);
-      font-size: 0.81rem; font-weight: 700; cursor: pointer;
+      font-size: 0.79rem; font-weight: 700; cursor: pointer; text-align: center;
+      transition: transform 0.14s ease;
     }
-    .st-chip.active { background: var(--st-accent); color: var(--st-accent-text); border-color: var(--st-accent); }
+    .st-chip:hover { transform: translateY(-1px); }
+    .st-chip.active {
+      background: linear-gradient(135deg, #8b5cf6, #ec4899);
+      color: #ffffff; border-color: transparent;
+      box-shadow: 0 6px 16px rgba(139,92,246,0.32);
+    }
 
-    .st-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 6px; }
+    .st-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 4px; }
+    .st-row-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 4px; }
     .st-select, .st-textarea {
-      width: 100%; padding: 11px 13px; border-radius: 12px;
-      border: 1px solid var(--st-border);
+      width: 100%; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--st-border);
       background: var(--st-input-bg); color: var(--st-input-text);
-      font-size: 0.92rem; font-family: inherit; outline: none;
+      font-size: 0.9rem; font-family: inherit; outline: none;
     }
-    .st-textarea { min-height: 92px; resize: vertical; line-height: 1.5; }
+    .st-textarea { min-height: 96px; resize: vertical; line-height: 1.5; }
     .st-textarea::placeholder { color: var(--st-placeholder); }
     .st-textarea:focus, .st-select:focus { border-color: var(--st-accent); }
 
+    /* Prompt Power Meter */
+    .meter-wrap { display: flex; align-items: center; gap: 10px; margin-top: 6px; }
+    .meter-track { flex: 1; height: 6px; border-radius: 999px; background: rgba(128,128,128,0.22); overflow: hidden; }
+    .meter-fill { height: 100%; width: 0%; background: #ef4444; transition: width 0.25s ease, background 0.25s ease; }
+    .meter-txt { font-size: 0.74rem; font-weight: 800; color: var(--st-muted); min-width: 78px; text-align: end; }
+
     .st-samples { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
     .st-sample {
-      padding: 4px 10px; border-radius: 999px;
-      border: 1px dashed var(--st-border);
-      background: transparent; color: var(--st-muted);
-      font-size: 0.76rem; font-weight: 600; cursor: pointer;
+      padding: 5px 11px; border-radius: 999px; border: 1px dashed var(--st-border);
+      background: transparent; color: var(--st-muted); font-size: 0.75rem; font-weight: 700; cursor: pointer;
     }
+    .st-sample:hover { color: var(--st-heading); border-color: var(--st-accent); }
+
+    .toggles-box {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+      margin-top: 12px; padding: 11px 12px; border-radius: 14px;
+      background: var(--st-soft); border: 1px solid var(--st-border);
+    }
+    .st-check { display: flex; align-items: center; gap: 7px; font-size: 0.79rem; font-weight: 600; color: var(--st-text); cursor: pointer; }
+    .st-check input { accent-color: #8b5cf6; width: 15px; height: 15px; }
 
     .st-btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
     .st-btn-img, .st-btn-prompt {
-      padding: 13px 16px; border-radius: 14px; border: none;
-      font-size: 0.93rem; font-weight: 800; cursor: pointer; color: #ffffff;
+      position: relative; overflow: hidden;
+      padding: 14px 16px; border-radius: 14px; border: none;
+      font-size: 0.94rem; font-weight: 800; cursor: pointer; color: #ffffff;
     }
-    .st-btn-img { background: linear-gradient(135deg, #8b5cf6, #4f46e5); }
-    .st-btn-prompt { background: linear-gradient(135deg, #16a34a, #0d9488); }
-    .st-btn-img:disabled, .st-btn-prompt:disabled { opacity: 0.6; cursor: not-allowed; }
+    .st-btn-img { background: linear-gradient(135deg, #8b5cf6, #ec4899); box-shadow: 0 8px 22px rgba(139,92,246,0.34); }
+    .st-btn-prompt { background: linear-gradient(135deg, #16a34a, #0d9488); box-shadow: 0 8px 22px rgba(22,163,74,0.28); }
+    .st-btn-img::after {
+      content: ""; position: absolute; top: 0; left: -80%; width: 45%; height: 100%;
+      background: linear-gradient(120deg, transparent, rgba(255,255,255,0.38), transparent);
+      transform: skewX(-20deg); animation: btnShine 4.4s ease-in-out infinite;
+    }
+    @keyframes btnShine { 0% { left: -80%; } 35%, 100% { left: 155%; } }
+    .st-btn-img:disabled, .st-btn-prompt:disabled { opacity: 0.58; cursor: not-allowed; }
 
     .st-alert {
       display: none; margin-top: 14px; padding: 12px 14px; border-radius: 12px;
-      font-size: 0.87rem; font-weight: 700;
-      background: var(--st-err-bg); color: var(--st-err-text);
+      font-size: 0.86rem; font-weight: 700; background: var(--st-err-bg); color: var(--st-err-text);
     }
     .st-alert.info { background: var(--st-info-bg); color: var(--st-info-text); }
 
+    /* Results */
     .st-results { display: none; margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--st-border); }
     .st-img-wrap {
       display: none; text-align: center; margin-bottom: 16px;
-      padding: 12px; border-radius: 16px; background: var(--st-soft); border: 1px solid var(--st-border);
+      padding: 16px; border-radius: 18px; background: var(--st-soft); border: 1px solid var(--st-border);
     }
-    .st-img-wrap img { max-width: 100%; border-radius: 12px; display: inline-block; box-shadow: 0 8px 24px rgba(0,0,0,0.3); }
+    .st-img-wrap img { max-width: 100%; max-height: 440px; border-radius: 14px; display: inline-block; box-shadow: 0 12px 28px rgba(0,0,0,0.35); }
+    .export-bar {
+      display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px;
+      margin-top: 14px;
+    }
+    .mini-sel {
+      padding: 8px 10px; border-radius: 10px; border: 1px solid var(--st-border);
+      background: var(--st-card); color: var(--st-heading); font-size: 0.8rem; font-weight: 700;
+    }
+    .st-dl-btn {
+      padding: 9px 16px; border-radius: 11px; border: none;
+      background: linear-gradient(135deg, #2ecc71, #16a34a); color: #04140b;
+      font-size: 0.84rem; font-weight: 800; cursor: pointer;
+    }
+    .st-btn-sec {
+      padding: 9px 13px; border-radius: 11px; border: 1px solid var(--st-border);
+      background: var(--st-card); color: var(--st-heading);
+      font-size: 0.82rem; font-weight: 700; cursor: pointer;
+      text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+    }
+    .st-btn-sec:hover { border-color: var(--st-accent); }
 
-    .st-block {
-      background: var(--st-soft); border: 1px solid var(--st-border);
-      border-radius: 16px; padding: 14px; margin-bottom: 12px;
-    }
-    .st-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+    .st-block { background: var(--st-soft); border: 1px solid var(--st-border); border-radius: 16px; padding: 14px; margin-bottom: 12px; }
+    .st-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; flex-wrap: wrap; }
     .st-head h3 { font-size: 0.94rem; color: var(--st-heading); margin: 0; }
-    .st-copy {
-      padding: 5px 11px; border-radius: 9px; border: 1px solid var(--st-border);
-      background: var(--st-card); color: var(--st-heading); font-size: 0.78rem; font-weight: 700; cursor: pointer;
-    }
-    .st-out {
-      background: var(--st-out-bg); border: 1px solid var(--st-border);
-      border-radius: 11px; padding: 12px; color: var(--st-text); font-size: 0.9rem; line-height: 1.55;
-    }
-    .st-dl {
-      display: inline-flex; justify-content: center; align-items: center;
-      margin-top: 12px; padding: 11px 18px; border-radius: 12px;
-      background: #16a34a; color: #ffffff; font-size: 0.9rem; font-weight: 800; text-decoration: none;
-    }
-    .st-quota { font-size: 0.78rem; color: var(--st-muted); margin-top: 8px; }
+    .st-copy { padding: 5px 11px; border-radius: 9px; border: 1px solid var(--st-border); background: var(--st-card); color: var(--st-heading); font-size: 0.77rem; font-weight: 700; cursor: pointer; }
+    .st-out { background: var(--st-out-bg); border: 1px solid var(--st-border); border-radius: 11px; padding: 12px; color: var(--st-text); font-size: 0.89rem; line-height: 1.55; white-space: pre-wrap; }
 
+    /* Local Prompt History */
+    .hist-box { display: none; max-width: 960px; margin: 22px auto 0; background: var(--st-card); border: 1px solid var(--st-border); border-radius: 20px; padding: 18px; text-align: start; box-shadow: var(--st-shadow); }
+    .hist-item {
+      display: flex; justify-content: space-between; align-items: center; gap: 10px;
+      padding: 10px 12px; border-radius: 12px; background: var(--st-soft); border: 1px solid var(--st-border);
+      margin-top: 8px; font-size: 0.83rem; color: var(--st-text);
+    }
+    .hist-txt { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+    /* Related Tools & Apps */
+    .rel-section { max-width: 960px; margin: 34px auto 0; text-align: start; }
+    .rel-head { margin-bottom: 14px; }
+    .rel-head h2 { font-size: clamp(1.25rem, 3vw, 1.55rem); color: var(--st-heading); margin-bottom: 4px; }
+    .rel-head p { font-size: 0.9rem; color: var(--st-muted); margin: 0; }
+    .rel-tools-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .rel-tool-card {
+      background: var(--st-card); border: 1px solid var(--st-border);
+      border-radius: 18px; padding: 16px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 12px; box-shadow: var(--st-shadow);
+    }
+    .rt-top { display: flex; align-items: center; gap: 12px; }
+    .rt-ico { width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0; display: grid; place-items: center; font-size: 1.3rem; }
+    .rt-title { font-size: 0.98rem; font-weight: 800; color: var(--st-heading); margin: 0 0 2px; }
+    .rt-desc { font-size: 0.82rem; color: var(--st-muted); margin: 0; line-height: 1.45; }
+
+    .rel-apps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .rel-app-card {
+      background: var(--st-card); border: 1px solid var(--st-border);
+      border-radius: 18px; padding: 16px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 12px; box-shadow: var(--st-shadow);
+    }
+    .ra-top { display: flex; align-items: center; gap: 11px; }
+    .ra-icon { width: 48px; height: 48px; border-radius: 13px; overflow: hidden; flex-shrink: 0; background: var(--st-soft); display: grid; place-items: center; font-size: 1.4rem; }
+    .ra-icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .ra-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+    .ra-play { padding: 8px 10px; border-radius: 10px; background: var(--st-accent-2); color: var(--st-green-ink); font-size: 0.78rem; font-weight: 800; text-decoration: none; text-align: center; }
+    .ra-det { padding: 8px 10px; border-radius: 10px; border: 1px solid var(--st-border); background: var(--st-soft); color: var(--st-heading); font-size: 0.78rem; font-weight: 700; text-decoration: none; text-align: center; }
+
+    .st-faq { max-width: 960px; margin: 0 auto; }
     .st-faq h2 { color: var(--st-heading); }
     .st-faq p { color: var(--st-muted); }
 
-    @media (max-width: 620px) {
-      .st-row, .st-btn-row { grid-template-columns: 1fr; }
+    @media (max-width: 820px) {
+      .style-grid { grid-template-columns: repeat(3, 1fr); }
+      .st-row-4 { grid-template-columns: repeat(2, 1fr); }
+      .toggles-box, .rel-apps-grid { grid-template-columns: 1fr; }
     }
+    @media (max-width: 560px) {
+      .style-grid { grid-template-columns: repeat(2, 1fr); }
+      .st-row, .st-row-4, .st-btn-row, .rel-tools-grid { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) { header::after, .grad-text, .st-btn-img::after { animation: none !important; } }
   </style>
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "name": "AI Image Generator & 3D Cartoon Prompt Maker",
+    "name": "AI Image Studio & 3D Cartoon Prompt Maker",
     "url": "https://ajmapps.github.io/ai-image-studio.html",
     "applicationCategory": "MultimediaApplication",
     "operatingSystem": "All",
@@ -225,7 +273,6 @@
     "publisher": { "@type": "Organization", "name": "Ajm Apps", "url": "https://ajmapps.github.io/" }
   }
   </script>
-  <script src="lang.js"></script>
 </head>
 <body>
 
@@ -235,7 +282,7 @@
         <span class="brand-mark"><img src="icons/logo.png" alt="Ajm Apps Logo" onerror="this.parentNode.innerHTML='A'" /></span>
         <div>Ajm <span>Apps</span></div>
       </a>
-      <a class="btn" href="https://ajmapps.github.io/" style="padding: 6px 14px; font-size: 0.82rem; background: var(--st-soft); border: 1px solid var(--st-border); color: var(--st-heading);">
+      <a class="btn" href="https://ajmapps.github.io/" data-i18n="back_home" style="padding: 6px 14px; font-size: 0.82rem; background: var(--st-soft); border: 1px solid var(--st-border); color: var(--st-heading);">
         ← Back to Home
       </a>
     </div>
@@ -243,107 +290,206 @@
 
   <main class="container">
     <section class="st-hero">
-      <span class="st-pill">&#x2728; DeepSeek AI + Cloudflare FLUX.1 &bull; 2-in-1 Studio</span>
-      <h1>AI <span class="grad-text">Image &amp; 3D Cartoon Prompt</span> Studio</h1>
-      <p>Type a simple idea in <strong>Roman Urdu or English</strong> — get a cinema-grade <strong>3D Cartoon / Video Prompt</strong> for Gemini/Veo/Flow, or generate a real <strong>AI picture</strong> instantly!</p>
+      <span class="st-pill" data-pi18n="pill">&#x2728; DeepSeek AI + Cloudflare FLUX.1 &bull; 12 Styles &bull; Crop Export</span>
+      <h1><span data-pi18n="h1_a">AI</span> <span class="grad-text" data-pi18n="h1_b">Image &amp; 3D Prompt Studio</span></h1>
+      <p data-pi18n="subtitle">Type a simple idea in Roman Urdu or English — craft cinema-grade 3D Cartoon / Veo / Flow prompts, or generate real FLUX.1 AI images with PNG/JPG/WebP crop export!</p>
 
       <div class="st-box">
-        <span class="st-label" style="margin-top: 0;">1. Pick 3D / Art Style:</span>
-        <div class="st-chips" id="style-chips">
+        <div class="st-label"><span data-pi18n="l_style">1. Pick Art / 3D Style (12 Presets):</span></div>
+        <div class="style-grid" id="style-grid">
           <button type="button" class="st-chip active" data-style="3D Pixar / Disney Animated Style">3D Pixar Style</button>
           <button type="button" class="st-chip" data-style="3D Cute Talking Fruit & Vegetable Cartoon">Talking Fruits/Veg</button>
           <button type="button" class="st-chip" data-style="3D Kids Nursery Rhyme Colorful Animation">Kids 3D Rhyme</button>
           <button type="button" class="st-chip" data-style="Respectful Islamic Moral 3D Story">Moral 3D Story</button>
           <button type="button" class="st-chip" data-style="Cinematic Historical Photorealistic">Historical Epic</button>
-          <button type="button" class="st-chip" data-style="Ultra-Realistic DSLR Photography">Realistic Photo</button>
+          <button type="button" class="st-chip" data-style="Ultra-Realistic DSLR Photography">Realistic DSLR</button>
+          <button type="button" class="st-chip" data-style="Studio Ghibli Inspired Warm Anime Illustration">Anime / Ghibli</button>
+          <button type="button" class="st-chip" data-style="High-CTR Bold 3D YouTube Thumbnail Visual">YT 3D Thumbnail</button>
+          <button type="button" class="st-chip" data-style="Vibrant Cyberpunk Neon Futuristic 3D Art">Cyberpunk Neon</button>
+          <button type="button" class="st-chip" data-style="Cute Stop-Motion Clay Toy 3D Render">Clay Toy 3D</button>
+          <button type="button" class="st-chip" data-style="Luxury Commercial Product Photography Studio">Product Ad Studio</button>
+          <button type="button" class="st-chip" data-style="Soft Watercolor Children Storybook Art">Watercolor Book</button>
         </div>
 
-        <div class="st-row">
+        <div class="st-row-4">
           <div>
-            <label class="st-label" for="st-media">2. Prompt Type:</label>
+            <label class="st-label" for="st-media" data-pi18n="l_mode">2. Prompt Type:</label>
             <select id="st-media" class="st-select">
               <option value="Image Prompt">Image Prompt</option>
-              <option value="Video Scene Prompt with Camera Motion">Video Scene (Veo / Flow)</option>
+              <option value="Video Scene Prompt with Camera Motion">Video (Veo / Flow)</option>
               <option value="3-Scene Consistent Story Prompt">3-Scene Story</option>
+              <option value="YouTube Thumbnail Scene Composition">YT Thumbnail</option>
+              <option value="Minimalist Modern Logo / App Icon Concept">Logo / App Icon</option>
             </select>
           </div>
           <div>
-            <label class="st-label" for="st-mood">3. Lighting / Mood:</label>
+            <label class="st-label" for="st-mood" data-pi18n="l_mood">3. Lighting / Mood:</label>
             <select id="st-mood" class="st-select">
               <option value="Warm Golden Hour Sunlight">Golden Hour Warm</option>
               <option value="Bright Cheerful Kids Daylight">Bright Kids Day</option>
-              <option value="Cozy Rainy Evening Glow">Cozy Rainy</option>
+              <option value="Cozy Rainy Evening Glow">Cozy Rainy Glow</option>
               <option value="Epic Dramatic Cinematic Lighting">Dramatic Epic</option>
+              <option value="Soft Clean Studio Lighting">Clean Studio</option>
             </select>
           </div>
           <div>
-            <label class="st-label" for="st-ratio">4. Ratio (Prompt):</label>
+            <label class="st-label" for="st-lens" data-pi18n="l_lens">4. Camera Shot:</label>
+            <select id="st-lens" class="st-select">
+              <option value="">Auto Smart Shot</option>
+              <option value="close-up portrait shot, shallow depth of field">Close-Up Portrait</option>
+              <option value="wide cinematic establishing shot">Wide Establishing</option>
+              <option value="aerial drone top-down shot">Drone Aerial</option>
+              <option value="macro ultra-detailed lens">Macro Detail</option>
+              <option value="low-angle heroic camera view">Low-Angle Hero</option>
+            </select>
+          </div>
+          <div>
+            <label class="st-label" for="st-ratio" data-pi18n="l_ratio">5. Ratio:</label>
             <select id="st-ratio" class="st-select">
-              <option value="1:1">1:1 (Square)</option>
-              <option value="9:16">9:16 (Shorts / Reels)</option>
+              <option value="1:1">1:1 (Square / DP)</option>
+              <option value="9:16">9:16 (Shorts / Status)</option>
               <option value="16:9">16:9 (YouTube Long)</option>
             </select>
           </div>
         </div>
 
-        <label class="st-label" for="st-idea">5. Apna Idea Likhein (Roman Urdu / Urdu / English):</label>
-        <textarea id="st-idea" class="st-textarea" maxlength="400" placeholder="Example: ek pyari desi murghi aur 3 chhote chuje subah farm mein dana chug rahe hain..."></textarea>
+        <label class="st-label" for="st-idea"><span data-pi18n="l_idea">6. Apna Idea Likhein (Roman Urdu / English):</span> <small id="idea-len">0 / 340</small></label>
+        <textarea id="st-idea" class="st-textarea" maxlength="340" placeholder="Example: ek pyari desi murghi aur 3 chhote chuje subah farm mein dana chug rahe hain..."></textarea>
+
+        <div class="meter-wrap">
+          <div class="meter-track"><div class="meter-fill" id="meter-fill"></div></div>
+          <div class="meter-txt" id="meter-txt" data-pi18n="m_empty">Type idea</div>
+        </div>
 
         <div class="st-samples">
-          <button type="button" class="st-sample" data-s="Ek pyari desi murghi aur 3 chhote chuje subah sabz farm mein dana chug rahe hain">Try: 3D Farm</button>
-          <button type="button" class="st-sample" data-s="Ek khush aam aur tamatar kitchen mein hass kar baat kar rahe hain">Try: Talking Fruit</button>
-          <button type="button" class="st-sample" data-s="Ek chhota bacha aur billi barish mein khirki se chand dekh rahe hain">Try: Kids Story</button>
+          <button type="button" class="st-sample" data-s="Ek pyari desi murghi aur 3 chhote chuje subah sabz farm mein dana chug rahe hain">3D Farm</button>
+          <button type="button" class="st-sample" data-s="Ek khush aam aur tamatar kitchen mein hass kar baat kar rahe hain">Talking Fruit</button>
+          <button type="button" class="st-sample" data-s="Ek chhota bacha aur billi barish mein khirki se chand dekh rahe hain">Kids Story</button>
+          <button type="button" class="st-sample" data-s="Luxury halal honey glass jar on wooden table with sunlit flowers and golden droplets">Product Ad</button>
+          <button type="button" class="st-sample" data-s="Young tech creator holding glowing smartphone with futuristic floating hologram icons">YT Avatar</button>
+        </div>
+
+        <div class="toggles-box">
+          <label class="st-check"><input type="checkbox" id="chk-lock" checked /><span data-pi18n="chk_lock">&#x1F512; Character Consistency Lock</span></label>
+          <label class="st-check"><input type="checkbox" id="chk-notext" /><span data-pi18n="chk_notext">&#x1F6AB; Clean Frame (No Text Inside)</span></label>
+          <label class="st-check"><input type="checkbox" id="chk-detail" checked /><span data-pi18n="chk_detail">&#x1F48E; Ultra Detail &amp; Texture Boost</span></label>
         </div>
 
         <div class="st-btn-row">
-          <button type="button" id="btn-prompt" class="st-btn-prompt">&#x1F4DD; Generate Pro Prompt Only</button>
-          <button type="button" id="btn-image" class="st-btn-img">&#x1F3A8; Enhance + Generate Image</button>
+          <button type="button" id="btn-prompt" class="st-btn-prompt" data-pi18n="btn_prompt">&#x1F4DD; Generate Pro Prompt Only</button>
+          <button type="button" id="btn-image" class="st-btn-img" data-pi18n="btn_image">&#x1F3A8; Enhance + Generate Image</button>
         </div>
 
         <div id="st-alert" class="st-alert"></div>
 
+        <!-- Results -->
         <div id="st-results" class="st-results">
           <div id="st-img-wrap" class="st-img-wrap">
             <img id="st-img" src="" alt="Generated AI Image" />
-            <div>
-              <a id="st-dl" class="st-dl" href="#" download="ajm-ai-image.jpg">&#x2B07;&#xFE0F; Download AI Image</a>
+            <div class="export-bar">
+              <select id="exp-crop" class="mini-sel" aria-label="Crop aspect">
+                <option value="orig">Original Square</option>
+                <option value="9:16">Crop 9:16 (Status/Shorts)</option>
+                <option value="16:9">Crop 16:9 (YouTube)</option>
+              </select>
+              <select id="exp-fmt" class="mini-sel" aria-label="File format">
+                <option value="image/png">PNG</option>
+                <option value="image/jpeg">JPG</option>
+                <option value="image/webp">WebP</option>
+              </select>
+              <button type="button" id="btn-dl-img" class="st-dl-btn" data-pi18n="btn_dl_img">&#x2B07;&#xFE0F; Download Image</button>
+              <button type="button" id="btn-share-img" class="st-btn-sec" data-pi18n="btn_share">&#x1F4AC; Share</button>
             </div>
-            <div id="st-quota" class="st-quota"></div>
           </div>
 
           <div class="st-block">
             <div class="st-head">
-              <h3>&#x2728; Enhanced Master Prompt</h3>
-              <button type="button" class="st-copy" id="copy-prompt">Copy</button>
+              <h3 data-pi18n="out_p_h3">&#x2728; Enhanced Master Prompt</h3>
+              <div style="display:flex;gap:6px;">
+                <button type="button" class="st-copy" id="copy-prompt" data-pi18n="btn_copy">Copy</button>
+                <button type="button" class="st-copy" id="copy-full" data-pi18n="btn_copy_all">Copy Full Kit</button>
+              </div>
             </div>
             <div id="st-out-prompt" class="st-out"></div>
           </div>
 
           <div class="st-block">
             <div class="st-head">
-              <h3>&#x1F6AB; Negative Prompt (Optional)</h3>
-              <button type="button" class="st-copy" id="copy-neg">Copy</button>
+              <h3 data-pi18n="out_n_h3">&#x1F6AB; Negative Prompt (For Video/Image Tools)</h3>
+              <button type="button" class="st-copy" id="copy-neg" data-pi18n="btn_copy">Copy</button>
             </div>
             <div id="st-out-neg" class="st-out"></div>
           </div>
         </div>
       </div>
+
+      <!-- Private Local Prompt History -->
+      <div class="hist-box" id="hist-box">
+        <div class="st-head">
+          <h3 style="margin:0;color:var(--st-heading);" data-pi18n="hist_h3">&#x1F552; Recent Prompts (Saved Only on Your Phone)</h3>
+          <button type="button" class="st-copy" id="btn-clear-hist" data-pi18n="btn_clr_h">Clear</button>
+        </div>
+        <div id="hist-list"></div>
+      </div>
+
+      <!-- Related Tools -->
+      <section class="rel-section">
+        <div class="rel-head">
+          <h2 data-pi18n="rel_tools_h2">&#x1F9F0; Related Free Web Tools</h2>
+          <p data-pi18n="rel_tools_p">Edit your AI image, remove its background, or write viral YouTube SEO tags.</p>
+        </div>
+        <div class="rel-tools-grid">
+          <div class="rel-tool-card">
+            <div class="rt-top"><div class="rt-ico" style="background:linear-gradient(135deg,#0ea5e9,#8b5cf6);">&#x1F3A8;</div><div><div class="rt-title" data-pi18n="rt_pe_t">Pro Photo Editor Studio</div><p class="rt-desc" data-pi18n="rt_pe_d">Add glowing YouTube text, 12 filters, crops &amp; Neon frames.</p></div></div>
+            <a class="st-btn-sec" href="photo-editor.html" data-pi18n="open_tool">Open Tool →</a>
+          </div>
+          <div class="rel-tool-card">
+            <div class="rt-top"><div class="rt-ico" style="background:linear-gradient(135deg,#8b5cf6,#ec4899);">&#x1FA84;</div><div><div class="rt-title" data-pi18n="rt_bg_t">Free AI Background Remover</div><p class="rt-desc" data-pi18n="rt_bg_d">Cut out subjects free in browser — Transparent PNG or DSLR Blur.</p></div></div>
+            <a class="st-btn-sec" href="bg-remover.html" data-pi18n="open_tool">Open Tool →</a>
+          </div>
+          <div class="rel-tool-card">
+            <div class="rt-top"><div class="rt-ico" style="background:linear-gradient(135deg,#ff1f4b,#9333ea);">&#x1F3C6;</div><div><div class="rt-title" data-pi18n="rt_seo_t">AI YouTube Title, Desc &amp; Tags</div><p class="rt-desc" data-pi18n="rt_seo_d">Generate 5 viral titles, SEO descriptions &amp; ready Studio tags.</p></div></div>
+            <a class="st-btn-sec" href="youtube-seo-generator.html" data-pi18n="open_tool">Open Tool →</a>
+          </div>
+          <div class="rel-tool-card">
+            <div class="rt-top"><div class="rt-ico" style="background:linear-gradient(135deg,#facc15,#db2777);">&#x1F389;</div><div><div class="rt-title" data-pi18n="rt_gc_t">Luxury Greeting Card Studio</div><p class="rt-desc" data-pi18n="rt_gc_d">Create New Year 2027, Jummah, Birthday, Eid &amp; Nikah cards.</p></div></div>
+            <a class="st-btn-sec" href="greeting-card-maker.html" data-pi18n="open_tool">Open Tool →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Related Apps -->
+      <section class="rel-section">
+        <div class="rel-head">
+          <h2 data-pi18n="rel_apps_h2">&#x1F4F1; Related Android Apps by Ajm Apps</h2>
+          <p data-pi18n="rel_apps_p">Generate AI images, voice-chat &amp; learn on the go with Google Play apps.</p>
+        </div>
+        <div class="rel-apps-grid">
+          <div class="rel-app-card">
+            <div class="ra-top"><div class="ra-icon"><img src="icons/ai-assistant.png" alt="AI Assistant" onerror="this.parentNode.innerHTML='&#x1F916;'" /></div><div><div class="rt-title">AI Assistant: Smart Chatbot</div><p class="rt-desc" data-pi18n="ra_ai_d">In-chat AI images in 5 ratios, PDF chat &amp; live voice calls.</p></div></div>
+            <div class="ra-btns"><a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajmappslabs.aiassistant" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a><a class="ra-det" href="apps/ai-assistant.html" data-pi18n="btn_det">Details</a></div>
+          </div>
+          <div class="rel-app-card">
+            <div class="ra-top"><div class="ra-icon"><img src="icons/kids-abc.png" alt="Kids ABC" onerror="this.parentNode.innerHTML='&#x1F4DA;'" /></div><div><div class="rt-title">Kids ABC: Urdu Qaida &amp; 123</div><p class="rt-desc" data-pi18n="ra_kids_d">3D preschool playground with AI Buddy &amp; 7 kids arcade games.</p></div></div>
+            <div class="ra-btns"><a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajm.kidsabc" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a><a class="ra-det" href="apps/kids-abc.html" data-pi18n="btn_det">Details</a></div>
+          </div>
+          <div class="rel-app-card">
+            <div class="ra-top"><div class="ra-icon"><img src="icons/plant-doctor.png" alt="Plant Doctor" onerror="this.parentNode.innerHTML='&#x1F331;'" /></div><div><div class="rt-title">AI Plant Identifier &amp; Doctor</div><p class="rt-desc" data-pi18n="ra_pl_d">Scan plants, cure leaf issues &amp; use 8 smart farming tools.</p></div></div>
+            <div class="ra-btns"><a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajm.plant.geniusai" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a><a class="ra-det" href="apps/ai-plant-identifier.html" data-pi18n="btn_det">Details</a></div>
+          </div>
+        </div>
+      </section>
     </section>
 
-    <section class="st-faq" style="padding: 34px 0 60px;">
+    <section class="st-faq" style="padding: 36px 0 60px;">
       <div class="section-head" style="text-align: center; margin-bottom: 20px;">
-        <h2>Frequently Asked Questions</h2>
-        <p>Built for YouTube 3D cartoon creators, Shorts makers, and students.</p>
+        <h2 data-pi18n="faq_h2">Frequently Asked Questions</h2>
+        <p data-pi18n="faq_p">Built for YouTube 3D cartoon creators, Shorts makers, and AI designers.</p>
       </div>
       <div class="faq-list" style="margin: 0 auto;">
-        <details class="faq">
-          <summary>Why is there a daily image limit while Prompt-Only stays unlimited?</summary>
-          <p>Free FLUX.1 image generation uses Cloudflare Workers AI&rsquo;s shared daily Neuron quota (resetting at 00:00 UTC / 5:00 AM PKT). A fair daily web cap keeps the service smooth for everyone, while <strong>Generate Pro Prompt Only</strong> works anytime.</p>
-        </details>
-        <details class="faq">
-          <summary>Can I paste the prompt into Google Flow, Veo, Gemini, or ChatGPT?</summary>
-          <p>Yes! Tap <strong>Copy</strong> on the Enhanced Master Prompt and paste it straight into your favorite AI image or video tool.</p>
-        </details>
+        <details class="faq"><summary data-pi18n="q1">Can I write my idea in Roman Urdu and get a pro English prompt?</summary><p data-pi18n="a1">Yes! DeepSeek AI understands Roman Urdu, Urdu, Hindi, and English and turns simple ideas into rich cinema-grade prompts ready for FLUX, Gemini, Veo, Flow, or ChatGPT.</p></details>
+        <details class="faq"><summary data-pi18n="q2">Can I crop my generated image to 9:16 Shorts or 16:9 YouTube?</summary><p data-pi18n="a2">Yes! Use the Crop &amp; Format dropdowns right under the generated image to download PNG, JPG, or WebP locally.</p></details>
+        <details class="faq"><summary data-pi18n="q3">Where is my prompt history stored?</summary><p data-pi18n="a3">Only inside your own phone browser&rsquo;s localStorage — nothing is stored in our public site database, and you can tap Clear anytime.</p></details>
       </div>
     </section>
   </main>
@@ -352,37 +498,75 @@
     <div class="container">
       <div class="footer-links">
         <a href="https://ajmapps.github.io/">Home</a>
-        <a href="courses.html">26+ Free Courses</a>
+        <a href="photo-editor.html">Photo Editor</a>
+        <a href="courses.html" data-i18n="nav_courses">Courses</a>
         <a href="youtube-seo-generator.html">YT SEO AI</a>
-        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="privacy-policy.html" data-i18n="nav_privacy">Privacy Policy</a>
       </div>
-      <p>&copy; 2026 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
+      <p data-i18n="foot_copy">&copy; 2026 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
     </div>
   </footer>
 
   <script>
-    // Back4App CLIENT keys ONLY (same 2 keys as email-writer.html — NEVER Master/Cloudflare/DeepSeek keys!)
+    // ⚠️ PASTE YOUR EXISTING Back4App CLIENT KEYS FROM OLD ai-image-studio.html (NEVER Master / DeepSeek / Cloudflare keys!)
     const B4A_APP_ID = "1HZA2HosILTC0m78w0giXSpFhzox63FWubYLzdf2";
     const B4A_REST_KEY = "9rTen9cgtAegTgDXzfH1sOoJkm37p2mwMRdRKV1q";
     const B4A_URL = "https://parseapi.back4app.com/functions/aiStudio";
 
-    const styleChips = document.querySelectorAll('#style-chips .st-chip');
+    const PAGE_I18N = {
+      en: { pill:'✨ DeepSeek AI + Cloudflare FLUX.1 • 12 Styles • Crop Export', h1_a:'AI', h1_b:'Image & 3D Prompt Studio', subtitle:'Type a simple idea in Roman Urdu or English — craft cinema-grade 3D Cartoon / Veo / Flow prompts, or generate real FLUX.1 AI images with PNG/JPG/WebP crop export!', l_style:'1. Pick Art / 3D Style (12 Presets):', l_mode:'2. Prompt Type:', l_mood:'3. Lighting / Mood:', l_lens:'4. Camera Shot:', l_ratio:'5. Ratio:', l_idea:'6. Your Idea (Roman Urdu / English):', m_empty:'Type idea', chk_lock:'🔒 Character Consistency Lock', chk_notext:'🚫 Clean Frame (No Text Inside)', chk_detail:'💎 Ultra Detail & Texture Boost', btn_prompt:'📝 Generate Pro Prompt Only', btn_image:'🎨 Enhance + Generate Image', btn_dl_img:'⬇️ Download Image', btn_share:'💬 Share', out_p_h3:'✨ Enhanced Master Prompt', out_n_h3:'🚫 Negative Prompt (For Video/Image Tools)', btn_copy:'Copy', btn_copy_all:'Copy Full Kit', hist_h3:'🕒 Recent Prompts (Saved Only on Your Phone)', btn_clr_h:'Clear', rel_tools_h2:'🧰 Related Free Web Tools', rel_tools_p:'Edit your AI image, remove its background, or write viral YouTube SEO tags.', rt_pe_t:'Pro Photo Editor Studio', rt_pe_d:'Add glowing YouTube text, 12 filters, crops & Neon frames.', rt_bg_t:'Free AI Background Remover', rt_bg_d:'Cut out subjects free in browser — Transparent PNG or DSLR Blur.', rt_seo_t:'AI YouTube Title, Desc & Tags', rt_seo_d:'Generate 5 viral titles, SEO descriptions & ready Studio tags.', rt_gc_t:'Luxury Greeting Card Studio', rt_gc_d:'Create New Year 2027, Jummah, Birthday, Eid & Nikah cards.', open_tool:'Open Tool →', rel_apps_h2:'📱 Related Android Apps by Ajm Apps', rel_apps_p:'Generate AI images, voice-chat & learn on the go with Google Play apps.', ra_ai_d:'In-chat AI images in 5 ratios, PDF chat & live voice calls.', ra_kids_d:'3D preschool playground with AI Buddy & 7 kids arcade games.', ra_pl_d:'Scan plants, cure leaf issues & use 8 smart farming tools.', btn_dl:'Download', btn_det:'Details', faq_h2:'Frequently Asked Questions', faq_p:'Built for YouTube 3D cartoon creators, Shorts makers, and AI designers.', q1:'Can I write my idea in Roman Urdu and get a pro English prompt?', a1:'Yes! DeepSeek AI understands Roman Urdu, Urdu, Hindi, and English and turns simple ideas into rich cinema-grade prompts ready for FLUX, Gemini, Veo, Flow, or ChatGPT.', q2:'Can I crop my generated image to 9:16 Shorts or 16:9 YouTube?', a2:'Yes! Use the Crop & Format dropdowns right under the generated image to download PNG, JPG, or WebP locally.', q3:'Where is my prompt history stored?', a3:'Only inside your own phone browser localStorage — nothing is saved on our public site database, and you can tap Clear anytime.' },
+      'ur-Latn': { pill:'✨ DeepSeek AI + Cloudflare FLUX.1 • 12 Styles • Crop Export', h1_a:'AI', h1_b:'Image & 3D Prompt Studio', subtitle:'Simple Roman Urdu ya English idea likhein — pro 3D Cartoon / Veo / Flow prompts banwayein ya asli FLUX.1 AI picture generate karke PNG/JPG/WebP mein download karein!', l_style:'1. Art / 3D Style Chunein (12 Presets):', l_mode:'2. Prompt Type:', l_mood:'3. Lighting / Mood:', l_lens:'4. Camera Shot:', l_ratio:'5. Ratio:', l_idea:'6. Apna Idea Likhein (Roman Urdu / English):', m_empty:'Idea likhein', chk_lock:'🔒 Character Consistency Lock', chk_notext:'🚫 Clean Frame (No Text Inside)', chk_detail:'💎 Ultra Detail & Texture Boost', btn_prompt:'📝 Sirf Pro Prompt Banayein', btn_image:'🎨 Enhance + Image Banayein', btn_dl_img:'⬇️ Image Download Karein', btn_share:'💬 Share', out_p_h3:'✨ Enhanced Master Prompt', out_n_h3:'🚫 Negative Prompt (Video/Image Tools Ke Liye)', btn_copy:'Copy', btn_copy_all:'Poora Kit Copy', hist_h3:'🕒 Pichle Prompts (Sirf Aapke Phone Mein Save)', btn_clr_h:'Saaf', rel_tools_h2:'🧰 Mazeed Free Tools', rel_tools_p:'Apni AI photo edit karein, background hatayein ya YouTube SEO tags banayein.', rt_pe_t:'Pro Photo Editor Studio', rt_pe_d:'Glowing YouTube text, 12 filters, crop aur Neon frames lagayein.', rt_bg_t:'Free AI Background Remover', rt_bg_d:'Free browser AI se background hatayein — Transparent PNG ya DSLR Blur.', rt_seo_t:'AI YouTube Title, Desc & Tags', rt_seo_d:'5 viral titles, SEO description aur ready Studio tags banayein.', rt_gc_t:'Luxury Greeting Card Studio', rt_gc_d:'New Year 2027, Jummah, Birthday, Eid aur Nikah cards banayein.', open_tool:'Tool Kholein →', rel_apps_h2:'📱 Ajm Apps (Play Store)', rel_apps_p:'Mobile par AI images, voice-chat aur learning apps download karein.', ra_ai_d:'Chat mein 5 ratios AI images, PDF chat aur live voice calling.', ra_kids_d:'Urdu Qaida, AI Buddy aur 7 kids games wala 3D playground.', ra_pl_d:'Paudon ke patte scan karein aur 8 smart farming tools use karein.', btn_dl:'Download', btn_det:'Details', faq_h2:'Aam Sawalat (FAQs)', faq_p:'YouTube 3D cartoon creators aur Shorts makers ke liye banaya gaya.', q1:'Kya Roman Urdu idea se pro English prompt mil jayega?', a1:'Haan! DeepSeek AI Roman Urdu, Hindi aur English samajh kar FLUX, Gemini, Veo, Flow aur ChatGPT ke liye best prompt bana deta hai.', q2:'Kya bani hui image 9:16 Shorts ya 16:9 YouTube crop ho sakti hai?', a2:'Haan! Image ke neeche Crop aur Format dropdown se PNG/JPG/WebP download kar lein.', q3:'Prompt history kahan save hoti hai?', a3:'Sirf aapke apne phone browser mein — jab chahein Clear daba kar delete kar sakte hain.' },
+      ar: { pill:'✨ DeepSeek AI + FLUX.1 • 12 نمطاً • قص وتصدير', h1_a:'استوديو', h1_b:'صور AI وبرومبت 3D', subtitle:'اكتب فكرتك البسيطة واحصل على برومبت 3D سينمائي أو ولّد صورة FLUX.1 حقيقية مع تصدير PNG/JPG/WebP!', l_style:'1. اختر النمط (12 خياراً):', l_mode:'2. نوع البرومبت:', l_mood:'3. الإضاءة:', l_lens:'4. زاوية الكاميرا:', l_ratio:'5. الأبعاد:', l_idea:'6. اكتب فكرتك:', m_empty:'اكتب فكرة', chk_lock:'🔒 ثبات الشخصية', chk_notext:'🚫 صورة نظيفة بدون نص', chk_detail:'💎 تعزيز التفاصيل', btn_prompt:'📝 توليد برومبت احترافي فقط', btn_image:'🎨 تحسين + توليد صورة', btn_dl_img:'⬇️ تحميل الصورة', btn_share:'💬 مشاركة', out_p_h3:'✨ البرومبت الاحترافي', out_n_h3:'🚫 البرومبت السلبي', btn_copy:'نسخ', btn_copy_all:'نسخ الكل', hist_h3:'🕒 آخر البرومبتات (على جهازك فقط)', btn_clr_h:'مسح', rel_tools_h2:'🧰 أدوات مجانية ذات صلة', rel_tools_p:'عدّل صورتك أو أزل الخلفية أو أنشئ وسوم يوتيوب.', rt_pe_t:'استوديو تعديل الصور', rt_pe_d:'نصوص، 12 فلتراً وإطارات نيون.', rt_bg_t:'مزيل الخلفية AI', rt_bg_d:'شفاف أو أزرق أو ضبابية DSLR.', rt_seo_t:'مولد عناوين ووصف يوتيوب AI', rt_seo_d:'5 عناوين جذابة ووسوم جاهزة.', rt_gc_t:'صانع بطاقات التهنئة', rt_gc_d:'بطاقات 2027 والعيد والزواج.', open_tool:'افتح ←', rel_apps_h2:'📱 تطبيقات Ajm Apps', rel_apps_p:'تطبيقات AI مجانية على Google Play.', ra_ai_d:'صور AI بـ 5 مقاسات ودردشة PDF وصوت.', ra_kids_d:'ملعب تعليمي 3D مع 7 ألعاب.', ra_pl_d:'تعرّف على النباتات مع 8 أدوات.', btn_dl:'تحميل', btn_det:'التفاصيل', faq_h2:'الأسئلة الشائعة', faq_p:'مصمم لصناع محتوى 3D واليوتيوب.', q1:'هل يفهم الأفكار المكتوبة بلغات متعددة؟', a1:'نعم، يحولها لبرومبت إنجليزي احترافي.', q2:'هل يمكن قص الصورة لـ 9:16 أو 16:9؟', a2:'نعم من القائمة أسفل الصورة.', q3:'أين يُحفظ السجل؟', a3:'محلياً داخل متصفحك فقط.' },
+      hi: { pill:'✨ DeepSeek AI + FLUX.1 • 12 स्टाइल्स • क्रॉप एक्सपोर्ट', h1_a:'AI', h1_b:'इमेज & 3D प्रॉम्प्ट स्टूडियो', subtitle:'सरल Roman Urdu या English आइडिया लिखें — प्रो 3D कार्टून / Veo प्रॉम्प्ट बनाएं या असली FLUX.1 AI इमेज डाउनलोड करें!', l_style:'1. स्टाइल चुनें (12 प्रीसेट):', l_mode:'2. प्रॉम्प्ट प्रकार:', l_mood:'3. लाइटिंग:', l_lens:'4. कैमरा शॉट:', l_ratio:'5. रेशियो:', l_idea:'6. अपना आइडिया लिखें:', m_empty:'आइडिया लिखें', chk_lock:'🔒 कैरेक्टर लॉक', chk_notext:'🚫 बिना टेक्स्ट क्लीन फ्रेम', chk_detail:'💎 अल्ट्रा डिटेल बूस्ट', btn_prompt:'📝 सिर्फ प्रॉम्प्ट बनाएं', btn_image:'🎨 एन्हांस + इमेज बनाएं', btn_dl_img:'⬇️ इमेज डाउनलोड', btn_share:'💬 शेयर', out_p_h3:'✨ मास्टर प्रॉम्प्ट', out_n_h3:'🚫 नेगेटिव प्रॉम्प्ट', btn_copy:'कॉपी', btn_copy_all:'सब कॉपी', hist_h3:'🕒 हाल के प्रॉम्प्ट्स (सिर्फ फोन में)', btn_clr_h:'साफ', rel_tools_h2:'🧰 अन्य फ्री टूल्स', rel_tools_p:'इमेज एडिट, बैकग्राउंड रिमूव या YouTube SEO बनाएं।', rt_pe_t:'प्रो फोटो एडिटर', rt_pe_d:'12 फिल्टर, टेक्स्ट और Neon फ्रेम्स।', rt_bg_t:'AI बैकग्राउंड रिमूवर', rt_bg_d:'फ्री PNG या DSLR ब्लर।', rt_seo_t:'YouTube SEO जनरेटर', rt_seo_d:'5 टाइटल और रेडी टैग्स।', rt_gc_t:'ग्रीटिंग कार्ड स्टूडियो', rt_gc_d:'2027, जन्मदिन और ईद कार्ड।', open_tool:'खोलें →', rel_apps_h2:'📱 Ajm Apps ऐप्स', rel_apps_p:'Google Play पर फ्री AI ऐप्स।', ra_ai_d:'5 रेशियो में AI इमेज और वॉइस कॉल।', ra_kids_d:'7 किड्स गेम्स वाला 3D ऐप।', ra_pl_d:'पौधे पहचानें और 8 टूल्स पाएं।', btn_dl:'डाउनलोड', btn_det:'विवरण', faq_h2:'अक्सर पूछे जाने वाले सवाल', faq_p:'3D कार्टून और Shorts क्रिएटर्स के लिए।', q1:'क्या Roman Urdu से इंग्लिश प्रॉम्प्ट बनेगा?', a1:'हाँ! DeepSeek AI तुरंत प्रो प्रॉम्प्ट बनाता है।', q2:'क्या 9:16 या 16:9 क्रॉप कर सकते हैं?', a2:'हाँ, इमेज के नीचे ड्रॉपडाउन से चुनें।', q3:'हिस्ट्री कहाँ सेव होती है?', a3:'सिर्फ आपके ब्राउज़र में।' },
+      es: { pill:'✨ DeepSeek AI + FLUX.1 • 12 Estilos', h1_a:'Estudio AI', h1_b:'Imágenes y Prompts 3D', subtitle:'Convierte ideas simples en prompts 3D profesionales o genera imágenes FLUX.1 con recorte PNG/JPG/WebP.', l_style:'1. Estilo (12 opciones):', l_mode:'2. Tipo:', l_mood:'3. Luz:', l_lens:'4. Cámara:', l_ratio:'5. Ratio:', l_idea:'6. Tu idea:', m_empty:'Escribe idea', chk_lock:'🔒 Consistencia', chk_notext:'🚫 Sin texto', chk_detail:'💎 Detalle Ultra', btn_prompt:'📝 Solo Prompt Pro', btn_image:'🎨 Generar Imagen AI', btn_dl_img:'⬇️ Descargar Imagen', btn_share:'💬 Compartir', out_p_h3:'✨ Prompt Maestro', out_n_h3:'🚫 Prompt Negativo', btn_copy:'Copiar', btn_copy_all:'Copiar Todo', hist_h3:'🕒 Recientes (Solo en tu móvil)', btn_clr_h:'Limpiar', rel_tools_h2:'🧰 Herramientas Relacionadas', rel_tools_p:'Edita fotos, quita fondos o crea SEO de YouTube.', rt_pe_t:'Editor Pro', rt_pe_d:'12 filtros y marcos neón.', rt_bg_t:'Quitar Fondo IA', rt_bg_d:'PNG transparente o DSLR blur.', rt_seo_t:'YouTube SEO IA', rt_seo_d:'5 títulos y etiquetas.', rt_gc_t:'Tarjetas de Saludo', rt_gc_d:'Tarjetas 2027 y fiestas.', open_tool:'Abrir →', rel_apps_h2:'📱 Apps Ajm Apps', rel_apps_p:'Apps IA en Google Play.', ra_ai_d:'Imágenes IA y voz.', ra_kids_d:'Aprendizaje 3D y 7 juegos.', ra_pl_d:'Plantas y 8 herramientas.', btn_dl:'Descargar', btn_det:'Detalles', faq_h2:'Preguntas Frecuentes', faq_p:'Para creadores 3D y Shorts.', q1:'¿Funciona con ideas simples?', a1:'Sí, genera prompts detallados en inglés.', q2:'¿Puedo recortar a 9:16 o 16:9?', a2:'Sí, bajo la imagen generada.', q3:'¿Dónde se guarda el historial?', a3:'Solo en tu navegador.' },
+      fr: { pill:'✨ DeepSeek AI + FLUX.1 • 12 Styles', h1_a:'Studio IA', h1_b:'Images & Prompts 3D', subtitle:'Transformez vos idées en prompts 3D cinéma ou générez des images FLUX.1 avec export recadré PNG/JPG/WebP.', l_style:'1. Style (12 choix) :', l_mode:'2. Type :', l_mood:'3. Lumière :', l_lens:'4. Caméra :', l_ratio:'5. Ratio :', l_idea:'6. Votre idée :', m_empty:'Écrire idée', chk_lock:'🔒 Cohérence', chk_notext:'🚫 Sans texte', chk_detail:'💎 Ultra Détail', btn_prompt:'📝 Prompt Pro Seulement', btn_image:'🎨 Générer Image IA', btn_dl_img:'⬇️ Télécharger', btn_share:'💬 Partager', out_p_h3:'✨ Prompt Maître', out_n_h3:'🚫 Prompt Négatif', btn_copy:'Copier', btn_copy_all:'Tout Copier', hist_h3:'🕒 Récents (Local seulement)', btn_clr_h:'Effacer', rel_tools_h2:'🧰 Outils Liés', rel_tools_p:'Retouche, détourage ou SEO YouTube.', rt_pe_t:'Éditeur Pro', rt_pe_d:'12 filtres & cadres néon.', rt_bg_t:'Suppresseur Fond IA', rt_bg_d:'PNG transparent ou flou DSLR.', rt_seo_t:'YouTube SEO IA', rt_seo_d:'5 titres & tags prêts.', rt_gc_t:'Cartes de Vœux', rt_gc_d:'Cartes 2027 & fêtes.', open_tool:'Ouvrir →', rel_apps_h2:'📱 Apps Ajm Apps', rel_apps_p:'Apps IA sur Google Play.', ra_ai_d:'Images IA & voix.', ra_kids_d:'Aire 3D & 7 jeux.', ra_pl_d:'Plantes & 8 outils.', btn_dl:'Télécharger', btn_det:'Détails', faq_h2:'Questions Fréquentes', faq_p:'Pour créateurs 3D et Shorts.', q1:'Comprend-il plusieurs langues ?', a1:'Oui, il crée un prompt pro en anglais.', q2:'Recadrage 9:16 ou 16:9 ?', a2:'Oui, sous l’image.', q3:'Où est l’historique ?', a3:'Localement dans votre navigateur.' },
+      tr: { pill:'✨ DeepSeek AI + FLUX.1 • 12 Stil', h1_a:'AI', h1_b:'Görsel & 3D Prompt Stüdyosu', subtitle:'Kısa fikrinizi sinematik 3D promptlara çevirin veya FLUX.1 görseller üretip PNG/JPG/WebP olarak indirin!', l_style:'1. Stil Seçin (12):', l_mode:'2. Tür:', l_mood:'3. Işık:', l_lens:'4. Kamera:', l_ratio:'5. Oran:', l_idea:'6. Fikriniz:', m_empty:'Fikir yazın', chk_lock:'🔒 Karakter Kilidi', chk_notext:'🚫 Yazısız Temiz Kare', chk_detail:'💎 Ultra Detay', btn_prompt:'📝 Sadece Prompt Üret', btn_image:'🎨 Geliştir + Görsel Üret', btn_dl_img:'⬇️ Görseli İndir', btn_share:'💬 Paylaş', out_p_h3:'✨ Gelişmiş Ana Prompt', out_n_h3:'🚫 Negatif Prompt', btn_copy:'Kopyala', btn_copy_all:'Hepsini Kopyala', hist_h3:'🕒 Son Promptlar (Yalnızca Cihazda)', btn_clr_h:'Temizle', rel_tools_h2:'🧰 İlgili Araçlar', rel_tools_p:'Görseli düzenleyin, arka plan silin veya YouTube SEO üretin.', rt_pe_t:'Pro Fotoğraf Editörü', rt_pe_d:'12 filtre ve Neon çerçeve.', rt_bg_t:'AI Arka Plan Silici', rt_bg_d:'Şeffaf PNG veya DSLR bulanık.', rt_seo_t:'YouTube SEO AI', rt_seo_d:'5 başlık ve etiket.', rt_gc_t:'Tebrik Kartı Stüdyosu', rt_gc_d:'2027, bayram ve düğün kartları.', open_tool:'Aç →', rel_apps_h2:'📱 Ajm Apps', rel_apps_p:'Google Play’de AI uygulamaları.', ra_ai_d:'AI görsel ve sesli arama.', ra_kids_d:'7 oyunlu 3D öğrenme.', ra_pl_d:'Bitki tanıma & 8 araç.', btn_dl:'İndir', btn_det:'Detay', faq_h2:'Sıkça Sorulanlar', faq_p:'3D animasyon ve Shorts üreticileri için.', q1:'Birden fazla dilde yazabilir miyim?', a1:'Evet, profesyonel İngilizce prompt üretir.', q2:'9:16 veya 16:9 kırpma var mı?', a2:'Evet, görselin altından seçin.', q3:'Geçmiş nerede tutulur?', a3:'Yalnızca tarayıcınızda.' },
+      id: { pill:'✨ DeepSeek AI + FLUX.1 • 12 Gaya', h1_a:'Studio', h1_b:'Gambar AI & Prompt 3D', subtitle:'Ubah ide sederhana jadi prompt 3D sinematik atau buat gambar FLUX.1 dengan ekspor potong PNG/JPG/WebP!', l_style:'1. Pilih Gaya (12):', l_mode:'2. Tipe:', l_mood:'3. Cahaya:', l_lens:'4. Kamera:', l_ratio:'5. Rasio:', l_idea:'6. Ide Anda:', m_empty:'Ketik ide', chk_lock:'🔒 Konsistensi Karakter', chk_notext:'🚫 Frame Bersih Tanpa Teks', chk_detail:'💎 Ultra Detail', btn_prompt:'📝 Buat Prompt Saja', btn_image:'🎨 Tingkatkan + Buat Gambar', btn_dl_img:'⬇️ Unduh Gambar', btn_share:'💬 Bagikan', out_p_h3:'✨ Prompt Utama', out_n_h3:'🚫 Prompt Negatif', btn_copy:'Salin', btn_copy_all:'Salin Semua', hist_h3:'🕒 Riwayat Prompt (Hanya di HP)', btn_clr_h:'Hapus', rel_tools_h2:'🧰 Alat Terkait', rel_tools_p:'Edit gambar AI, hapus latar, atau buat tag SEO YouTube.', rt_pe_t:'Studio Editor Foto Pro', rt_pe_d:'12 filter dan bingkai Neon.', rt_bg_t:'Penghapus Latar AI', rt_bg_d:'PNG transparan atau Blur DSLR.', rt_seo_t:'YouTube SEO AI', rt_seo_d:'5 judul & tag siap tempel.', rt_gc_t:'Kartu Ucapan Mewah', rt_gc_d:'Kartu 2027, ulang tahun & Idul Fitri.', open_tool:'Buka →', rel_apps_h2:'📱 Ajm Apps', rel_apps_p:'Aplikasi AI gratis di Google Play.', ra_ai_d:'Gambar AI & panggilan suara.', ra_kids_d:'Belajar 3D & 7 game anak.', ra_pl_d:'Tanaman & 8 alat tani.', btn_dl:'Unduh', btn_det:'Detail', faq_h2:'Pertanyaan Umum', faq_p:'Untuk kreator kartun 3D dan Shorts.', q1:'Bisa tulis ide santai?', a1:'Ya, otomatis jadi prompt Inggris profesional.', q2:'Bisa potong 9:16 atau 16:9?', a2:'Ya, di menu bawah gambar.', q3:'Riwayat disimpan di mana?', a3:'Hanya di localStorage browser Anda.' }
+    };
+
+    function applyPageLang(code) {
+      const d = PAGE_I18N[code] || PAGE_I18N.en;
+      document.querySelectorAll('[data-pi18n]').forEach((el) => {
+        const k = el.getAttribute('data-pi18n');
+        if (d[k]) el.textContent = d[k];
+      });
+    }
+    new MutationObserver(() => applyPageLang(document.documentElement.lang || 'en'))
+      .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+    applyPageLang(localStorage.getItem('ajm_lang') || 'en');
+
+    // ── STUDIO LOGIC ──
+    const styleChips = document.querySelectorAll('#style-grid .st-chip');
     const mediaSel = document.getElementById('st-media');
     const moodSel = document.getElementById('st-mood');
+    const lensSel = document.getElementById('st-lens');
     const ratioSel = document.getElementById('st-ratio');
     const ideaInput = document.getElementById('st-idea');
+    const ideaLen = document.getElementById('idea-len');
+    const meterFill = document.getElementById('meter-fill');
+    const meterTxt = document.getElementById('meter-txt');
+    const chkLock = document.getElementById('chk-lock');
+    const chkNotext = document.getElementById('chk-notext');
+    const chkDetail = document.getElementById('chk-detail');
     const btnPrompt = document.getElementById('btn-prompt');
     const btnImage = document.getElementById('btn-image');
     const alertBox = document.getElementById('st-alert');
     const resultsBox = document.getElementById('st-results');
     const imgWrap = document.getElementById('st-img-wrap');
     const imgEl = document.getElementById('st-img');
-    const dlLink = document.getElementById('st-dl');
-    const quotaEl = document.getElementById('st-quota');
+    const expCrop = document.getElementById('exp-crop');
+    const expFmt = document.getElementById('exp-fmt');
+    const btnDlImg = document.getElementById('btn-dl-img');
+    const btnShareImg = document.getElementById('btn-share-img');
     const outPrompt = document.getElementById('st-out-prompt');
     const outNeg = document.getElementById('st-out-neg');
+    const histBox = document.getElementById('hist-box');
+    const histList = document.getElementById('hist-list');
+    const btnClearHist = document.getElementById('btn-clear-hist');
 
     let selectedStyle = '3D Pixar / Disney Animated Style';
+    let lastImageDataUrl = '';
+    const HIST_KEY = 'ajm_studio_hist';
 
     function showAlert(msg, isInfo = false) {
       alertBox.textContent = msg;
@@ -393,45 +577,85 @@
     async function copyText(text, btn) {
       try {
         await navigator.clipboard.writeText(text);
-        const old = btn.textContent;
-        btn.textContent = 'Copied!';
-        setTimeout(() => { btn.textContent = old; }, 1400);
-      } catch {
-        showAlert('Copy failed — please copy manually.', true);
-      }
+        const old = btn.textContent; btn.textContent = '✅';
+        setTimeout(() => { btn.textContent = old; }, 1300);
+      } catch { showAlert('Copy failed — please select and copy manually.', true); }
     }
 
-    styleChips.forEach((c) => {
-      c.addEventListener('click', () => {
-        styleChips.forEach((x) => x.classList.remove('active'));
-        c.classList.add('active');
-        selectedStyle = c.dataset.style;
-      });
-    });
+    function updateMeter() {
+      const s = ideaInput.value.trim();
+      ideaLen.textContent = `${ideaInput.value.length} / 340`;
+      const words = s ? s.split(/\s+/).length : 0;
+      if (!words) {
+        meterFill.style.width = '0%'; meterTxt.textContent = 'Type idea';
+      } else if (words < 5) {
+        meterFill.style.width = '32%'; meterFill.style.background = '#f59e0b'; meterTxt.textContent = 'Basic';
+      } else if (words < 11) {
+        meterFill.style.width = '68%'; meterFill.style.background = '#38bdf8'; meterTxt.textContent = 'Good';
+      } else {
+        meterFill.style.width = '100%'; meterFill.style.background = '#2ecc71'; meterTxt.textContent = 'Pro Idea ★';
+      }
+    }
+    ideaInput.addEventListener('input', updateMeter);
 
-    document.querySelectorAll('.st-sample').forEach((b) => {
-      b.addEventListener('click', () => {
-        ideaInput.value = b.dataset.s;
-        alertBox.style.display = 'none';
+    styleChips.forEach((c) => c.addEventListener('click', () => {
+      styleChips.forEach((x) => x.classList.remove('active'));
+      c.classList.add('active'); selectedStyle = c.dataset.style;
+    }));
+    document.querySelectorAll('.st-sample').forEach((b) => b.addEventListener('click', () => {
+      ideaInput.value = b.dataset.s; updateMeter(); alertBox.style.display = 'none';
+    }));
+
+    // Private Local Prompt History
+    function loadHist() {
+      try { return JSON.parse(localStorage.getItem(HIST_KEY) || '[]'); } catch { return []; }
+    }
+    function saveHist(promptText, styleName) {
+      try {
+        const list = loadHist().filter((x) => x.p !== promptText);
+        list.unshift({ p: promptText, s: styleName });
+        localStorage.setItem(HIST_KEY, JSON.stringify(list.slice(0, 8)));
+        renderHist();
+      } catch {}
+    }
+    function renderHist() {
+      const list = loadHist();
+      if (!list.length) { histBox.style.display = 'none'; return; }
+      histBox.style.display = 'block';
+      histList.innerHTML = '';
+      list.forEach((it) => {
+        const row = document.createElement('div'); row.className = 'hist-item';
+        const txt = document.createElement('div'); txt.className = 'hist-txt'; txt.textContent = it.p;
+        const cp = document.createElement('button'); cp.type = 'button'; cp.className = 'st-copy'; cp.textContent = 'Copy';
+        cp.onclick = () => copyText(it.p, cp);
+        row.appendChild(txt); row.appendChild(cp); histList.appendChild(row);
       });
-    });
+    }
+    btnClearHist.onclick = () => { try { localStorage.removeItem(HIST_KEY); } catch {} renderHist(); };
+    renderHist();
+
+    function buildSmartIdea(baseIdea) {
+      const extras = [];
+      if (lensSel.value) extras.push(lensSel.value);
+      if (chkLock.checked) extras.push('keep consistent character face, clothing, and colors');
+      if (chkNotext.checked) extras.push('no text, no words, no letters, clean composition');
+      if (chkDetail.checked) extras.push('ultra detailed textures, sharp focus, rich volumetric lighting');
+      const full = extras.length ? `${baseIdea}. Details: ${extras.join(', ')}.` : baseIdea;
+      return full.slice(0, 400);
+    }
 
     async function runStudio(mode) {
       alertBox.style.display = 'none';
-      const idea = ideaInput.value.trim();
-      if (idea.length < 4) {
-        showAlert('Pehle apna short idea likhein (kam az kam 4 haroof).');
-        return;
-      }
+      const raw = ideaInput.value.trim();
+      if (raw.length < 4) { showAlert('Pehle apna short idea likhein (kam az kam 4 haroof).'); return; }
       if (!B4A_APP_ID || !B4A_REST_KEY) {
-        showAlert('Setup Pending: ai-image-studio.html ke <script> mein Back4App Application ID & REST API Key paste karein.', true);
+        showAlert('Setup Pending: ai-image-studio.html ke <script> mein apni Back4App Application ID & REST API Key paste karein.', true);
         return;
       }
 
-      btnPrompt.disabled = true;
-      btnImage.disabled = true;
+      btnPrompt.disabled = true; btnImage.disabled = true;
       const activeBtn = mode === 'image' ? btnImage : btnPrompt;
-      const origText = activeBtn.textContent;
+      const origTxt = activeBtn.textContent;
       activeBtn.textContent = mode === 'image' ? 'Creating Image...' : 'Writing Prompt...';
 
       try {
@@ -444,7 +668,7 @@
           },
           body: JSON.stringify({
             mode,
-            idea,
+            idea: buildSmartIdea(raw),
             style: selectedStyle,
             mediaType: mediaSel.value,
             mood: moodSel.value,
@@ -455,38 +679,88 @@
 
         const data = await res.json();
         const r = data.result;
-        if (!res.ok || !r) {
-          throw new Error(data.error || 'Server error. Please retry.');
-        }
+        if (!res.ok || !r) throw new Error(data.error || 'Server error. Please retry.');
 
-        outPrompt.textContent = r.prompt || idea;
-        outNeg.textContent = r.negativePrompt || '';
+        const negText = chkNotext.checked
+          ? `${r.negativePrompt || 'blurry, low quality, watermark'}, text, letters, logo, caption`
+          : (r.negativePrompt || 'blurry, deformed hands, extra limbs, low quality, text, watermark');
+
+        outPrompt.textContent = r.prompt || raw;
+        outNeg.textContent = negText;
         resultsBox.style.display = 'block';
+        saveHist(outPrompt.textContent, selectedStyle);
 
         if (r.image) {
+          lastImageDataUrl = r.image;
           imgEl.src = r.image;
-          dlLink.href = r.image;
-          quotaEl.textContent = '';
           imgWrap.style.display = 'block';
         } else {
+          lastImageDataUrl = '';
           imgWrap.style.display = 'none';
-          if (r.quotaReached) showAlert(r.error, true);
+          if (r.quotaReached) showAlert('Daily free image limit reached — your Pro Prompt is ready above! Copy it into Gemini, Flow, or ChatGPT.', true);
         }
 
         resultsBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       } catch (err) {
         showAlert('Error: ' + (err.message || 'Connection failed.'));
       } finally {
-        btnPrompt.disabled = false;
-        btnImage.disabled = false;
-        activeBtn.textContent = origText;
+        btnPrompt.disabled = false; btnImage.disabled = false;
+        activeBtn.textContent = origTxt;
       }
     }
 
-    btnPrompt.addEventListener('click', () => runStudio('prompt'));
-    btnImage.addEventListener('click', () => runStudio('image'));
-    document.getElementById('copy-prompt').addEventListener('click', (e) => copyText(outPrompt.textContent, e.target));
-    document.getElementById('copy-neg').addEventListener('click', (e) => copyText(outNeg.textContent, e.target));
+    // Local Crop + Format Conversion Export (0 extra API cost!)
+    function buildExportBlob(cb) {
+      if (!lastImageDataUrl) return;
+      const im = new Image();
+      im.onload = () => {
+        const sw = im.naturalWidth, sh = im.naturalHeight;
+        let sx = 0, sy = 0, cw = sw, ch = sh;
+        const crop = expCrop.value;
+        if (crop === '9:16') {
+          cw = Math.round(sh * (9 / 16)); sx = Math.round((sw - cw) / 2);
+        } else if (crop === '16:9') {
+          ch = Math.round(sw * (9 / 16)); sy = Math.round((sh - ch) / 2);
+        }
+        const c = document.createElement('canvas');
+        c.width = cw; c.height = ch;
+        c.getContext('2d').drawImage(im, sx, sy, cw, ch, 0, 0, cw, ch);
+        c.toBlob((blob) => cb(blob), expFmt.value, 0.94);
+      };
+      im.src = lastImageDataUrl;
+    }
+
+    btnDlImg.onclick = () => buildExportBlob((blob) => {
+      if (!blob) return;
+      const ext = expFmt.value === 'image/jpeg' ? 'jpg' : expFmt.value === 'image/webp' ? 'webp' : 'png';
+      const u = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = u; a.download = `ajm-ai-studio.${ext}`; a.click();
+      setTimeout(() => URL.revokeObjectURL(u), 1000);
+    });
+
+    btnShareImg.onclick = () => buildExportBlob(async (blob) => {
+      if (!blob) return;
+      const ext = expFmt.value === 'image/jpeg' ? 'jpg' : expFmt.value === 'image/webp' ? 'webp' : 'png';
+      if (navigator.share) {
+        try {
+          const f = new File([blob], `ajm-ai-studio.${ext}`, { type: expFmt.value });
+          if (navigator.canShare && navigator.canShare({ files: [f] })) {
+            await navigator.share({ title: 'Created with Ajm Apps AI Studio', files: [f] });
+            return;
+          }
+        } catch (_) {}
+      }
+      btnDlImg.click();
+    });
+
+    btnPrompt.onclick = () => runStudio('prompt');
+    btnImage.onclick = () => runStudio('image');
+    document.getElementById('copy-prompt').onclick = (e) => copyText(outPrompt.textContent, e.target);
+    document.getElementById('copy-neg').onclick = (e) => copyText(outNeg.textContent, e.target);
+    document.getElementById('copy-full').onclick = (e) => copyText(`MASTER PROMPT:\n${outPrompt.textContent}\n\nNEGATIVE PROMPT:\n${outNeg.textContent}`, e.target);
   </script>
+
+  <script src="lang.js"></script>
 </body>
 </html>
