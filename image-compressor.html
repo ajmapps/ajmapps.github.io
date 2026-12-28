@@ -4,440 +4,226 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Smart Image Compressor — 20KB, 50KB, 100KB JPG/WebP + Batch &amp; Camera | Ajm Apps</title>
-  <meta name="description" content="Compress single or multiple photos to exact 20KB, 30KB, 50KB, or 100KB JPG/WebP free online. Direct camera scan, rotate, B&amp;W CNIC/document boost, Before/After preview, passport resize &amp; 8 languages incl. Roman Urdu. 100% private." />
-  <meta name="keywords" content="compress image to 20kb online, reduce photo size 50kb fpsc ppsc nts, mdcat photo compressor, batch image compressor free, jpg to webp compressor mobile, cnic photo size reducer bw scan, passport 413x531 resize, ajm apps" />
+  <meta name="description" content="Compress single or multiple photos to exact 20KB, 30KB, 50KB, or 100KB JPG/WebP free online. Direct camera scan, rotate, B&amp;W CNIC/document boost, Before/After preview &amp; 8 live languages incl. Roman Urdu." />
+  <meta name="keywords" content="compress image to 20kb online, reduce photo size 50kb fpsc ppsc nts, mdcat photo compressor, batch image compressor free, cnic photo size reducer bw scan, ajm apps" />
   <meta name="author" content="Ajm Apps &amp; Tech With Waqar" />
   <link rel="canonical" href="https://ajmapps.github.io/image-compressor.html" />
 
   <link rel="icon" type="image/png" href="icons/logo.png" />
   <link rel="apple-touch-icon" href="icons/logo.png" />
 
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Smart Image Compressor Studio — 20KB / 50KB / Batch JPG &amp; WebP" />
-  <meta property="og:description" content="Camera scan, batch compression, B&amp;W document boost, rotate, Before/After compare &amp; 8 live languages — 100% private &amp; free!" />
-  <meta property="og:url" content="https://ajmapps.github.io/image-compressor.html" />
-  <meta property="og:image" content="https://ajmapps.github.io/icons/logo.png" />
-
-  <!-- Instant Theme Follow Script -->
   <script>
     const initTheme = localStorage.getItem('ajm_theme');
-    if (initTheme === 'light') {
-      document.documentElement.setAttribute('data-theme', 'light');
-    } else if (initTheme === 'dark') {
-      document.documentElement.setAttribute('data-theme', 'dark');
-    }
+    if (initTheme === 'light') document.documentElement.setAttribute('data-theme', 'light');
+    else if (initTheme === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
   </script>
 
   <link rel="stylesheet" href="style.css" />
 
-  <!-- Self-Contained Stylish High-Contrast Dark & Light Tokens -->
   <style>
     :root {
-      --ic-card: #0c1d15;
-      --ic-soft: #132a20;
-      --ic-border: rgba(255, 255, 255, 0.14);
-      --ic-heading: #f8fafc;
-      --ic-text: #dce8e2;
-      --ic-muted: #a6bfb3;
-      --ic-input-bg: #08130e;
-      --ic-input-text: #f8fafc;
-      --ic-chip-bg: #162e23;
-      --ic-chip-text: #e2f1ea;
-      --ic-accent: #2ecc71;
-      --ic-accent-text: #04140b;
-      --ic-badge-bg: rgba(46, 204, 113, 0.18);
-      --ic-badge-text: #86efac;
-      --ic-drop-bg: rgba(46, 204, 113, 0.06);
-      --ic-drop-border: rgba(46, 204, 113, 0.45);
-      --ic-info-bg: rgba(56, 189, 248, 0.14);
-      --ic-info-text: #7dd3fc;
-      --ic-warn-bg: rgba(244, 180, 0, 0.16);
-      --ic-warn-text: #fde047;
-      --ic-orb: rgba(46, 204, 113, 0.18);
-      --ic-shadow: 0 18px 44px rgba(0, 0, 0, 0.34);
+      --ic-card: #0c1d15; --ic-soft: #132a20; --ic-border: rgba(255,255,255,0.14);
+      --ic-heading: #f8fafc; --ic-text: #dce8e2; --ic-muted: #a6bfb3;
+      --ic-input-bg: #08130e; --ic-input-text: #f8fafc;
+      --ic-chip-bg: #162e23; --ic-chip-text: #e2f1ea;
+      --ic-accent: #2ecc71; --ic-accent-text: #04140b;
+      --ic-badge-bg: rgba(46,204,113,0.18); --ic-badge-text: #86efac;
+      --ic-drop-bg: rgba(46,204,113,0.06); --ic-drop-border: rgba(46,204,113,0.45);
+      --ic-info-bg: rgba(56,189,248,0.14); --ic-info-text: #7dd3fc;
+      --ic-warn-bg: rgba(244,180,0,0.16); --ic-warn-text: #fde047;
+      --ic-orb: rgba(46,204,113,0.18); --ic-shadow: 0 18px 44px rgba(0,0,0,0.34);
     }
     @media (prefers-color-scheme: light) {
       :root:not([data-theme="dark"]) {
-        --ic-card: #ffffff;
-        --ic-soft: #f1f5f9;
-        --ic-border: #cbd5e1;
-        --ic-heading: #0f172a;
-        --ic-text: #1e293b;
-        --ic-muted: #475569;
-        --ic-input-bg: #f8fafc;
-        --ic-input-text: #0f172a;
-        --ic-chip-bg: #f1f5f9;
-        --ic-chip-text: #0f172a;
-        --ic-accent: #15803d;
-        --ic-accent-text: #ffffff;
-        --ic-badge-bg: #dcfce7;
-        --ic-badge-text: #166534;
-        --ic-drop-bg: #f0fdf4;
-        --ic-drop-border: #4ade80;
-        --ic-info-bg: #e0f2fe;
-        --ic-info-text: #075985;
-        --ic-warn-bg: #fef3c7;
-        --ic-warn-text: #92400e;
-        --ic-orb: rgba(22, 163, 74, 0.11);
-        --ic-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+        --ic-card: #ffffff; --ic-soft: #f1f5f9; --ic-border: #cbd5e1;
+        --ic-heading: #0f172a; --ic-text: #1e293b; --ic-muted: #475569;
+        --ic-input-bg: #f8fafc; --ic-input-text: #0f172a;
+        --ic-chip-bg: #f1f5f9; --ic-chip-text: #0f172a;
+        --ic-accent: #15803d; --ic-accent-text: #ffffff;
+        --ic-badge-bg: #dcfce7; --ic-badge-text: #166534;
+        --ic-drop-bg: #f0fdf4; --ic-drop-border: #4ade80;
+        --ic-info-bg: #e0f2fe; --ic-info-text: #075985;
+        --ic-warn-bg: #fef3c7; --ic-warn-text: #92400e;
+        --ic-orb: rgba(22,163,74,0.11); --ic-shadow: 0 12px 32px rgba(15,23,42,0.08);
       }
     }
     :root[data-theme="light"] {
-      --ic-card: #ffffff;
-      --ic-soft: #f1f5f9;
-      --ic-border: #cbd5e1;
-      --ic-heading: #0f172a;
-      --ic-text: #1e293b;
-      --ic-muted: #475569;
-      --ic-input-bg: #f8fafc;
-      --ic-input-text: #0f172a;
-      --ic-chip-bg: #f1f5f9;
-      --ic-chip-text: #0f172a;
-      --ic-accent: #15803d;
-      --ic-accent-text: #ffffff;
-      --ic-badge-bg: #dcfce7;
-      --ic-badge-text: #166534;
-      --ic-drop-bg: #f0fdf4;
-      --ic-drop-border: #4ade80;
-      --ic-info-bg: #e0f2fe;
-      --ic-info-text: #075985;
-      --ic-warn-bg: #fef3c7;
-      --ic-warn-text: #92400e;
-      --ic-orb: rgba(22, 163, 74, 0.11);
-      --ic-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      --ic-card: #ffffff; --ic-soft: #f1f5f9; --ic-border: #cbd5e1;
+      --ic-heading: #0f172a; --ic-text: #1e293b; --ic-muted: #475569;
+      --ic-input-bg: #f8fafc; --ic-input-text: #0f172a;
+      --ic-chip-bg: #f1f5f9; --ic-chip-text: #0f172a;
+      --ic-accent: #15803d; --ic-accent-text: #ffffff;
+      --ic-badge-bg: #dcfce7; --ic-badge-text: #166534;
+      --ic-drop-bg: #f0fdf4; --ic-drop-border: #4ade80;
+      --ic-info-bg: #e0f2fe; --ic-info-text: #075985;
+      --ic-warn-bg: #fef3c7; --ic-warn-text: #92400e;
+      --ic-orb: rgba(22,163,74,0.11); --ic-shadow: 0 12px 32px rgba(15,23,42,0.08);
+    }
+
+    /* Native accessible offscreen file input (NEVER use display:none on Android Chrome!) */
+    .sr-file {
+      position: fixed; left: -9999px; top: -9999px;
+      width: 1px; height: 1px; opacity: 0; pointer-events: none;
     }
 
     .brand-mark { overflow: hidden; padding: 0; }
     .brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
 
-    /* Sliding neon laser line under sticky header */
     header { position: sticky; top: 0; z-index: 100; }
     header::after {
-      content: "";
-      display: block;
-      height: 2.5px;
-      width: 100%;
+      content: ""; display: block; height: 2.5px; width: 100%;
       background: linear-gradient(90deg, transparent, #2ecc71, #facc15, #38bdf8, #2ecc71, transparent);
-      background-size: 220% 100%;
-      animation: laserSlide 3.8s linear infinite;
+      background-size: 220% 100%; animation: laserSlide 3.8s linear infinite;
     }
-    @keyframes laserSlide {
-      0% { background-position: -120% 0; }
-      100% { background-position: 120% 0; }
-    }
+    @keyframes laserSlide { 0% { background-position: -120% 0; } 100% { background-position: 120% 0; } }
 
-    .ic-hero {
-      position: relative;
-      overflow: hidden;
-      padding: 34px 0 24px;
-      text-align: center;
-    }
+    .ic-hero { position: relative; overflow: hidden; padding: 34px 0 24px; text-align: center; }
     .ic-hero::before {
-      content: "";
-      position: absolute;
-      top: -80px;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 460px;
-      height: 260px;
-      background: radial-gradient(circle, var(--ic-orb), transparent 70%);
-      pointer-events: none;
-      z-index: 0;
+      content: ""; position: absolute; top: -80px; left: 50%; transform: translateX(-50%);
+      width: 460px; height: 260px; background: radial-gradient(circle, var(--ic-orb), transparent 70%);
+      pointer-events: none; z-index: 0;
     }
     .ic-hero > * { position: relative; z-index: 1; }
-
-    .grad-text {
-      background-size: 240% auto !important;
-      animation: shimmerTxt 4.2s ease-in-out infinite;
-    }
-    @keyframes shimmerTxt {
-      0%, 100% { background-position: 0% center; }
-      50% { background-position: 100% center; }
-    }
+    .grad-text { background-size: 240% auto !important; animation: shimmerTxt 4.2s ease-in-out infinite; }
+    @keyframes shimmerTxt { 0%, 100% { background-position: 0% center; } 50% { background-position: 100% center; } }
 
     .ic-hero h1 { font-size: clamp(1.7rem, 4.2vw, 2.55rem); margin: 10px 0 10px; line-height: 1.2; color: var(--ic-heading); }
     .ic-hero > p { color: var(--ic-muted); max-width: 680px; margin: 0 auto 14px; font-size: 0.96rem; }
-
     .ic-pill {
-      display: inline-flex; align-items: center; gap: 6px;
-      padding: 6px 14px; border-radius: 999px;
-      background: var(--ic-badge-bg); color: var(--ic-badge-text);
-      border: 1px solid var(--ic-border);
+      display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 999px;
+      background: var(--ic-badge-bg); color: var(--ic-badge-text); border: 1px solid var(--ic-border);
       font-size: 0.8rem; font-weight: 700;
     }
-
-    .portal-strip {
-      display: flex; flex-wrap: wrap; justify-content: center; gap: 6px;
-      margin-bottom: 22px;
-    }
+    .portal-strip { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-bottom: 22px; }
     .portal-tag {
-      padding: 4px 10px; border-radius: 999px;
-      background: var(--ic-soft); border: 1px solid var(--ic-border);
-      color: var(--ic-muted); font-size: 0.75rem; font-weight: 700;
+      padding: 4px 10px; border-radius: 999px; background: var(--ic-soft);
+      border: 1px solid var(--ic-border); color: var(--ic-muted); font-size: 0.75rem; font-weight: 700;
     }
 
     .ic-box {
-      max-width: 900px;
-      margin: 0 auto;
-      background: var(--ic-card);
-      border: 1px solid var(--ic-border);
-      border-radius: 24px;
-      padding: 24px 20px;
-      box-shadow: var(--ic-shadow);
-      text-align: start;
+      max-width: 900px; margin: 0 auto; background: var(--ic-card);
+      border: 1px solid var(--ic-border); border-radius: 24px;
+      padding: 24px 20px; box-shadow: var(--ic-shadow); text-align: start;
     }
-
-    .step-title {
-      display: flex; align-items: center; gap: 8px;
-      font-size: 0.94rem; font-weight: 800; color: var(--ic-heading);
-      margin: 18px 0 9px;
-    }
+    .step-title { display: flex; align-items: center; gap: 8px; font-size: 0.94rem; font-weight: 800; color: var(--ic-heading); margin: 18px 0 9px; }
     .step-title:first-child { margin-top: 0; }
     .step-num {
-      width: 25px; height: 25px; border-radius: 50%;
-      background: var(--ic-accent); color: var(--ic-accent-text);
-      display: grid; place-items: center; font-size: 0.79rem; font-weight: 900;
-      flex-shrink: 0;
+      width: 25px; height: 25px; border-radius: 50%; background: var(--ic-accent); color: var(--ic-accent-text);
+      display: grid; place-items: center; font-size: 0.79rem; font-weight: 900; flex-shrink: 0;
     }
 
     .source-box {
-      border: 2px dashed var(--ic-drop-border);
-      background: var(--ic-drop-bg);
-      border-radius: 18px;
-      padding: 16px;
-      text-align: center;
-      transition: transform 0.15s ease;
+      border: 2px dashed var(--ic-drop-border); background: var(--ic-drop-bg);
+      border-radius: 18px; padding: 16px; text-align: center;
     }
-    .source-box.dragover { transform: scale(1.01); }
     .source-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     .src-btn {
       display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px;
       padding: 14px 10px; border-radius: 14px; border: none;
-      font-size: 0.88rem; font-weight: 800; cursor: pointer;
-      transition: transform 0.15s ease;
+      font-size: 0.88rem; font-weight: 800; cursor: pointer; user-select: none;
     }
-    .src-btn:hover { transform: translateY(-2px); }
     .src-btn .ico { font-size: 1.5rem; line-height: 1; }
-    .src-cam { background: linear-gradient(135deg, #0ea5e9, #2563eb); color: #ffffff; box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25); }
-    .src-gal { background: linear-gradient(135deg, #22c55e, #0d9488); color: #04140b; box-shadow: 0 8px 20px rgba(34, 197, 94, 0.22); }
+    .src-cam { background: linear-gradient(135deg, #0ea5e9, #2563eb); color: #ffffff; box-shadow: 0 8px 20px rgba(37,99,235,0.25); }
+    .src-gal { background: linear-gradient(135deg, #22c55e, #0d9488); color: #04140b; box-shadow: 0 8px 20px rgba(34,197,94,0.22); }
     .src-note { font-size: 0.78rem; color: var(--ic-muted); margin-top: 10px; }
 
     .mode-switch {
       display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
-      background: var(--ic-soft); padding: 5px; border-radius: 14px;
-      border: 1px solid var(--ic-border);
+      background: var(--ic-soft); padding: 5px; border-radius: 14px; border: 1px solid var(--ic-border);
     }
-    .mode-tab {
-      padding: 9px 10px; border-radius: 10px; border: none;
-      background: transparent; color: var(--ic-muted);
-      font-size: 0.84rem; font-weight: 800; cursor: pointer;
-    }
+    .mode-tab { padding: 9px 10px; border-radius: 10px; border: none; background: transparent; color: var(--ic-muted); font-size: 0.84rem; font-weight: 800; cursor: pointer; }
     .mode-tab.active { background: var(--ic-accent); color: var(--ic-accent-text); }
 
     .preset-row { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; align-items: center; }
     .p-chip {
-      padding: 7px 13px; border-radius: 999px;
-      border: 1px solid var(--ic-border);
-      background: var(--ic-chip-bg); color: var(--ic-chip-text);
-      font-size: 0.82rem; font-weight: 700; cursor: pointer;
+      padding: 7px 13px; border-radius: 999px; border: 1px solid var(--ic-border);
+      background: var(--ic-chip-bg); color: var(--ic-chip-text); font-size: 0.82rem; font-weight: 700; cursor: pointer;
     }
     .p-chip.active { background: var(--ic-accent); color: var(--ic-accent-text); border-color: var(--ic-accent); }
 
     .ic-row-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 10px; }
-    .ic-label {
-      display: flex; justify-content: space-between; align-items: center;
-      font-size: 0.81rem; font-weight: 700; color: var(--ic-heading); margin-bottom: 5px;
-    }
+    .ic-label { display: flex; justify-content: space-between; align-items: center; font-size: 0.81rem; font-weight: 700; color: var(--ic-heading); margin-bottom: 5px; }
     .ic-label span { color: var(--ic-muted); font-size: 0.76rem; }
     .ic-input, .ic-select {
-      width: 100%; padding: 10px 12px; border-radius: 12px;
-      border: 1px solid var(--ic-border);
-      background: var(--ic-input-bg); color: var(--ic-input-text);
-      font-size: 0.9rem; outline: none;
+      width: 100%; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--ic-border);
+      background: var(--ic-input-bg); color: var(--ic-input-text); font-size: 0.9rem; outline: none;
     }
     .ic-range { width: 100%; accent-color: var(--ic-accent); cursor: pointer; }
 
     .toggles-box {
       display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px;
-      margin-top: 12px; padding: 12px; border-radius: 14px;
-      background: var(--ic-soft); border: 1px solid var(--ic-border);
+      margin-top: 12px; padding: 12px; border-radius: 14px; background: var(--ic-soft); border: 1px solid var(--ic-border);
     }
-    .ic-check {
-      display: flex; align-items: center; gap: 7px;
-      font-size: 0.8rem; font-weight: 600; color: var(--ic-text); cursor: pointer;
-    }
+    .ic-check { display: flex; align-items: center; gap: 7px; font-size: 0.8rem; font-weight: 600; color: var(--ic-text); cursor: pointer; }
     .ic-check input { accent-color: #22c55e; width: 15px; height: 15px; }
 
     .rot-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px; }
     .ic-btn-sec {
-      padding: 10px 12px; border-radius: 12px;
-      border: 1px solid var(--ic-border);
-      background: var(--ic-soft); color: var(--ic-heading);
-      font-size: 0.82rem; font-weight: 700; cursor: pointer;
-      text-decoration: none; text-align: center;
+      padding: 10px 12px; border-radius: 12px; border: 1px solid var(--ic-border);
+      background: var(--ic-soft); color: var(--ic-heading); font-size: 0.82rem; font-weight: 700;
+      cursor: pointer; text-decoration: none; text-align: center;
       display: inline-flex; justify-content: center; align-items: center; gap: 5px;
     }
-    .ic-btn-sec:hover { border-color: var(--ic-accent); }
-
     .ic-btn-main {
-      position: relative;
-      overflow: hidden;
-      width: 100%; margin-top: 14px; padding: 14px 20px;
-      border-radius: 14px; border: none;
-      background: linear-gradient(135deg, #2ecc71, #16a34a);
+      position: relative; overflow: hidden; width: 100%; margin-top: 14px; padding: 14px 20px;
+      border-radius: 14px; border: none; background: linear-gradient(135deg, #2ecc71, #16a34a);
       color: #04140b; font-size: 0.97rem; font-weight: 800; cursor: pointer;
-      box-shadow: 0 8px 22px rgba(46, 204, 113, 0.28);
-    }
-    .ic-btn-main::after {
-      content: ""; position: absolute; top: 0; left: -80%; width: 46%; height: 100%;
-      background: linear-gradient(120deg, transparent, rgba(255,255,255,0.45), transparent);
-      transform: skewX(-20deg);
-      animation: btnShine 4.2s ease-in-out infinite;
-    }
-    @keyframes btnShine {
-      0% { left: -80%; }
-      35%, 100% { left: 155%; }
     }
     .ic-btn-main:disabled { opacity: 0.55; cursor: not-allowed; }
-
     .ic-status {
       display: none; margin-top: 14px; padding: 11px 14px; border-radius: 12px;
-      background: var(--ic-info-bg); color: var(--ic-info-text);
-      font-size: 0.86rem; font-weight: 700;
+      background: var(--ic-info-bg); color: var(--ic-info-text); font-size: 0.86rem; font-weight: 700;
     }
     .ic-status.warn { background: var(--ic-warn-bg); color: var(--ic-warn-text); }
 
-    /* Results */
-    .ic-results {
-      display: none; margin-top: 22px; padding-top: 18px;
-      border-top: 1px solid var(--ic-border);
-    }
+    .ic-results { display: none; margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--ic-border); }
     .batch-bar {
-      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
-      gap: 10px; padding: 12px 14px; border-radius: 14px;
-      background: var(--ic-soft); border: 1px solid var(--ic-border);
-      margin-bottom: 14px;
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
+      padding: 12px 14px; border-radius: 14px; background: var(--ic-soft); border: 1px solid var(--ic-border); margin-bottom: 14px;
     }
     .batch-bar strong { color: var(--ic-heading); font-size: 0.92rem; }
-    .save-pill {
-      display: inline-block; padding: 4px 10px; border-radius: 999px;
-      background: var(--ic-badge-bg); color: var(--ic-badge-text);
-      font-size: 0.78rem; font-weight: 800;
-    }
-
-    .res-card {
-      background: var(--ic-soft); border: 1px solid var(--ic-border);
-      border-radius: 18px; padding: 14px; margin-bottom: 12px;
-    }
+    .save-pill { display: inline-block; padding: 4px 10px; border-radius: 999px; background: var(--ic-badge-bg); color: var(--ic-badge-text); font-size: 0.78rem; font-weight: 800; }
+    .res-card { background: var(--ic-soft); border: 1px solid var(--ic-border); border-radius: 18px; padding: 14px; margin-bottom: 12px; }
     .res-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
     .res-name { font-size: 0.88rem; font-weight: 800; color: var(--ic-heading); word-break: break-all; }
     .res-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 12px; }
-    .r-stat {
-      background: var(--ic-card); border: 1px solid var(--ic-border);
-      border-radius: 11px; padding: 8px; text-align: center;
-    }
+    .r-stat { background: var(--ic-card); border: 1px solid var(--ic-border); border-radius: 11px; padding: 8px; text-align: center; }
     .r-stat small { display: block; font-size: 0.72rem; color: var(--ic-muted); }
     .r-stat strong { font-size: 0.92rem; color: var(--ic-heading); }
     .r-stat.good strong { color: var(--ic-accent); }
-
     .cmp-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
-    .cmp-box {
-      background: var(--ic-card); border: 1px solid var(--ic-border);
-      border-radius: 12px; padding: 8px; text-align: center;
-    }
+    .cmp-box { background: var(--ic-card); border: 1px solid var(--ic-border); border-radius: 12px; padding: 8px; text-align: center; }
     .cmp-box span { display: block; font-size: 0.72rem; font-weight: 700; color: var(--ic-muted); margin-bottom: 6px; }
     .cmp-box img { max-width: 100%; max-height: 200px; border-radius: 8px; display: inline-block; }
-
     .res-actions { display: flex; flex-wrap: wrap; gap: 8px; }
-    .res-dl {
-      flex: 1; min-width: 160px; padding: 10px 14px; border-radius: 11px;
-      background: var(--ic-accent); color: var(--ic-accent-text);
-      font-size: 0.85rem; font-weight: 800; text-decoration: none; text-align: center;
-    }
+    .res-dl { flex: 1; min-width: 160px; padding: 10px 14px; border-radius: 11px; background: var(--ic-accent); color: var(--ic-accent-text); font-size: 0.85rem; font-weight: 800; text-decoration: none; text-align: center; }
 
-    /* Related Tools & Related Apps Showcases */
-    .rel-section {
-      max-width: 900px;
-      margin: 34px auto 0;
-      text-align: start;
-    }
+    .rel-section { max-width: 900px; margin: 34px auto 0; text-align: start; }
     .rel-head { margin-bottom: 14px; }
     .rel-head h2 { font-size: clamp(1.25rem, 3vw, 1.55rem); color: var(--ic-heading); margin-bottom: 4px; }
     .rel-head p { font-size: 0.9rem; color: var(--ic-muted); margin: 0; }
-
-    .rel-tools-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-    }
-    .rel-tool-card {
-      background: var(--ic-card);
-      border: 1px solid var(--ic-border);
-      border-radius: 18px;
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 12px;
-      box-shadow: var(--ic-shadow);
-      transition: transform 0.18s ease, border-color 0.18s ease;
-    }
-    .rel-tool-card:hover { transform: translateY(-2px); border-color: var(--ic-accent); }
+    .rel-tools-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .rel-tool-card { background: var(--ic-card); border: 1px solid var(--ic-border); border-radius: 18px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; box-shadow: var(--ic-shadow); }
     .rt-top { display: flex; align-items: center; gap: 12px; }
-    .rt-ico {
-      width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0;
-      display: grid; place-items: center; font-size: 1.3rem;
-    }
+    .rt-ico { width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0; display: grid; place-items: center; font-size: 1.3rem; }
     .rt-card-title { font-size: 0.98rem; font-weight: 800; color: var(--ic-heading); margin: 0 0 2px; }
     .rt-card-desc { font-size: 0.82rem; color: var(--ic-muted); margin: 0; line-height: 1.45; }
 
-    .rel-apps-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-    }
-    .rel-app-card {
-      background: var(--ic-card);
-      border: 1px solid var(--ic-border);
-      border-radius: 18px;
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 12px;
-      box-shadow: var(--ic-shadow);
-    }
+    .rel-apps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .rel-app-card { background: var(--ic-card); border: 1px solid var(--ic-border); border-radius: 18px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; box-shadow: var(--ic-shadow); }
     .ra-top { display: flex; align-items: center; gap: 11px; }
-    .ra-icon {
-      width: 48px; height: 48px; border-radius: 13px; overflow: hidden; flex-shrink: 0;
-      background: var(--ic-soft); display: grid; place-items: center; font-size: 1.4rem;
-    }
+    .ra-icon { width: 48px; height: 48px; border-radius: 13px; overflow: hidden; flex-shrink: 0; background: var(--ic-soft); display: grid; place-items: center; font-size: 1.4rem; }
     .ra-icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .ra-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
-    .ra-play {
-      padding: 8px 10px; border-radius: 10px;
-      background: var(--ic-accent); color: var(--ic-accent-text);
-      font-size: 0.78rem; font-weight: 800; text-decoration: none; text-align: center;
-    }
-    .ra-det {
-      padding: 8px 10px; border-radius: 10px;
-      border: 1px solid var(--ic-border); background: var(--ic-soft);
-      color: var(--ic-heading); font-size: 0.78rem; font-weight: 700; text-decoration: none; text-align: center;
-    }
+    .ra-play { padding: 8px 10px; border-radius: 10px; background: var(--ic-accent); color: var(--ic-accent-text); font-size: 0.78rem; font-weight: 800; text-decoration: none; text-align: center; }
+    .ra-det { padding: 8px 10px; border-radius: 10px; border: 1px solid var(--ic-border); background: var(--ic-soft); color: var(--ic-heading); font-size: 0.78rem; font-weight: 700; text-decoration: none; text-align: center; }
 
     .ic-faq { max-width: 900px; margin: 0 auto; }
     .ic-faq h2 { color: var(--ic-heading); }
     .ic-faq p { color: var(--ic-muted); }
 
-    @media (max-width: 820px) {
-      .rel-apps-grid { grid-template-columns: 1fr; }
-    }
-    @media (max-width: 640px) {
-      .ic-row-2, .source-btns, .toggles-box, .res-stats, .cmp-pair, .rel-tools-grid { grid-template-columns: 1fr; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      header::after, .grad-text, .ic-btn-main::after { animation: none !important; }
-    }
+    @media (max-width: 820px) { .rel-apps-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 640px) { .ic-row-2, .source-btns, .toggles-box, .res-stats, .cmp-pair, .rel-tools-grid { grid-template-columns: 1fr; } }
   </style>
 
   <script type="application/ld+json">
@@ -470,42 +256,35 @@
   <main class="container">
     <section class="ic-hero">
       <span class="ic-pill" data-pi18n="pill">&#x1F512; 100% Private &bull; Camera + Batch &bull; Zero Upload</span>
-      <h1>
-        <span data-pi18n="h1_a">Smart</span>
-        <span class="grad-text" data-pi18n="h1_b">Image Compressor Studio</span>
-      </h1>
+      <h1><span data-pi18n="h1_a">Smart</span> <span class="grad-text" data-pi18n="h1_b">Image Compressor Studio</span></h1>
       <p data-pi18n="subtitle">Shrink camera photos or batch documents to exact 20KB, 50KB, or 100KB in JPG / WebP / PNG — with B&amp;W CNIC scan boost, rotate &amp; Before/After preview!</p>
 
       <div class="portal-strip">
-        <span class="portal-tag">FPSC</span>
-        <span class="portal-tag">PPSC</span>
-        <span class="portal-tag">NTS</span>
-        <span class="portal-tag">MDCAT</span>
-        <span class="portal-tag">NADRA / CNIC</span>
-        <span class="portal-tag">Passport 413×531</span>
+        <span class="portal-tag">FPSC</span><span class="portal-tag">PPSC</span><span class="portal-tag">NTS</span>
+        <span class="portal-tag">MDCAT</span><span class="portal-tag">NADRA / CNIC</span><span class="portal-tag">Passport 413×531</span>
       </div>
 
       <div class="ic-box">
-        <!-- Step 1 -->
         <div class="step-title"><span class="step-num">1</span> <span data-pi18n="step1">Capture or Pick 1 / Multiple Photos</span></div>
-        <input type="file" id="inp-cam" accept="image/*" capture="environment" style="display: none;" />
-        <input type="file" id="inp-gal" accept="image/*" multiple style="display: none;" />
+
+        <!-- Offscreen inputs paired with native <label for="..."> for 100% Android compatibility -->
+        <input type="file" id="inp-cam" class="sr-file" accept="image/*" capture="environment" />
+        <input type="file" id="inp-gal" class="sr-file" accept="image/*" multiple />
 
         <div class="source-box" id="dropzone">
           <div class="source-btns">
-            <button type="button" id="btn-cam" class="src-btn src-cam">
+            <label for="inp-cam" class="src-btn src-cam">
               <span class="ico">&#x1F4F8;</span>
               <span data-pi18n="btn_cam">Open Camera (Scan)</span>
-            </button>
-            <button type="button" id="btn-gal" class="src-btn src-gal">
+            </label>
+            <label for="inp-gal" class="src-btn src-gal">
               <span class="ico">&#x1F5BC;&#xFE0F;</span>
               <span data-pi18n="btn_gal">Pick Gallery (Batch OK)</span>
-            </button>
+            </label>
           </div>
           <div class="src-note" id="src-note" data-pi18n="src_note">Supports JPG, PNG, WebP • Select multiple photos for batch compression • Never uploaded!</div>
         </div>
 
-        <!-- Step 2 -->
         <div class="step-title"><span class="step-num">2</span> <span data-pi18n="step2">Compression Target &amp; Format</span></div>
 
         <div class="mode-switch" role="tablist">
@@ -551,7 +330,6 @@
           </div>
         </div>
 
-        <!-- Step 3 -->
         <div class="step-title"><span class="step-num">3</span> <span data-pi18n="step3">Resize, Rotate &amp; Smart Scan Options</span></div>
 
         <div>
@@ -583,7 +361,6 @@
 
         <div id="ic-status" class="ic-status"></div>
 
-        <!-- Results -->
         <div id="ic-results" class="ic-results">
           <div class="batch-bar">
             <div>
@@ -596,132 +373,64 @@
         </div>
       </div>
 
-      <!-- Tool-Related OTHER WEB TOOLS -->
+      <!-- Related Tools -->
       <section class="rel-section">
         <div class="rel-head">
           <h2 data-pi18n="rel_tools_h2">&#x1F9F0; Related Free Web Tools</h2>
           <p data-pi18n="rel_tools_p">Complete your job, exam, passport &amp; document tasks in one place.</p>
         </div>
-
         <div class="rel-tools-grid">
           <div class="rel-tool-card">
-            <div class="rt-top">
-              <div class="rt-ico" style="background: linear-gradient(135deg,#0ea5e9,#10b981);">&#x1F933;</div>
-              <div>
-                <div class="rt-card-title" data-pi18n="rt_pass_t">Passport Photo Sheet Maker</div>
-                <p class="rt-card-desc" data-pi18n="rt_pass_d">Create 6/8 photos on 4×6 or 20/25/30 on A4 at 300 DPI with camera.</p>
-              </div>
-            </div>
+            <div class="rt-top"><div class="rt-ico" style="background:linear-gradient(135deg,#0ea5e9,#10b981);">&#x1F933;</div><div><div class="rt-card-title" data-pi18n="rt_pass_t">Passport Photo Sheet Maker</div><p class="rt-card-desc" data-pi18n="rt_pass_d">Create 6/8 photos on 4×6 or 20/25/30 on A4 at 300 DPI with camera.</p></div></div>
             <a class="ic-btn-sec" href="passport-photo-maker.html" data-pi18n="open_tool">Open Tool →</a>
           </div>
-
           <div class="rel-tool-card">
-            <div class="rt-top">
-              <div class="rt-ico" style="background: linear-gradient(135deg,#f97316,#dc2626);">&#x1F4C4;</div>
-              <div>
-                <div class="rt-card-title" data-pi18n="rt_pdf_t">JPG to PDF Converter</div>
-                <p class="rt-card-desc" data-pi18n="rt_pdf_d">Merge CNIC, degrees &amp; assignments into one clean A4/Letter PDF.</p>
-              </div>
-            </div>
+            <div class="rt-top"><div class="rt-ico" style="background:linear-gradient(135deg,#f97316,#dc2626);">&#x1F4C4;</div><div><div class="rt-card-title" data-pi18n="rt_pdf_t">JPG to PDF Converter</div><p class="rt-card-desc" data-pi18n="rt_pdf_d">Merge CNIC, degrees &amp; assignments into one clean A4/Letter PDF.</p></div></div>
             <a class="ic-btn-sec" href="jpg-to-pdf.html" data-pi18n="open_tool">Open Tool →</a>
           </div>
-
           <div class="rel-tool-card">
-            <div class="rt-top">
-              <div class="rt-ico" style="background: linear-gradient(135deg,#0ea5e9,#6366f1);">&#x2709;&#xFE0F;</div>
-              <div>
-                <div class="rt-card-title" data-pi18n="rt_email_t">AI Email &amp; Application Writer</div>
-                <p class="rt-card-desc" data-pi18n="rt_email_d">Turn simple Roman Urdu into formal job emails &amp; leave applications.</p>
-              </div>
-            </div>
-            <a class="ic-btn-sec" href="email-writer.html" data-pi18n="open_tool">Open Tool →</a>
+            <div class="rt-top"><div class="rt-ico" style="background:linear-gradient(135deg,#8b5cf6,#ec4899);">&#x1FA84;</div><div><div class="rt-card-title" data-pi18n="rt_bg_t">AI Background Remover</div><p class="rt-card-desc" data-pi18n="rt_bg_d">Remove background free in browser — Transparent, Blue or DSLR Blur.</p></div></div>
+            <a class="ic-btn-sec" href="bg-remover.html" data-pi18n="open_tool">Open Tool →</a>
           </div>
-
           <div class="rel-tool-card">
-            <div class="rt-top">
-              <div class="rt-ico" style="background: linear-gradient(135deg,#8b5cf6,#4f46e5);">&#x1F517;</div>
-              <div>
-                <div class="rt-card-title" data-pi18n="rt_qr_t">Free QR Code Generator</div>
-                <p class="rt-card-desc" data-pi18n="rt_qr_d">Make permanent HD PNG QR codes for links, WhatsApp &amp; Wi-Fi.</p>
-              </div>
-            </div>
-            <a class="ic-btn-sec" href="qr-code-generator.html" data-pi18n="open_tool">Open Tool →</a>
+            <div class="rt-top"><div class="rt-ico" style="background:linear-gradient(135deg,#0ea5e9,#6366f1);">&#x2709;&#xFE0F;</div><div><div class="rt-card-title" data-pi18n="rt_email_t">AI Email &amp; Application Writer</div><p class="rt-card-desc" data-pi18n="rt_email_d">Turn simple Roman Urdu into formal job emails &amp; leave applications.</p></div></div>
+            <a class="ic-btn-sec" href="email-writer.html" data-pi18n="open_tool">Open Tool →</a>
           </div>
         </div>
       </section>
 
-      <!-- Tool-Related AJM APPS (Google Play) -->
+      <!-- Related Apps -->
       <section class="rel-section">
         <div class="rel-head">
           <h2 data-pi18n="rel_apps_h2">&#x1F4F1; Related Android Apps by Ajm Apps</h2>
           <p data-pi18n="rel_apps_p">Get AI camera scanning, PDF solving &amp; smart helpers on Google Play.</p>
         </div>
-
         <div class="rel-apps-grid">
           <div class="rel-app-card">
-            <div class="ra-top">
-              <div class="ra-icon"><img src="icons/hw-buddy.png" alt="HW Buddy icon" onerror="this.parentNode.innerHTML='&#x1F393;'" /></div>
-              <div>
-                <div class="rt-card-title">HW Buddy: AI Homework Helper</div>
-                <p class="rt-card-desc" data-pi18n="ra_hw_d">Scan homework photos, solve PDFs &amp; study with 3D flashcards.</p>
-              </div>
-            </div>
-            <div class="ra-btns">
-              <a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajm.studywithai" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a>
-              <a class="ra-det" href="apps/hw-buddy.html" data-pi18n="btn_det">Details</a>
-            </div>
+            <div class="ra-top"><div class="ra-icon"><img src="icons/hw-buddy.png" alt="HW Buddy" onerror="this.parentNode.innerHTML='&#x1F393;'" /></div><div><div class="rt-card-title">HW Buddy: AI Homework Helper</div><p class="rt-card-desc" data-pi18n="ra_hw_d">Scan homework photos, solve PDFs &amp; study with 3D flashcards.</p></div></div>
+            <div class="ra-btns"><a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajm.studywithai" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a><a class="ra-det" href="apps/hw-buddy.html" data-pi18n="btn_det">Details</a></div>
           </div>
-
           <div class="rel-app-card">
-            <div class="ra-top">
-              <div class="ra-icon"><img src="icons/ai-assistant.png" alt="AI Assistant icon" onerror="this.parentNode.innerHTML='&#x1F916;'" /></div>
-              <div>
-                <div class="rt-card-title">AI Assistant: Smart Chatbot</div>
-                <p class="rt-card-desc" data-pi18n="ra_ai_d">Visual photo scanner, PDF chat, AI images &amp; voice calls.</p>
-              </div>
-            </div>
-            <div class="ra-btns">
-              <a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajmappslabs.aiassistant" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a>
-              <a class="ra-det" href="apps/ai-assistant.html" data-pi18n="btn_det">Details</a>
-            </div>
+            <div class="ra-top"><div class="ra-icon"><img src="icons/ai-assistant.png" alt="AI Assistant" onerror="this.parentNode.innerHTML='&#x1F916;'" /></div><div><div class="rt-card-title">AI Assistant: Smart Chatbot</div><p class="rt-card-desc" data-pi18n="ra_ai_d">Visual photo scanner, PDF chat, AI images &amp; voice calls.</p></div></div>
+            <div class="ra-btns"><a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajmappslabs.aiassistant" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a><a class="ra-det" href="apps/ai-assistant.html" data-pi18n="btn_det">Details</a></div>
           </div>
-
           <div class="rel-app-card">
-            <div class="ra-top">
-              <div class="ra-icon"><img src="icons/plant-doctor.png" alt="AI Plant Doctor icon" onerror="this.parentNode.innerHTML='&#x1F331;'" /></div>
-              <div>
-                <div class="rt-card-title">AI Plant Identifier &amp; Doctor</div>
-                <p class="rt-card-desc" data-pi18n="ra_pl_d">Scan plant leaves, diagnose diseases &amp; use 8 farming tools.</p>
-              </div>
-            </div>
-            <div class="ra-btns">
-              <a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajm.plant.geniusai" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a>
-              <a class="ra-det" href="apps/ai-plant-identifier.html" data-pi18n="btn_det">Details</a>
-            </div>
+            <div class="ra-top"><div class="ra-icon"><img src="icons/plant-doctor.png" alt="Plant Doctor" onerror="this.parentNode.innerHTML='&#x1F331;'" /></div><div><div class="rt-card-title">AI Plant Identifier &amp; Doctor</div><p class="rt-card-desc" data-pi18n="ra_pl_d">Scan plant leaves, diagnose diseases &amp; use 8 farming tools.</p></div></div>
+            <div class="ra-btns"><a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajm.plant.geniusai" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a><a class="ra-det" href="apps/ai-plant-identifier.html" data-pi18n="btn_det">Details</a></div>
           </div>
         </div>
       </section>
     </section>
 
-    <!-- FAQs -->
     <section class="ic-faq" style="padding: 36px 0 60px;">
       <div class="section-head" style="text-align: center; margin-bottom: 20px;">
         <h2 data-pi18n="faq_h2">Frequently Asked Questions</h2>
         <p data-pi18n="faq_p">Fast, secure compression built for mobile forms, exams, and websites.</p>
       </div>
       <div class="faq-list" style="margin: 0 auto;">
-        <details class="faq">
-          <summary data-pi18n="q1">Are my CNIC, passport, or degree photos uploaded to any server?</summary>
-          <p data-pi18n="a1">No! Never. Every scan, rotation, B&amp;W enhancement, and compression runs 100% locally inside your browser.</p>
-        </details>
-        <details class="faq">
-          <summary data-pi18n="q2">What is B&amp;W CNIC / Doc Scan Boost?</summary>
-          <p data-pi18n="a2">It turns dim phone-camera scans of CNIC cards, signatures, or paper forms into sharp, clean black &amp; white documents that compress smaller while staying crystal readable.</p>
-        </details>
-        <details class="faq">
-          <summary data-pi18n="q3">Can I compress multiple photos together?</summary>
-          <p data-pi18n="a3">Yes! Tap Pick Gallery (Batch OK) and select multiple photos at once — compress all under your exact KB target and download individually or all together.</p>
-        </details>
+        <details class="faq"><summary data-pi18n="q1">Are my CNIC, passport, or degree photos uploaded to any server?</summary><p data-pi18n="a1">No! Never. Every scan, rotation, B&amp;W enhancement, and compression runs 100% locally inside your browser.</p></details>
+        <details class="faq"><summary data-pi18n="q2">What is B&amp;W CNIC / Doc Scan Boost?</summary><p data-pi18n="a2">It turns dim phone-camera scans of CNIC cards, signatures, or paper forms into sharp, clean black &amp; white documents that compress smaller while staying crystal readable.</p></details>
+        <details class="faq"><summary data-pi18n="q3">Can I compress multiple photos together?</summary><p data-pi18n="a3">Yes! Tap Pick Gallery (Batch OK) and select multiple photos at once — compress all under your exact KB target and download individually or all together.</p></details>
       </div>
     </section>
   </main>
@@ -740,402 +449,171 @@
   </footer>
 
   <script>
-    // ── REAL-TIME FULL-PAGE 8-LANGUAGE DICTIONARY (incl. Roman Urdu & Arabic RTL!) ──
     const PAGE_I18N = {
       en: {
-        pill: '🔒 100% Private • Camera + Batch • Zero Upload',
-        h1_a: 'Smart', h1_b: 'Image Compressor Studio',
-        subtitle: 'Shrink camera photos or batch documents to exact 20KB, 50KB, or 100KB in JPG / WebP / PNG — with B&W CNIC scan boost, rotate & Before/After preview!',
-        step1: 'Capture or Pick 1 / Multiple Photos',
-        btn_cam: 'Open Camera (Scan)', btn_gal: 'Pick Gallery (Batch OK)',
-        src_note: 'Supports JPG, PNG, WebP • Select multiple photos for batch compression • Never uploaded!',
-        step2: 'Compression Target & Format',
-        mode_target: '🎯 Exact Target KB', mode_manual: '⚙️ Manual Quality %',
-        lbl_custom_kb: 'Custom Target (KB):', lbl_format: 'Output Format:', lbl_quality: 'Compression Quality',
-        fmt_jpg: 'JPG (Best for Govt Portals)', fmt_webp: 'WebP (Smallest Web Size)', fmt_png: 'PNG (Lossless / Graphics)',
-        step3: 'Resize, Rotate & Smart Scan Options',
-        lbl_resize: 'Resize Dimensions:',
-        rs_auto: 'Auto Smart Fit (Sharpest under KB)', rs_orig: 'Keep Original Size',
-        rs_1200: 'Max 1200 px (Documents / Degrees)', rs_800: 'Max 800 px (Web / Portal)',
-        rs_600: 'Max 600 px (Small Thumbnail)', rs_pass: 'Exact Passport 413×531 px (35×45mm)',
-        btn_rot_l: '↺ Rotate -90°', btn_rot_r: '↻ Rotate +90°', btn_clear: '🗑️ Clear',
-        chk_bw: '📄 B&W CNIC / Doc Scan Boost', chk_white: '⬜ White Background for PNG',
-        chk_cmp: '🔍 Show Before / After Preview', chk_auto: '⚡ Auto-Compress on Pick',
-        btn_compress: '🗜️ Compress Photo(s) Now', btn_dl_all: '⬇️ Download All',
-        lbl_orig: 'Original', lbl_new: 'New Size', lbl_dims: 'Dimensions / Type',
-        lbl_before: 'Original', lbl_after: 'Compressed', lbl_dl: 'Download', lbl_share: '💬 Share',
-        saved_word: 'Saved', smaller_word: 'Smaller',
-        msg_pick: 'Please pick a photo from Camera or Gallery first!',
-        msg_invalid: 'Please choose valid JPG, PNG, or WebP images.',
-        msg_done: 'Done! Photos ready to download.',
-        rel_tools_h2: '🧰 Related Free Web Tools', rel_tools_p: 'Complete your job, exam, passport & document tasks in one place.',
-        rt_pass_t: 'Passport Photo Sheet Maker', rt_pass_d: 'Create 6/8 photos on 4×6 or 20/25/30 on A4 at 300 DPI with camera.',
-        rt_pdf_t: 'JPG to PDF Converter', rt_pdf_d: 'Merge CNIC, degrees & assignments into one clean A4/Letter PDF.',
-        rt_email_t: 'AI Email & Application Writer', rt_email_d: 'Turn simple Roman Urdu into formal job emails & leave applications.',
-        rt_qr_t: 'Free QR Code Generator', rt_qr_d: 'Make permanent HD PNG QR codes for links, WhatsApp & Wi-Fi.',
-        open_tool: 'Open Tool →',
-        rel_apps_h2: '📱 Related Android Apps by Ajm Apps', rel_apps_p: 'Get AI camera scanning, PDF solving & smart helpers on Google Play.',
-        ra_hw_d: 'Scan homework photos, solve PDFs & study with 3D flashcards.',
-        ra_ai_d: 'Visual photo scanner, PDF chat, AI images & voice calls.',
-        ra_pl_d: 'Scan plant leaves, diagnose diseases & use 8 farming tools.',
-        btn_dl: 'Download', btn_det: 'Details',
-        faq_h2: 'Frequently Asked Questions', faq_p: 'Fast, secure compression built for mobile forms, exams, and websites.',
-        q1: 'Are my CNIC, passport, or degree photos uploaded to any server?',
-        a1: 'No! Never. Every scan, rotation, B&W enhancement, and compression runs 100% locally inside your browser.',
-        q2: 'What is B&W CNIC / Doc Scan Boost?',
-        a2: 'It turns dim phone-camera scans of CNIC cards, signatures, or paper forms into sharp, clean black & white documents that compress smaller while staying easy to read.',
-        q3: 'Can I compress multiple photos together?',
-        a3: 'Yes! Tap Pick Gallery (Batch OK) and select multiple photos at once — compress all under your exact KB target and download individually or all together.'
+        pill:'🔒 100% Private • Camera + Batch • Zero Upload', h1_a:'Smart', h1_b:'Image Compressor Studio',
+        subtitle:'Shrink camera photos or batch documents to exact 20KB, 50KB, or 100KB in JPG / WebP / PNG — with B&W CNIC scan boost, rotate & Before/After preview!',
+        step1:'Capture or Pick 1 / Multiple Photos', btn_cam:'Open Camera (Scan)', btn_gal:'Pick Gallery (Batch OK)',
+        src_note:'Supports JPG, PNG, WebP • Select multiple photos for batch compression • Never uploaded!',
+        step2:'Compression Target & Format', mode_target:'🎯 Exact Target KB', mode_manual:'⚙️ Manual Quality %',
+        lbl_custom_kb:'Custom Target (KB):', lbl_format:'Output Format:', lbl_quality:'Compression Quality',
+        fmt_jpg:'JPG (Best for Govt Portals)', fmt_webp:'WebP (Smallest Web Size)', fmt_png:'PNG (Lossless / Graphics)',
+        step3:'Resize, Rotate & Smart Scan Options', lbl_resize:'Resize Dimensions:',
+        rs_auto:'Auto Smart Fit (Sharpest under KB)', rs_orig:'Keep Original Size', rs_1200:'Max 1200 px (Documents)', rs_800:'Max 800 px (Portal)', rs_600:'Max 600 px (Thumb)', rs_pass:'Exact Passport 413×531 px',
+        btn_rot_l:'↺ Rotate -90°', btn_rot_r:'↻ Rotate +90°', btn_clear:'🗑️ Clear',
+        chk_bw:'📄 B&W CNIC / Doc Scan Boost', chk_white:'⬜ White Background for PNG', chk_cmp:'🔍 Show Before / After Preview', chk_auto:'⚡ Auto-Compress on Pick',
+        btn_compress:'🗜️ Compress Photo(s) Now', btn_dl_all:'⬇️ Download All',
+        lbl_orig:'Original', lbl_new:'New Size', lbl_dims:'Dimensions / Type', lbl_before:'Original', lbl_after:'Compressed', lbl_dl:'Download', lbl_share:'💬 Share',
+        saved_word:'Saved', smaller_word:'Smaller', msg_pick:'Please pick a photo from Camera or Gallery first!', msg_invalid:'Please choose valid JPG, PNG, or WebP images.', msg_done:'Done! Photos ready to download.',
+        rel_tools_h2:'🧰 Related Free Web Tools', rel_tools_p:'Complete your job, exam, passport & document tasks in one place.',
+        rt_pass_t:'Passport Photo Sheet Maker', rt_pass_d:'Create 6/8 photos on 4×6 or 20/25/30 on A4 at 300 DPI with camera.',
+        rt_pdf_t:'JPG to PDF Converter', rt_pdf_d:'Merge CNIC, degrees & assignments into one clean A4/Letter PDF.',
+        rt_bg_t:'AI Background Remover', rt_bg_d:'Remove background free in browser — Transparent, Blue or DSLR Blur.',
+        rt_email_t:'AI Email & Application Writer', rt_email_d:'Turn simple Roman Urdu into formal job emails & leave applications.',
+        open_tool:'Open Tool →', rel_apps_h2:'📱 Related Android Apps by Ajm Apps', rel_apps_p:'Get AI camera scanning, PDF solving & smart helpers on Google Play.',
+        ra_hw_d:'Scan homework photos, solve PDFs & study with 3D flashcards.', ra_ai_d:'Visual photo scanner, PDF chat, AI images & voice calls.', ra_pl_d:'Scan plant leaves, diagnose diseases & use 8 farming tools.',
+        btn_dl:'Download', btn_det:'Details', faq_h2:'Frequently Asked Questions', faq_p:'Fast, secure compression built for mobile forms, exams, and websites.',
+        q1:'Are my CNIC, passport, or degree photos uploaded to any server?', a1:'No! Never. Every scan, rotation, B&W enhancement, and compression runs 100% locally inside your browser.',
+        q2:'What is B&W CNIC / Doc Scan Boost?', a2:'It turns dim phone-camera scans of CNIC cards, signatures, or paper forms into sharp, clean black & white documents that compress smaller while staying crystal readable.',
+        q3:'Can I compress multiple photos together?', a3:'Yes! Tap Pick Gallery (Batch OK) and select multiple photos at once — compress all under your exact KB target and download individually or all together.'
       },
       'ur-Latn': {
-        pill: '🔒 100% Private • Camera + Batch • Zero Upload',
-        h1_a: 'Smart', h1_b: 'Image Compressor Studio',
-        subtitle: 'Camera photos ya multiple documents ko 1 second mein exact 20KB, 50KB ya 100KB JPG/WebP/PNG banayein — B&W CNIC scan boost, rotate aur Before/After preview ke sath!',
-        step1: 'Camera Se Photo Lein Ya Gallery Se Chunein',
-        btn_cam: 'Camera Kholein (Scan)', btn_gal: 'Gallery Chunein (Multiple OK)',
-        src_note: 'JPG, PNG, WebP support • Ek sath kayi photos compress karein • Kahin upload nahi hoti!',
-        step2: 'Target Size (KB) Aur Format Chunein',
-        mode_target: '🎯 Exact Target KB', mode_manual: '⚙️ Manual Quality %',
-        lbl_custom_kb: 'Custom Size (KB):', lbl_format: 'Output Format:', lbl_quality: 'Compression Quality',
-        fmt_jpg: 'JPG (Govt Portals Ke Liye Best)', fmt_webp: 'WebP (Sabse Chhota Web Size)', fmt_png: 'PNG (Lossless / Graphics)',
-        step3: 'Resize, Rotate Aur Smart Scan Options',
-        lbl_resize: 'Size / Dimensions Badlein:',
-        rs_auto: 'Auto Smart Fit (KB Ke Andar Sabse Sharp)', rs_orig: 'Original Size Rakhein',
-        rs_1200: 'Max 1200 px (Documents / Degrees)', rs_800: 'Max 800 px (Web / Portal)',
-        rs_600: 'Max 600 px (Chhota Thumbnail)', rs_pass: 'Exact Passport 413×531 px (35×45mm)',
-        btn_rot_l: '↺ Ghumayein -90°', btn_rot_r: '↻ Ghumayein +90°', btn_clear: '🗑️ Saaf Karein',
-        chk_bw: '📄 B&W CNIC / Doc Scan Boost', chk_white: '⬜ PNG Ke Liye White Background',
-        chk_cmp: '🔍 Before / After Preview Dikhayein', chk_auto: '⚡ Pick Karte Hi Compress Ho',
-        btn_compress: '🗜️ Photo Compress Karein', btn_dl_all: '⬇️ Sab Download Karein',
-        lbl_orig: 'Pehle', lbl_new: 'Naya Size', lbl_dims: 'Dimensions / Type',
-        lbl_before: 'Pehle', lbl_after: 'Compress Ke Baad', lbl_dl: 'Download', lbl_share: '💬 Share',
-        saved_word: 'Bacha', smaller_word: 'Chhota',
-        msg_pick: 'Pehle Camera ya Gallery se koi photo chunein!',
-        msg_invalid: 'Sirf sahi JPG, PNG ya WebP images chunein.',
-        msg_done: 'Mukammal! Photos download ke liye tayyar hain.',
-        rel_tools_h2: '🧰 Is Se Jude Mazeed Free Tools', rel_tools_p: 'Job, exam, passport aur documents ke saare kaam ek hi jagah poore karein.',
-        rt_pass_t: 'Passport Photo Sheet Maker', rt_pass_d: 'Camera se 4×6 par 6/8 ya A4 par 20/25/30 crisp 300 DPI photos banayein.',
-        rt_pdf_t: 'JPG to PDF Converter', rt_pdf_d: 'CNIC, degrees aur assignments ko 1 clean A4/Letter PDF mein jorein.',
-        rt_email_t: 'AI Email & Application Writer', rt_email_d: 'Aam Roman Urdu likh kar pro English job email ya chutti ki darkhwast banayein.',
-        rt_qr_t: 'Free QR Code Generator', rt_qr_d: 'Link, WhatsApp aur Wi-Fi ke liye never-expiring HD PNG QR codes banayein.',
-        open_tool: 'Tool Kholein →',
-        rel_apps_h2: '📱 Is Tool Se Jude Ajm Apps (Play Store)', rel_apps_p: 'AI camera scan, PDF solver aur smart helpers apne phone par install karein.',
-        ra_hw_d: 'Homework scan karein, PDFs solve karein aur 3D flashcards se parhein.',
-        ra_ai_d: 'Photo scanner, PDF chat, AI images aur live voice calling ek app mein.',
-        ra_pl_d: 'Paudon ke patte scan karein, bimari pakrein aur 8 farming tools use karein.',
-        btn_dl: 'Download', btn_det: 'Details',
-        faq_h2: 'Aam Sawalat (FAQs)', faq_p: 'Online forms, exams aur websites ke liye tez aur mehfooz tool.',
-        q1: 'Kya meri CNIC, passport ya degree ki photos kisi server par upload hoti hain?',
-        a1: 'Bilkul nahi! Saara kaam 100% aapke apne phone browser ke andar hota hai — koi file bahar nahi jati.',
-        q2: 'B&W CNIC / Doc Scan Boost kya karta hai?',
-        a2: 'Andhere camera se li hui CNIC, dastakhat ya kagaz ki photo ko sharp safed-aur-siyah scan bana deta hai jo chhote KB mein bhi bilkul saaf parha jata hai.',
-        q3: 'Kya ek sath kayi photos compress ho sakti hain?',
-        a3: 'Haan! Pick Gallery daba kar multiple photos ek sath chunein aur sab ko ek sath download karein.'
+        pill:'🔒 100% Private • Camera + Batch • Zero Upload', h1_a:'Smart', h1_b:'Image Compressor Studio',
+        subtitle:'Camera photos ya multiple documents ko 1 second mein exact 20KB, 50KB ya 100KB JPG/WebP/PNG banayein — B&W CNIC scan boost, rotate aur Before/After preview ke sath!',
+        step1:'Camera Se Photo Lein Ya Gallery Se Chunein', btn_cam:'Camera Kholein (Scan)', btn_gal:'Gallery Chunein (Multiple OK)',
+        src_note:'JPG, PNG, WebP support • Ek sath kayi photos compress karein • Kahin upload nahi hoti!',
+        step2:'Target Size (KB) Aur Format Chunein', mode_target:'🎯 Exact Target KB', mode_manual:'⚙️ Manual Quality %',
+        lbl_custom_kb:'Custom Size (KB):', lbl_format:'Output Format:', lbl_quality:'Compression Quality',
+        fmt_jpg:'JPG (Govt Portals Ke Liye Best)', fmt_webp:'WebP (Sabse Chhota Web Size)', fmt_png:'PNG (Lossless / Graphics)',
+        step3:'Resize, Rotate Aur Smart Scan Options', lbl_resize:'Size / Dimensions Badlein:',
+        rs_auto:'Auto Smart Fit (KB Ke Andar Sharp)', rs_orig:'Original Size Rakhein', rs_1200:'Max 1200 px (Documents)', rs_800:'Max 800 px (Portal)', rs_600:'Max 600 px (Chhota)', rs_pass:'Exact Passport 413×531 px',
+        btn_rot_l:'↺ Ghumayein -90°', btn_rot_r:'↻ Ghumayein +90°', btn_clear:'🗑️ Saaf Karein',
+        chk_bw:'📄 B&W CNIC / Doc Scan Boost', chk_white:'⬜ PNG Ke Liye White Background', chk_cmp:'🔍 Before / After Preview Dikhayein', chk_auto:'⚡ Pick Karte Hi Compress Ho',
+        btn_compress:'🗜️ Photo Compress Karein', btn_dl_all:'⬇️ Sab Download Karein',
+        lbl_orig:'Pehle', lbl_new:'Naya Size', lbl_dims:'Dimensions / Type', lbl_before:'Pehle', lbl_after:'Compress Ke Baad', lbl_dl:'Download', lbl_share:'💬 Share',
+        saved_word:'Bacha', smaller_word:'Chhota', msg_pick:'Pehle Camera ya Gallery se koi photo chunein!', msg_invalid:'Sirf sahi JPG, PNG ya WebP images chunein.', msg_done:'Mukammal! Photos download ke liye tayyar hain.',
+        rel_tools_h2:'🧰 Is Se Jude Mazeed Free Tools', rel_tools_p:'Job, exam, passport aur documents ke saare kaam ek hi jagah poore karein.',
+        rt_pass_t:'Passport Photo Sheet Maker', rt_pass_d:'Camera se 4×6 par 6/8 ya A4 par 20/25/30 crisp 300 DPI photos banayein.',
+        rt_pdf_t:'JPG to PDF Converter', rt_pdf_d:'CNIC, degrees aur assignments ko 1 clean A4/Letter PDF mein jorein.',
+        rt_bg_t:'AI Background Remover', rt_bg_d:'Free browser AI se background hatayein — Transparent, Blue ya DSLR Blur.',
+        rt_email_t:'AI Email & Application Writer', rt_email_d:'Aam Roman Urdu likh kar pro English job email ya chutti ki darkhwast banayein.',
+        open_tool:'Tool Kholein →', rel_apps_h2:'📱 Is Tool Se Jude Ajm Apps (Play Store)', rel_apps_p:'AI camera scan, PDF solver aur smart helpers apne phone par install karein.',
+        ra_hw_d:'Homework scan karein, PDFs solve karein aur 3D flashcards se parhein.', ra_ai_d:'Photo scanner, PDF chat, AI images aur live voice calling ek app mein.', ra_pl_d:'Paudon ke patte scan karein, bimari pakrein aur 8 farming tools use karein.',
+        btn_dl:'Download', btn_det:'Details', faq_h2:'Aam Sawalat (FAQs)', faq_p:'Online forms, exams aur websites ke liye tez aur mehfooz tool.',
+        q1:'Kya meri CNIC, passport ya degree ki photos kisi server par upload hoti hain?', a1:'Bilkul nahi! Saara kaam 100% aapke apne phone browser ke andar hota hai — koi file bahar nahi jati.',
+        q2:'B&W CNIC / Doc Scan Boost kya karta hai?', a2:'Andhere camera se li hui CNIC, dastakhat ya kagaz ki photo ko sharp safed-aur-siyah scan bana deta hai jo chhote KB mein bhi bilkul saaf parha jata hai.',
+        q3:'Kya ek sath kayi photos compress ho sakti hain?', a3:'Haan! Pick Gallery daba kar multiple photos ek sath chunein aur sab ko ek sath download karein.'
       },
       ar: {
-        pill: '🔒 خاص 100% • كاميرا + دفعات • بدون رفع',
-        h1_a: 'أداة', h1_b: 'ضغط الصور الذكية',
-        subtitle: 'قلّل حجم صور الكاميرا والمستندات بدقة إلى 20 أو 50 أو 100 كيلوبايت بصيغة JPG/WebP/PNG مع تحسين مسح الهوية والمقارنة قبل وبعد!',
-        step1: 'التقط بالكاميرا أو اختر عدة صور',
-        btn_cam: 'افتح الكاميرا (مسح)', btn_gal: 'اختر من المعرض',
-        src_note: 'يدعم JPG و PNG و WebP • يمكنك اختيار عدة صور معاً • لا يتم رفع أي صورة!',
-        step2: 'الحجم المطلوب والصيغة',
-        mode_target: '🎯 حجم محدد KB', mode_manual: '⚙️ جودة يدوية %',
-        lbl_custom_kb: 'حجم مخصص (KB):', lbl_format: 'الصيغة:', lbl_quality: 'جودة الضغط',
-        fmt_jpg: 'JPG (الأفضل للنماذج الرسمية)', fmt_webp: 'WebP (أصغر حجم للويب)', fmt_png: 'PNG (بدون فقدان)',
-        step3: 'تغيير الحجم والتدوير والمسح الذكي',
-        lbl_resize: 'الأبعاد:',
-        rs_auto: 'تلقائي ذكي (أفضل دقة)', rs_orig: 'الحجم الأصلي',
-        rs_1200: 'حد أقصى 1200 بكسل (مستندات)', rs_800: 'حد أقصى 800 بكسل',
-        rs_600: 'حد أقصى 600 بكسل', rs_pass: 'جواز سفر 413×531 بكسل',
-        btn_rot_l: '↺ تدوير -90°', btn_rot_r: '↻ تدوير +90°', btn_clear: '🗑️ مسح',
-        chk_bw: '📄 تحسين مسح الهوية أبيض وأسود', chk_white: '⬜ خلفية بيضاء لملفات PNG',
-        chk_cmp: '🔍 عرض المقارنة قبل / بعد', chk_auto: '⚡ ضغط تلقائي عند الاختيار',
-        btn_compress: '🗜️ اضغط الصور الآن', btn_dl_all: '⬇️ تحميل الكل',
-        lbl_orig: 'الأصلي', lbl_new: 'الحجم الجديد', lbl_dims: 'الأبعاد / النوع',
-        lbl_before: 'الأصلي', lbl_after: 'بعد الضغط', lbl_dl: 'تحميل', lbl_share: '💬 مشاركة',
-        saved_word: 'توفير', smaller_word: 'أصغر',
-        msg_pick: 'يرجى اختيار صورة من الكاميرا أو المعرض أولاً!',
-        msg_invalid: 'يرجى اختيار صور JPG أو PNG أو WebP صالحة.',
-        msg_done: 'تم! الصور جاهزة للتحميل.',
-        rel_tools_h2: '🧰 أدوات مجانية ذات صلة', rel_tools_p: 'أنجز مهام الصور والملفات والنماذج الرسمية من مكان واحد.',
-        rt_pass_t: 'صانع ورقة صور الجواز', rt_pass_d: 'أنشئ 6 أو 8 صور على ورق 4×6 أو 20/25/30 على A4 بدقة 300 DPI.',
-        rt_pdf_t: 'تحويل الصور إلى PDF', rt_pdf_d: 'ادمج صور الهوية والشهادات في ملف PDF واحد منظم.',
-        rt_email_t: 'كاتب الإيميلات والطلبات AI', rt_email_d: 'حوّل رسالتك إلى إيميل رسمي احترافي خلال ثانية.',
-        rt_qr_t: 'مولد رمز QR مجاني', rt_qr_d: 'أنشئ رموز QR دائمة للروابط وواتساب والواي فاي.',
-        open_tool: 'افتح الأداة ←',
-        rel_apps_h2: '📱 تطبيقات Ajm Apps ذات الصلة', rel_apps_p: 'تطبيقات مسح ذكية وحل ملفات PDF على متجر Google Play.',
-        ra_hw_d: 'صوّر الواجبات وحل ملفات PDF وتعلّم بالبطاقات ثلاثية الأبعاد.',
-        ra_ai_d: 'ماسح صور ذكي ودردشة PDF وتوليد صور ومكالمات صوتية.',
-        ra_pl_d: 'تعرّف على النباتات وشخّص الأمراض مع 8 أدوات زراعية.',
-        btn_dl: 'تحميل', btn_det: 'التفاصيل',
-        faq_h2: 'الأسئلة الشائعة', faq_p: 'ضغط سريع وآمن للنماذج والمستندات والمواقع.',
-        q1: 'هل يتم رفع صوري أو هويتي إلى أي خادم؟',
-        a1: 'لا أبداً! تتم كل العمليات محلياً بالكامل داخل متصفح جهازك.',
-        q2: 'ما فائدة تحسين مسح الهوية أبيض وأسود؟',
-        a2: 'يحوّل صور المستندات الخافتة إلى مسح واضح عالي التباين بحجم أصغر.',
-        q3: 'هل يمكن ضغط عدة صور دفعة واحدة؟',
-        a3: 'نعم! اختر عدة صور من المعرض وسيتم ضغطها جميعاً وتحميلها فوراً.'
+        pill:'🔒 خاص 100% • كاميرا + دفعات • بدون رفع', h1_a:'أداة', h1_b:'ضغط الصور الذكية',
+        subtitle:'قلّل حجم صور الكاميرا والمستندات إلى 20 أو 50 أو 100 كيلوبايت JPG/WebP/PNG مع تحسين الهوية والمقارنة قبل وبعد!',
+        step1:'التقط بالكاميرا أو اختر عدة صور', btn_cam:'افتح الكاميرا', btn_gal:'اختر من المعرض',
+        src_note:'يدعم JPG و PNG و WebP • يمكنك اختيار عدة صور معاً • لا تُرفع أبداً!',
+        step2:'الحجم المطلوب والصيغة', mode_target:'🎯 حجم محدد KB', mode_manual:'⚙️ جودة يدوية %',
+        lbl_custom_kb:'حجم مخصص (KB):', lbl_format:'الصيغة:', lbl_quality:'جودة الضغط',
+        fmt_jpg:'JPG (الأفضل للنماذج)', fmt_webp:'WebP (أصغر للويب)', fmt_png:'PNG (بدون فقدان)',
+        step3:'تغيير الحجم والتدوير والمسح', lbl_resize:'الأبعاد:',
+        rs_auto:'تلقائي ذكي', rs_orig:'الحجم الأصلي', rs_1200:'حد أقصى 1200px', rs_800:'حد أقصى 800px', rs_600:'حد أقصى 600px', rs_pass:'جواز سفر 413×531 px',
+        btn_rot_l:'↺ -90°', btn_rot_r:'↻ +90°', btn_clear:'🗑️ مسح',
+        chk_bw:'📄 مسح الهوية أبيض وأسود', chk_white:'⬜ خلفية بيضاء لـ PNG', chk_cmp:'🔍 مقارنة قبل / بعد', chk_auto:'⚡ ضغط تلقائي',
+        btn_compress:'🗜️ اضغط الصور الآن', btn_dl_all:'⬇️ تحميل الكل',
+        lbl_orig:'الأصلي', lbl_new:'الحجم الجديد', lbl_dims:'الأبعاد / النوع', lbl_before:'الأصلي', lbl_after:'بعد الضغط', lbl_dl:'تحميل', lbl_share:'💬 مشاركة',
+        saved_word:'توفير', smaller_word:'أصغر', msg_pick:'يرجى اختيار صورة أولاً!', msg_invalid:'اختر صور JPG أو PNG أو WebP صالحة.', msg_done:'تم! الصور جاهزة للتحميل.',
+        rel_tools_h2:'🧰 أدوات مجانية ذات صلة', rel_tools_p:'أنجز مهام الصور والملفات والنماذج الرسمية من مكان واحد.',
+        rt_pass_t:'صانع ورقة صور الجواز', rt_pass_d:'6 أو 8 صور على 4×6 أو 20/25/30 على A4.', rt_pdf_t:'تحويل الصور إلى PDF', rt_pdf_d:'ادمج صور الهوية والشهادات في PDF واحد.', rt_bg_t:'مزيل الخلفية بالذكاء الاصطناعي', rt_bg_d:'أزل الخلفية مجاناً — شفاف أو أزرق أو ضبابية DSLR.', rt_email_t:'كاتب الإيميلات والطلبات AI', rt_email_d:'اكتب إيميلاً رسمياً خلال ثانية.',
+        open_tool:'افتح ←', rel_apps_h2:'📱 تطبيقات Ajm Apps', rel_apps_p:'تطبيقات مسح ذكية وحل PDF على Google Play.',
+        ra_hw_d:'صوّر الواجبات وحل PDF ببطاقات 3D.', ra_ai_d:'ماسح صور، دردشة PDF، صور AI ومكالمات.', ra_pl_d:'تعرّف على النباتات مع 8 أدوات زراعية.',
+        btn_dl:'تحميل', btn_det:'التفاصيل', faq_h2:'الأسئلة الشائعة', faq_p:'ضغط سريع وآمن داخل متصفحك.',
+        q1:'هل تُرفع صوري إلى أي خادم؟', a1:'لا أبداً! كل شيء يتم محلياً داخل جهازك.',
+        q2:'ما فائدة مسح الهوية أبيض وأسود؟', a2:'يجعل المستندات الخافتة حادة وواضحة بحجم أصغر.',
+        q3:'هل يمكن ضغط عدة صور معاً؟', a3:'نعم! اختر عدة صور من المعرض وحملها كلها.'
       },
       hi: {
-        pill: '🔒 100% प्राइवेट • कैमरा + बैच • ज़ीरो अपलोड',
-        h1_a: 'स्मार्ट', h1_b: 'इमेज कंप्रेसर स्टूडियो',
-        subtitle: 'फोटो या कई दस्तावेज़ों को तुरंत 20KB, 50KB या 100KB JPG/WebP/PNG में बदलें — B&W डॉक स्कैन बूस्ट और Before/After प्रिव्यू के साथ!',
-        step1: 'कैमरा से लें या 1 / कई फोटो चुनें',
-        btn_cam: 'कैमरा खोलें (स्कैन)', btn_gal: 'गैलरी चुनें (बैच OK)',
-        src_note: 'JPG, PNG, WebP सपोर्ट • एक साथ कई फोटो कंप्रेस करें • कभी अपलोड नहीं होती!',
-        step2: 'टारगेट साइज़ (KB) और फॉर्मेट',
-        mode_target: '🎯 सटीक KB टारगेट', mode_manual: '⚙️ मैनुअल क्वालिटी %',
-        lbl_custom_kb: 'कस्टम KB:', lbl_format: 'आउटपुट फॉर्मेट:', lbl_quality: 'क्वालिटी',
-        fmt_jpg: 'JPG (सरकारी फॉर्म के लिए बेस्ट)', fmt_webp: 'WebP (सबसे छोटा वेब साइज़)', fmt_png: 'PNG (लॉसलेस)',
-        step3: 'रीसाइज़, रोटेट और स्कैन विकल्प',
-        lbl_resize: 'डायमेंशन बदलें:',
-        rs_auto: 'ऑटो स्मार्ट फिट', rs_orig: 'ओरिजिनल साइज़ रखें',
-        rs_1200: 'अधिकतम 1200 px (दस्तावेज़)', rs_800: 'अधिकतम 800 px',
-        rs_600: 'अधिकतम 600 px', rs_pass: 'पासपोर्ट 413×531 px (35×45mm)',
-        btn_rot_l: '↺ घुमाएं -90°', btn_rot_r: '↻ घुमाएं +90°', btn_clear: '🗑️ साफ करें',
-        chk_bw: '📄 B&W ID / डॉक स्कैन बूस्ट', chk_white: '⬜ PNG के लिए सफेद बैकग्राउंड',
-        chk_cmp: '🔍 Before / After प्रिव्यू दिखाएं', chk_auto: '⚡ चुनते ही कंप्रेस करें',
-        btn_compress: '🗜️ अभी कंप्रेस करें', btn_dl_all: '⬇️ सब डाउनलोड करें',
-        lbl_orig: 'पहले', lbl_new: 'नया साइज़', lbl_dims: 'साइज़ / टाइप',
-        lbl_before: 'ओरिजिनल', lbl_after: 'कंप्रेस्ड', lbl_dl: 'डाउनलोड', lbl_share: '💬 शेयर',
-        saved_word: 'बचत', smaller_word: 'छोटा',
-        msg_pick: 'पहले कैमरा या गैलरी से फोटो चुनें!',
-        msg_invalid: 'कृपया सही JPG, PNG या WebP इमेज चुनें।',
-        msg_done: 'हो गया! फोटो डाउनलोड के लिए तैयार हैं।',
-        rel_tools_h2: '🧰 जुड़े हुए अन्य फ्री टूल्स', rel_tools_p: 'नौकरी, परीक्षा, पासपोर्ट और PDF का सारा काम एक जगह।',
-        rt_pass_t: 'पासपोर्ट फोटो शीट मेकर', rt_pass_d: 'कैमरा से 4×6 पर 6/8 या A4 पर 20/25/30 फोटो तैयार करें।',
-        rt_pdf_t: 'JPG से PDF कन्वर्टर', rt_pdf_d: 'कई फोटो को एक साफ A4 PDF में जोड़ें।',
-        rt_email_t: 'AI ईमेल और एप्लिकेशन राइटर', rt_email_d: 'आसान Roman Urdu से प्रोफेशनल ईमेल और आवेदन बनाएं।',
-        rt_qr_t: 'फ्री QR कोड जनरेटर', rt_qr_d: 'लिंक, WhatsApp और Wi-Fi के लिए कभी न खत्म होने वाले QR कोड।',
-        open_tool: 'टूल खोलें →',
-        rel_apps_h2: '📱 Ajm Apps के उपयोगी Android ऐप्स', rel_apps_p: 'Google Play से AI स्कैनर और स्मार्ट स्टडी ऐप्स डाउनलोड करें।',
-        ra_hw_d: 'होमवर्क स्कैन करें, PDF सॉल्व करें और 3D फ्लैशकार्ड से पढ़ें।',
-        ra_ai_d: 'विज़ुअल स्कैनर, PDF चैट, AI इमेज और वॉइस कॉल।',
-        ra_pl_d: 'पौधे पहचानें, पत्ती रोग जांचें और 8 फार्मिंग टूल्स पाएं।',
-        btn_dl: 'डाउनलोड', btn_det: 'विवरण',
-        faq_h2: 'अक्सर पूछे जाने वाले सवाल', faq_p: 'मोबाइल फॉर्म और वेबसाइट के लिए तेज़ व सुरक्षित कंप्रेसर।',
-        q1: 'क्या मेरी ID या निजी फोटो किसी सर्वर पर जाती है?',
-        a1: 'बिल्कुल नहीं! सारा काम 100% आपके ब्राउज़र में ही होता है।',
-        q2: 'B&W डॉक स्कैन बूस्ट क्या है?',
-        a2: 'यह धुंधले कागज़ या ID फोटो को शार्प ब्लैक एंड व्हाइट स्कैन में बदलकर साइज़ छोटा करता है।',
-        q3: 'क्या कई फोटो एक साथ कंप्रेस हो सकती हैं?',
-        a3: 'हाँ! गैलरी से कई फोटो एक साथ चुनें और एक बार में कंप्रेस व डाउनलोड करें।'
+        pill:'🔒 100% प्राइवेट • कैमरा + बैच • ज़ीरो अपलोड', h1_a:'स्मार्ट', h1_b:'इमेज कंप्रेसर स्टूडियो',
+        subtitle:'कैमरा फोटो या कई दस्तावेज़ों को 20KB, 50KB या 100KB JPG/WebP/PNG में बदलें — B&W स्कैन बूस्ट और Before/After प्रिव्यू के साथ!',
+        step1:'कैमरा से लें या फोटो चुनें', btn_cam:'कैमरा खोलें', btn_gal:'गैलरी चुनें (बैच OK)',
+        src_note:'JPG, PNG, WebP सपोर्ट • एक साथ कई फोटो • कभी अपलोड नहीं होती!',
+        step2:'टारगेट साइज़ (KB) और फॉर्मेट', mode_target:'🎯 सटीक KB', mode_manual:'⚙️ मैनुअल %',
+        lbl_custom_kb:'कस्टम KB:', lbl_format:'फॉर्मेट:', lbl_quality:'क्वालिटी',
+        fmt_jpg:'JPG (सरकारी फॉर्म)', fmt_webp:'WebP (सबसे छोटा)', fmt_png:'PNG (लॉसलेस)',
+        step3:'रीसाइज़, रोटेट और स्कैन', lbl_resize:'डायमेंशन:',
+        rs_auto:'ऑटो स्मार्ट फिट', rs_orig:'ओरिजिनल साइज़', rs_1200:'अधिकतम 1200px', rs_800:'अधिकतम 800px', rs_600:'अधिकतम 600px', rs_pass:'पासपोर्ट 413×531 px',
+        btn_rot_l:'↺ -90°', btn_rot_r:'↻ +90°', btn_clear:'🗑️ साफ',
+        chk_bw:'📄 B&W ID स्कैन बूस्ट', chk_white:'⬜ PNG सफेद बैकग्राउंड', chk_cmp:'🔍 Before / After दिखाएं', chk_auto:'⚡ चुनते ही कंप्रेस',
+        btn_compress:'🗜️ अभी कंप्रेस करें', btn_dl_all:'⬇️ सब डाउनलोड',
+        lbl_orig:'पहले', lbl_new:'नया साइज़', lbl_dims:'साइज़ / टाइप', lbl_before:'ओरिजिनल', lbl_after:'कंप्रेस्ड', lbl_dl:'डाउनलोड', lbl_share:'💬 शेयर',
+        saved_word:'बचत', smaller_word:'छोटा', msg_pick:'पहले फोटो चुनें!', msg_invalid:'सही JPG, PNG या WebP चुनें।', msg_done:'हो गया! डाउनलोड के लिए तैयार।',
+        rel_tools_h2:'🧰 अन्य फ्री टूल्स', rel_tools_p:'नौकरी, परीक्षा और पासपोर्ट का सारा काम एक जगह।',
+        rt_pass_t:'पासपोर्ट फोटो शीट मेकर', rt_pass_d:'4×6 पर 6/8 या A4 पर 20/25/30 फोटो।', rt_pdf_t:'JPG से PDF कन्वर्टर', rt_pdf_d:'कई फोटो को 1 साफ A4 PDF में जोड़ें।', rt_bg_t:'AI बैकग्राउंड रिमूवर', rt_bg_d:'फोटो का बैकग्राउंड फ्री हटाएं।', rt_email_t:'AI ईमेल राइटर', rt_email_d:'Roman Urdu से प्रोफेशनल ईमेल बनाएं।',
+        open_tool:'खोलें →', rel_apps_h2:'📱 Ajm Apps ऐप्स', rel_apps_p:'Google Play से AI स्कैनर ऐप्स डाउनलोड करें।',
+        ra_hw_d:'होमवर्क स्कैन और PDF सॉल्वर।', ra_ai_d:'विज़ुअल स्कैनर, PDF चैट और वॉइस कॉल।', ra_pl_d:'पौधे पहचानें और 8 फार्मिंग टूल्स पाएं।',
+        btn_dl:'डाउनलोड', btn_det:'विवरण', faq_h2:'अक्सर पूछे जाने वाले सवाल', faq_p:'तेज़ व सुरक्षित कंप्रेसर।',
+        q1:'क्या मेरी फोटो सर्वर पर जाती है?', a1:'नहीं! सब कुछ 100% आपके ब्राउज़र में होता है।',
+        q2:'B&W स्कैन बूस्ट क्या है?', a2:'धुंधली ID फोटो को शार्प ब्लैक-एंड-व्हाइट स्कैन बनाता है।',
+        q3:'क्या कई फोटो एक साथ कंप्रेस होती हैं?', a3:'हाँ! गैलरी से कई फोटो एक साथ चुनें।'
       },
       es: {
-        pill: '🔒 100% Privado • Cámara + Lotes • Sin Subidas',
-        h1_a: 'Estudio', h1_b: 'Compresor de Imágenes',
-        subtitle: 'Reduce fotos o documentos por lotes a 20KB, 50KB o 100KB en JPG / WebP / PNG — ¡con escaneo B&N, rotación y vista Antes/Después!',
-        step1: 'Captura o Elige 1 / Varias Fotos',
-        btn_cam: 'Abrir Cámara', btn_gal: 'Elegir Galería (Lotes)',
-        src_note: 'Soporta JPG, PNG, WebP • Procesa varias fotos a la vez • ¡Nunca se suben!',
-        step2: 'Tamaño Objetivo y Formato',
-        mode_target: '🎯 KB Exactos', mode_manual: '⚙️ Calidad Manual %',
-        lbl_custom_kb: 'Tamaño (KB):', lbl_format: 'Formato:', lbl_quality: 'Calidad',
-        fmt_jpg: 'JPG (Ideal para trámites)', fmt_webp: 'WebP (Más ligero para web)', fmt_png: 'PNG (Sin pérdida)',
-        step3: 'Tamaño, Rotación y Escaneo',
-        lbl_resize: 'Dimensiones:',
-        rs_auto: 'Auto Inteligente', rs_orig: 'Mantener Original',
-        rs_1200: 'Máx 1200 px (Documentos)', rs_800: 'Máx 800 px',
-        rs_600: 'Máx 600 px', rs_pass: 'Pasaporte 413×531 px',
-        btn_rot_l: '↺ Rotar -90°', btn_rot_r: '↻ Rotar +90°', btn_clear: '🗑️ Limpiar',
-        chk_bw: '📄 Mejora Escaneo B&N', chk_white: '⬜ Fondo blanco para PNG',
-        chk_cmp: '🔍 Comparar Antes / Después', chk_auto: '⚡ Auto-comprimir',
-        btn_compress: '🗜️ Comprimir Foto(s)', btn_dl_all: '⬇️ Descargar Todo',
-        lbl_orig: 'Original', lbl_new: 'Nuevo Tamaño', lbl_dims: 'Tamaño / Tipo',
-        lbl_before: 'Original', lbl_after: 'Comprimida', lbl_dl: 'Descargar', lbl_share: '💬 Compartir',
-        saved_word: 'Ahorro', smaller_word: 'Menor',
-        msg_pick: '¡Primero elige una foto de la cámara o galería!',
-        msg_invalid: 'Elige imágenes JPG, PNG o WebP válidas.',
-        msg_done: '¡Listo! Fotos listas para descargar.',
-        rel_tools_h2: '🧰 Otras Herramientas Gratis', rel_tools_p: 'Completa tus trámites de empleo, estudio y documentos.',
-        rt_pass_t: 'Creador de Fotos de Pasaporte', rt_pass_d: 'Crea 6/8 fotos en 4×6 o 20/25/30 en A4 a 300 DPI.',
-        rt_pdf_t: 'Convertidor JPG a PDF', rt_pdf_d: 'Une varias fotos en un PDF A4 limpio y privado.',
-        rt_email_t: 'Escritor IA de Correos', rt_email_d: 'Convierte notas simples en correos formales en segundos.',
-        rt_qr_t: 'Generador QR Gratis', rt_qr_d: 'Códigos QR permanentes en PNG HD para enlaces y Wi-Fi.',
-        open_tool: 'Abrir →',
-        rel_apps_h2: '📱 Apps Android de Ajm Apps', rel_apps_p: 'Escaneo IA, PDFs y asistentes inteligentes en Google Play.',
-        ra_hw_d: 'Escanea tareas, resuelve PDFs y estudia con tarjetas 3D.',
-        ra_ai_d: 'Escáner visual, chat PDF, imágenes IA y llamadas de voz.',
-        ra_pl_d: 'Identifica plantas y diagnostica hojas con 8 herramientas.',
-        btn_dl: 'Descargar', btn_det: 'Detalles',
-        faq_h2: 'Preguntas Frecuentes', faq_p: 'Compresión rápida y privada en tu navegador.',
-        q1: '¿Mis fotos o documentos se suben a algún servidor?',
-        a1: 'No. Todo ocurre 100% localmente dentro de tu navegador.',
-        q2: '¿Qué es el modo Escaneo B&N?',
-        a2: 'Convierte fotos oscuras de documentos en escaneos nítidos en blanco y negro.',
-        q3: '¿Puedo comprimir varias fotos a la vez?',
-        a3: 'Sí, selecciona varias desde la galería y descárgalas todas.'
+        pill:'🔒 100% Privado • Cámara + Lotes', h1_a:'Estudio', h1_b:'Compresor de Imágenes',
+        subtitle:'Reduce fotos o documentos a 20KB, 50KB o 100KB JPG/WebP/PNG con escaneo B&N y vista Antes/Después.',
+        step1:'Captura o Elige Fotos', btn_cam:'Abrir Cámara', btn_gal:'Elegir Galería', src_note:'JPG, PNG, WebP • Procesa lotes • ¡Nunca se suben!',
+        step2:'Tamaño y Formato', mode_target:'🎯 KB Exactos', mode_manual:'⚙️ Manual %', lbl_custom_kb:'Tamaño (KB):', lbl_format:'Formato:', lbl_quality:'Calidad',
+        fmt_jpg:'JPG (Trámites)', fmt_webp:'WebP (Web)', fmt_png:'PNG (Sin pérdida)', step3:'Tamaño, Rotación y Escaneo', lbl_resize:'Dimensiones:',
+        rs_auto:'Auto Inteligente', rs_orig:'Original', rs_1200:'Máx 1200px', rs_800:'Máx 800px', rs_600:'Máx 600px', rs_pass:'Pasaporte 413×531 px',
+        btn_rot_l:'↺ -90°', btn_rot_r:'↻ +90°', btn_clear:'🗑️ Limpiar', chk_bw:'📄 Escaneo B&N', chk_white:'⬜ Fondo blanco PNG', chk_cmp:'🔍 Ver Antes/Después', chk_auto:'⚡ Auto-comprimir',
+        btn_compress:'🗜️ Comprimir Ahora', btn_dl_all:'⬇️ Descargar Todo', lbl_orig:'Original', lbl_new:'Nuevo', lbl_dims:'Tipo', lbl_before:'Original', lbl_after:'Comprimida', lbl_dl:'Descargar', lbl_share:'💬 Compartir',
+        saved_word:'Ahorro', smaller_word:'Menor', msg_pick:'¡Elige una foto primero!', msg_invalid:'Elige imágenes válidas.', msg_done:'¡Listo para descargar!',
+        rel_tools_h2:'🧰 Otras Herramientas', rel_tools_p:'Todo para tus trámites y fotos.', rt_pass_t:'Fotos Pasaporte', rt_pass_d:'Hojas 4×6 y A4 a 300 DPI.', rt_pdf_t:'JPG a PDF', rt_pdf_d:'Une fotos en un PDF A4.', rt_bg_t:'Quitar Fondo IA', rt_bg_d:'Fondo transparente o azul gratis.', rt_email_t:'Escritor Correos IA', rt_email_d:'Cartas formales en segundos.', open_tool:'Abrir →',
+        rel_apps_h2:'📱 Apps Ajm Apps', rel_apps_p:'Escáneres IA en Google Play.', ra_hw_d:'Escanea tareas y PDFs.', ra_ai_d:'Escáner visual y voz.', ra_pl_d:'Identifica plantas.', btn_dl:'Descargar', btn_det:'Detalles',
+        faq_h2:'Preguntas Frecuentes', faq_p:'100% local en tu navegador.', q1:'¿Se suben mis fotos?', a1:'No, todo es 100% local.', q2:'¿Qué es Escaneo B&N?', a2:'Mejora documentos oscuros en blanco y negro.', q3:'¿Puedo comprimir lotes?', a3:'Sí, selecciona varias fotos.'
       },
       fr: {
-        pill: '🔒 100% Privé • Caméra + Lots • Zéro Envoi',
-        h1_a: 'Studio', h1_b: 'Compresseur d’Images',
-        subtitle: 'Réduisez vos photos à 20KB, 50KB ou 100KB en JPG / WebP / PNG — scan N&B, rotation et aperçu Avant/Après !',
-        step1: 'Capturer ou Choisir 1 / Plusieurs Photos',
-        btn_cam: 'Ouvrir Caméra', btn_gal: 'Galerie (Lots OK)',
-        src_note: 'JPG, PNG, WebP • Compression par lots • Jamais envoyé !',
-        step2: 'Taille Cible et Format',
-        mode_target: '🎯 Taille KB Exacte', mode_manual: '⚙️ Qualité Manuelle %',
-        lbl_custom_kb: 'Cible (KB) :', lbl_format: 'Format :', lbl_quality: 'Qualité',
-        fmt_jpg: 'JPG (Portails officiels)', fmt_webp: 'WebP (Plus léger)', fmt_png: 'PNG (Sans perte)',
-        step3: 'Redimensionner, Rotation & Scan',
-        lbl_resize: 'Dimensions :',
-        rs_auto: 'Auto Intelligent', rs_orig: 'Taille Originale',
-        rs_1200: 'Max 1200 px (Documents)', rs_800: 'Max 800 px',
-        rs_600: 'Max 600 px', rs_pass: 'Passeport 413×531 px',
-        btn_rot_l: '↺ -90°', btn_rot_r: '↻ +90°', btn_clear: '🗑️ Effacer',
-        chk_bw: '📄 Boost Scan Doc N&B', chk_white: '⬜ Fond blanc pour PNG',
-        chk_cmp: '🔍 Aperçu Avant / Après', chk_auto: '⚡ Auto-compresser',
-        btn_compress: '🗜️ Compresser Maintenant', btn_dl_all: '⬇️ Tout Télécharger',
-        lbl_orig: 'Original', lbl_new: 'Nouvelle Taille', lbl_dims: 'Dimensions / Type',
-        lbl_before: 'Original', lbl_after: 'Compressée', lbl_dl: 'Télécharger', lbl_share: '💬 Partager',
-        saved_word: 'Gain', smaller_word: 'Plus petit',
-        msg_pick: 'Choisissez d’abord une photo !',
-        msg_invalid: 'Veuillez choisir des images JPG, PNG ou WebP valides.',
-        msg_done: 'Terminé ! Prêt à télécharger.',
-        rel_tools_h2: '🧰 Autres Outils Gratuits', rel_tools_p: 'Tous vos outils documents et photos au même endroit.',
-        rt_pass_t: 'Planche Photo d’Identité', rt_pass_d: '6/8 photos sur 4×6 ou 20/25/30 sur A4 en 300 DPI.',
-        rt_pdf_t: 'Convertisseur JPG en PDF', rt_pdf_d: 'Fusionnez vos photos en un seul PDF A4 privé.',
-        rt_email_t: 'Rédacteur IA d’E-mails', rt_email_d: 'Transformez une note simple en lettre professionnelle.',
-        rt_qr_t: 'Générateur QR Gratuit', rt_qr_d: 'Codes QR permanents PNG HD pour liens et Wi-Fi.',
-        open_tool: 'Ouvrir →',
-        rel_apps_h2: '📱 Apps Android par Ajm Apps', rel_apps_p: 'Scan IA et outils intelligents sur Google Play.',
-        ra_hw_d: 'Scannez les devoirs, résolvez des PDF et révisez en 3D.',
-        ra_ai_d: 'Scanner photo, chat PDF, images IA et appels vocaux.',
-        ra_pl_d: 'Identifiez les plantes et maladies avec 8 outils agricoles.',
-        btn_dl: 'Télécharger', btn_det: 'Détails',
-        faq_h2: 'Questions Fréquentes', faq_p: 'Compression rapide et 100% locale.',
-        q1: 'Mes photos sont-elles envoyées sur un serveur ?',
-        a1: 'Jamais ! Tout reste localement dans votre navigateur.',
-        q2: 'À quoi sert le Boost Scan N&B ?',
-        a2: 'Il rend les scans sombres nets en noir et blanc et plus légers.',
-        q3: 'Puis-je compresser plusieurs photos ?',
-        a3: 'Oui, sélectionnez plusieurs images dans la galerie.'
+        pill:'🔒 100% Privé • Caméra + Lots', h1_a:'Studio', h1_b:'Compresseur d’Images',
+        subtitle:'Réduisez vos photos à 20KB, 50KB ou 100KB JPG/WebP/PNG — scan N&B et aperçu Avant/Après.',
+        step1:'Capturer ou Choisir', btn_cam:'Ouvrir Caméra', btn_gal:'Galerie (Lots)', src_note:'JPG, PNG, WebP • Compression par lots • Jamais envoyé !',
+        step2:'Taille & Format', mode_target:'🎯 KB Exacte', mode_manual:'⚙️ Manuel %', lbl_custom_kb:'Cible (KB):', lbl_format:'Format:', lbl_quality:'Qualité',
+        fmt_jpg:'JPG (Portails)', fmt_webp:'WebP (Léger)', fmt_png:'PNG (Sans perte)', step3:'Taille, Rotation & Scan', lbl_resize:'Dimensions:',
+        rs_auto:'Auto Intelligent', rs_orig:'Original', rs_1200:'Max 1200px', rs_800:'Max 800px', rs_600:'Max 600px', rs_pass:'Passeport 413×531 px',
+        btn_rot_l:'↺ -90°', btn_rot_r:'↻ +90°', btn_clear:'🗑️ Effacer', chk_bw:'📄 Scan Doc N&B', chk_white:'⬜ Fond blanc PNG', chk_cmp:'🔍 Avant / Après', chk_auto:'⚡ Auto-compresser',
+        btn_compress:'🗜️ Compresser', btn_dl_all:'⬇️ Tout Télécharger', lbl_orig:'Original', lbl_new:'Nouveau', lbl_dims:'Type', lbl_before:'Original', lbl_after:'Compressée', lbl_dl:'Télécharger', lbl_share:'💬 Partager',
+        saved_word:'Gain', smaller_word:'Réduit', msg_pick:'Choisissez d’abord une photo !', msg_invalid:'Images valides requises.', msg_done:'Terminé ! Prêt à télécharger.',
+        rel_tools_h2:'🧰 Autres Outils', rel_tools_p:'Tout pour vos documents.', rt_pass_t:'Planche Identité', rt_pass_d:'4×6 et A4 en 300 DPI.', rt_pdf_t:'JPG en PDF', rt_pdf_d:'Fusionnez en un PDF A4.', rt_bg_t:'Suppresseur Fond IA', rt_bg_d:'Fond transparent ou bleu.', rt_email_t:'Rédacteur IA', rt_email_d:'Lettres pro en 1 clic.', open_tool:'Ouvrir →',
+        rel_apps_h2:'📱 Apps Ajm Apps', rel_apps_p:'Outils IA sur Google Play.', ra_hw_d:'Devoirs et PDF en 3D.', ra_ai_d:'Scanner et appels vocaux.', ra_pl_d:'Plantes et maladies.', btn_dl:'Télécharger', btn_det:'Détails',
+        faq_h2:'Questions Fréquentes', faq_p:'100% local dans le navigateur.', q1:'Envoi sur serveur ?', a1:'Jamais ! Tout reste sur votre téléphone.', q2:'Scan N&B ?', a2:'Rend les scans sombres nets.', q3:'Plusieurs photos ?', a3:'Oui, sélection par lots.'
       },
       tr: {
-        pill: '🔒 %100 Gizli • Kamera + Toplu • Yükleme Yok',
-        h1_a: 'Akıllı', h1_b: 'Görsel Sıkıştırma Stüdyosu',
-        subtitle: 'Fotoğrafları tekli veya toplu olarak 20KB, 50KB veya 100KB JPG/WebP/PNG yapın — Siyah-Beyaz belge tarama, döndürme ve Önce/Sonra önizleme!',
-        step1: 'Kameradan Çek veya 1 / Çoklu Seç',
-        btn_cam: 'Kamerayı Aç (Tara)', btn_gal: 'Galeriden Seç (Toplu)',
-        src_note: 'JPG, PNG, WebP destekli • Çoklu sıkıştırma • Asla yüklenmez!',
-        step2: 'Hedef Boyut (KB) ve Format',
-        mode_target: '🎯 Tam KB Hedefi', mode_manual: '⚙️ Manuel Kalite %',
-        lbl_custom_kb: 'Özel Hedef (KB):', lbl_format: 'Format:', lbl_quality: 'Kalite',
-        fmt_jpg: 'JPG (Resmi portallar)', fmt_webp: 'WebP (En küçük web)', fmt_png: 'PNG (Kayıpsız)',
-        step3: 'Boyut, Döndürme ve Tarama',
-        lbl_resize: 'Boyutlar:',
-        rs_auto: 'Otomatik Akıllı', rs_orig: 'Orijinali Koru',
-        rs_1200: 'Maks 1200 px (Belge)', rs_800: 'Maks 800 px',
-        rs_600: 'Maks 600 px', rs_pass: 'Vesikalık 413×531 px',
-        btn_rot_l: '↺ -90°', btn_rot_r: '↻ +90°', btn_clear: '🗑️ Temizle',
-        chk_bw: '📄 S&B Belge Tarama Artırıcı', chk_white: '⬜ PNG için Beyaz Arka Plan',
-        chk_cmp: '🔍 Önce / Sonra Göster', chk_auto: '⚡ Seçince Otomatik Sıkıştır',
-        btn_compress: '🗜️ Şimdi Sıkıştır', btn_dl_all: '⬇️ Tümünü İndir',
-        lbl_orig: 'Orijinal', lbl_new: 'Yeni Boyut', lbl_dims: 'Boyut / Tür',
-        lbl_before: 'Orijinal', lbl_after: 'Sıkıştırılmış', lbl_dl: 'İndir', lbl_share: '💬 Paylaş',
-        saved_word: 'Kazanç', smaller_word: 'Küçük',
-        msg_pick: 'Önce kameradan veya galeriden fotoğraf seçin!',
-        msg_invalid: 'Geçerli JPG, PNG veya WebP seçin.',
-        msg_done: 'Tamam! İndirmeye hazır.',
-        rel_tools_h2: '🧰 İlgili Ücretsiz Araçlar', rel_tools_p: 'Belge ve fotoğraf işlemlerinizi tek yerden tamamlayın.',
-        rt_pass_t: 'Vesikalık Baskı Sayfası', rt_pass_d: '4×6’ya 6/8 veya A4’e 20/25/30 vesikalık (300 DPI).',
-        rt_pdf_t: 'JPG to PDF Dönüştürücü', rt_pdf_d: 'Kimlik ve belgeleri tek temiz A4 PDF yapın.',
-        rt_email_t: 'AI E-Posta & Dilekçe Yazıcı', rt_email_d: 'Kısa notları anında resmi e-postaya çevirin.',
-        rt_qr_t: 'Ücretsiz QR Kod Oluşturucu', rt_qr_d: 'Bağlantı, WhatsApp ve Wi-Fi için süresiz HD QR.',
-        open_tool: 'Aracı Aç →',
-        rel_apps_h2: '📱 Ajm Apps Android Uygulamaları', rel_apps_p: 'Google Play’de AI tarayıcı ve akıllı yardımcılar.',
-        ra_hw_d: 'Ödev tara, PDF çöz ve 3D kartlarla çalış.',
-        ra_ai_d: 'Görsel tarayıcı, PDF sohbet, AI görsel ve sesli arama.',
-        ra_pl_d: 'Bitkileri tanı, hastalıkları bul ve 8 tarım aracı kullan.',
-        btn_dl: 'İndir', btn_det: 'Detay',
-        faq_h2: 'Sıkça Sorulan Sorular', faq_p: 'Hızlı, gizli ve ücretsiz sıkıştırma.',
-        q1: 'Fotoğraflarım sunucuya yükleniyor mu?',
-        a1: 'Hayır! Her işlem %100 tarayıcınızda yerel yapılır.',
-        q2: 'S&B Belge Tarama Artırıcı nedir?',
-        a2: 'Karanlık belge ve kimlik çekimlerini net siyah-beyaz taramaya dönüştürür.',
-        q3: 'Birden fazla fotoğrafı aynı anda sıkıştırabilir miyim?',
-        a3: 'Evet, galeriden toplu seçip hepsini indirebilirsiniz.'
+        pill:'🔒 %100 Gizli • Kamera + Toplu', h1_a:'Akıllı', h1_b:'Görsel Sıkıştırıcı',
+        subtitle:'Fotoğrafları tekli veya toplu 20KB, 50KB veya 100KB JPG/WebP/PNG yapın — S&B tarama ve Önce/Sonra!',
+        step1:'Kamera veya Galeri', btn_cam:'Kamerayı Aç', btn_gal:'Galeriden Seç', src_note:'JPG, PNG, WebP • Toplu sıkıştırma • Yükleme yok!',
+        step2:'Hedef Boyut & Format', mode_target:'🎯 Tam KB', mode_manual:'⚙️ Manuel %', lbl_custom_kb:'Hedef (KB):', lbl_format:'Format:', lbl_quality:'Kalite',
+        fmt_jpg:'JPG (Portallar)', fmt_webp:'WebP (Web)', fmt_png:'PNG (Kayıpsız)', step3:'Boyut, Döndür & Tarama', lbl_resize:'Boyut:',
+        rs_auto:'Otomatik', rs_orig:'Orijinal', rs_1200:'Maks 1200px', rs_800:'Maks 800px', rs_600:'Maks 600px', rs_pass:'Vesikalık 413×531 px',
+        btn_rot_l:'↺ -90°', btn_rot_r:'↻ +90°', btn_clear:'🗑️ Temizle', chk_bw:'📄 S&B Belge Tarama', chk_white:'⬜ Beyaz Arka Plan', chk_cmp:'🔍 Önce / Sonra', chk_auto:'⚡ Otomatik Sıkıştır',
+        btn_compress:'🗜️ Şimdi Sıkıştır', btn_dl_all:'⬇️ Tümünü İndir', lbl_orig:'Orijinal', lbl_new:'Yeni', lbl_dims:'Tür', lbl_before:'Orijinal', lbl_after:'Sıkıştırılmış', lbl_dl:'İndir', lbl_share:'💬 Paylaş',
+        saved_word:'Kazanç', smaller_word:'Küçük', msg_pick:'Önce fotoğraf seçin!', msg_invalid:'Geçerli görsel seçin.', msg_done:'Tamam! İndirmeye hazır.',
+        rel_tools_h2:'🧰 İlgili Araçlar', rel_tools_p:'Belge işlemlerinizi tamamlayın.', rt_pass_t:'Vesikalık Baskı', rt_pass_d:'4×6 veya A4 (300 DPI).', rt_pdf_t:'JPG to PDF', rt_pdf_d:'Tek temiz A4 PDF yapın.', rt_bg_t:'AI Arka Plan Silici', rt_bg_d:'Şeffaf veya mavi arka plan.', rt_email_t:'AI E-Posta Yazıcı', rt_email_d:'Resmi e-posta oluşturun.', open_tool:'Aç →',
+        rel_apps_h2:'📱 Ajm Apps Uygulamaları', rel_apps_p:'Google Play’de ücretsiz AI araçları.', ra_hw_d:'Ödev tara ve PDF çöz.', ra_ai_d:'Görsel tarayıcı ve ses.', ra_pl_d:'Bitkileri tanı.', btn_dl:'İndir', btn_det:'Detay',
+        faq_h2:'Sıkça Sorulanlar', faq_p:'Hızlı ve gizli sıkıştırma.', q1:'Sunucuya yüklenir mi?', a1:'Hayır, %100 yerel.', q2:'S&B Tarama nedir?', a2:'Belgeleri netleştirir.', q3:'Toplu sıkıştırma var mı?', a3:'Evet, galeriden çoklu seçin.'
       },
       id: {
-        pill: '🔒 100% Privat • Kamera + Batch • Tanpa Unggah',
-        h1_a: 'Studio', h1_b: 'Kompresor Gambar Pintar',
-        subtitle: 'Kecilkan foto kamera atau banyak dokumen ke tepat 20KB, 50KB, atau 100KB JPG/WebP/PNG — dengan scan dokumen H&P, putar & pratinjau Sebelum/Sesudah!',
-        step1: 'Foto dari Kamera atau Pilih Banyak',
-        btn_cam: 'Buka Kamera (Scan)', btn_gal: 'Pilih Galeri (Batch OK)',
-        src_note: 'Dukung JPG, PNG, WebP • Kompres banyak foto sekaligus • Tidak pernah diunggah!',
-        step2: 'Target Ukuran (KB) & Format',
-        mode_target: '🎯 Target KB Tepat', mode_manual: '⚙️ Kualitas Manual %',
-        lbl_custom_kb: 'Target Kustom (KB):', lbl_format: 'Format Output:', lbl_quality: 'Kualitas',
-        fmt_jpg: 'JPG (Terbaik untuk portal)', fmt_webp: 'WebP (Paling kecil web)', fmt_png: 'PNG (Lossless)',
-        step3: 'Ubah Ukuran, Putar & Opsi Scan',
-        lbl_resize: 'Dimensi:',
-        rs_auto: 'Auto Smart Fit', rs_orig: 'Ukuran Asli',
-        rs_1200: 'Maks 1200 px (Dokumen)', rs_800: 'Maks 800 px',
-        rs_600: 'Maks 600 px', rs_pass: 'Pas Foto 413×531 px',
-        btn_rot_l: '↺ -90°', btn_rot_r: '↻ +90°', btn_clear: '🗑️ Hapus',
-        chk_bw: '📄 Scan Dokumen Hitam Putih', chk_white: '⬜ Latar Putih untuk PNG',
-        chk_cmp: '🔍 Pratinjau Sebelum / Sesudah', chk_auto: '⚡ Auto-Kompres',
-        btn_compress: '🗜️ Kompres Foto Sekarang', btn_dl_all: '⬇️ Unduh Semua',
-        lbl_orig: 'Asli', lbl_new: 'Ukuran Baru', lbl_dims: 'Dimensi / Tipe',
-        lbl_before: 'Asli', lbl_after: 'Hasil', lbl_dl: 'Unduh', lbl_share: '💬 Bagikan',
-        saved_word: 'Hemat', smaller_word: 'Lebih kecil',
-        msg_pick: 'Pilih foto dari kamera atau galeri terlebih dahulu!',
-        msg_invalid: 'Pilih gambar JPG, PNG, atau WebP yang valid.',
-        msg_done: 'Selesai! Foto siap diunduh.',
-        rel_tools_h2: '🧰 Alat Web Gratis Terkait', rel_tools_p: 'Selesaikan kebutuhan dokumen, foto & lamaran kerja di satu tempat.',
-        rt_pass_t: 'Pembuat Lembar Pas Foto', rt_pass_d: 'Susun 6/8 foto di 4×6 atau 20/25/30 di A4 (300 DPI).',
-        rt_pdf_t: 'Konverter JPG ke PDF', rt_pdf_d: 'Gabungkan KTP, ijazah & tugas menjadi 1 PDF A4 rapi.',
-        rt_email_t: 'Penulis Email & Surat AI', rt_email_d: 'Ubah catatan singkat jadi email resmi profesional.',
-        rt_qr_t: 'Generator QR Code Gratis', rt_qr_d: 'Buat kode QR permanen HD PNG untuk link, WhatsApp & Wi-Fi.',
-        open_tool: 'Buka Alat →',
-        rel_apps_h2: '📱 Aplikasi Android Ajm Apps', rel_apps_p: 'Pemindai AI, pemecah PDF & asisten pintar di Google Play.',
-        ra_hw_d: 'Pindai PR, selesaikan PDF & belajar dengan flashcard 3D.',
-        ra_ai_d: 'Pemindai foto, chat PDF, gambar AI & panggilan suara.',
-        ra_pl_d: 'Kenali tanaman, cek penyakit daun & 8 alat tani.',
-        btn_dl: 'Unduh', btn_det: 'Detail',
-        faq_h2: 'Pertanyaan Umum', faq_p: 'Kompresi cepat & aman untuk formulir online.',
-        q1: 'Apakah foto pribadi saya diunggah ke server?',
-        a1: 'Tidak pernah! Semua diproses 100% lokal di browser Anda.',
-        q2: 'Apa itu Scan Dokumen Hitam Putih?',
-        a2: 'Mengubah foto KTP atau kertas gelap menjadi scan hitam putih tajam & ringan.',
-        q3: 'Bisakah kompres banyak foto sekaligus?',
-        a3: 'Ya! Pilih beberapa foto dari galeri lalu unduh semuanya.'
+        pill:'🔒 100% Privat • Kamera + Batch', h1_a:'Studio', h1_b:'Kompresor Gambar',
+        subtitle:'Kecilkan foto kamera atau dokumen ke 20KB, 50KB, atau 100KB JPG/WebP/PNG dengan scan H&P & pratinjau!',
+        step1:'Kamera atau Pilih Galeri', btn_cam:'Buka Kamera', btn_gal:'Pilih Galeri', src_note:'JPG, PNG, WebP • Kompres banyak foto • Tanpa unggah!',
+        step2:'Target Ukuran & Format', mode_target:'🎯 Target KB', mode_manual:'⚙️ Manual %', lbl_custom_kb:'Target (KB):', lbl_format:'Format:', lbl_quality:'Kualitas',
+        fmt_jpg:'JPG (Portal)', fmt_webp:'WebP (Web)', fmt_png:'PNG (Lossless)', step3:'Ukuran, Putar & Scan', lbl_resize:'Dimensi:',
+        rs_auto:'Auto Pintar', rs_orig:'Asli', rs_1200:'Maks 1200px', rs_800:'Maks 800px', rs_600:'Maks 600px', rs_pass:'Pas Foto 413×531 px',
+        btn_rot_l:'↺ -90°', btn_rot_r:'↻ +90°', btn_clear:'🗑️ Hapus', chk_bw:'📄 Scan Dokumen H&P', chk_white:'⬜ Latar Putih PNG', chk_cmp:'🔍 Sebelum / Sesudah', chk_auto:'⚡ Auto-Kompres',
+        btn_compress:'🗜️ Kompres Sekarang', btn_dl_all:'⬇️ Unduh Semua', lbl_orig:'Asli', lbl_new:'Baru', lbl_dims:'Tipe', lbl_before:'Asli', lbl_after:'Hasil', lbl_dl:'Unduh', lbl_share:'💬 Bagikan',
+        saved_word:'Hemat', smaller_word:'Lebih kecil', msg_pick:'Pilih foto terlebih dahulu!', msg_invalid:'Pilih gambar yang valid.', msg_done:'Selesai! Siap diunduh.',
+        rel_tools_h2:'🧰 Alat Terkait', rel_tools_p:'Semua kebutuhan foto & dokumen.', rt_pass_t:'Lembar Pas Foto', rt_pass_d:'4×6 & A4 (300 DPI).', rt_pdf_t:'JPG ke PDF', rt_pdf_d:'Gabungkan jadi 1 PDF A4.', rt_bg_t:'Penghapus Latar AI', rt_bg_d:'Latar transparan atau biru.', rt_email_t:'Penulis Email AI', rt_email_d:'Buat email formal cepat.', open_tool:'Buka →',
+        rel_apps_h2:'📱 Aplikasi Ajm Apps', rel_apps_p:'Aplikasi AI gratis di Google Play.', ra_hw_d:'Pindai PR & PDF.', ra_ai_d:'Pemindai foto & suara.', ra_pl_d:'Kenali tanaman.', btn_dl:'Unduh', btn_det:'Detail',
+        faq_h2:'Pertanyaan Umum', faq_p:'Kompresi cepat & lokal.', q1:'Apakah foto diunggah?', a1:'Tidak pernah! 100% lokal.', q2:'Apa itu Scan H&P?', a2:'Membuat scan dokumen lebih tajam.', q3:'Bisa banyak foto sekaligus?', a3:'Ya, pilih banyak dari galeri.'
       }
     };
 
-    let curLang = localStorage.getItem('ajm_lang') || 'en';
-    function T(key) {
-      return (PAGE_I18N[curLang] && PAGE_I18N[curLang][key]) || PAGE_I18N.en[key] || key;
-    }
-
-    function applyPageLang(code) {
-      curLang = PAGE_I18N[code] ? code : 'en';
-      document.querySelectorAll('[data-pi18n]').forEach((el) => {
-        const k = el.getAttribute('data-pi18n');
-        if (PAGE_I18N[curLang][k]) el.textContent = PAGE_I18N[curLang][k];
-      });
-      // Re-translate dynamic result cards if currently visible
-      if (outputs.length && resultsSec.style.display === 'block') {
-        updateResultLabels();
-      }
-    }
-
-    // Watch <html lang> changed by lang.js in real time!
-    const htmlLangObs = new MutationObserver(() => {
-      applyPageLang(document.documentElement.lang || 'en');
-    });
-    htmlLangObs.observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
-    applyPageLang(curLang);
-
-    // ── COMPRESSOR STUDIO LOGIC ──
     const inpCam = document.getElementById('inp-cam');
     const inpGal = document.getElementById('inp-gal');
-    const btnCam = document.getElementById('btn-cam');
-    const btnGal = document.getElementById('btn-gal');
     const dropzone = document.getElementById('dropzone');
     const srcNote = document.getElementById('src-note');
-
     const modeTabs = document.querySelectorAll('.mode-tab');
     const panelTarget = document.getElementById('panel-target');
     const panelManual = document.getElementById('panel-manual');
@@ -1161,32 +639,31 @@
     const dlAllBtn = document.getElementById('dl-all-btn');
     const resultsList = document.getElementById('results-list');
 
+    let curLang = localStorage.getItem('ajm_lang') || 'en';
     let selectedFiles = [];
     let outputs = [];
     let origUrls = [];
     let compMode = 'target';
     let rotDeg = 0;
 
-    function fmtBytes(b) {
-      if (b < 1024) return `${b} B`;
-      if (b < 1048576) return `${(b / 1024).toFixed(1)} KB`;
-      return `${(b / 1048576).toFixed(2)} MB`;
+    function T(k) { return (PAGE_I18N[curLang] && PAGE_I18N[curLang][k]) || PAGE_I18N.en[k] || k; }
+    function applyPageLang(code) {
+      curLang = PAGE_I18N[code] ? code : 'en';
+      document.querySelectorAll('[data-pi18n]').forEach((el) => {
+        const k = el.getAttribute('data-pi18n');
+        if (PAGE_I18N[curLang][k]) el.textContent = PAGE_I18N[curLang][k];
+      });
+      if (outputs.length && resultsSec.style.display === 'block') updateResultLabels();
     }
+    new MutationObserver(() => applyPageLang(document.documentElement.lang || 'en'))
+      .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+    applyPageLang(curLang);
 
-    function showStatus(msg, isWarn = false) {
-      statusEl.textContent = msg;
-      statusEl.classList.toggle('warn', isWarn);
-      statusEl.style.display = 'block';
-    }
-
+    function fmtBytes(b) { return b < 1024 ? `${b} B` : b < 1048576 ? `${(b / 1024).toFixed(1)} KB` : `${(b / 1048576).toFixed(2)} MB`; }
+    function showStatus(msg, isWarn = false) { statusEl.textContent = msg; statusEl.classList.toggle('warn', isWarn); statusEl.style.display = 'block'; }
     function getMime() { return compMode === 'target' ? optFormat.value : optFormatM.value; }
-    function getExt(mime) { return mime === 'image/webp' ? 'webp' : mime === 'image/png' ? 'png' : 'jpg'; }
-
-    function revokeUrls() {
-      outputs.forEach((o) => URL.revokeObjectURL(o.url));
-      origUrls.forEach((u) => URL.revokeObjectURL(u));
-      outputs = []; origUrls = [];
-    }
+    function getExt(m) { return m === 'image/webp' ? 'webp' : m === 'image/png' ? 'png' : 'jpg'; }
+    function revokeUrls() { outputs.forEach((o) => URL.revokeObjectURL(o.url)); origUrls.forEach((u) => URL.revokeObjectURL(u)); outputs = []; origUrls = []; }
 
     function updateResultLabels() {
       document.querySelectorAll('[data-dyn]').forEach((el) => {
@@ -1200,286 +677,186 @@
         else if (k === 'after') el.textContent = `${T('lbl_after')} (${el.getAttribute('data-sz')})`;
         else if (k === 'saved') el.textContent = `-${el.getAttribute('data-pct')}% ${T('smaller_word')}`;
       });
-      if (batchSaved.dataset.pct) {
-        batchSaved.textContent = `${T('saved_word')} ${batchSaved.dataset.pct}%`;
-      }
+      if (batchSaved.dataset.pct) batchSaved.textContent = `${T('saved_word')} ${batchSaved.dataset.pct}%`;
     }
 
-    modeTabs.forEach((tab) => {
-      tab.addEventListener('click', () => {
-        modeTabs.forEach((t) => t.classList.remove('active'));
-        tab.classList.add('active');
-        compMode = tab.dataset.cmode;
-        panelTarget.style.display = compMode === 'target' ? 'block' : 'none';
-        panelManual.style.display = compMode === 'manual' ? 'block' : 'none';
-      });
-    });
-
-    presetBtns.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        presetBtns.forEach((b) => b.classList.remove('active'));
-        btn.classList.add('active');
-        customKb.value = btn.dataset.kb;
-        if (selectedFiles.length && chkAuto.checked) runBatch();
-      });
-    });
-
-    customKb.addEventListener('input', () => {
-      const v = String(customKb.value);
-      presetBtns.forEach((b) => b.classList.toggle('active', b.dataset.kb === v));
-    });
-
-    rQuality.addEventListener('input', () => { vQuality.textContent = rQuality.value + '%'; });
-
-    btnCam.addEventListener('click', () => inpCam.click());
-    btnGal.addEventListener('click', () => inpGal.click());
-
-    ['dragenter', 'dragover'].forEach((ev) => dropzone.addEventListener(ev, (e) => { e.preventDefault(); dropzone.classList.add('dragover'); }));
-    ['dragleave', 'drop'].forEach((ev) => dropzone.addEventListener(ev, (e) => { e.preventDefault(); dropzone.classList.remove('dragover'); }));
-    dropzone.addEventListener('drop', (e) => { if (e.dataTransfer.files) addFiles(e.dataTransfer.files); });
-
-    inpCam.addEventListener('change', () => { if (inpCam.files && inpCam.files.length) addFiles(inpCam.files); inpCam.value = ''; });
-    inpGal.addEventListener('change', () => { if (inpGal.files && inpGal.files.length) addFiles(inpGal.files); inpGal.value = ''; });
-
     function addFiles(fileList) {
-      const valid = Array.from(fileList).filter((f) => f.type.startsWith('image/'));
+      const valid = Array.from(fileList).filter((f) => !f.type || f.type.startsWith('image/'));
       if (!valid.length) { showStatus(T('msg_invalid'), true); return; }
       selectedFiles = valid;
       srcNote.textContent = `${valid.length} × (${fmtBytes(valid.reduce((a, b) => a + b.size, 0))}) • ${rotDeg}°`;
       if (chkAuto.checked) runBatch();
     }
 
+    inpCam.addEventListener('change', () => { if (inpCam.files && inpCam.files.length) addFiles(inpCam.files); inpCam.value = ''; });
+    inpGal.addEventListener('change', () => { if (inpGal.files && inpGal.files.length) addFiles(inpGal.files); inpGal.value = ''; });
+    ['dragenter', 'dragover'].forEach((ev) => dropzone.addEventListener(ev, (e) => { e.preventDefault(); dropzone.classList.add('dragover'); }));
+    ['dragleave', 'drop'].forEach((ev) => dropzone.addEventListener(ev, (e) => { e.preventDefault(); dropzone.classList.remove('dragover'); }));
+    dropzone.addEventListener('drop', (e) => { if (e.dataTransfer.files) addFiles(e.dataTransfer.files); });
+
+    modeTabs.forEach((tab) => tab.addEventListener('click', () => {
+      modeTabs.forEach((t) => t.classList.remove('active')); tab.classList.add('active');
+      compMode = tab.dataset.cmode;
+      panelTarget.style.display = compMode === 'target' ? 'block' : 'none';
+      panelManual.style.display = compMode === 'manual' ? 'block' : 'none';
+    }));
+
+    presetBtns.forEach((btn) => btn.addEventListener('click', () => {
+      presetBtns.forEach((b) => b.classList.remove('active')); btn.classList.add('active');
+      customKb.value = btn.dataset.kb;
+      if (selectedFiles.length && chkAuto.checked) runBatch();
+    }));
+
+    customKb.addEventListener('input', () => {
+      const v = String(customKb.value);
+      presetBtns.forEach((b) => b.classList.toggle('active', b.dataset.kb === v));
+    });
+    rQuality.addEventListener('input', () => { vQuality.textContent = rQuality.value + '%'; });
+
     btnRotL.addEventListener('click', () => { rotDeg = (rotDeg + 270) % 360; if (selectedFiles.length) runBatch(); });
     btnRotR.addEventListener('click', () => { rotDeg = (rotDeg + 90) % 360; if (selectedFiles.length) runBatch(); });
-    btnClear.addEventListener('click', () => {
-      revokeUrls(); selectedFiles = []; rotDeg = 0;
-      resultsSec.style.display = 'none'; statusEl.style.display = 'none';
-      srcNote.textContent = T('src_note');
-    });
+    btnClear.addEventListener('click', () => { revokeUrls(); selectedFiles = []; rotDeg = 0; resultsSec.style.display = 'none'; statusEl.style.display = 'none'; srcNote.textContent = T('src_note'); });
 
     function loadImg(file) {
       return new Promise((resolve, reject) => {
-        const reader = new FileReader();
-        reader.onload = () => {
-          const img = new Image();
-          img.onload = () => resolve(img);
-          img.onerror = () => reject(new Error('Could not read ' + file.name));
-          img.src = reader.result;
-        };
-        reader.onerror = () => reject(new Error('Read error'));
-        reader.readAsDataURL(file);
+        const u = URL.createObjectURL(file);
+        const img = new Image();
+        img.onload = () => { URL.revokeObjectURL(u); resolve(img); };
+        img.onerror = () => { URL.revokeObjectURL(u); reject(new Error('Could not read ' + file.name)); };
+        img.src = u;
       });
     }
-
     function toBlob(canvas, mime, q) { return new Promise((resolve) => canvas.toBlob((b) => resolve(b), mime, q)); }
 
-    function drawTransformed(ctx, img, w, h, isPassportCover) {
-      if (chkWhite.checked || getMime() === 'image/jpeg') {
-        ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, w, h);
-      } else {
-        ctx.clearRect(0, 0, w, h);
-      }
-      const rotated = (rotDeg % 180) !== 0;
-      const effW = rotated ? img.naturalHeight : img.naturalWidth;
-      const effH = rotated ? img.naturalWidth : img.naturalHeight;
-      const scale = isPassportCover ? Math.max(w / effW, h / effH) : Math.min(w / effW, h / effH);
-      const dw = img.naturalWidth * scale;
-      const dh = img.naturalHeight * scale;
-
+    function drawTransformed(ctx, img, w, h, isPass) {
+      if (chkWhite.checked || getMime() === 'image/jpeg') { ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, w, h); }
+      else ctx.clearRect(0, 0, w, h);
+      const rot = (rotDeg % 180) !== 0;
+      const ew = rot ? img.naturalHeight : img.naturalWidth;
+      const eh = rot ? img.naturalWidth : img.naturalHeight;
+      const sc = isPass ? Math.max(w / ew, h / eh) : Math.min(w / ew, h / eh);
       ctx.save();
-      if (chkBw.checked) {
-        try { ctx.filter = 'grayscale(100%) brightness(112%) contrast(142%)'; } catch (_) {}
-      }
-      ctx.translate(w / 2, h / 2);
-      ctx.rotate((rotDeg * Math.PI) / 180);
-      ctx.drawImage(img, -dw / 2, -dh / 2, dw, dh);
-      ctx.restore();
-      ctx.filter = 'none';
+      if (chkBw.checked) { try { ctx.filter = 'grayscale(100%) brightness(112%) contrast(142%)'; } catch (_) {} }
+      ctx.translate(w / 2, h / 2); ctx.rotate((rotDeg * Math.PI) / 180);
+      ctx.drawImage(img, -(img.naturalWidth * sc) / 2, -(img.naturalHeight * sc) / 2, img.naturalWidth * sc, img.naturalHeight * sc);
+      ctx.restore(); ctx.filter = 'none';
     }
 
     async function compressOne(file) {
       const img = await loadImg(file);
       const mime = getMime();
-      const resizeMode = optResize.value;
-      const isPassport = resizeMode === 'passport';
-      const rotated = (rotDeg % 180) !== 0;
-      const effW = rotated ? img.naturalHeight : img.naturalWidth;
-      const effH = rotated ? img.naturalWidth : img.naturalHeight;
+      const rm = optResize.value;
+      const isPass = rm === 'passport';
+      const rot = (rotDeg % 180) !== 0;
+      const ew = rot ? img.naturalHeight : img.naturalWidth;
+      const eh = rot ? img.naturalWidth : img.naturalHeight;
       const canvas = document.createElement('canvas');
       const ctx = canvas.getContext('2d');
 
       if (compMode === 'manual') {
         const q = parseInt(rQuality.value, 10) / 100;
-        let w = effW, h = effH;
-        if (isPassport) { w = 413; h = 531; }
-        else if (resizeMode !== 'orig' && resizeMode !== 'auto') {
-          const sc = Math.min(1, parseInt(resizeMode, 10) / Math.max(effW, effH));
-          w = Math.max(1, Math.round(effW * sc)); h = Math.max(1, Math.round(effH * sc));
+        let w = ew, h = eh;
+        if (isPass) { w = 413; h = 531; }
+        else if (rm !== 'orig' && rm !== 'auto') {
+          const sc = Math.min(1, parseInt(rm, 10) / Math.max(ew, eh));
+          w = Math.max(1, Math.round(ew * sc)); h = Math.max(1, Math.round(eh * sc));
         }
         canvas.width = w; canvas.height = h;
-        drawTransformed(ctx, img, w, h, isPassport);
+        drawTransformed(ctx, img, w, h, isPass);
         return { blob: await toBlob(canvas, mime, q), w, h, mime };
       }
 
       const targetKb = Math.max(5, Math.min(5000, parseInt(customKb.value, 10) || 20));
       const targetBytes = targetKb * 1024;
       customKb.value = targetKb;
+      let cap = Math.max(ew, eh);
+      if (rm === 'auto') cap = targetKb <= 25 ? 850 : targetKb <= 60 ? 1150 : targetKb <= 150 ? 1450 : targetKb <= 300 ? 1750 : 2200;
+      else if (rm !== 'orig' && !isPass) cap = parseInt(rm, 10);
 
-      let initCap = Math.max(effW, effH);
-      if (resizeMode === 'auto') {
-        initCap = targetKb <= 25 ? 850 : targetKb <= 60 ? 1150 : targetKb <= 150 ? 1450 : targetKb <= 300 ? 1750 : 2200;
-      } else if (resizeMode !== 'orig' && !isPassport) {
-        initCap = parseInt(resizeMode, 10);
-      }
-
-      let scale = isPassport ? 1 : Math.min(1, initCap / Math.max(effW, effH));
-      let bestBlob = null, bestW = effW, bestH = effH;
+      let scale = isPass ? 1 : Math.min(1, cap / Math.max(ew, eh));
+      let bestBlob = null, bestW = ew, bestH = eh;
 
       for (let step = 0; step < 11; step++) {
-        const w = isPassport ? Math.max(140, Math.round(413 * scale)) : Math.max(120, Math.round(effW * scale));
-        const h = isPassport ? Math.max(180, Math.round(531 * scale)) : Math.max(120, Math.round(effH * scale));
+        const w = isPass ? Math.max(140, Math.round(413 * scale)) : Math.max(120, Math.round(ew * scale));
+        const h = isPass ? Math.max(180, Math.round(531 * scale)) : Math.max(120, Math.round(eh * scale));
         canvas.width = w; canvas.height = h;
-        drawTransformed(ctx, img, w, h, isPassport);
-
+        drawTransformed(ctx, img, w, h, isPass);
         if (mime === 'image/png') {
           const b = await toBlob(canvas, mime, 1);
           if (b && (!bestBlob || b.size < bestBlob.size)) { bestBlob = b; bestW = w; bestH = h; }
           if (b && b.size <= targetBytes) break;
         } else {
-          let low = 0.10, high = 0.94, hit = null;
-          for (let qStep = 0; qStep < 8; qStep++) {
-            const mid = (low + high) / 2;
-            const b = await toBlob(canvas, mime, mid);
+          let lo = 0.10, hi = 0.94, hit = null;
+          for (let q = 0; q < 8; q++) {
+            const m = (lo + hi) / 2;
+            const b = await toBlob(canvas, mime, m);
             if (!b) break;
-            if (b.size <= targetBytes) { hit = b; low = mid; } else { high = mid; }
+            if (b.size <= targetBytes) { hit = b; lo = m; } else hi = m;
           }
           if (hit) { bestBlob = hit; bestW = w; bestH = h; break; }
           const sm = await toBlob(canvas, mime, 0.10);
           if (sm && (!bestBlob || sm.size < bestBlob.size)) { bestBlob = sm; bestW = w; bestH = h; }
         }
-
         if (w <= 150 && h <= 150) break;
         scale *= 0.80;
       }
-
       return { blob: bestBlob, w: bestW, h: bestH, mime };
     }
 
     async function runBatch() {
       if (!selectedFiles.length) { showStatus(T('msg_pick'), true); return; }
       revokeUrls(); resultsList.innerHTML = ''; compressBtn.disabled = true;
-
       let totalOrig = 0, totalNew = 0;
       const showCmp = chkCompare.checked;
-
       try {
         for (let i = 0; i < selectedFiles.length; i++) {
           const file = selectedFiles[i];
           showStatus(`${i + 1} / ${selectedFiles.length}: ${file.name}...`);
-
           const { blob, w, h, mime } = await compressOne(file);
           if (!blob) continue;
-
           const ext = getExt(mime);
           const base = file.name.replace(/\.[^.]+$/, '').replace(/[^a-zA-Z0-9_-]+/g, '-').slice(0, 32) || 'photo';
           const outName = `${base}-${Math.round(blob.size / 1024)}kb.${ext}`;
           const outUrl = URL.createObjectURL(blob);
           const origUrl = URL.createObjectURL(file);
-
-          outputs.push({ name: outName, url: outUrl, blob });
-          origUrls.push(origUrl);
+          outputs.push({ name: outName, url: outUrl, blob }); origUrls.push(origUrl);
           totalOrig += file.size; totalNew += blob.size;
+          const pct = Math.max(0, Math.round((1 - blob.size / file.size) * 100));
 
-          const savedPct = Math.max(0, Math.round((1 - blob.size / file.size) * 100));
-
-          const card = document.createElement('div');
-          card.className = 'res-card';
-
-          const top = document.createElement('div');
-          top.className = 'res-top';
-          const nm = document.createElement('div');
-          nm.className = 'res-name'; nm.textContent = outName;
-          const sp = document.createElement('span');
-          sp.className = 'save-pill';
-          sp.setAttribute('data-dyn', 'saved');
-          sp.setAttribute('data-pct', String(savedPct));
-          sp.textContent = `-${savedPct}% ${T('smaller_word')}`;
-          top.appendChild(nm); top.appendChild(sp);
-
-          const stats = document.createElement('div');
-          stats.className = 'res-stats';
-          stats.innerHTML = `
-            <div class="r-stat"><small data-dyn="orig">${T('lbl_orig')}</small><strong>${fmtBytes(file.size)}</strong></div>
-            <div class="r-stat good"><small data-dyn="new">${T('lbl_new')}</small><strong>${fmtBytes(blob.size)}</strong></div>
-            <div class="r-stat"><small data-dyn="dims">${T('lbl_dims')}</small><strong>${w}×${h} • ${ext.toUpperCase()}</strong></div>
+          const card = document.createElement('div'); card.className = 'res-card';
+          card.innerHTML = `
+            <div class="res-top"><div class="res-name">${outName}</div><span class="save-pill" data-dyn="saved" data-pct="${pct}">-${pct}% ${T('smaller_word')}</span></div>
+            <div class="res-stats">
+              <div class="r-stat"><small data-dyn="orig">${T('lbl_orig')}</small><strong>${fmtBytes(file.size)}</strong></div>
+              <div class="r-stat good"><small data-dyn="new">${T('lbl_new')}</small><strong>${fmtBytes(blob.size)}</strong></div>
+              <div class="r-stat"><small data-dyn="dims">${T('lbl_dims')}</small><strong>${w}×${h} • ${ext.toUpperCase()}</strong></div>
+            </div>
+            ${showCmp ? `<div class="cmp-pair"><div class="cmp-box"><span data-dyn="before" data-sz="${fmtBytes(file.size)}">${T('lbl_before')} (${fmtBytes(file.size)})</span><img src="${origUrl}" alt="Original" /></div><div class="cmp-box"><span data-dyn="after" data-sz="${fmtBytes(blob.size)}">${T('lbl_after')} (${fmtBytes(blob.size)})</span><img src="${outUrl}" alt="Compressed" /></div></div>` : ''}
           `;
-
-          card.appendChild(top); card.appendChild(stats);
-
-          if (showCmp) {
-            const cmp = document.createElement('div');
-            cmp.className = 'cmp-pair';
-            cmp.innerHTML = `
-              <div class="cmp-box"><span data-dyn="before" data-sz="${fmtBytes(file.size)}">${T('lbl_before')} (${fmtBytes(file.size)})</span><img src="${origUrl}" alt="Original photo" /></div>
-              <div class="cmp-box"><span data-dyn="after" data-sz="${fmtBytes(blob.size)}">${T('lbl_after')} (${fmtBytes(blob.size)})</span><img src="${outUrl}" alt="Compressed photo" /></div>
-            `;
-            card.appendChild(cmp);
-          }
-
-          const actions = document.createElement('div');
-          actions.className = 'res-actions';
-
-          const dl = document.createElement('a');
-          dl.className = 'res-dl'; dl.href = outUrl; dl.download = outName;
+          const actions = document.createElement('div'); actions.className = 'res-actions';
+          const dl = document.createElement('a'); dl.className = 'res-dl'; dl.href = outUrl; dl.download = outName;
           dl.setAttribute('data-dyn', 'dl'); dl.setAttribute('data-ext', ext.toUpperCase());
           dl.textContent = `⬇️ ${T('lbl_dl')} ${ext.toUpperCase()}`;
-
-          const sh = document.createElement('button');
-          sh.type = 'button'; sh.className = 'ic-btn-sec';
+          const sh = document.createElement('button'); sh.type = 'button'; sh.className = 'ic-btn-sec';
           sh.setAttribute('data-dyn', 'share'); sh.textContent = T('lbl_share');
           sh.onclick = async () => {
-            if (navigator.share) {
-              try {
-                const sf = new File([blob], outName, { type: mime });
-                if (navigator.canShare && navigator.canShare({ files: [sf] })) {
-                  await navigator.share({ title: outName, files: [sf] });
-                  return;
-                }
-              } catch (_) {}
-            }
+            if (navigator.share) { try { const sf = new File([blob], outName, { type: mime }); if (navigator.canShare && navigator.canShare({ files: [sf] })) { await navigator.share({ title: outName, files: [sf] }); return; } } catch (_) {} }
             dl.click();
           };
-
-          actions.appendChild(dl); actions.appendChild(sh);
-          card.appendChild(actions);
-          resultsList.appendChild(card);
+          actions.appendChild(dl); actions.appendChild(sh); card.appendChild(actions); resultsList.appendChild(card);
         }
-
         const totalPct = totalOrig > 0 ? Math.max(0, Math.round((1 - totalNew / totalOrig) * 100)) : 0;
         batchSummary.textContent = `${outputs.length} × : ${fmtBytes(totalOrig)} → ${fmtBytes(totalNew)}`;
-        batchSaved.dataset.pct = String(totalPct);
-        batchSaved.textContent = `${T('saved_word')} ${totalPct}%`;
+        batchSaved.dataset.pct = String(totalPct); batchSaved.textContent = `${T('saved_word')} ${totalPct}%`;
         dlAllBtn.style.display = outputs.length > 1 ? 'inline-flex' : 'none';
-
-        resultsSec.style.display = 'block';
-        showStatus(T('msg_done'));
+        resultsSec.style.display = 'block'; showStatus(T('msg_done'));
         resultsSec.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       } catch (err) {
         showStatus('Error: ' + (err.message || 'Could not process image.'), true);
-      } finally {
-        compressBtn.disabled = false;
-      }
+      } finally { compressBtn.disabled = false; }
     }
 
-    dlAllBtn.addEventListener('click', () => {
-      outputs.forEach((o, i) => {
-        setTimeout(() => {
-          const a = document.createElement('a');
-          a.href = o.url; a.download = o.name; a.click();
-        }, i * 260);
-      });
-    });
-
+    dlAllBtn.addEventListener('click', () => outputs.forEach((o, i) => setTimeout(() => { const a = document.createElement('a'); a.href = o.url; a.download = o.name; a.click(); }, i * 260)));
     compressBtn.addEventListener('click', runBatch);
   </script>
 
