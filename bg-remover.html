@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free AI Background Remover — Transparent PNG, Passport Blue &amp; DSLR Blur | Ajm Apps</title>
+  <meta name="description" content="Remove photo background free online with 100% privacy — no API limits, no login, works inside your phone browser. Swap to Transparent PNG, Passport Blue/White, DSLR Blur, custom color or photo background in 8 live languages." />
+  <meta name="keywords" content="free ai background remover no login, remove background transparent png mobile, change photo background to blue white passport, dslr portrait blur background free, unlimited background remover browser ai, ajm apps" />
+  <meta name="author" content="Ajm Apps &amp; Tech With Waqar" />
+  <link rel="canonical" href="https://ajmapps.github.io/bg-remover.html" />
+
+  <link rel="icon" type="image/png" href="icons/logo.png" />
+  <link rel="apple-touch-icon" href="icons/logo.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Free AI Background Remover — Unlimited &amp; 100% Private" />
+  <meta property="og:description" content="Instant browser AI cutout: Transparent PNG, Passport Blue/White, DSLR Portrait Blur &amp; Custom Backgrounds — $0 forever!" />
+  <meta property="og:url" content="https://ajmapps.github.io/bg-remover.html" />
+  <meta property="og:image" content="https://ajmapps.github.io/icons/logo.png" />
+
+  <!-- Instant Theme Follow Script -->
+  <script>
+    const initTheme = localStorage.getItem('ajm_theme');
+    if (initTheme === 'light') document.documentElement.setAttribute('data-theme', 'light');
+    else if (initTheme === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Self-Contained High-Contrast Dark & Light Tokens + Studio Polish -->
+  <style>
+    :root {
+      --bg-card: #0c1d15;
+      --bg-soft: #132a20;
+      --bg-border: rgba(255, 255, 255, 0.14);
+      --bg-heading: #f8fafc;
+      --bg-text: #dce8e2;
+      --bg-muted: #9eb8ac;
+      --bg-chip: #162e23;
+      --bg-accent: #8b5cf6;
+      --bg-accent-2: #2ecc71;
+      --bg-accent-ink: #ffffff;
+      --bg-green-ink: #04140b;
+      --bg-badge-bg: rgba(139, 92, 246, 0.2);
+      --bg-badge-text: #ddd6fe;
+      --bg-drop-bg: rgba(139, 92, 246, 0.08);
+      --bg-drop-border: rgba(167, 139, 250, 0.45);
+      --bg-grid: rgba(255, 255, 255, 0.05);
+      --bg-orb: rgba(139, 92, 246, 0.18);
+      --bg-shadow: 0 18px 44px rgba(0, 0, 0, 0.34);
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root:not([data-theme="dark"]) {
+        --bg-card: #ffffff;
+        --bg-soft: #f1f5f9;
+        --bg-border: #cbd5e1;
+        --bg-heading: #0f172a;
+        --bg-text: #1e293b;
+        --bg-muted: #475569;
+        --bg-chip: #f1f5f9;
+        --bg-accent: #6d28d9;
+        --bg-accent-2: #15803d;
+        --bg-accent-ink: #ffffff;
+        --bg-green-ink: #ffffff;
+        --bg-badge-bg: #ede9fe;
+        --bg-badge-text: #5b21b6;
+        --bg-drop-bg: #f5f3ff;
+        --bg-drop-border: #a78bfa;
+        --bg-grid: rgba(15, 23, 42, 0.06);
+        --bg-orb: rgba(139, 92, 246, 0.12);
+        --bg-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      }
+    }
+
+    :root[data-theme="light"] {
+      --bg-card: #ffffff;
+      --bg-soft: #f1f5f9;
+      --bg-border: #cbd5e1;
+      --bg-heading: #0f172a;
+      --bg-text: #1e293b;
+      --bg-muted: #475569;
+      --bg-chip: #f1f5f9;
+      --bg-accent: #6d28d9;
+      --bg-accent-2: #15803d;
+      --bg-accent-ink: #ffffff;
+      --bg-green-ink: #ffffff;
+      --bg-badge-bg: #ede9fe;
+      --bg-badge-text: #5b21b6;
+      --bg-drop-bg: #f5f3ff;
+      --bg-drop-border: #a78bfa;
+      --bg-grid: rgba(15, 23, 42, 0.06);
+      --bg-orb: rgba(139, 92, 246, 0.12);
+      --bg-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+    }
+
+    .brand-mark { overflow: hidden; padding: 0; }
+    .brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
+
+    header { position: sticky; top: 0; z-index: 100; }
+    header::after {
+      content: ""; display: block; height: 2.5px; width: 100%;
+      background: linear-gradient(90deg, transparent, #8b5cf6, #ec4899, #2ecc71, #38bdf8, transparent);
+      background-size: 220% 100%;
+      animation: laserSlide 3.8s linear infinite;
+    }
+    @keyframes laserSlide { 0% { background-position: -120% 0; } 100% { background-position: 120% 0; } }
+
+    .br-hero { position: relative; overflow: hidden; padding: 34px 0 24px; text-align: center; }
+    .br-hero::before {
+      content: ""; position: absolute; top: -80px; left: 50%; transform: translateX(-50%);
+      width: 480px; height: 260px; background: radial-gradient(circle, var(--bg-orb), transparent 70%);
+      pointer-events: none; z-index: 0;
+    }
+    .br-hero > * { position: relative; z-index: 1; }
+
+    .grad-text { background-size: 240% auto !important; animation: shimmerTxt 4.2s ease-in-out infinite; }
+    @keyframes shimmerTxt { 0%, 100% { background-position: 0% center; } 50% { background-position: 100% center; } }
+
+    .br-hero h1 { font-size: clamp(1.72rem, 4.2vw, 2.55rem); margin: 10px 0 10px; line-height: 1.2; color: var(--bg-heading); }
+    .br-hero > p { color: var(--bg-muted); max-width: 690px; margin: 0 auto 22px; font-size: 0.96rem; }
+
+    .br-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: var(--bg-badge-bg); color: var(--bg-badge-text);
+      border: 1px solid var(--bg-border);
+      font-size: 0.8rem; font-weight: 700;
+    }
+
+    .br-layout {
+      max-width: 1060px; margin: 0 auto;
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 20px; align-items: start; text-align: start;
+    }
+    .br-box {
+      background: var(--bg-card); border: 1px solid var(--bg-border);
+      border-radius: 24px; padding: 22px 18px; box-shadow: var(--bg-shadow);
+    }
+
+    .step-title {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 0.93rem; font-weight: 800; color: var(--bg-heading); margin: 16px 0 9px;
+    }
+    .step-title:first-child { margin-top: 0; }
+    .step-num {
+      width: 24px; height: 24px; border-radius: 50%;
+      background: var(--bg-accent); color: var(--bg-accent-ink);
+      display: grid; place-items: center; font-size: 0.78rem; font-weight: 900; flex-shrink: 0;
+    }
+
+    .source-box {
+      border: 2px dashed var(--bg-drop-border);
+      background: var(--bg-drop-bg);
+      border-radius: 18px; padding: 16px; text-align: center;
+    }
+    .source-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .src-btn {
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px;
+      padding: 14px 10px; border-radius: 14px; border: none;
+      font-size: 0.88rem; font-weight: 800; cursor: pointer;
+    }
+    .src-cam { background: linear-gradient(135deg, #0ea5e9, #2563eb); color: #ffffff; }
+    .src-gal { background: linear-gradient(135deg, #8b5cf6, #ec4899); color: #ffffff; }
+    .src-note { font-size: 0.78rem; color: var(--bg-muted); margin-top: 10px; }
+
+    /* Progress Bar */
+    .prog-wrap {
+      display: none; margin-top: 14px;
+      background: var(--bg-soft); border: 1px solid var(--bg-border);
+      border-radius: 14px; padding: 12px 14px;
+    }
+    .prog-text { font-size: 0.82rem; font-weight: 700; color: var(--bg-heading); margin-bottom: 8px; }
+    .prog-track { width: 100%; height: 8px; border-radius: 999px; background: rgba(128,128,128,0.25); overflow: hidden; }
+    .prog-bar {
+      height: 100%; width: 0%;
+      background: linear-gradient(90deg, #8b5cf6, #ec4899, #2ecc71);
+      transition: width 0.25s ease;
+    }
+
+    .br-label {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 0.82rem; font-weight: 700; color: var(--bg-heading); margin: 12px 0 6px;
+    }
+    .br-label span { color: var(--bg-muted); font-size: 0.76rem; }
+
+    .bg-chips { display: flex; flex-wrap: wrap; gap: 7px; }
+    .bg-chip {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 7px 12px; border-radius: 999px;
+      border: 1.5px solid var(--bg-border);
+      background: var(--bg-chip); color: var(--bg-heading);
+      font-size: 0.8rem; font-weight: 700; cursor: pointer;
+    }
+    .bg-chip.active {
+      background: var(--bg-accent); color: var(--bg-accent-ink); border-color: var(--bg-accent);
+    }
+    .dot-sw { width: 14px; height: 14px; border-radius: 50%; border: 1px solid rgba(0,0,0,0.25); display: inline-block; }
+
+    .br-range { width: 100%; accent-color: var(--bg-accent); cursor: pointer; }
+    .color-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 8px; }
+    .color-pick { width: 42px; height: 34px; border-radius: 10px; border: 1px solid var(--bg-border); padding: 2px; background: transparent; cursor: pointer; }
+
+    /* Checkered Preview Stage */
+    .stage-wrap {
+      position: relative;
+      border-radius: 18px;
+      border: 1px solid var(--bg-border);
+      background-color: var(--bg-soft);
+      background-image:
+        linear-gradient(45deg, var(--bg-grid) 25%, transparent 25%),
+        linear-gradient(-45deg, var(--bg-grid) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, var(--bg-grid) 75%),
+        linear-gradient(-45deg, transparent 75%, var(--bg-grid) 75%);
+      background-size: 22px 22px;
+      background-position: 0 0, 0 11px, 11px -11px, -11px 0;
+      padding: 14px;
+      min-height: 290px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    #br-canvas {
+      display: block; max-width: 100%; max-height: 380px; width: auto; height: auto;
+      border-radius: 12px; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+    }
+
+    .br-btn-main {
+      position: relative; overflow: hidden;
+      width: 100%; margin-top: 14px; padding: 14px 18px;
+      border-radius: 14px; border: none;
+      background: linear-gradient(135deg, #2ecc71, #16a34a);
+      color: #04140b; font-size: 0.96rem; font-weight: 800; cursor: pointer;
+    }
+    .br-btn-main:disabled { opacity: 0.45; cursor: not-allowed; }
+    .br-btn-run {
+      width: 100%; margin-top: 14px; padding: 13px 18px;
+      border-radius: 14px; border: none;
+      background: linear-gradient(135deg, #8b5cf6, #ec4899);
+      color: #ffffff; font-size: 0.95rem; font-weight: 800; cursor: pointer;
+    }
+    .br-btn-run:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    .br-btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+    .br-btn-sec {
+      padding: 10px 12px; border-radius: 12px;
+      border: 1px solid var(--bg-border);
+      background: var(--bg-soft); color: var(--bg-heading);
+      font-size: 0.82rem; font-weight: 700; cursor: pointer;
+      text-decoration: none; text-align: center;
+      display: inline-flex; justify-content: center; align-items: center; gap: 5px;
+    }
+    .br-btn-sec:disabled { opacity: 0.45; cursor: not-allowed; }
+    .br-btn-sec.active { background: var(--bg-accent); color: var(--bg-accent-ink); border-color: var(--bg-accent); }
+
+    .br-err {
+      display: none; margin-top: 12px; padding: 11px 14px; border-radius: 12px;
+      background: rgba(239, 68, 68, 0.16); color: #f87171;
+      font-size: 0.85rem; font-weight: 700;
+    }
+
+    /* Related Tools & Apps */
+    .rel-section { max-width: 1060px; margin: 34px auto 0; text-align: start; }
+    .rel-head { margin-bottom: 14px; }
+    .rel-head h2 { font-size: clamp(1.25rem, 3vw, 1.55rem); color: var(--bg-heading); margin-bottom: 4px; }
+    .rel-head p { font-size: 0.9rem; color: var(--bg-muted); margin: 0; }
+
+    .rel-tools-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .rel-tool-card {
+      background: var(--bg-card); border: 1px solid var(--bg-border);
+      border-radius: 18px; padding: 16px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+      box-shadow: var(--bg-shadow);
+    }
+    .rt-top { display: flex; align-items: center; gap: 12px; }
+    .rt-ico { width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0; display: grid; place-items: center; font-size: 1.3rem; }
+    .rt-title { font-size: 0.98rem; font-weight: 800; color: var(--bg-heading); margin: 0 0 2px; }
+    .rt-desc { font-size: 0.82rem; color: var(--bg-muted); margin: 0; line-height: 1.45; }
+
+    .rel-apps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .rel-app-card {
+      background: var(--bg-card); border: 1px solid var(--bg-border);
+      border-radius: 18px; padding: 16px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+      box-shadow: var(--bg-shadow);
+    }
+    .ra-top { display: flex; align-items: center; gap: 11px; }
+    .ra-icon { width: 48px; height: 48px; border-radius: 13px; overflow: hidden; flex-shrink: 0; background: var(--bg-soft); display: grid; place-items: center; font-size: 1.4rem; }
+    .ra-icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .ra-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+    .ra-play {
+      padding: 8px 10px; border-radius: 10px;
+      background: var(--bg-accent-2); color: var(--bg-green-ink);
+      font-size: 0.78rem; font-weight: 800; text-decoration: none; text-align: center;
+    }
+    .ra-det {
+      padding: 8px 10px; border-radius: 10px;
+      border: 1px solid var(--bg-border); background: var(--bg-soft);
+      color: var(--bg-heading); font-size: 0.78rem; font-weight: 700; text-decoration: none; text-align: center;
+    }
+
+    .br-faq { max-width: 1060px; margin: 0 auto; }
+    .br-faq h2 { color: var(--bg-heading); }
+    .br-faq p { color: var(--bg-muted); }
+
+    @media (max-width: 860px) {
+      .br-layout, .rel-apps-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 560px) {
+      .source-btns, .br-btn-row, .rel-tools-grid { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) { header::after, .grad-text { animation: none !important; } }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Free AI Background Remover & Passport Backdrop Swapper",
+    "url": "https://ajmapps.github.io/bg-remover.html",
+    "applicationCategory": "PhotographyApplication",
+    "operatingSystem": "All",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "publisher": { "@type": "Organization", "name": "Ajm Apps", "url": "https://ajmapps.github.io/" }
+  }
+  </script>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="https://ajmapps.github.io/">
+        <span class="brand-mark"><img src="icons/logo.png" alt="Ajm Apps Logo" onerror="this.parentNode.innerHTML='A'" /></span>
+        <div>Ajm <span>Apps</span></div>
+      </a>
+      <a class="btn" href="https://ajmapps.github.io/" data-i18n="back_home" style="padding: 6px 14px; font-size: 0.82rem; background: var(--bg-soft); border: 1px solid var(--bg-border); color: var(--bg-heading);">
+        ← Back to Home
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="br-hero">
+      <span class="br-pill" data-pi18n="pill">&#x1FA84; $0 Unlimited Browser AI &bull; 100% Private &bull; No Login</span>
+      <h1>
+        <span data-pi18n="h1_a">Free AI</span>
+        <span class="grad-text" data-pi18n="h1_b">Background Remover</span>
+      </h1>
+      <p data-pi18n="subtitle">Remove any photo background automatically inside your browser — switch to Transparent PNG, Passport Blue/White, DSLR Portrait Blur, or a custom photo!</p>
+
+      <div class="br-layout">
+        <!-- Left Controls -->
+        <div class="br-box">
+          <div class="step-title"><span class="step-num">1</span> <span data-pi18n="step1">Capture or Pick Photo</span></div>
+          <input type="file" id="inp-cam" accept="image/*" capture="user" style="display: none;" />
+          <input type="file" id="inp-gal" accept="image/*" style="display: none;" />
+          <input type="file" id="inp-custom-bg" accept="image/*" style="display: none;" />
+
+          <div class="source-box">
+            <div class="source-btns">
+              <button type="button" id="btn-cam" class="src-btn src-cam">
+                <span style="font-size:1.5rem;">&#x1F4F8;</span>
+                <span data-pi18n="btn_cam">Open Camera</span>
+              </button>
+              <button type="button" id="btn-gal" class="src-btn src-gal">
+                <span style="font-size:1.5rem;">&#x1F5BC;&#xFE0F;</span>
+                <span data-pi18n="btn_gal">Choose Gallery</span>
+              </button>
+            </div>
+            <div class="src-note" id="src-note" data-pi18n="src_note">Your photo NEVER leaves your phone! First use loads the ~40MB AI model once and caches it.</div>
+          </div>
+
+          <button type="button" id="btn-remove" class="br-btn-run" disabled data-pi18n="btn_run">&#x1FA84; Remove Background Automatically</button>
+
+          <div class="prog-wrap" id="prog-wrap">
+            <div class="prog-text" id="prog-text">Loading AI Model...</div>
+            <div class="prog-track"><div class="prog-bar" id="prog-bar"></div></div>
+          </div>
+
+          <div class="br-err" id="br-err"></div>
+
+          <!-- Step 2: Background Replacement -->
+          <div class="step-title"><span class="step-num">2</span> <span data-pi18n="step2">Choose New Background (Instant!)</span></div>
+          <div class="bg-chips" id="bg-chips">
+            <button type="button" class="bg-chip active" data-bg="transparent" data-pi18n="bg_trans">&#x25A6; Transparent</button>
+            <button type="button" class="bg-chip" data-bg="blur" data-pi18n="bg_blur">&#x1F4F7; DSLR Blur</button>
+            <button type="button" class="bg-chip" data-bg="white"><i class="dot-sw" style="background:#ffffff"></i><span data-pi18n="bg_wh">White</span></button>
+            <button type="button" class="bg-chip" data-bg="pkblue"><i class="dot-sw" style="background:#dbeafe"></i><span data-pi18n="bg_pk">Passport Blue</span></button>
+            <button type="button" class="bg-chip" data-bg="royal"><i class="dot-sw" style="background:#1d4ed8"></i><span data-pi18n="bg_roy">Studio Blue</span></button>
+            <button type="button" class="bg-chip" data-bg="grad-emerald"><i class="dot-sw" style="background:linear-gradient(135deg,#064e3b,#2ecc71)"></i>Emerald</button>
+            <button type="button" class="bg-chip" data-bg="grad-sunset"><i class="dot-sw" style="background:linear-gradient(135deg,#7c2d12,#facc15)"></i>Sunset</button>
+            <button type="button" class="bg-chip" data-bg="custom-photo" data-pi18n="bg_img">&#x1F5BC;&#xFE0F; Photo BG</button>
+          </div>
+
+          <div class="color-row">
+            <label for="pick-bg-col" style="font-size:0.8rem;font-weight:700;color:var(--bg-heading);" data-pi18n="lbl_col">Custom Color:</label>
+            <input type="color" id="pick-bg-col" class="color-pick" value="#10b981" />
+          </div>
+
+          <div id="blur-ctrl" style="display:none;">
+            <div class="br-label"><b data-pi18n="lbl_blur">DSLR Blur Strength</b><span id="val-blur">12px</span></div>
+            <input type="range" id="sl-blur" class="br-range" min="3" max="26" value="12" />
+          </div>
+
+          <div class="br-label"><b data-pi18n="lbl_shadow">Subject Pop Shadow</b><span id="val-shd">0</span></div>
+          <input type="range" id="sl-shd" class="br-range" min="0" max="35" value="0" />
+        </div>
+
+        <!-- Right Live Preview -->
+        <div class="br-box">
+          <div class="stage-wrap">
+            <canvas id="br-canvas" width="800" height="800" aria-label="Background remover live preview"></canvas>
+          </div>
+
+          <div class="br-btn-row" style="margin-top: 10px;">
+            <button type="button" id="btn-compare" class="br-btn-sec" disabled data-pi18n="btn_cmp">&#x1F441; Show Original</button>
+            <button type="button" id="btn-share" class="br-btn-sec" disabled data-pi18n="btn_share">&#x1F4AC; Share</button>
+          </div>
+
+          <button type="button" id="btn-dl-png" class="br-btn-main" disabled data-pi18n="btn_dl_png">&#x2B07;&#xFE0F; Download HD PNG</button>
+          <button type="button" id="btn-dl-jpg" class="br-btn-sec" style="width:100%; margin-top:8px;" disabled data-pi18n="btn_dl_jpg">&#x1F4C4; Download JPG (Passport / Web)</button>
+        </div>
+      </div>
+
+      <!-- Related Web Tools -->
+      <section class="rel-section">
+        <div class="rel-head">
+          <h2 data-pi18n="rel_tools_h2">&#x1F9F0; Related Free Web Tools</h2>
+          <p data-pi18n="rel_tools_p">Take your cutout straight into Passport Sheet Maker, Photo Editor, or 20KB Compressor.</p>
+        </div>
+        <div class="rel-tools-grid">
+          <div class="rel-tool-card">
+            <div class="rt-top">
+              <div class="rt-ico" style="background:linear-gradient(135deg,#0ea5e9,#10b981);">&#x1F933;</div>
+              <div>
+                <div class="rt-title" data-pi18n="rt_pm_t">Passport Photo Sheet Maker</div>
+                <p class="rt-desc" data-pi18n="rt_pm_d">Arrange 6/8 photos on 4×6 or 20/25/30 on A4 at 300 DPI.</p>
+              </div>
+            </div>
+            <a class="br-btn-sec" href="passport-photo-maker.html" data-pi18n="open_tool">Open Tool →</a>
+          </div>
+          <div class="rel-tool-card">
+            <div class="rt-top">
+              <div class="rt-ico" style="background:linear-gradient(135deg,#22c55e,#0d9488);">&#x1F5DC;&#xFE0F;</div>
+              <div>
+                <div class="rt-title" data-pi18n="rt_cp_t">Photo 20KB / 50KB Compressor</div>
+                <p class="rt-desc" data-pi18n="rt_cp_d">Reduce your photo under 20KB–100KB for FPSC, PPSC, NTS &amp; MDCAT.</p>
+              </div>
+            </div>
+            <a class="br-btn-sec" href="image-compressor.html" data-pi18n="open_tool">Open Tool →</a>
+          </div>
+          <div class="rel-tool-card">
+            <div class="rt-top">
+              <div class="rt-ico" style="background:linear-gradient(135deg,#8b5cf6,#ec4899);">&#x1F3A8;</div>
+              <div>
+                <div class="rt-title" data-pi18n="rt_pe_t">Pro Photo Editor Studio</div>
+                <p class="rt-desc" data-pi18n="rt_pe_d">Filters, crop ratios, draggable text, privacy blur &amp; Neon DP frames.</p>
+              </div>
+            </div>
+            <a class="br-btn-sec" href="photo-editor.html" data-pi18n="open_tool">Open Tool →</a>
+          </div>
+          <div class="rel-tool-card">
+            <div class="rt-top">
+              <div class="rt-ico" style="background:linear-gradient(135deg,#facc15,#db2777);">&#x1F389;</div>
+              <div>
+                <div class="rt-title" data-pi18n="rt_gc_t">Greeting Card Maker</div>
+                <p class="rt-desc" data-pi18n="rt_gc_d">Put your cutout photo inside luxury New Year 2027, Eid &amp; Birthday cards.</p>
+              </div>
+            </div>
+            <a class="br-btn-sec" href="greeting-card-maker.html" data-pi18n="open_tool">Open Tool →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Related Ajm Apps -->
+      <section class="rel-section">
+        <div class="rel-head">
+          <h2 data-pi18n="rel_apps_h2">&#x1F4F1; Related Android Apps by Ajm Apps</h2>
+          <p data-pi18n="rel_apps_p">Explore smart AI camera scanners &amp; image tools on Google Play.</p>
+        </div>
+        <div class="rel-apps-grid">
+          <div class="rel-app-card">
+            <div class="ra-top">
+              <div class="ra-icon"><img src="icons/ai-assistant.png" alt="AI Assistant" onerror="this.parentNode.innerHTML='&#x1F916;'" /></div>
+              <div><div class="rt-title">AI Assistant: Smart Chatbot</div><p class="rt-desc" data-pi18n="ra_ai_d">AI image generator, visual photo scanner, PDF chat &amp; voice calls.</p></div>
+            </div>
+            <div class="ra-btns">
+              <a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajmappslabs.aiassistant" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a>
+              <a class="ra-det" href="apps/ai-assistant.html" data-pi18n="btn_det">Details</a>
+            </div>
+          </div>
+          <div class="rel-app-card">
+            <div class="ra-top">
+              <div class="ra-icon"><img src="icons/plant-doctor.png" alt="Plant Doctor" onerror="this.parentNode.innerHTML='&#x1F331;'" /></div>
+              <div><div class="rt-title">AI Plant Identifier &amp; Doctor</div><p class="rt-desc" data-pi18n="ra_pl_d">Scan plant leaves, cure diseases &amp; use 8 farming tools.</p></div>
+            </div>
+            <div class="ra-btns">
+              <a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajm.plant.geniusai" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a>
+              <a class="ra-det" href="apps/ai-plant-identifier.html" data-pi18n="btn_det">Details</a>
+            </div>
+          </div>
+          <div class="rel-app-card">
+            <div class="ra-top">
+              <div class="ra-icon"><img src="icons/hw-buddy.png" alt="HW Buddy" onerror="this.parentNode.innerHTML='&#x1F393;'" /></div>
+              <div><div class="rt-title">HW Buddy: AI Homework Helper</div><p class="rt-desc" data-pi18n="ra_hw_d">Scan homework photos, solve PDFs &amp; study with 3D flashcards.</p></div>
+            </div>
+            <div class="ra-btns">
+              <a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajm.studywithai" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a>
+              <a class="ra-det" href="apps/hw-buddy.html" data-pi18n="btn_det">Details</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section class="br-faq" style="padding: 36px 0 60px;">
+      <div class="section-head" style="text-align: center; margin-bottom: 20px;">
+        <h2 data-pi18n="faq_h2">Frequently Asked Questions</h2>
+        <p data-pi18n="faq_p">Free, unlimited AI background removal right inside your browser.</p>
+      </div>
+      <div class="faq-list" style="margin: 0 auto;">
+        <details class="faq">
+          <summary data-pi18n="q1">Is this AI Background Remover really unlimited and free?</summary>
+          <p data-pi18n="a1">Yes! Unlike paid APIs, the AI model runs directly inside your phone or computer browser with zero daily limits or signups.</p>
+        </details>
+        <details class="faq">
+          <summary data-pi18n="q2">Why does the first photo take 10–25 seconds?</summary>
+          <p data-pi18n="a2">On your very first use, your browser downloads and caches the AI cutout model (~40 MB). After that, it works much faster and privately offline-style.</p>
+        </details>
+        <details class="faq">
+          <summary data-pi18n="q3">Can I make a Passport Blue or DSLR Blurred Portrait?</summary>
+          <p data-pi18n="a3">Yes! Once the background is removed, tap Passport Blue, White, or DSLR Blur in Step 2 and download a sharp PNG or JPG.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <a href="https://ajmapps.github.io/">Home</a>
+        <a href="passport-photo-maker.html">Passport Photo</a>
+        <a href="image-compressor.html">20KB Photo Tool</a>
+        <a href="courses.html" data-i18n="nav_courses">Courses</a>
+        <a href="privacy-policy.html" data-i18n="nav_privacy">Privacy Policy</a>
+      </div>
+      <p data-i18n="foot_copy">&copy; 2026 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const PAGE_I18N = {
+      en: { pill:'🪄 $0 Unlimited Browser AI • 100% Private • No Login', h1_a:'Free AI', h1_b:'Background Remover', subtitle:'Remove any photo background automatically inside your browser — switch to Transparent PNG, Passport Blue/White, DSLR Portrait Blur, or a custom photo!', step1:'Capture or Pick Photo', btn_cam:'Open Camera', btn_gal:'Choose Gallery', src_note:'Your photo NEVER leaves your phone! First use loads the ~40MB AI model once and caches it.', btn_run:'🪄 Remove Background Automatically', step2:'Choose New Background (Instant!)', bg_trans:'▦ Transparent', bg_blur:'📷 DSLR Blur', bg_wh:'White', bg_pk:'Passport Blue', bg_roy:'Studio Blue', bg_img:'🖼️ Photo BG', lbl_col:'Custom Color:', lbl_blur:'DSLR Blur Strength', lbl_shadow:'Subject Pop Shadow', btn_cmp:'👁 Show Original', btn_share:'💬 Share', btn_dl_png:'⬇️ Download HD PNG', btn_dl_jpg:'📄 Download JPG (Passport / Web)', rel_tools_h2:'🧰 Related Free Web Tools', rel_tools_p:'Take your cutout straight into Passport Sheet Maker, Photo Editor, or 20KB Compressor.', rt_pm_t:'Passport Photo Sheet Maker', rt_pm_d:'Arrange 6/8 photos on 4×6 or 20/25/30 on A4 at 300 DPI.', rt_cp_t:'Photo 20KB / 50KB Compressor', rt_cp_d:'Reduce your photo under 20KB–100KB for FPSC, PPSC, NTS & MDCAT.', rt_pe_t:'Pro Photo Editor Studio', rt_pe_d:'Filters, crop ratios, draggable text, privacy blur & Neon DP frames.', rt_gc_t:'Greeting Card Maker', rt_gc_d:'Put your cutout photo inside luxury New Year 2027, Eid & Birthday cards.', open_tool:'Open Tool →', rel_apps_h2:'📱 Related Android Apps by Ajm Apps', rel_apps_p:'Explore smart AI camera scanners & image tools on Google Play.', ra_ai_d:'AI image generator, visual photo scanner, PDF chat & voice calls.', ra_pl_d:'Scan plant leaves, cure diseases & use 8 farming tools.', ra_hw_d:'Scan homework photos, solve PDFs & study with 3D flashcards.', btn_dl:'Download', btn_det:'Details', faq_h2:'Frequently Asked Questions', faq_p:'Free, unlimited AI background removal right inside your browser.', q1:'Is this AI Background Remover really unlimited and free?', a1:'Yes! Unlike paid APIs, the AI model runs directly inside your phone or computer browser with zero daily limits or signups.', q2:'Why does the first photo take 10–25 seconds?', a2:'On your very first use, your browser downloads and caches the AI cutout model (~40 MB). After that, it works much faster.', q3:'Can I make a Passport Blue or DSLR Blurred Portrait?', a3:'Yes! Once the background is removed, tap Passport Blue, White, or DSLR Blur in Step 2 and download a sharp PNG or JPG.' },
+      'ur-Latn': { pill:'🪄 $0 Unlimited Browser AI • 100% Private • No Login', h1_a:'Free AI', h1_b:'Background Remover', subtitle:'Bina server upload kiye phone browser ke andar photo ka background hatayein — Transparent PNG, Passport Blue/White, DSLR Portrait Blur ya custom photo lagayein!', step1:'Camera Se Photo Lein Ya Gallery Chunein', btn_cam:'Camera Kholein', btn_gal:'Gallery Chunein', src_note:'Photo phone se bahar nahi jati! Pehli bar ~40MB AI model 1 dafa phone mein save hota hai.', btn_run:'🪄 Background Khud Hatayein', step2:'Naya Background Chunein (Foran!)', bg_trans:'▦ Transparent', bg_blur:'📷 DSLR Blur', bg_wh:'White', bg_pk:'Passport Blue', bg_roy:'Studio Blue', bg_img:'🖼️ Photo BG', lbl_col:'Custom Color:', lbl_blur:'DSLR Blur Taqat', lbl_shadow:'Subject Shadow', btn_cmp:'👁 Asli Dikhaein', btn_share:'💬 Share', btn_dl_png:'⬇️ HD PNG Download Karein', btn_dl_jpg:'📄 JPG Download (Passport / Web)', rel_tools_h2:'🧰 Mazeed Free Tools', rel_tools_p:'Apni cutout photo ko Passport Sheet, Photo Editor ya 20KB Compressor mein use karein.', rt_pm_t:'Passport Photo Sheet Maker', rt_pm_d:'4×6 par 6/8 ya A4 par 20/25/30 crisp 300 DPI photos banayein.', rt_cp_t:'Photo 20KB / 50KB Compressor', rt_cp_d:'FPSC, PPSC, NTS aur MDCAT ke liye photo 20KB–100KB banayein.', rt_pe_t:'Pro Photo Editor Studio', rt_pe_d:'Filters, crop ratios, drag text, privacy blur aur Neon DP frames.', rt_gc_t:'Greeting Card Maker', rt_gc_d:'Apni cutout photo ko New Year 2027, Eid aur Birthday cards mein lagayein.', open_tool:'Tool Kholein →', rel_apps_h2:'📱 Ajm Apps (Play Store)', rel_apps_p:'Smart AI camera scanners aur image apps Google Play se download karein.', ra_ai_d:'AI image generator, photo scanner, PDF chat aur voice calling.', ra_pl_d:'Paudon ke patte scan karein, bimari pakrein aur 8 farming tools use karein.', ra_hw_d:'Homework scan karein, PDFs solve karein aur 3D flashcards se parhein.', btn_dl:'Download', btn_det:'Details', faq_h2:'Aam Sawalat (FAQs)', faq_p:'Bilkul free aur unlimited AI background remover.', q1:'Kya yeh AI Background Remover waqai unlimited aur free hai?', a1:'Haan! Paid APIs ke bajaye yeh AI model seedha aapke browser ke andar chalta hai — zero limit, zero signup.', q2:'Pehli photo par 10–25 second kyun lagte hain?', a2:'Pehli baar browser ~40 MB ka AI model phone mein cache karta hai, uske baad bohat tez chalta hai.', q3:'Kya Passport Blue ya DSLR Blur portrait ban sakta hai?', a3:'Haan! Step 2 mein Passport Blue, White ya DSLR Blur par tap karein aur PNG/JPG download kar lein.' },
+      ar: { pill:'🪄 ذكاء اصطناعي مجاني بلا حدود • خاص 100%', h1_a:'مزيل', h1_b:'خلفية الصور بالذكاء الاصطناعي', subtitle:'أزل خلفية أي صورة تلقائياً داخل متصفحك — حوّلها إلى PNG شفافة، أزرق جواز السفر، أو ضبابية بورتريه DSLR مجاناً!', step1:'التقط أو اختر صورة', btn_cam:'افتح الكاميرا', btn_gal:'اختر من المعرض', src_note:'صورك لا تغادر هاتفك أبداً! أول استخدام يحمّل نموذج الذكاء الاصطناعي (~40MB) مرة واحدة.', btn_run:'🪄 إزالة الخلفية تلقائياً', step2:'اختر الخلفية الجديدة (فوراً!)', bg_trans:'▦ شفاف', bg_blur:'📷 ضبابية DSLR', bg_wh:'أبيض', bg_pk:'أزرق جواز', bg_roy:'أزرق استوديو', bg_img:'🖼️ صورة خلفية', lbl_col:'لون مخصص:', lbl_blur:'قوة ضبابية DSLR', lbl_shadow:'ظل الشخص', btn_cmp:'👁 عرض الأصل', btn_share:'💬 مشاركة', btn_dl_png:'⬇️ تحميل PNG شفافة', btn_dl_jpg:'📄 تحميل JPG', rel_tools_h2:'🧰 أدوات مجانية ذات صلة', rel_tools_p:'استخدم صورتك المقصوصة في صانع صور الجواز أو محرر الصور أو ضاغط 20KB.', rt_pm_t:'صانع ورقة صور الجواز', rt_pm_d:'رتّب 6 أو 8 صور على ورق 4×6 أو A4 بدقة 300 DPI.', rt_cp_t:'ضغط الصور 20KB / 50KB', rt_cp_d:'قلّل حجم الصورة لأقل من 20KB للطلبات الرسمية.', rt_pe_t:'استوديو تعديل الصور الاحترافي', rt_pe_d:'فلاتر، قص، نصوص، طمس الخصوصية وإطارات نيون.', rt_gc_t:'صانع بطاقات التهنئة', rt_gc_d:'ضع صورتك في بطاقات 2027 والعيد وأعياد الميلاد.', open_tool:'افتح الأداة ←', rel_apps_h2:'📱 تطبيقات Ajm Apps', rel_apps_p:'اكتشف تطبيقات الكاميرا والذكاء الاصطناعي على Google Play.', ra_ai_d:'توليد صور، ماسح بصري، دردشة PDF ومكالمات صوتية.', ra_pl_d:'تعرّف على النباتات مع 8 أدوات زراعية.', ra_hw_d:'صوّر الواجبات وحل PDF ببطاقات 3D.', btn_dl:'تحميل', btn_det:'التفاصيل', faq_h2:'الأسئلة الشائعة', faq_p:'إزالة خلفيات غير محدودة ومجانية داخل متصفحك.', q1:'هل هذه الأداة مجانية وبلا حدود حقاً؟', a1:'نعم! تعمل مباشرة داخل متصفحك بدون API مدفوعة.', q2:'لماذا تستغرق الصورة الأولى 10–25 ثانية؟', a2:'لتحميل وتخزين نموذج الذكاء الاصطناعي (~40MB) مرة واحدة فقط.', q3:'هل يمكن عمل خلفية زرقاء للجواز أو ضبابية DSLR؟', a3:'نعم! اختر الخلفية في الخطوة 2 ثم حمّل الصورة فوراً.' },
+      hi: { pill:'🪄 $0 अनलिमिटेड ब्राउज़र AI • 100% प्राइवेट', h1_a:'फ्री AI', h1_b:'बैकग्राउंड रिमूवर', subtitle:'ब्राउज़र के अंदर किसी भी फोटो का बैकग्राउंड हटाएँ — ट्रांसपेरेंट PNG, पासपोर्ट ब्लू/सफेद या DSLR ब्लर तुरंत लगाएं!', step1:'कैमरा से लें या फोटो चुनें', btn_cam:'कैमरा खोलें', btn_gal:'गैलरी चुनें', src_note:'फोटो कभी अपलोड नहीं होती! पहली बार ~40MB AI मॉडल कैश होता है।', btn_run:'🪄 बैकग्राउंड ऑटो हटाएँ', step2:'नया बैकग्राउंड चुनें (तुरंत!)', bg_trans:'▦ ट्रांसपेरेंट', bg_blur:'📷 DSLR ब्लर', bg_wh:'सफेद', bg_pk:'पासपोर्ट ब्लू', bg_roy:'स्टूडियो ब्लू', bg_img:'🖼️ फोटो BG', lbl_col:'कस्टम रंग:', lbl_blur:'DSLR ब्लर', lbl_shadow:'शैडो', btn_cmp:'👁 ओरिजिनल', btn_share:'💬 शेयर', btn_dl_png:'⬇️ HD PNG डाउनलोड', btn_dl_jpg:'📄 JPG डाउनलोड', rel_tools_h2:'🧰 जुड़े हुए फ्री टूल्स', rel_tools_p:'कटआउट को पासपोर्ट शीट, फोटो एडिटर या 20KB कंप्रेसर में उपयोग करें।', rt_pm_t:'पासपोर्ट फोटो शीट मेकर', rt_pm_d:'4×6 पर 6/8 या A4 पर 20/25/30 फोटो तैयार करें।', rt_cp_t:'फोटो 20KB कंप्रेसर', rt_cp_d:'फॉर्म के लिए फोटो को 20KB–100KB करें।', rt_pe_t:'प्रो फोटो एडिटर स्टूडियो', rt_pe_d:'फिल्टर, क्रॉप, टेक्स्ट, प्राइवेसी ब्लर और फ्रेम्स।', rt_gc_t:'ग्रीटिंग कार्ड मेकर', rt_gc_d:'New Year 2027, ईद और जन्मदिन कार्ड बनाएं।', open_tool:'टूल खोलें →', rel_apps_h2:'📱 Ajm Apps के ऐप्स', rel_apps_p:'Google Play से AI स्कैनर ऐप्स डाउनलोड करें।', ra_ai_d:'AI इमेज, विज़ुअल स्कैनर, PDF चैट और वॉइस कॉल।', ra_pl_d:'पौधे पहचानें और 8 फार्मिंग टूल्स पाएं।', ra_hw_d:'होमवर्क स्कैन करें और PDF सॉल्व करें।', btn_dl:'डाउनलोड', btn_det:'विवरण', faq_h2:'अक्सर पूछे जाने वाले सवाल', faq_p:'ब्राउज़र में फ्री व अनलिमिटेड बैकग्राउंड रिमूवल।', q1:'क्या यह वास्तव में फ्री और अनलिमिटेड है?', a1:'हाँ! AI मॉडल सीधे आपके ब्राउज़र में चलता है।', q2:'पहली फोटो में 10–25 सेकंड क्यों लगते हैं?', a2:'पहली बार ~40MB मॉडल ब्राउज़र में सेव होता है।', q3:'क्या पासपोर्ट ब्लू या DSLR ब्लर बना सकते हैं?', a3:'हाँ! स्टेप 2 से चुनें और डाउनलोड करें।' },
+      es: { pill:'🪄 IA Ilimitada en Navegador • 100% Privado', h1_a:'Eliminador de', h1_b:'Fondos IA Gratis', subtitle:'Quita el fondo de cualquier foto gratis en tu navegador — cambia a PNG transparente, azul pasaporte, blanco o desenfoque DSLR.', step1:'Captura o Elige Foto', btn_cam:'Abrir Cámara', btn_gal:'Galería', src_note:'¡Tu foto nunca sale del teléfono! El primer uso guarda el modelo IA (~40MB).', btn_run:'🪄 Quitar Fondo Automáticamente', step2:'Elige Nuevo Fondo', bg_trans:'▦ Transparente', bg_blur:'📷 Desenfoque DSLR', bg_wh:'Blanco', bg_pk:'Azul Pasaporte', bg_roy:'Azul Estudio', bg_img:'🖼️ Foto Fondo', lbl_col:'Color Personalizado:', lbl_blur:'Nivel Desenfoque', lbl_shadow:'Sombra', btn_cmp:'👁 Ver Original', btn_share:'💬 Compartir', btn_dl_png:'⬇️ Descargar PNG HD', btn_dl_jpg:'📄 Descargar JPG', rel_tools_h2:'🧰 Herramientas Relacionadas', rel_tools_p:'Usa tu recorte en Fotos de Pasaporte, Editor o Compresor 20KB.', rt_pm_t:'Fotos de Pasaporte', rt_pm_d:'Hojas 4×6 y A4 listas para imprimir a 300 DPI.', rt_cp_t:'Compresor 20KB / 50KB', rt_cp_d:'Reduce fotos al instante sin subirlas.', rt_pe_t:'Editor de Fotos Pro', rt_pe_d:'Filtros, recortes, texto y desenfoque privado.', rt_gc_t:'Creador de Tarjetas', rt_gc_d:'Tarjetas de Año Nuevo 2027, cumpleaños y fiestas.', open_tool:'Abrir →', rel_apps_h2:'📱 Apps Ajm Apps', rel_apps_p:'Escáneres IA gratuitos en Google Play.', ra_ai_d:'Imágenes IA, escáner visual, chat PDF y voz.', ra_pl_d:'Identifica plantas con 8 herramientas.', ra_hw_d:'Escanea tareas y resuelve PDFs en 3D.', btn_dl:'Descargar', btn_det:'Detalles', faq_h2:'Preguntas Frecuentes', faq_p:'Gratis e ilimitado en tu navegador.', q1:'¿Es realmente gratis e ilimitado?', a1:'Sí, corre directamente en tu navegador sin límites.', q2:'¿Por qué tarda 10–25s la primera vez?', a2:'Carga una vez el modelo IA (~40MB) en caché.', q3:'¿Puedo poner fondo azul o desenfoque DSLR?', a3:'Sí, elígelo en el Paso 2 y descarga.' },
+      fr: { pill:'🪄 IA Illimitée Gratuite • 100% Privé', h1_a:'Suppresseur de', h1_b:'Fond IA Gratuit', subtitle:'Supprimez l’arrière-plan dans votre navigateur — PNG transparent, Bleu Passeport, Blanc, ou Flou Portrait DSLR !', step1:'Capturer ou Choisir', btn_cam:'Ouvrir Caméra', btn_gal:'Galerie', src_note:'Vos photos restent sur votre téléphone ! Le 1er essai met le modèle (~40Mo) en cache.', btn_run:'🪄 Supprimer le Fond Automatiquement', step2:'Choisir un Nouveau Fond', bg_trans:'▦ Transparent', bg_blur:'📷 Flou DSLR', bg_wh:'Blanc', bg_pk:'Bleu Passeport', bg_roy:'Bleu Studio', bg_img:'🖼️ Image Fond', lbl_col:'Couleur :', lbl_blur:'Force du Flou', lbl_shadow:'Ombre', btn_cmp:'👁 Original', btn_share:'💬 Partager', btn_dl_png:'⬇️ Télécharger PNG HD', btn_dl_jpg:'📄 Télécharger JPG', rel_tools_h2:'🧰 Outils Gratuits Liés', rel_tools_p:'Envoyez votre découpe vers Planche Identité, Éditeur ou Compresseur.', rt_pm_t:'Planche Photo Identité', rt_pm_d:'Planches 4×6 et A4 (300 DPI).', rt_cp_t:'Compresseur 20KB / 50KB', rt_cp_d:'Réduisez vos photos localement.', rt_pe_t:'Studio Éditeur Photo', rt_pe_d:'Filtres, recadrage, texte et flou privé.', rt_gc_t:'Créateur de Cartes', rt_gc_d:'Cartes Nouvel An 2027 et fêtes.', open_tool:'Ouvrir →', rel_apps_h2:'📱 Apps Ajm Apps', rel_apps_p:'Outils IA gratuits sur Google Play.', ra_ai_d:'Images IA, scanner photo, chat PDF et appels.', ra_pl_d:'Identifiez plantes et maladies.', ra_hw_d:'Scannez devoirs et PDF en 3D.', btn_dl:'Télécharger', btn_det:'Détails', faq_h2:'Questions Fréquentes', faq_p:'Suppression de fond gratuite dans votre navigateur.', q1:'Est-ce vraiment gratuit et illimité ?', a1:'Oui, le modèle IA tourne localement sans API payante.', q2:'Pourquoi la 1ère photo prend 10–25s ?', a2:'Le navigateur télécharge et cache le modèle (~40 Mo) une fois.', q3:'Puis-je faire un fond bleu ou flou DSLR ?', a3:'Oui, sélectionnez-le à l’étape 2.' },
+      tr: { pill:'🪄 Sınırsız Ücretsiz Tarayıcı AI • %100 Gizli', h1_a:'Ücretsiz AI', h1_b:'Arka Plan Silici', subtitle:'Tarayıcınızda arka planı otomatik silin — Şeffaf PNG, Vesikalık Mavi/Beyaz veya DSLR Portre Bulanıklığı yapın!', step1:'Fotoğraf Çek veya Seç', btn_cam:'Kamerayı Aç', btn_gal:'Galeri Seç', src_note:'Fotoğrafınız cihazdan çıkmaz! İlk kullanımda ~40MB AI modeli bir kez yüklenir.', btn_run:'🪄 Arka Planı Otomatik Sil', step2:'Yeni Arka Plan Seçin', bg_trans:'▦ Şeffaf', bg_blur:'📷 DSLR Bulanık', bg_wh:'Beyaz', bg_pk:'Vesikalık Mavi', bg_roy:'Stüdyo Mavi', bg_img:'🖼️ Fotoğraf', lbl_col:'Özel Renk:', lbl_blur:'Bulanıklık Gücü', lbl_shadow:'Gölge', btn_cmp:'👁 Orijinal', btn_share:'💬 Paylaş', btn_dl_png:'⬇️ HD PNG İndir', btn_dl_jpg:'📄 JPG İndir', rel_tools_h2:'🧰 İlgili Ücretsiz Araçlar', rel_tools_p:'Kesilen fotoğrafı Vesikalık, Editör veya 20KB Sıkıştırıcıda kullanın.', rt_pm_t:'Vesikalık Baskı Sayfası', rt_pm_d:'4×6 veya A4 (300 DPI) vesikalık.', rt_cp_t:'Fotoğraf 20KB Sıkıştırıcı', rt_cp_d:'Fotoğrafları yüklemeden küçültün.', rt_pe_t:'Pro Fotoğraf Editörü', rt_pe_d:'Filtre, kırpma, yazı ve gizlilik bulanıklığı.', rt_gc_t:'Tebrik Kartı Stüdyosu', rt_gc_d:'Yeni Yıl 2027, Bayram ve Doğum Günü kartları.', open_tool:'Aracı Aç →', rel_apps_h2:'📱 Ajm Apps Uygulamaları', rel_apps_p:'Google Play’de ücretsiz AI araçları.', ra_ai_d:'AI görsel, tarayıcı, PDF sohbet ve sesli arama.', ra_pl_d:'Bitkileri tanı ve 8 tarım aracı kullan.', ra_hw_d:'Ödev tara ve PDF çöz.', btn_dl:'İndir', btn_det:'Detay', faq_h2:'Sıkça Sorulan Sorular', faq_p:'Tarayıcınızda ücretsiz sınırsız arka plan silme.', q1:'Gerçekten ücretsiz ve sınırsız mı?', a1:'Evet! AI modeli doğrudan cihazınızda çalışır.', q2:'İlk fotoğraf neden 10–25 saniye sürüyor?', a2:'İlk seferde ~40MB model önbelleğe alınır.', q3:'Vesikalık Mavi veya DSLR Bulanık yapabilir miyim?', a3:'Evet! Adım 2’den seçip indirin.' },
+      id: { pill:'🪄 AI Browser Gratis Tanpa Batas • 100% Privat', h1_a:'Penghapus Latar', h1_b:'AI Gratis', subtitle:'Hapus latar foto otomatis di browser — ganti ke PNG Transparan, Biru/Putih Pas Foto, Blur DSLR, atau foto kustom!', step1:'Ambil dari Kamera atau Galeri', btn_cam:'Buka Kamera', btn_gal:'Pilih Galeri', src_note:'Foto TIDAK pernah diunggah! Pemakaian pertama menyimpan model AI ~40MB sekali saja.', btn_run:'🪄 Hapus Latar Otomatis', step2:'Pilih Latar Baru', bg_trans:'▦ Transparan', bg_blur:'📷 Blur DSLR', bg_wh:'Putih', bg_pk:'Biru Pas Foto', bg_roy:'Biru Studio', bg_img:'🖼️ Foto Latar', lbl_col:'Warna Kustom:', lbl_blur:'Kekuatan Blur', lbl_shadow:'Bayangan', btn_cmp:'👁 Lihat Asli', btn_share:'💬 Bagikan', btn_dl_png:'⬇️ Unduh PNG HD', btn_dl_jpg:'📄 Unduh JPG', rel_tools_h2:'🧰 Alat Gratis Terkait', rel_tools_p:'Lanjutkan hasil ke Lembar Pas Foto, Editor Foto, atau Kompresor 20KB.', rt_pm_t:'Pembuat Lembar Pas Foto', rt_pm_d:'Susun foto di 4×6 atau A4 (300 DPI).', rt_cp_t:'Kompresor Foto 20KB', rt_cp_d:'Kecilkan ukuran foto secara lokal.', rt_pe_t:'Studio Editor Foto Pro', rt_pe_d:'Filter, potong, teks geser & blur privasi.', rt_gc_t:'Pembuat Kartu Ucapan', rt_gc_d:'Kartu Tahun Baru 2027, Idul Fitri & Ulang Tahun.', open_tool:'Buka Alat →', rel_apps_h2:'📱 Aplikasi Ajm Apps', rel_apps_p:'Aplikasi pemindai AI gratis di Google Play.', ra_ai_d:'Gambar AI, pemindai foto, chat PDF & suara.', ra_pl_d:'Kenali tanaman & gunakan 8 alat tani.', ra_hw_d:'Pindai PR & selesaikan PDF.', btn_dl:'Unduh', btn_det:'Detail', faq_h2:'Pertanyaan Umum', faq_p:'Penghapus latar AI gratis & tanpa batas di browser.', q1:'Apakah benar-benar gratis dan tanpa batas?', a1:'Ya! Model AI berjalan langsung di browser Anda.', q2:'Mengapa foto pertama butuh 10–25 detik?', a2:'Penggunaan pertama menyimpan cache model ~40MB sekali saja.', q3:'Bisakah buat latar Biru Pas Foto atau Blur DSLR?', a3:'Ya! Pilih di Langkah 2 lalu unduh PNG/JPG.' }
+    };
+
+    function applyPageLang(code) {
+      const d = PAGE_I18N[code] || PAGE_I18N.en;
+      document.querySelectorAll('[data-pi18n]').forEach((el) => {
+        const k = el.getAttribute('data-pi18n');
+        if (d[k]) el.textContent = d[k];
+      });
+    }
+    new MutationObserver(() => applyPageLang(document.documentElement.lang || 'en'))
+      .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+    applyPageLang(localStorage.getItem('ajm_lang') || 'en');
+
+    // ── AI BACKGROUND REMOVER ENGINE ──
+    const inpCam = document.getElementById('inp-cam');
+    const inpGal = document.getElementById('inp-gal');
+    const inpCustomBg = document.getElementById('inp-custom-bg');
+    const btnCam = document.getElementById('btn-cam');
+    const btnGal = document.getElementById('btn-gal');
+    const btnRun = document.getElementById('btn-remove');
+    const progWrap = document.getElementById('prog-wrap');
+    const progText = document.getElementById('prog-text');
+    const progBar = document.getElementById('prog-bar');
+    const errEl = document.getElementById('br-err');
+    const canvas = document.getElementById('br-canvas');
+    const ctx = canvas.getContext('2d');
+    const blurCtrl = document.getElementById('blur-ctrl');
+    const slBlur = document.getElementById('sl-blur');
+    const slShd = document.getElementById('sl-shd');
+    const pickBgCol = document.getElementById('pick-bg-col');
+    const btnCmp = document.getElementById('btn-compare');
+    const btnShare = document.getElementById('btn-share');
+    const btnDlPng = document.getElementById('btn-dl-png');
+    const btnDlJpg = document.getElementById('btn-dl-jpg');
+
+    let origImg = null;
+    let cutoutImg = null;
+    let customBgImg = null;
+    let bgMode = 'transparent';
+    let customColor = '#10b981';
+    let showOrig = false;
+    let removeBgFn = null;
+
+    function showErr(msg) { errEl.textContent = msg; errEl.style.display = 'block'; }
+    function hideErr() { errEl.style.display = 'none'; }
+
+    function renderCanvas() {
+      const target = (showOrig || !cutoutImg) ? origImg : cutoutImg;
+      if (!target) {
+        canvas.width = 720; canvas.height = 520;
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        ctx.fillStyle = '#94a3b8';
+        ctx.font = 'bold 26px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+        ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+        ctx.fillText('Pick Photo or Open Camera', 360, 260);
+        return;
+      }
+
+      const W = origImg.naturalWidth;
+      const H = origImg.naturalHeight;
+      canvas.width = W; canvas.height = H;
+      ctx.clearRect(0, 0, W, H);
+
+      if (showOrig || !cutoutImg) {
+        ctx.drawImage(origImg, 0, 0, W, H);
+        return;
+      }
+
+      // Draw chosen background
+      if (bgMode === 'white') {
+        ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, W, H);
+      } else if (bgMode === 'pkblue') {
+        ctx.fillStyle = '#dbeafe'; ctx.fillRect(0, 0, W, H);
+      } else if (bgMode === 'royal') {
+        ctx.fillStyle = '#1d4ed8'; ctx.fillRect(0, 0, W, H);
+      } else if (bgMode === 'custom-color') {
+        ctx.fillStyle = customColor; ctx.fillRect(0, 0, W, H);
+      } else if (bgMode === 'grad-emerald') {
+        const g = ctx.createLinearGradient(0, 0, W, H);
+        g.addColorStop(0, '#064e3b'); g.addColorStop(1, '#2ecc71');
+        ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+      } else if (bgMode === 'grad-sunset') {
+        const g = ctx.createLinearGradient(0, 0, W, H);
+        g.addColorStop(0, '#7c2d12'); g.addColorStop(1, '#facc15');
+        ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+      } else if (bgMode === 'blur') {
+        ctx.save();
+        try { ctx.filter = `blur(${slBlur.value}px)`; } catch (_) {}
+        ctx.drawImage(origImg, -20, -20, W + 40, H + 40);
+        ctx.restore(); ctx.filter = 'none';
+      } else if (bgMode === 'custom-photo' && customBgImg) {
+        const sc = Math.max(W / customBgImg.naturalWidth, H / customBgImg.naturalHeight);
+        const dw = customBgImg.naturalWidth * sc;
+        const dh = customBgImg.naturalHeight * sc;
+        ctx.drawImage(customBgImg, (W - dw) / 2, (H - dh) / 2, dw, dh);
+      }
+
+      // Draw crisp foreground cutout with optional subject pop shadow
+      const shd = parseInt(slShd.value, 10);
+      ctx.save();
+      if (shd > 0) {
+        ctx.shadowColor = 'rgba(0,0,0,0.48)';
+        ctx.shadowBlur = shd * 1.4;
+        ctx.shadowOffsetY = Math.round(shd * 0.3);
+      }
+      ctx.drawImage(cutoutImg, 0, 0, W, H);
+      ctx.restore();
+    }
+
+    function resizeForAi(img, maxSide = 1200) {
+      return new Promise((resolve) => {
+        const sc = Math.min(1, maxSide / Math.max(img.naturalWidth, img.naturalHeight));
+        const w = Math.max(1, Math.round(img.naturalWidth * sc));
+        const h = Math.max(1, Math.round(img.naturalHeight * sc));
+        const c = document.createElement('canvas');
+        c.width = w; c.height = h;
+        c.getContext('2d').drawImage(img, 0, 0, w, h);
+        c.toBlob((blob) => resolve({ blob, canvasUrl: c.toDataURL('image/png') }), 'image/png');
+      });
+    }
+
+    function loadPickedFile(file) {
+      if (!file || !file.type.startsWith('image/')) return;
+      hideErr();
+      const reader = new FileReader();
+      reader.onload = () => {
+        const img = new Image();
+        img.onload = async () => {
+          const { canvasUrl } = await resizeForAi(img, 1200);
+          const normImg = new Image();
+          normImg.onload = () => {
+            origImg = normImg; cutoutImg = null; showOrig = false;
+            btnRun.disabled = false; btnCmp.disabled = true;
+            btnShare.disabled = true; btnDlPng.disabled = true; btnDlJpg.disabled = true;
+            renderCanvas();
+          };
+          normImg.src = canvasUrl;
+        };
+        img.src = reader.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    btnCam.onclick = () => inpCam.click();
+    btnGal.onclick = () => inpGal.click();
+    inpCam.onchange = () => { if (inpCam.files[0]) loadPickedFile(inpCam.files[0]); inpCam.value = ''; };
+    inpGal.onchange = () => { if (inpGal.files[0]) loadPickedFile(inpGal.files[0]); inpGal.value = ''; };
+
+    inpCustomBg.onchange = () => {
+      const f = inpCustomBg.files && inpCustomBg.files[0];
+      if (!f || !f.type.startsWith('image/')) return;
+      const r = new FileReader();
+      r.onload = () => {
+        const im = new Image();
+        im.onload = () => { customBgImg = im; bgMode = 'custom-photo'; renderCanvas(); };
+        im.src = r.result;
+      };
+      r.readAsDataURL(f);
+      inpCustomBg.value = '';
+    };
+
+    btnRun.onclick = async () => {
+      if (!origImg) return;
+      hideErr();
+      btnRun.disabled = true;
+      progWrap.style.display = 'block';
+      progBar.style.width = '8%';
+      progText.textContent = 'Loading Browser AI Engine...';
+
+      try {
+        if (!removeBgFn) {
+          const mod = await import('https://cdn.jsdelivr.net/npm/@imgly/background-removal@1.7.0/+esm');
+          removeBgFn = mod.removeBackground || mod.default;
+        }
+        const { blob: inputBlob } = await resizeForAi(origImg, 1100);
+        const resultBlob = await removeBgFn(inputBlob, {
+          model: 'isnet_quint8',
+          output: { format: 'image/png' },
+          progress: (key, current, total) => {
+            if (total > 0) {
+              const pct = Math.min(99, Math.max(10, Math.round((current / total) * 100)));
+              progBar.style.width = pct + '%';
+              progText.textContent = key.includes('fetch')
+                ? `Downloading AI Model (1st time cache): ${pct}%`
+                : `Removing Background: ${pct}%`;
+            }
+          }
+        });
+
+        const url = URL.createObjectURL(resultBlob);
+        const cut = new Image();
+        cut.onload = () => {
+          cutoutImg = cut;
+          URL.revokeObjectURL(url);
+          progBar.style.width = '100%';
+          progText.textContent = 'Done! Choose any background below.';
+          btnCmp.disabled = false; btnShare.disabled = false;
+          btnDlPng.disabled = false; btnDlJpg.disabled = false;
+          renderCanvas();
+          setTimeout(() => { progWrap.style.display = 'none'; }, 1400);
+        };
+        cut.src = url;
+      } catch (err) {
+        progWrap.style.display = 'none';
+        showErr('AI Engine could not run on this device/network: ' + (err.message || 'Please retry.'));
+      } finally {
+        btnRun.disabled = false;
+      }
+    };
+
+    document.querySelectorAll('#bg-chips .bg-chip').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        if (chip.dataset.bg === 'custom-photo') {
+          inpCustomBg.click();
+        }
+        document.querySelectorAll('#bg-chips .bg-chip').forEach((c) => c.classList.remove('active'));
+        chip.classList.add('active');
+        bgMode = chip.dataset.bg;
+        blurCtrl.style.display = bgMode === 'blur' ? 'block' : 'none';
+        renderCanvas();
+      });
+    });
+
+    pickBgCol.addEventListener('input', () => {
+      customColor = pickBgCol.value;
+      bgMode = 'custom-color';
+      document.querySelectorAll('#bg-chips .bg-chip').forEach((c) => c.classList.remove('active'));
+      blurCtrl.style.display = 'none';
+      renderCanvas();
+    });
+
+    slBlur.oninput = () => { document.getElementById('val-blur').textContent = slBlur.value + 'px'; renderCanvas(); };
+    slShd.oninput = () => { document.getElementById('val-shd').textContent = slShd.value; renderCanvas(); };
+
+    btnCmp.onclick = () => {
+      showOrig = !showOrig;
+      btnCmp.classList.toggle('active', showOrig);
+      renderCanvas();
+    };
+
+    function exportFile(mime, ext) {
+      if (!cutoutImg) return;
+      showOrig = false; btnCmp.classList.remove('active');
+      const prevMode = bgMode;
+      if (mime === 'image/jpeg' && bgMode === 'transparent') {
+        bgMode = 'white'; // JPG has no transparency
+      }
+      renderCanvas();
+      const a = document.createElement('a');
+      a.download = `ajm-bg-removed.${ext}`;
+      a.href = canvas.toDataURL(mime, 0.94);
+      a.click();
+      bgMode = prevMode;
+      renderCanvas();
+    }
+
+    btnDlPng.onclick = () => exportFile('image/png', 'png');
+    btnDlJpg.onclick = () => exportFile('image/jpeg', 'jpg');
+
+    btnShare.onclick = () => {
+      if (!cutoutImg) return;
+      renderCanvas();
+      canvas.toBlob(async (blob) => {
+        if (!blob) return;
+        if (navigator.share) {
+          try {
+            const f = new File([blob], 'ajm-cutout.png', { type: 'image/png' });
+            if (navigator.canShare && navigator.canShare({ files: [f] })) {
+              await navigator.share({ title: 'AI Cutout by Ajm Apps', files: [f] });
+              return;
+            }
+          } catch (_) {}
+        }
+        exportFile('image/png', 'png');
+      }, 'image/png');
+    };
+
+    renderCanvas();
+  </script>
+
+  <script src="lang.js"></script>
+</body>
+</html>
