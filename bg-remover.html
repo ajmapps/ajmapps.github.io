@@ -717,50 +717,113 @@
       inpCustomBg.value = '';
     };
 
+  let hfSegmenter = null;
+
+    function applyMaskToOrig(maskCanvas) {
+      const w = origImg.naturalWidth;
+      const h = origImg.naturalHeight;
+      const out = document.createElement('canvas');
+      out.width = w; out.height = h;
+      const oc = out.getContext('2d');
+      oc.drawImage(origImg, 0, 0, w, h);
+
+      const mc = document.createElement('canvas');
+      mc.width = w; mc.height = h;
+      mc.getContext('2d').drawImage(maskCanvas, 0, 0, w, h);
+
+      const imgD = oc.getImageData(0, 0, w, h);
+      const mD = mc.getContext('2d').getImageData(0, 0, w, h);
+      for (let i = 0; i < imgD.data.length; i += 4) {
+        // Use grayscale luminance as alpha if mask image
+        imgD.data[i + 3] = mD.data[i];
+      }
+      oc.putImageData(imgD, 0, 0);
+      return out.toDataURL('image/png');
+    }
+
     btnRun.onclick = async () => {
       if (!origImg) return;
       hideErr();
       btnRun.disabled = true;
       progWrap.style.display = 'block';
-      progBar.style.width = '8%';
-      progText.textContent = 'Loading Browser AI Engine...';
+      progBar.style.width = '10%';
+      progText.textContent = 'Loading Fast AI Engine (~26 MB 1st time)...';
 
       try {
-        if (!removeBgFn) {
-          const mod = await import('https://cdn.jsdelivr.net/npm/@imgly/background-removal@1.7.0/+esm');
-          removeBgFn = mod.removeBackground || mod.default;
-        }
-        const { blob: inputBlob } = await resizeForAi(origImg, 1100);
-        const resultBlob = await removeBgFn(inputBlob, {
-          model: 'isnet_quint8',
-          output: { format: 'image/png' },
-          progress: (key, current, total) => {
-            if (total > 0) {
-              const pct = Math.min(99, Math.max(10, Math.round((current / total) * 100)));
-              progBar.style.width = pct + '%';
-              progText.textContent = key.includes('fetch')
-                ? `Downloading AI Model (1st time cache): ${pct}%`
-                : `Removing Background: ${pct}%`;
-            }
-          }
-        });
+        let finalUrl = '';
+        let revokeAfter = false;
 
-        const url = URL.createObjectURL(resultBlob);
+        try {
+          // Primary Engine: Hugging Face Transformers.js v3.8.1 + Xenova/modnet (26 MB)
+          if (!hfSegmenter) {
+            const tf = await import('https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1');
+            tf.env.allowLocalModels = false;
+            hfSegmenter = await tf.pipeline('background-removal', 'Xenova/modnet', {
+              dtype: 'fp32',
+              progress_callback: (info) => {
+                if (info && info.status === 'progress' && typeof info.progress === 'number') {
+                  const pct = Math.min(95, Math.max(12, Math.round(info.progress)));
+                  progBar.style.width = pct + '%';
+                  progText.textContent = `Downloading AI Model (cached once): ${pct}%`;
+                }
+              }
+            });
+          }
+
+          progBar.style.width = '96%';
+          progText.textContent = 'Cutting out background...';
+          const { canvasUrl } = await resizeForAi(origImg, 1024);
+          const output = await hfSegmenter(canvasUrl);
+          const raw = Array.isArray(output) ? output[0] : output;
+
+          if (raw && raw.channels === 1 && raw.toCanvas) {
+            finalUrl = applyMaskToOrig(raw.toCanvas());
+          } else if (raw && raw.toBlob) {
+            const b = await raw.toBlob('image/png');
+            finalUrl = URL.createObjectURL(b);
+            revokeAfter = true;
+          } else if (raw && raw.toCanvas) {
+            finalUrl = raw.toCanvas().toDataURL('image/png');
+          } else {
+            throw new Error('Unexpected cutout format.');
+          }
+        } catch (primaryErr) {
+          // Backup Engine: @imgly/background-removal native dist/index.mjs
+          progText.textContent = 'Trying backup AI server...';
+          if (!removeBgFn) {
+            const mod = await import('https://cdn.jsdelivr.net/npm/@imgly/background-removal@1.4.5/dist/index.mjs');
+            removeBgFn = mod.removeBackground || mod.default;
+          }
+          const { blob: inputBlob } = await resizeForAi(origImg, 1024);
+          const resultBlob = await removeBgFn(inputBlob, {
+            output: { format: 'image/png' },
+            progress: (key, current, total) => {
+              if (total > 0) {
+                const pct = Math.min(98, Math.max(10, Math.round((current / total) * 100)));
+                progBar.style.width = pct + '%';
+                progText.textContent = `Backup AI Loading: ${pct}%`;
+              }
+            }
+          });
+          finalUrl = URL.createObjectURL(resultBlob);
+          revokeAfter = true;
+        }
+
         const cut = new Image();
         cut.onload = () => {
           cutoutImg = cut;
-          URL.revokeObjectURL(url);
+          if (revokeAfter) URL.revokeObjectURL(finalUrl);
           progBar.style.width = '100%';
           progText.textContent = 'Done! Choose any background below.';
           btnCmp.disabled = false; btnShare.disabled = false;
           btnDlPng.disabled = false; btnDlJpg.disabled = false;
           renderCanvas();
-          setTimeout(() => { progWrap.style.display = 'none'; }, 1400);
+          setTimeout(() => { progWrap.style.display = 'none'; }, 1200);
         };
-        cut.src = url;
+        cut.src = finalUrl;
       } catch (err) {
         progWrap.style.display = 'none';
-        showErr('AI Engine could not run on this device/network: ' + (err.message || 'Please retry.'));
+        showErr('AI Engine could not run on this device/network: ' + (err.message || 'Please check internet and retry.'));
       } finally {
         btnRun.disabled = false;
       }
