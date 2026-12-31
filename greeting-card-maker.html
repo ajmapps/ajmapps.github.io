@@ -1062,18 +1062,45 @@
     function drawCard() { renderCardTo(canvas, true); }
 
     // ── MAGIC GIFT BOX LINK BUILDER & UNWRAP ANIMATION ──
+    const OCC_KEYS = ['newyear', 'jummah', 'birthday', 'eid', 'wedding'];
+    const THM_KEYS = ['midnight', 'emerald', 'rose', 'purple', 'ivory', 'coral'];
+    const FNT_KEYS = ['modern', 'serif', 'clean'];
+
+    function b64uEnc(str) {
+      const bytes = new TextEncoder().encode(str);
+      let bin = '';
+      bytes.forEach((b) => { bin += String.fromCharCode(b); });
+      return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    }
+    function b64uDec(b64) {
+      const pad = b64.replace(/-/g, '+').replace(/_/g, '/') + '==='.slice((b64.length + 3) % 4);
+      const bin = atob(pad);
+      return new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0)));
+    }
+
     function buildMagicGiftUrl() {
+      const oi = Math.max(0, OCC_KEYS.indexOf(activeOcc));
+      const ti = Math.max(0, THM_KEYS.indexOf(activeTheme));
+      const fi = Math.max(0, FNT_KEYS.indexOf(inpFont.value));
+      const occ = OCCASIONS[activeOcc];
+      const curWish = inpWish.value.trim();
+      const wi = occ.wishes.findIndex((w) => w.text.trim() === curWish);
+
       const params = new URLSearchParams();
-      params.set('gift', '1');
-      params.set('occ', activeOcc);
-      params.set('t', activeTheme);
-      params.set('fn', inpFont.value);
+      params.set('g', `${oi}${ti}${fi}${wi >= 0 ? wi : 'x'}`);
       if (inpTo.value.trim()) params.set('to', inpTo.value.trim().slice(0, 36));
-      if (inpFrom.value.trim()) params.set('from', inpFrom.value.trim().slice(0, 38));
-      params.set('title', (inpTitle.value.trim() || OCCASIONS[activeOcc].title).slice(0, 46));
-      params.set('wish', (inpWish.value.trim() || OCCASIONS[activeOcc].wishes[0].text).slice(0, 190));
-      if (chkDate.checked && inpDate.value.trim()) params.set('date', inpDate.value.trim().slice(0, 24));
-      return `${window.location.origin}${window.location.pathname}?${params.toString()}`;
+      if (inpFrom.value.trim()) params.set('fr', inpFrom.value.trim().slice(0, 38));
+
+      const curTitle = inpTitle.value.trim();
+      if (curTitle && curTitle !== occ.title) params.set('ti', curTitle.slice(0, 46));
+      if (wi < 0 && curWish) params.set('wi', b64uEnc(curWish.slice(0, 190)));
+
+      const curDate = inpDate.value.trim();
+      if (!chkDate.checked) params.set('dt', '-');
+      else if (curDate && curDate !== occ.date) params.set('dt', curDate.slice(0, 24));
+
+      const base = window.location.origin + window.location.pathname.replace(/greeting-card-maker\.html$/, 'g.html');
+      return `${base}?${params.toString()}`;
     }
 
     function playCelebrationChime() {
@@ -1275,8 +1302,37 @@
     });
 
     // Check URL Params for Receiver Magic Gift Mode!
+    // Supports BOTH new ultra-short ?g=... links AND old ?gift=1 links!
     const qp = new URLSearchParams(window.location.search);
-    if (qp.get('gift') === '1') {
+    const gCode = qp.get('g');
+    let autoOpenGift = false;
+
+    if (gCode && /^[0-4][0-5][0-2][0-9x]$/.test(gCode)) {
+      autoOpenGift = true;
+      activeOcc = OCC_KEYS[Number(gCode[0])] || 'newyear';
+      activeTheme = THM_KEYS[Number(gCode[1])] || OCCASIONS[activeOcc].theme;
+      inpFont.value = FNT_KEYS[Number(gCode[2])] || 'modern';
+
+      const occ = OCCASIONS[activeOcc];
+      inpTitle.value = occ.title;
+      inpDate.value = occ.date;
+      const wIdx = gCode[3];
+      if (wIdx !== 'x' && occ.wishes[Number(wIdx)]) {
+        inpWish.value = occ.wishes[Number(wIdx)].text;
+      } else if (qp.get('wi')) {
+        try { inpWish.value = b64uDec(qp.get('wi')).slice(0, 190); } catch (_) {}
+      }
+
+      if (qp.get('to')) inpTo.value = qp.get('to').slice(0, 36);
+      if (qp.get('fr')) inpFrom.value = qp.get('fr').slice(0, 38);
+      if (qp.get('ti')) inpTitle.value = qp.get('ti').slice(0, 46);
+      if (qp.get('dt') === '-') chkDate.checked = false;
+      else if (qp.get('dt')) inpDate.value = qp.get('dt').slice(0, 24);
+
+      document.querySelectorAll('#occ-grid .gc-occ-btn').forEach((b) => b.classList.toggle('active', b.dataset.occ === activeOcc));
+      document.querySelectorAll('#swatch-grid .swatch-card').forEach((s) => s.classList.toggle('active', s.dataset.t === activeTheme));
+    } else if (qp.get('gift') === '1') {
+      autoOpenGift = true;
       const occQ = qp.get('occ');
       if (occQ && OCCASIONS[occQ]) {
         activeOcc = occQ;
@@ -1299,7 +1355,7 @@
     renderWishChips();
     drawCard();
 
-    if (qp.get('gift') === '1') {
+    if (autoOpenGift) {
       openGiftStage();
     }
   </script>
