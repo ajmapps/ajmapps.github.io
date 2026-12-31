@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Football Match | AJM App Labs</title>
+  <style>
+    :root {
+      --bg: #040d09;
+      --card: #071711;
+      --border: rgba(251, 191, 36, 0.28);
+      --gold: #fbbf24;
+      --green: #6ee7b7;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #082317 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 22px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+    }
+    .brand {
+      font-size: 12px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--green);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      color: var(--gold);
+      line-height: 1.2;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid rgba(16, 185, 129, 0.22);
+    }
+    h2 {
+      font-size: 17px;
+      color: var(--green);
+      margin: 24px 0 8px;
+    }
+    p, li {
+      font-size: 14.5px;
+      color: var(--text);
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    li { margin-bottom: 6px; }
+    code {
+      color: var(--gold);
+      background: rgba(251, 191, 36, 0.1);
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+    a {
+      color: var(--gold);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(16, 185, 129, 0.22);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="brand">AJM App Labs</div>
+    <h1>Privacy Policy — Football Match</h1>
+    <div class="meta">
+      App: <strong>Football Match</strong> (<code>com.ajmapps.footballmatch</code>) &nbsp;|&nbsp;
+      Effective Date: <strong>December 31, 2026</strong>
+    </div>
+
+    <p>
+      AJM App Labs respects your privacy. This Privacy Policy explains how the <strong>Football Match</strong> mobile application handles information when you play the game.
+    </p>
+
+    <h2>1. Offline-First Design &amp; No Personal Accounts</h2>
+    <p>
+      Football Match requires no account registration, login, phone number, email address, location access, contacts, camera, or microphone permissions. Core match gameplay works fully offline. The app contains no advertising SDKs and no third-party analytics or tracking SDKs.
+    </p>
+
+    <h2>2. Data Stored Locally on Your Device</h2>
+    <p>
+      Your career statistics (matches played, wins, goals scored, clean sheets, trophies) and game settings (selected team, formation, difficulty, day/night stadium mode, language, and audio preferences) are stored solely on your device using local WebView storage (<code>localStorage</code>). AJM App Labs does not have access to this local data.
+    </p>
+
+    <h2>3. Optional Online Live Commentary &amp; Third-Party Services</h2>
+    <p>
+      If you enable Live Commentary while connected to the internet, the app sends only non-personal gameplay context for key match moments (such as kickoff, goal, foul, penalty, and full-time) over an encrypted HTTPS connection:
+    </p>
+    <ul>
+      <li>Event type (e.g., kickoff, goal, foul, full-time) and commentary language (English or Roman Urdu)</li>
+      <li>In-game team names, player name, match score, and match minute</li>
+    </ul>
+    <p>
+      These requests are routed securely through our cloud backend on <strong>Back4App (Parse Cloud)</strong> and processed by the <strong>DeepSeek API</strong> solely to return a short commentary line. Your device IP address is temporarily checked in memory by the backend strictly for anti-spam rate limiting and is not stored in any database or sold/shared for marketing.
+    </p>
+    <p>
+      When internet access is unavailable or Live Commentary is disabled, the game automatically uses built-in offline commentary lines with no network requests.
+    </p>
+
+    <h2>4. Text-to-Speech (TTS)</h2>
+    <p>
+      Optional voice commentary uses your Android device's built-in Text-to-Speech engine (such as Google Speech Services) to read commentary lines aloud locally on your device.
+    </p>
+
+    <h2>5. Data Retention &amp; Deletion</h2>
+    <p>
+      Because we do not create user accounts or store personal profiles on our servers, there is no personal account data to delete remotely. Clearing the app's storage in Android settings or uninstalling <strong>Football Match</strong> permanently deletes all locally saved progress and preferences.
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      Football Match does not knowingly collect personally identifiable information from children or any other users. If you believe any personal information was inadvertently transmitted to us, please contact us and we will address it promptly.
+    </p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>
+      If future updates introduce new features (such as ads, leaderboards, or cloud saves), we will update this Privacy Policy and the Effective Date above before releasing those changes.
+    </p>
+
+    <h2>8. Contact Us</h2>
+    <p>
+      For any privacy questions or requests, contact AJM App Labs at:<br />
+      Email: <a href="mailto: oaehoi398@gmail.com">YOUR_SUPPORT_EMAIL@gmail.com</a><br />
+      Website: <a href="https://ajmapps.github.io" target="_blank" rel="noopener noreferrer">https://ajmapps.github.io</a>
+    </p>
+
+    <div class="footer">
+      <span>&copy; 2026 AJM App Labs. All rights reserved.</span>
+      <a href="https://ajmapps.github.io">&larr; Back to AJM App Labs</a>
+    </div>
+  </main>
+</body>
+</html>
