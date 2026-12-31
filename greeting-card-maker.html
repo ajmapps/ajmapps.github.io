@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Luxury Greeting Card Studio — New Year 2027, Jummah, Birthday, Eid &amp; Wedding | Ajm Apps</title>
-  <meta name="description" content="Design unique luxury HD greeting cards with flowers, lanterns, fireworks, balloons, gold wedding rings, your name &amp; camera photo. Free New Year 2027, Jummah Mubarak, Birthday, Eid &amp; Nikah cards in 8 live languages incl. Roman Urdu." />
-  <meta name="keywords" content="happy new year 2027 card maker name photo, jummah mubarak islamic card maker free, birthday card maker balloons flowers, eid mubarak card generator, wedding nikah card maker online, whatsapp status card studio, ajm apps" />
+  <title>Magic Gift Box &amp; Greeting Card Studio — New Year 2027, Jummah, Birthday, Eid | Ajm Apps</title>
+  <meta name="description" content="Send a Tap-to-Open Animated Gift Box link or download HD greeting cards for New Year 2027, Jummah Mubarak, Birthday, Eid &amp; Nikah with flowers, fireworks, lanterns &amp; photo — 100% free &amp; private." />
+  <meta name="keywords" content="animated gift box greeting card link, happy new year 2027 surprise card whatsapp, tap to open gift card online free, jummah eid birthday nikah card maker, ajm apps" />
   <meta name="author" content="Ajm Apps &amp; Tech With Waqar" />
   <link rel="canonical" href="https://ajmapps.github.io/greeting-card-maker.html" />
 
@@ -13,136 +13,79 @@
   <link rel="apple-touch-icon" href="icons/logo.png" />
 
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Luxury Greeting Card Studio — 5 Unique Designs, Camera &amp; 8 Languages" />
-  <meta property="og:description" content="Create stunning New Year 2027, Jummah, Birthday, Eid &amp; Wedding cards with flowers, custom frames, name &amp; photo — free HD PNG!" />
+  <meta property="og:title" content="Tap-to-Open Magic Gift Card Studio — New Year 2027 &amp; Celebrations" />
+  <meta property="og:description" content="Someone sent you a special surprise! Open your animated gift box or create your own free card." />
   <meta property="og:url" content="https://ajmapps.github.io/greeting-card-maker.html" />
   <meta property="og:image" content="https://ajmapps.github.io/icons/logo.png" />
 
-  <!-- Instant Theme Follow Script -->
   <script>
     const initTheme = localStorage.getItem('ajm_theme');
-    if (initTheme === 'light') {
-      document.documentElement.setAttribute('data-theme', 'light');
-    } else if (initTheme === 'dark') {
-      document.documentElement.setAttribute('data-theme', 'dark');
-    }
+    if (initTheme === 'light') document.documentElement.setAttribute('data-theme', 'light');
+    else if (initTheme === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
   </script>
 
   <link rel="stylesheet" href="style.css" />
 
-  <!-- Self-Contained High-Contrast Dark & Light Tokens + Animations -->
   <style>
     :root {
-      --gc-card: #0c1d15;
-      --gc-soft: #132a20;
-      --gc-border: rgba(255, 255, 255, 0.14);
-      --gc-heading: #f8fafc;
-      --gc-text: #dce8e2;
-      --gc-muted: #a6bfb3;
-      --gc-input-bg: #08130e;
-      --gc-input-text: #f8fafc;
-      --gc-placeholder: #7a9488;
-      --gc-chip-bg: #162e23;
-      --gc-chip-text: #e2f1ea;
-      --gc-accent: #f4b400;
-      --gc-accent-text: #1c1300;
-      --gc-green: #2ecc71;
-      --gc-green-text: #04140b;
-      --gc-badge-bg: rgba(244, 180, 0, 0.18);
-      --gc-badge-text: #fde047;
-      --gc-orb: rgba(244, 180, 0, 0.16);
-      --gc-shadow: 0 18px 44px rgba(0, 0, 0, 0.34);
+      --gc-card: #0c1d15; --gc-soft: #132a20; --gc-border: rgba(255,255,255,0.14);
+      --gc-heading: #f8fafc; --gc-text: #dce8e2; --gc-muted: #a6bfb3;
+      --gc-input-bg: #08130e; --gc-input-text: #f8fafc; --gc-placeholder: #7a9488;
+      --gc-chip-bg: #162e23; --gc-chip-text: #e2f1ea;
+      --gc-accent: #f4b400; --gc-accent-text: #1c1300;
+      --gc-green: #2ecc71; --gc-green-text: #04140b;
+      --gc-badge-bg: rgba(244,180,0,0.18); --gc-badge-text: #fde047;
+      --gc-orb: rgba(244,180,0,0.16); --gc-shadow: 0 18px 44px rgba(0,0,0,0.34);
     }
     @media (prefers-color-scheme: light) {
       :root:not([data-theme="dark"]) {
-        --gc-card: #ffffff;
-        --gc-soft: #f1f5f9;
-        --gc-border: #cbd5e1;
-        --gc-heading: #0f172a;
-        --gc-text: #1e293b;
-        --gc-muted: #475569;
-        --gc-input-bg: #f8fafc;
-        --gc-input-text: #0f172a;
-        --gc-placeholder: #64748b;
-        --gc-chip-bg: #f1f5f9;
-        --gc-chip-text: #0f172a;
-        --gc-accent: #d97706;
-        --gc-accent-text: #ffffff;
-        --gc-green: #15803d;
-        --gc-green-text: #ffffff;
-        --gc-badge-bg: #fef3c7;
-        --gc-badge-text: #92400e;
-        --gc-orb: rgba(245, 158, 11, 0.13);
-        --gc-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+        --gc-card: #ffffff; --gc-soft: #f1f5f9; --gc-border: #cbd5e1;
+        --gc-heading: #0f172a; --gc-text: #1e293b; --gc-muted: #475569;
+        --gc-input-bg: #f8fafc; --gc-input-text: #0f172a; --gc-placeholder: #64748b;
+        --gc-chip-bg: #f1f5f9; --gc-chip-text: #0f172a;
+        --gc-accent: #d97706; --gc-accent-text: #ffffff;
+        --gc-green: #15803d; --gc-green-text: #ffffff;
+        --gc-badge-bg: #fef3c7; --gc-badge-text: #92400e;
+        --gc-orb: rgba(245,158,11,0.13); --gc-shadow: 0 12px 32px rgba(15,23,42,0.08);
       }
     }
     :root[data-theme="light"] {
-      --gc-card: #ffffff;
-      --gc-soft: #f1f5f9;
-      --gc-border: #cbd5e1;
-      --gc-heading: #0f172a;
-      --gc-text: #1e293b;
-      --gc-muted: #475569;
-      --gc-input-bg: #f8fafc;
-      --gc-input-text: #0f172a;
-      --gc-placeholder: #64748b;
-      --gc-chip-bg: #f1f5f9;
-      --gc-chip-text: #0f172a;
-      --gc-accent: #d97706;
-      --gc-accent-text: #ffffff;
-      --gc-green: #15803d;
-      --gc-green-text: #ffffff;
-      --gc-badge-bg: #fef3c7;
-      --gc-badge-text: #92400e;
-      --gc-orb: rgba(245, 158, 11, 0.13);
-      --gc-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      --gc-card: #ffffff; --gc-soft: #f1f5f9; --gc-border: #cbd5e1;
+      --gc-heading: #0f172a; --gc-text: #1e293b; --gc-muted: #475569;
+      --gc-input-bg: #f8fafc; --gc-input-text: #0f172a; --gc-placeholder: #64748b;
+      --gc-chip-bg: #f1f5f9; --gc-chip-text: #0f172a;
+      --gc-accent: #d97706; --gc-accent-text: #ffffff;
+      --gc-green: #15803d; --gc-green-text: #ffffff;
+      --gc-badge-bg: #fef3c7; --gc-badge-text: #92400e;
+      --gc-orb: rgba(245,158,11,0.13); --gc-shadow: 0 12px 32px rgba(15,23,42,0.08);
     }
 
     .brand-mark { overflow: hidden; padding: 0; }
     .brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
 
-    /* Sliding festive laser line under sticky header */
     header { position: sticky; top: 0; z-index: 100; }
     header::after {
       content: ""; display: block; height: 2.5px; width: 100%;
       background: linear-gradient(90deg, transparent, #facc15, #ec4899, #2ecc71, #38bdf8, #facc15, transparent);
-      background-size: 220% 100%;
-      animation: laserSlide 3.8s linear infinite;
+      background-size: 220% 100%; animation: laserSlide 3.8s linear infinite;
     }
-    @keyframes laserSlide {
-      0% { background-position: -120% 0; }
-      100% { background-position: 120% 0; }
-    }
+    @keyframes laserSlide { 0% { background-position: -120% 0; } 100% { background-position: 120% 0; } }
 
-    .gc-hero {
-      position: relative; overflow: hidden;
-      padding: 34px 0 24px; text-align: center;
-    }
+    .gc-hero { position: relative; overflow: hidden; padding: 34px 0 24px; text-align: center; }
     .gc-hero::before {
       content: ""; position: absolute; top: -80px; left: 50%; transform: translateX(-50%);
-      width: 500px; height: 270px;
-      background: radial-gradient(circle, var(--gc-orb), transparent 70%);
+      width: 500px; height: 270px; background: radial-gradient(circle, var(--gc-orb), transparent 70%);
       pointer-events: none; z-index: 0;
     }
     .gc-hero > * { position: relative; z-index: 1; }
-
-    .grad-text {
-      background-size: 240% auto !important;
-      animation: shimmerTxt 4.2s ease-in-out infinite;
-    }
-    @keyframes shimmerTxt {
-      0%, 100% { background-position: 0% center; }
-      50% { background-position: 100% center; }
-    }
+    .grad-text { background-size: 240% auto !important; animation: shimmerTxt 4.2s ease-in-out infinite; }
+    @keyframes shimmerTxt { 0%, 100% { background-position: 0% center; } 50% { background-position: 100% center; } }
 
     .gc-hero h1 { font-size: clamp(1.72rem, 4.2vw, 2.55rem); margin: 10px 0 10px; line-height: 1.2; color: var(--gc-heading); }
     .gc-hero > p { color: var(--gc-muted); max-width: 690px; margin: 0 auto 22px; font-size: 0.96rem; }
-
     .gc-pill {
-      display: inline-flex; align-items: center; gap: 6px;
-      padding: 6px 14px; border-radius: 999px;
-      background: var(--gc-badge-bg); color: var(--gc-badge-text);
-      border: 1px solid var(--gc-border);
+      display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 999px;
+      background: var(--gc-badge-bg); color: var(--gc-badge-text); border: 1px solid var(--gc-border);
       font-size: 0.8rem; font-weight: 700;
     }
 
@@ -156,50 +99,29 @@
       border-radius: 24px; padding: 22px 18px; box-shadow: var(--gc-shadow);
     }
 
-    .gc-label {
-      display: block; font-size: 0.83rem; font-weight: 800;
-      color: var(--gc-heading); margin: 14px 0 7px;
-    }
+    .gc-label { display: block; font-size: 0.83rem; font-weight: 800; color: var(--gc-heading); margin: 14px 0 7px; }
     .gc-label:first-child { margin-top: 0; }
-
     .gc-occ-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
     .gc-occ-btn {
-      display: flex; align-items: center; gap: 7px;
-      padding: 10px 11px; border-radius: 13px;
-      border: 1px solid var(--gc-border);
-      background: var(--gc-chip-bg); color: var(--gc-chip-text);
+      display: flex; align-items: center; gap: 7px; padding: 10px 11px; border-radius: 13px;
+      border: 1px solid var(--gc-border); background: var(--gc-chip-bg); color: var(--gc-chip-text);
       font-size: 0.82rem; font-weight: 700; cursor: pointer;
-      transition: transform 0.15s ease;
     }
-    .gc-occ-btn:hover { transform: translateY(-1px); }
-    .gc-occ-btn.active {
-      background: var(--gc-accent); color: var(--gc-accent-text); border-color: var(--gc-accent);
-      box-shadow: 0 6px 18px rgba(244, 180, 0, 0.28);
-    }
+    .gc-occ-btn.active { background: var(--gc-accent); color: var(--gc-accent-text); border-color: var(--gc-accent); box-shadow: 0 6px 18px rgba(244,180,0,0.28); }
     .gc-occ-btn.span-2 { grid-column: 1 / -1; justify-content: center; }
 
     .swatch-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
     .swatch-card {
-      display: flex; align-items: center; gap: 7px;
-      padding: 7px 9px; border-radius: 12px;
-      border: 1.5px solid var(--gc-border);
-      background: var(--gc-soft); color: var(--gc-heading);
+      display: flex; align-items: center; gap: 7px; padding: 7px 9px; border-radius: 12px;
+      border: 1.5px solid var(--gc-border); background: var(--gc-soft); color: var(--gc-heading);
       font-size: 0.76rem; font-weight: 700; cursor: pointer;
     }
-    .swatch-card.active {
-      border-color: var(--gc-accent);
-      box-shadow: 0 0 0 2px rgba(244, 180, 0, 0.28);
-    }
-    .swatch-dot {
-      width: 21px; height: 21px; border-radius: 50%; flex-shrink: 0;
-      border: 2px solid rgba(255,255,255,0.65);
-    }
+    .swatch-card.active { border-color: var(--gc-accent); box-shadow: 0 0 0 2px rgba(244,180,0,0.28); }
+    .swatch-dot { width: 21px; height: 21px; border-radius: 50%; flex-shrink: 0; border: 2px solid rgba(255,255,255,0.65); }
 
     .gc-input, .gc-select, .gc-textarea {
-      width: 100%; padding: 10px 12px; border-radius: 12px;
-      border: 1px solid var(--gc-border);
-      background: var(--gc-input-bg); color: var(--gc-input-text);
-      font-size: 0.92rem; font-family: inherit; outline: none;
+      width: 100%; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--gc-border);
+      background: var(--gc-input-bg); color: var(--gc-input-text); font-size: 0.92rem; font-family: inherit; outline: none;
     }
     .gc-input:focus, .gc-select:focus, .gc-textarea:focus { border-color: var(--gc-accent); }
     .gc-input::placeholder, .gc-textarea::placeholder { color: var(--gc-placeholder); }
@@ -208,138 +130,234 @@
 
     .wish-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 7px; }
     .wish-chip {
-      padding: 4px 10px; border-radius: 999px;
-      border: 1px dashed var(--gc-border); background: transparent;
+      padding: 4px 10px; border-radius: 999px; border: 1px dashed var(--gc-border); background: transparent;
       color: var(--gc-muted); font-size: 0.75rem; font-weight: 700; cursor: pointer;
     }
     .wish-chip:hover { color: var(--gc-heading); border-color: var(--gc-accent); }
 
     .photo-btns { display: grid; grid-template-columns: 1fr 1fr auto; gap: 7px; margin-top: 4px; }
-    .gc-btn-cam {
-      padding: 9px 10px; border-radius: 11px; border: none;
-      background: linear-gradient(135deg, #0ea5e9, #2563eb); color: #ffffff;
-      font-size: 0.8rem; font-weight: 800; cursor: pointer;
-    }
+    .gc-btn-cam { padding: 9px 10px; border-radius: 11px; border: none; background: linear-gradient(135deg, #0ea5e9, #2563eb); color: #ffffff; font-size: 0.8rem; font-weight: 800; cursor: pointer; }
     .gc-btn-sec {
-      padding: 9px 12px; border-radius: 11px;
-      border: 1px solid var(--gc-border);
-      background: var(--gc-soft); color: var(--gc-heading);
-      font-size: 0.8rem; font-weight: 700; cursor: pointer;
-      text-decoration: none; text-align: center;
+      padding: 9px 12px; border-radius: 11px; border: 1px solid var(--gc-border);
+      background: var(--gc-soft); color: var(--gc-heading); font-size: 0.8rem; font-weight: 700;
+      cursor: pointer; text-decoration: none; text-align: center;
       display: inline-flex; justify-content: center; align-items: center; gap: 4px;
     }
     .gc-btn-sec:hover { border-color: var(--gc-accent); }
 
     .toggles-grid {
       display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
-      margin-top: 12px; padding: 12px; border-radius: 14px;
-      background: var(--gc-soft); border: 1px solid var(--gc-border);
+      margin-top: 12px; padding: 12px; border-radius: 14px; background: var(--gc-soft); border: 1px solid var(--gc-border);
     }
-    .gc-check {
-      display: flex; align-items: center; gap: 7px;
-      font-size: 0.79rem; font-weight: 600; color: var(--gc-text); cursor: pointer;
-    }
+    .gc-check { display: flex; align-items: center; gap: 7px; font-size: 0.79rem; font-weight: 600; color: var(--gc-text); cursor: pointer; }
     .gc-check input { accent-color: #f4b400; width: 15px; height: 15px; }
 
-    /* Live Preview */
     .gc-preview { text-align: center; position: sticky; top: 82px; }
     .stage-label { font-size: 0.79rem; font-weight: 700; color: var(--gc-muted); margin-bottom: 10px; }
     #card-canvas {
-      display: block; margin: 0 auto;
-      width: 100%; max-width: 396px; height: auto;
-      border-radius: 18px;
-      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.44);
-      border: 1px solid var(--gc-border);
-    }
-    .gc-btn-main {
-      position: relative; overflow: hidden;
-      width: 100%; margin-top: 14px; padding: 14px 18px;
-      border-radius: 14px; border: none;
-      background: linear-gradient(135deg, #2ecc71, #16a34a);
-      color: #04140b; font-size: 0.96rem; font-weight: 800; cursor: pointer;
-      box-shadow: 0 8px 22px rgba(46, 204, 113, 0.30);
-    }
-    .gc-btn-main::after {
-      content: ""; position: absolute; top: 0; left: -80%; width: 46%; height: 100%;
-      background: linear-gradient(120deg, transparent, rgba(255,255,255,0.45), transparent);
-      transform: skewX(-20deg);
-      animation: btnShine 4.2s ease-in-out infinite;
-    }
-    @keyframes btnShine {
-      0% { left: -80%; }
-      35%, 100% { left: 155%; }
-    }
-    .gc-share-btn {
-      width: 100%; margin-top: 8px; padding: 11px 16px;
-      border-radius: 12px; border: 1px solid var(--gc-border);
-      background: var(--gc-soft); color: var(--gc-heading);
-      font-size: 0.88rem; font-weight: 700; cursor: pointer;
+      display: block; margin: 0 auto; width: 100%; max-width: 396px; height: auto;
+      border-radius: 18px; box-shadow: 0 20px 44px rgba(0,0,0,0.44); border: 1px solid var(--gc-border);
     }
 
-    /* Related Web Tools & Related Apps */
+    /* Magic Gift Link Box inside Preview */
+    .magic-box {
+      margin-top: 14px; padding: 14px; border-radius: 16px; text-align: start;
+      background: linear-gradient(135deg, rgba(236,72,153,0.14), rgba(244,180,0,0.12));
+      border: 1px solid rgba(236,72,153,0.4);
+    }
+    .magic-box h4 { font-size: 0.92rem; color: var(--gc-heading); margin: 0 0 4px; }
+    .magic-box p { font-size: 0.78rem; color: var(--gc-muted); margin: 0 0 10px; line-height: 1.4; }
+    .magic-btn {
+      position: relative; overflow: hidden;
+      width: 100%; padding: 12px 14px; border-radius: 12px; border: none;
+      background: linear-gradient(135deg, #ec4899, #f59e0b); color: #ffffff;
+      font-size: 0.9rem; font-weight: 800; cursor: pointer;
+      box-shadow: 0 8px 20px rgba(236,72,153,0.30);
+    }
+    .magic-btn::after, .gc-btn-main::after {
+      content: ""; position: absolute; top: 0; left: -80%; width: 46%; height: 100%;
+      background: linear-gradient(120deg, transparent, rgba(255,255,255,0.42), transparent);
+      transform: skewX(-20deg); animation: btnShine 4.2s ease-in-out infinite;
+    }
+    @keyframes btnShine { 0% { left: -80%; } 35%, 100% { left: 155%; } }
+    .magic-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+
+    .gc-btn-main {
+      position: relative; overflow: hidden;
+      width: 100%; margin-top: 12px; padding: 13px 18px;
+      border-radius: 14px; border: none;
+      background: linear-gradient(135deg, #2ecc71, #16a34a);
+      color: #04140b; font-size: 0.94rem; font-weight: 800; cursor: pointer;
+    }
+    .gc-share-btn {
+      width: 100%; margin-top: 8px; padding: 10px 16px;
+      border-radius: 12px; border: 1px solid var(--gc-border);
+      background: var(--gc-soft); color: var(--gc-heading); font-size: 0.86rem; font-weight: 700; cursor: pointer;
+    }
+
+    /* ── FULLSCREEN ANIMATED GIFT BOX UNWRAP STAGE ── */
+    .gift-overlay {
+      display: none; position: fixed; inset: 0; z-index: 999;
+      background: radial-gradient(circle at center, #14284b 0%, #050a18 75%);
+      overflow-y: auto; padding: 24px 16px 40px;
+      text-align: center;
+    }
+    .gift-overlay.active { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+    #confetti-canvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1001; }
+
+    .gift-close {
+      position: fixed; top: 14px; right: 14px; z-index: 1005;
+      padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.25);
+      background: rgba(0,0,0,0.55); color: #ffffff; font-size: 0.8rem; font-weight: 700; cursor: pointer;
+      backdrop-filter: blur(8px);
+    }
+
+    .gift-inner { position: relative; z-index: 1002; max-width: 480px; width: 100%; margin: auto; }
+    .gift-for {
+      display: inline-block; padding: 6px 16px; border-radius: 999px;
+      background: rgba(244,180,0,0.2); border: 1px solid rgba(244,180,0,0.5);
+      color: #fde047; font-size: 0.84rem; font-weight: 800; margin-bottom: 10px;
+    }
+    .gift-headline { font-size: clamp(1.35rem, 4vw, 1.9rem); color: #ffffff; font-weight: 900; margin: 0 0 6px; }
+    .gift-sub { color: #cbd5e1; font-size: 0.94rem; margin: 0 0 28px; }
+
+    /* 3D CSS Animated Gift Box */
+    .gift-box-wrap {
+      position: relative; width: 190px; height: 190px; margin: 20px auto 26px;
+      cursor: pointer; user-select: none;
+      animation: giftBounce 1.8s ease-in-out infinite;
+    }
+    .gift-box-wrap:hover { transform: scale(1.04); }
+    @keyframes giftBounce {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      25% { transform: translateY(-10px) rotate(-2.5deg); }
+      50% { transform: translateY(0) rotate(2.5deg); }
+      75% { transform: translateY(-6px) rotate(-1.5deg); }
+    }
+    .gift-glow {
+      position: absolute; inset: -24px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(250,204,21,0.42), rgba(236,72,153,0.18) 50%, transparent 72%);
+      filter: blur(12px); animation: glowPulse 2s ease-in-out infinite;
+    }
+    @keyframes glowPulse { 0%, 100% { opacity: 0.7; transform: scale(0.95); } 50% { opacity: 1; transform: scale(1.1); } }
+
+    .gift-lid {
+      position: relative; z-index: 3; width: 206px; height: 48px; left: -8px; top: 8px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #fb7185, #be123c);
+      box-shadow: 0 10px 22px rgba(0,0,0,0.45);
+      transition: transform 0.65s cubic-bezier(0.22, 1.25, 0.36, 1), opacity 0.55s ease;
+    }
+    .gift-lid::before {
+      content: ""; position: absolute; left: 50%; transform: translateX(-50%);
+      width: 34px; height: 100%; background: linear-gradient(90deg, #fde047, #f59e0b, #fde047);
+    }
+    .gift-bow {
+      position: absolute; top: -26px; left: 50%; transform: translateX(-50%);
+      width: 84px; height: 32px;
+    }
+    .gift-bow::before, .gift-bow::after {
+      content: ""; position: absolute; width: 40px; height: 28px;
+      border: 6px solid #fde047; border-radius: 50% 50% 0 50%;
+      background: rgba(250,204,21,0.28);
+    }
+    .gift-bow::before { left: 0; transform: rotate(-14deg); }
+    .gift-bow::after { right: 0; border-radius: 50% 50% 50% 0; transform: rotate(14deg); }
+
+    .gift-body {
+      position: relative; z-index: 2; width: 190px; height: 136px; top: 4px;
+      border-radius: 0 0 18px 18px;
+      background: linear-gradient(160deg, #f43f5e, #881337);
+      box-shadow: 0 22px 44px rgba(0,0,0,0.55);
+      overflow: hidden;
+    }
+    .gift-body::before {
+      content: ""; position: absolute; left: 50%; transform: translateX(-50%);
+      width: 34px; height: 100%; background: linear-gradient(90deg, #fde047, #f59e0b, #fde047);
+    }
+    .gift-body::after {
+      content: ""; position: absolute; top: 50%; transform: translateY(-50%);
+      width: 100%; height: 26px; background: linear-gradient(180deg, #fde047, #eab308);
+    }
+
+    .gift-box-wrap.opened { animation: none; }
+    .gift-box-wrap.opened .gift-lid { transform: translateY(-95px) rotate(-22deg) scale(0.9); opacity: 0; }
+    .gift-box-wrap.opened .gift-body { transform: scale(0.85); opacity: 0; transition: all 0.55s ease 0.12s; }
+
+    .tap-btn {
+      padding: 13px 28px; border-radius: 999px; border: none;
+      background: linear-gradient(135deg, #facc15, #f59e0b); color: #1c1300;
+      font-size: 1rem; font-weight: 900; cursor: pointer;
+      box-shadow: 0 10px 26px rgba(250,204,21,0.4);
+    }
+
+    /* Revealed Card */
+    .gift-reveal {
+      display: none;
+      animation: cardReveal 0.7s cubic-bezier(0.22, 1.15, 0.36, 1) forwards;
+    }
+    @keyframes cardReveal {
+      from { opacity: 0; transform: scale(0.55) translateY(60px); }
+      to   { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    #gift-canvas {
+      width: 100%; max-width: 390px; height: auto; border-radius: 18px;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.65); border: 2px solid rgba(250,204,21,0.55);
+      display: block; margin: 0 auto 16px;
+    }
+    .gift-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; max-width: 390px; margin: 0 auto; }
+    .ga-save {
+      padding: 12px; border-radius: 12px; border: none;
+      background: linear-gradient(135deg, #2ecc71, #16a34a); color: #04140b; font-weight: 800; font-size: 0.88rem; cursor: pointer;
+    }
+    .ga-create {
+      grid-column: 1 / -1; padding: 13px; border-radius: 12px; border: none;
+      background: linear-gradient(135deg, #ec4899, #f59e0b); color: #ffffff; font-weight: 800; font-size: 0.94rem; cursor: pointer;
+    }
+    .ga-replay {
+      padding: 12px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.25);
+      background: rgba(255,255,255,0.1); color: #ffffff; font-weight: 700; font-size: 0.88rem; cursor: pointer;
+    }
+
+    /* Related Tools & Apps */
     .rel-section { max-width: 1060px; margin: 34px auto 0; text-align: start; }
     .rel-head { margin-bottom: 14px; }
     .rel-head h2 { font-size: clamp(1.25rem, 3vw, 1.55rem); color: var(--gc-heading); margin-bottom: 4px; }
     .rel-head p { font-size: 0.9rem; color: var(--gc-muted); margin: 0; }
-
     .rel-tools-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
     .rel-tool-card {
-      background: var(--gc-card); border: 1px solid var(--gc-border);
-      border-radius: 18px; padding: 16px;
-      display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
-      box-shadow: var(--gc-shadow);
-      transition: transform 0.18s ease, border-color 0.18s ease;
+      background: var(--gc-card); border: 1px solid var(--gc-border); border-radius: 18px; padding: 16px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 12px; box-shadow: var(--gc-shadow);
     }
-    .rel-tool-card:hover { transform: translateY(-2px); border-color: var(--gc-accent); }
     .rt-top { display: flex; align-items: center; gap: 12px; }
-    .rt-ico {
-      width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0;
-      display: grid; place-items: center; font-size: 1.3rem;
-    }
+    .rt-ico { width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0; display: grid; place-items: center; font-size: 1.3rem; }
     .rt-title { font-size: 0.98rem; font-weight: 800; color: var(--gc-heading); margin: 0 0 2px; }
     .rt-desc { font-size: 0.82rem; color: var(--gc-muted); margin: 0; line-height: 1.45; }
 
     .rel-apps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
     .rel-app-card {
-      background: var(--gc-card); border: 1px solid var(--gc-border);
-      border-radius: 18px; padding: 16px;
-      display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
-      box-shadow: var(--gc-shadow);
+      background: var(--gc-card); border: 1px solid var(--gc-border); border-radius: 18px; padding: 16px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 12px; box-shadow: var(--gc-shadow);
     }
     .ra-top { display: flex; align-items: center; gap: 11px; }
-    .ra-icon {
-      width: 48px; height: 48px; border-radius: 13px; overflow: hidden; flex-shrink: 0;
-      background: var(--gc-soft); display: grid; place-items: center; font-size: 1.4rem;
-    }
+    .ra-icon { width: 48px; height: 48px; border-radius: 13px; overflow: hidden; flex-shrink: 0; background: var(--gc-soft); display: grid; place-items: center; font-size: 1.4rem; }
     .ra-icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .ra-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
-    .ra-play {
-      padding: 8px 10px; border-radius: 10px;
-      background: var(--gc-green); color: var(--gc-green-text);
-      font-size: 0.78rem; font-weight: 800; text-decoration: none; text-align: center;
-    }
-    .ra-det {
-      padding: 8px 10px; border-radius: 10px;
-      border: 1px solid var(--gc-border); background: var(--gc-soft);
-      color: var(--gc-heading); font-size: 0.78rem; font-weight: 700; text-decoration: none; text-align: center;
-    }
+    .ra-play { padding: 8px 10px; border-radius: 10px; background: var(--gc-green); color: var(--gc-green-text); font-size: 0.78rem; font-weight: 800; text-decoration: none; text-align: center; }
+    .ra-det { padding: 8px 10px; border-radius: 10px; border: 1px solid var(--gc-border); background: var(--gc-soft); color: var(--gc-heading); font-size: 0.78rem; font-weight: 700; text-decoration: none; text-align: center; }
 
     .gc-faq { max-width: 1060px; margin: 0 auto; }
     .gc-faq h2 { color: var(--gc-heading); }
     .gc-faq p { color: var(--gc-muted); }
 
-    @media (max-width: 860px) {
-      .gc-layout { grid-template-columns: 1fr; }
-      .gc-preview { position: static; }
-      .rel-apps-grid { grid-template-columns: 1fr; }
-    }
+    @media (max-width: 860px) { .gc-layout, .rel-apps-grid { grid-template-columns: 1fr; } .gc-preview { position: static; } }
     @media (max-width: 560px) {
       .swatch-grid { grid-template-columns: repeat(2, 1fr); }
-      .gc-row, .toggles-grid, .rel-tools-grid { grid-template-columns: 1fr; }
+      .gc-row, .toggles-grid, .rel-tools-grid, .magic-row { grid-template-columns: 1fr; }
       .photo-btns { grid-template-columns: 1fr 1fr; }
     }
     @media (prefers-reduced-motion: reduce) {
-      header::after, .grad-text, .gc-btn-main::after { animation: none !important; }
+      header::after, .grad-text, .magic-btn::after, .gc-btn-main::after, .gift-box-wrap, .gift-glow { animation: none !important; }
     }
   </style>
 
@@ -347,7 +365,7 @@
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "name": "Luxury Greeting Card Studio (New Year 2027, Jummah, Birthday, Eid & Wedding)",
+    "name": "Magic Gift Box & Greeting Card Studio",
     "url": "https://ajmapps.github.io/greeting-card-maker.html",
     "applicationCategory": "DesignApplication",
     "operatingSystem": "All",
@@ -357,6 +375,39 @@
   </script>
 </head>
 <body>
+
+  <!-- Interactive Tap-to-Open Gift Box Unwrap Stage -->
+  <div class="gift-overlay" id="gift-overlay" role="dialog" aria-modal="true" aria-label="Surprise Gift Card">
+    <canvas id="confetti-canvas"></canvas>
+    <button type="button" class="gift-close" id="gift-close">✕ Studio</button>
+
+    <div class="gift-inner">
+      <!-- Closed Gift View -->
+      <div id="gift-closed">
+        <span class="gift-for" id="gift-for-tag">&#x2728; SPECIAL SURPRISE FOR YOU &#x2728;</span>
+        <h2 class="gift-headline" id="gift-headline">Someone Sent You a Gift!</h2>
+        <p class="gift-sub" id="gift-sub">Tap the gift box below to unwrap your card</p>
+
+        <div class="gift-box-wrap" id="gift-box" role="button" tabindex="0" aria-label="Tap to open gift">
+          <div class="gift-glow"></div>
+          <div class="gift-lid"><div class="gift-bow"></div></div>
+          <div class="gift-body"></div>
+        </div>
+
+        <button type="button" class="tap-btn" id="tap-open-btn">&#x1F381; Tap to Open Gift!</button>
+      </div>
+
+      <!-- Revealed Card View -->
+      <div class="gift-reveal" id="gift-reveal">
+        <canvas id="gift-canvas" width="1080" height="1080" aria-label="Unwrapped surprise card"></canvas>
+        <div class="gift-actions">
+          <button type="button" class="ga-save" id="gift-save">&#x2B07;&#xFE0F; Save Card PNG</button>
+          <button type="button" class="ga-replay" id="gift-replay">&#x1F501; Replay</button>
+          <button type="button" class="ga-create" id="gift-create">&#x1F381; Create &amp; Send Your Own Gift Card →</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <header>
     <div class="container nav">
@@ -372,12 +423,9 @@
 
   <main class="container">
     <section class="gc-hero">
-      <span class="gc-pill" data-pi18n="pill">&#x2728; 5 Unique Luxury Designs &bull; Flowers, Lanterns, Fireworks &amp; Camera</span>
-      <h1>
-        <span data-pi18n="h1_a">Luxury</span>
-        <span class="grad-text" data-pi18n="h1_b">Greeting Card Studio</span>
-      </h1>
-      <p data-pi18n="subtitle">Every occasion has its own custom artwork — 2027 Fireworks, Islamic Mihrab Arch &amp; Lanterns, Balloons &amp; Candle Cake, Wedding Gold Rings &amp; Botanical Flowers — download HD PNG free!</p>
+      <span class="gc-pill" data-pi18n="pill">&#x1F381; Tap-to-Open Magic Gift Box + 5 Luxury Card Designs</span>
+      <h1><span data-pi18n="h1_a">Magic Gift &amp;</span> <span class="grad-text" data-pi18n="h1_b">Greeting Card Studio</span></h1>
+      <p data-pi18n="subtitle">Send an interactive Tap-to-Open Gift Box link with fireworks &amp; confetti on WhatsApp, or download HD PNG cards for New Year 2027, Jummah, Birthday, Eid &amp; Wedding — 100% free!</p>
 
       <div class="gc-layout">
         <!-- Left Controls -->
@@ -393,51 +441,36 @@
 
           <span class="gc-label" data-pi18n="l_theme">2. Pick Luxury Color Theme:</span>
           <div class="swatch-grid" id="swatch-grid">
-            <button type="button" class="swatch-card active" data-t="midnight">
-              <span class="swatch-dot" style="background: linear-gradient(135deg,#08122b,#f4c553);"></span><span data-pi18n="t_mid">Midnight</span>
-            </button>
-            <button type="button" class="swatch-card" data-t="emerald">
-              <span class="swatch-dot" style="background: linear-gradient(135deg,#063b26,#f5cc5d);"></span><span data-pi18n="t_em">Emerald</span>
-            </button>
-            <button type="button" class="swatch-card" data-t="rose">
-              <span class="swatch-dot" style="background: linear-gradient(135deg,#4c0f28,#fda4af);"></span><span data-pi18n="t_rose">Velvet Rose</span>
-            </button>
-            <button type="button" class="swatch-card" data-t="purple">
-              <span class="swatch-dot" style="background: linear-gradient(135deg,#2b0f4f,#facc15);"></span><span data-pi18n="t_plum">Royal Plum</span>
-            </button>
-            <button type="button" class="swatch-card" data-t="ivory">
-              <span class="swatch-dot" style="background: linear-gradient(135deg,#fffbf0,#166534);"></span><span data-pi18n="t_iv">Ivory Gold</span>
-            </button>
-            <button type="button" class="swatch-card" data-t="coral">
-              <span class="swatch-dot" style="background: linear-gradient(135deg,#5a1f16,#fb923c);"></span><span data-pi18n="t_cor">Sunset Coral</span>
-            </button>
+            <button type="button" class="swatch-card active" data-t="midnight"><span class="swatch-dot" style="background:linear-gradient(135deg,#08122b,#f4c553);"></span><span data-pi18n="t_mid">Midnight</span></button>
+            <button type="button" class="swatch-card" data-t="emerald"><span class="swatch-dot" style="background:linear-gradient(135deg,#063b26,#f5cc5d);"></span><span data-pi18n="t_em">Emerald</span></button>
+            <button type="button" class="swatch-card" data-t="rose"><span class="swatch-dot" style="background:linear-gradient(135deg,#4c0f28,#fda4af);"></span><span data-pi18n="t_rose">Velvet Rose</span></button>
+            <button type="button" class="swatch-card" data-t="purple"><span class="swatch-dot" style="background:linear-gradient(135deg,#2b0f4f,#facc15);"></span><span data-pi18n="t_plum">Royal Plum</span></button>
+            <button type="button" class="swatch-card" data-t="ivory"><span class="swatch-dot" style="background:linear-gradient(135deg,#fffbf0,#166534);"></span><span data-pi18n="t_iv">Ivory Gold</span></button>
+            <button type="button" class="swatch-card" data-t="coral"><span class="swatch-dot" style="background:linear-gradient(135deg,#5a1f16,#fb923c);"></span><span data-pi18n="t_cor">Sunset Coral</span></button>
           </div>
 
-          <label class="gc-label" for="inp-title" data-pi18n="l_title">3. Main Heading (Any Language):</label>
+          <div class="gc-row">
+            <div>
+              <label class="gc-label" for="inp-to" data-pi18n="l_to">3. To (Friend Name):</label>
+              <input type="text" id="inp-to" class="gc-input" maxlength="36" placeholder="e.g. Ali" />
+            </div>
+            <div>
+              <label class="gc-label" for="inp-from" data-pi18n="l_from">4. From (Your Name):</label>
+              <input type="text" id="inp-from" class="gc-input" maxlength="38" placeholder="e.g. Waqar" />
+            </div>
+          </div>
+
+          <label class="gc-label" for="inp-title" data-pi18n="l_title">5. Main Heading (Any Language):</label>
           <input type="text" id="inp-title" class="gc-input" maxlength="46" value="Happy New Year 2027" />
 
-          <label class="gc-label" for="inp-wish" data-pi18n="l_wish">4. Your Wish / Dua:</label>
+          <label class="gc-label" for="inp-wish" data-pi18n="l_wish">6. Your Wish / Dua:</label>
           <textarea id="inp-wish" class="gc-textarea" maxlength="190">May 2027 bring you peace, good health, barakah, and endless success for you and your loved ones!</textarea>
           <div class="wish-chips" id="wish-chips"></div>
 
           <div class="gc-row">
             <div>
-              <label class="gc-label" for="inp-from" data-pi18n="l_from">5. From Name:</label>
-              <input type="text" id="inp-from" class="gc-input" maxlength="38" placeholder="e.g. Waqar Ahmed" />
-            </div>
-            <div>
-              <label class="gc-label" for="inp-date" data-pi18n="l_date">6. Small Date / Tag:</label>
+              <label class="gc-label" for="inp-date" data-pi18n="l_date">7. Date / Tag:</label>
               <input type="text" id="inp-date" class="gc-input" maxlength="24" value="1 Jan 2027" />
-            </div>
-          </div>
-
-          <div class="gc-row">
-            <div>
-              <label class="gc-label" for="inp-format" data-pi18n="l_size">7. Card Size:</label>
-              <select id="inp-format" class="gc-select">
-                <option value="square" data-pi18n="sz_sq">Square Post / DP (1080×1080)</option>
-                <option value="story" data-pi18n="sz_st">WhatsApp Status (1080×1920)</option>
-              </select>
             </div>
             <div>
               <label class="gc-label" for="inp-font" data-pi18n="l_font">8. Font Style:</label>
@@ -451,23 +484,29 @@
 
           <div class="gc-row">
             <div>
-              <span class="gc-label" data-pi18n="l_photo">9. Photo (Camera / Gallery):</span>
-              <input type="file" id="inp-cam" accept="image/*" capture="user" style="display: none;" />
-              <input type="file" id="inp-photo" accept="image/*" style="display: none;" />
-              <div class="photo-btns">
-                <button type="button" id="pick-cam" class="gc-btn-cam" data-pi18n="btn_cam">&#x1F4F8; Camera</button>
-                <button type="button" id="pick-photo" class="gc-btn-sec" data-pi18n="btn_gal">&#x1F5BC;&#xFE0F; Gallery</button>
-                <button type="button" id="remove-photo" class="gc-btn-sec" style="display: none;">&#x2715;</button>
-              </div>
+              <label class="gc-label" for="inp-format" data-pi18n="l_size">9. PNG Size:</label>
+              <select id="inp-format" class="gc-select">
+                <option value="square" data-pi18n="sz_sq">Square Post / DP (1080×1080)</option>
+                <option value="story" data-pi18n="sz_st">WhatsApp Status (1080×1920)</option>
+              </select>
             </div>
             <div>
-              <label class="gc-label" for="inp-frame" data-pi18n="l_frame">10. Photo Frame Shape:</label>
+              <label class="gc-label" for="inp-frame" data-pi18n="l_frame">10. Photo Frame:</label>
               <select id="inp-frame" class="gc-select">
                 <option value="circle" selected data-pi18n="fr_cir">Gold Circle</option>
                 <option value="rounded" data-pi18n="fr_rnd">Rounded Frame</option>
                 <option value="polaroid" data-pi18n="fr_pol">Polaroid Style</option>
               </select>
             </div>
+          </div>
+
+          <span class="gc-label" data-pi18n="l_photo">11. Add Photo for PNG Download (Optional):</span>
+          <input type="file" id="inp-cam" accept="image/*" capture="user" style="display: none;" />
+          <input type="file" id="inp-photo" accept="image/*" style="display: none;" />
+          <div class="photo-btns">
+            <button type="button" id="pick-cam" class="gc-btn-cam" data-pi18n="btn_cam">&#x1F4F8; Camera</button>
+            <button type="button" id="pick-photo" class="gc-btn-sec" data-pi18n="btn_gal">&#x1F5BC;&#xFE0F; Gallery</button>
+            <button type="button" id="remove-photo" class="gc-btn-sec" style="display: none;">&#x2715;</button>
           </div>
 
           <div class="toggles-grid">
@@ -478,117 +517,70 @@
           </div>
         </div>
 
-        <!-- Right Live Preview -->
+        <!-- Right Live Preview + Magic Gift Link -->
         <div class="gc-box gc-preview">
           <div class="stage-label" id="stage-label">Live HD Preview &bull; New Year 2027 (1080×1080)</div>
           <canvas id="card-canvas" width="1080" height="1080" aria-label="Greeting card live preview"></canvas>
+
+          <div class="magic-box">
+            <h4 data-pi18n="mg_h4">&#x1F381; Interactive Tap-to-Open Gift Box Link!</h4>
+            <p data-pi18n="mg_p">Send a surprise link on WhatsApp — when your friend taps the animated gift box, fireworks burst &amp; your card pops out! (Text &amp; theme only; use PNG below if attaching a photo).</p>
+            <button type="button" id="btn-wa-gift" class="magic-btn" data-pi18n="btn_wa_gift">&#x1F381; Send Magic Gift on WhatsApp</button>
+            <div class="magic-row">
+              <button type="button" id="btn-copy-gift" class="gc-btn-sec" data-pi18n="btn_copy_gift">&#x1F517; Copy Gift Link</button>
+              <button type="button" id="btn-test-gift" class="gc-btn-sec" data-pi18n="btn_test_gift">&#x1F441;&#xFE0F; Test Gift Box</button>
+            </div>
+          </div>
+
           <button type="button" id="dl-btn" class="gc-btn-main" data-pi18n="btn_dl_card">&#x2B07;&#xFE0F; Download HD Card (PNG)</button>
-          <button type="button" id="share-btn" class="gc-share-btn" data-pi18n="btn_share">&#x1F4AC; Share Directly to WhatsApp</button>
+          <button type="button" id="share-btn" class="gc-share-btn" data-pi18n="btn_share">&#x1F4AC; Share PNG Image</button>
         </div>
       </div>
 
-      <!-- Tool-Related OTHER WEB TOOLS -->
+      <!-- Related Tools -->
       <section class="rel-section">
         <div class="rel-head">
           <h2 data-pi18n="rel_tools_h2">&#x1F9F0; Related Free Web Tools</h2>
-          <p data-pi18n="rel_tools_p">Create AI images, print passport sheets, compress photos &amp; share QR codes free.</p>
+          <p data-pi18n="rel_tools_p">Edit photos, make 4×6 passport sheets, remove backgrounds &amp; share QR codes free.</p>
         </div>
-
         <div class="rel-tools-grid">
           <div class="rel-tool-card">
-            <div class="rt-top">
-              <div class="rt-ico" style="background: linear-gradient(135deg,#8b5cf6,#ec4899);">&#x1F3A8;</div>
-              <div>
-                <div class="rt-title" data-pi18n="rt_st_t">AI Image &amp; 3D Prompt Studio</div>
-                <p class="rt-desc" data-pi18n="rt_st_d">Generate custom FLUX.1 AI artwork &amp; 3D cartoon prompts from Roman Urdu.</p>
-              </div>
-            </div>
-            <a class="gc-btn-sec" href="ai-image-studio.html" data-pi18n="open_tool">Open Tool →</a>
+            <div class="rt-top"><div class="rt-ico" style="background:linear-gradient(135deg,#0ea5e9,#8b5cf6);">&#x1F3A8;</div><div><div class="rt-title" data-pi18n="rt_pe_t">Pro Photo Editor Studio</div><p class="rt-desc" data-pi18n="rt_pe_d">12 live filters, crop ratios, draggable text &amp; Neon DP frames.</p></div></div>
+            <a class="gc-btn-sec" href="photo-editor.html" data-pi18n="open_tool">Open Tool →</a>
           </div>
-
           <div class="rel-tool-card">
-            <div class="rt-top">
-              <div class="rt-ico" style="background: linear-gradient(135deg,#0ea5e9,#10b981);">&#x1F933;</div>
-              <div>
-                <div class="rt-title" data-pi18n="rt_pm_t">Passport Photo Sheet Maker</div>
-                <p class="rt-desc" data-pi18n="rt_pm_d">Take camera selfies &amp; make 4×6 (6/8) or A4 (20/25/30) print sheets.</p>
-              </div>
-            </div>
+            <div class="rt-top"><div class="rt-ico" style="background:linear-gradient(135deg,#8b5cf6,#ec4899);">&#x1FA84;</div><div><div class="rt-title" data-pi18n="rt_bg_t">Free AI Background Remover</div><p class="rt-desc" data-pi18n="rt_bg_d">Cut out your photo free before putting it on a card.</p></div></div>
+            <a class="gc-btn-sec" href="bg-remover.html" data-pi18n="open_tool">Open Tool →</a>
+          </div>
+          <div class="rel-tool-card">
+            <div class="rt-top"><div class="rt-ico" style="background:linear-gradient(135deg,#0ea5e9,#10b981);">&#x1F933;</div><div><div class="rt-title" data-pi18n="rt_pm_t">Passport Photo Sheet Maker</div><p class="rt-desc" data-pi18n="rt_pm_d">Take camera selfies &amp; make 4×6 (6/8) or A4 print sheets.</p></div></div>
             <a class="gc-btn-sec" href="passport-photo-maker.html" data-pi18n="open_tool">Open Tool →</a>
           </div>
-
           <div class="rel-tool-card">
-            <div class="rt-top">
-              <div class="rt-ico" style="background: linear-gradient(135deg,#22c55e,#0d9488);">&#x1F5DC;&#xFE0F;</div>
-              <div>
-                <div class="rt-title" data-pi18n="rt_cp_t">Photo 20KB / 50KB Compressor</div>
-                <p class="rt-desc" data-pi18n="rt_cp_d">Shrink large photos &amp; cards under 20KB–100KB JPG/WebP instantly.</p>
-              </div>
-            </div>
+            <div class="rt-top"><div class="rt-ico" style="background:linear-gradient(135deg,#22c55e,#0d9488);">&#x1F5DC;&#xFE0F;</div><div><div class="rt-title" data-pi18n="rt_cp_t">Photo 20KB / 50KB Compressor</div><p class="rt-desc" data-pi18n="rt_cp_d">Shrink photos &amp; cards under 20KB–100KB JPG/WebP instantly.</p></div></div>
             <a class="gc-btn-sec" href="image-compressor.html" data-pi18n="open_tool">Open Tool →</a>
-          </div>
-
-          <div class="rel-tool-card">
-            <div class="rt-top">
-              <div class="rt-ico" style="background: linear-gradient(135deg,#8b5cf6,#4f46e5);">&#x1F517;</div>
-              <div>
-                <div class="rt-title" data-pi18n="rt_qr_t">Free QR Code Generator</div>
-                <p class="rt-desc" data-pi18n="rt_qr_d">Add a permanent wedding invite, location, or WhatsApp QR code PNG.</p>
-              </div>
-            </div>
-            <a class="gc-btn-sec" href="qr-code-generator.html" data-pi18n="open_tool">Open Tool →</a>
           </div>
         </div>
       </section>
 
-      <!-- Tool-Related AJM APPS -->
+      <!-- Related Apps -->
       <section class="rel-section">
         <div class="rel-head">
           <h2 data-pi18n="rel_apps_h2">&#x1F4F1; Related Android Apps by Ajm Apps</h2>
           <p data-pi18n="rel_apps_p">Explore creative AI tools, kids learning &amp; smart nature apps on Google Play.</p>
         </div>
-
         <div class="rel-apps-grid">
           <div class="rel-app-card">
-            <div class="ra-top">
-              <div class="ra-icon"><img src="icons/kids-abc.png" alt="Kids ABC icon" onerror="this.parentNode.innerHTML='&#x1F4DA;'" /></div>
-              <div>
-                <div class="rt-title">Kids ABC: Urdu Qaida &amp; 123</div>
-                <p class="rt-desc" data-pi18n="ra_kids_d">3D preschool playground with Urdu Qaida, tracing &amp; 7 kids games.</p>
-              </div>
-            </div>
-            <div class="ra-btns">
-              <a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajm.kidsabc" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a>
-              <a class="ra-det" href="apps/kids-abc.html" data-pi18n="btn_det">Details</a>
-            </div>
+            <div class="ra-top"><div class="ra-icon"><img src="icons/kids-abc.png" alt="Kids ABC" onerror="this.parentNode.innerHTML='&#x1F4DA;'" /></div><div><div class="rt-title">Kids ABC: Urdu Qaida &amp; 123</div><p class="rt-desc" data-pi18n="ra_kids_d">3D preschool playground with Urdu Qaida, tracing &amp; 7 games.</p></div></div>
+            <div class="ra-btns"><a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajm.kidsabc" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a><a class="ra-det" href="apps/kids-abc.html" data-pi18n="btn_det">Details</a></div>
           </div>
-
           <div class="rel-app-card">
-            <div class="ra-top">
-              <div class="ra-icon"><img src="icons/ai-assistant.png" alt="AI Assistant icon" onerror="this.parentNode.innerHTML='&#x1F916;'" /></div>
-              <div>
-                <div class="rt-title">AI Assistant: Smart Chatbot</div>
-                <p class="rt-desc" data-pi18n="ra_ai_d">Generate AI images in Urdu/English, voice calls &amp; smart wishes.</p>
-              </div>
-            </div>
-            <div class="ra-btns">
-              <a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajmappslabs.aiassistant" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a>
-              <a class="ra-det" href="apps/ai-assistant.html" data-pi18n="btn_det">Details</a>
-            </div>
+            <div class="ra-top"><div class="ra-icon"><img src="icons/ai-assistant.png" alt="AI Assistant" onerror="this.parentNode.innerHTML='&#x1F916;'" /></div><div><div class="rt-title">AI Assistant: Smart Chatbot</div><p class="rt-desc" data-pi18n="ra_ai_d">Generate AI images in Urdu/English, voice calls &amp; smart wishes.</p></div></div>
+            <div class="ra-btns"><a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajmappslabs.aiassistant" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a><a class="ra-det" href="apps/ai-assistant.html" data-pi18n="btn_det">Details</a></div>
           </div>
-
           <div class="rel-app-card">
-            <div class="ra-top">
-              <div class="ra-icon"><img src="icons/plant-doctor.png" alt="AI Plant Doctor icon" onerror="this.parentNode.innerHTML='&#x1F331;'" /></div>
-              <div>
-                <div class="rt-title">AI Plant Identifier &amp; Doctor</div>
-                <p class="rt-desc" data-pi18n="ra_pl_d">Identify flowers &amp; plants, cure leaf issues &amp; use 8 farm tools.</p>
-              </div>
-            </div>
-            <div class="ra-btns">
-              <a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajm.plant.geniusai" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a>
-              <a class="ra-det" href="apps/ai-plant-identifier.html" data-pi18n="btn_det">Details</a>
-            </div>
+            <div class="ra-top"><div class="ra-icon"><img src="icons/plant-doctor.png" alt="Plant Doctor" onerror="this.parentNode.innerHTML='&#x1F331;'" /></div><div><div class="rt-title">AI Plant Identifier &amp; Doctor</div><p class="rt-desc" data-pi18n="ra_pl_d">Identify flowers &amp; plants, cure leaf issues &amp; use 8 farm tools.</p></div></div>
+            <div class="ra-btns"><a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajm.plant.geniusai" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a><a class="ra-det" href="apps/ai-plant-identifier.html" data-pi18n="btn_det">Details</a></div>
           </div>
         </div>
       </section>
@@ -597,21 +589,12 @@
     <section class="gc-faq" style="padding: 36px 0 60px;">
       <div class="section-head" style="text-align: center; margin-bottom: 20px;">
         <h2 data-pi18n="faq_h2">Frequently Asked Questions</h2>
-        <p data-pi18n="faq_p">100% private greeting card studio built for WhatsApp Status, Instagram &amp; family wishes.</p>
+        <p data-pi18n="faq_p">100% private greeting card &amp; animated gift link studio.</p>
       </div>
       <div class="faq-list" style="margin: 0 auto;">
-        <details class="faq">
-          <summary data-pi18n="q1">Are my selfies or family photos uploaded to any server?</summary>
-          <p data-pi18n="a1">No! Never. Every card, flower, lantern, ring, and photo frame is drawn 100% locally inside your phone browser.</p>
-        </details>
-        <details class="faq">
-          <summary data-pi18n="q2">Do all 5 occasions have completely different designs?</summary>
-          <p data-pi18n="a2">Yes! New Year 2027 has fireworks &amp; shooting stars, Jummah has a geometric Islamic Mihrab arch &amp; lanterns, Birthday has bunting flags, balloons &amp; a cake, Eid has crescent &amp; hanging stars, and Wedding/Nikah has interlocking gold rings &amp; florals.</p>
-        </details>
-        <details class="faq">
-          <summary data-pi18n="q3">Can I write wishes in Roman Urdu, Arabic, or English?</summary>
-          <p data-pi18n="a3">Yes! Tap any 1-click preset wish or type your own in any language — Arabic/RTL alignment adjusts automatically.</p>
-        </details>
+        <details class="faq"><summary data-pi18n="q1">How does the Tap-to-Open Magic Gift Link work?</summary><p data-pi18n="a1">Your wish, names, occasion, and color theme are safely encoded inside a short link. When your friend opens it, they see a bouncing Gift Box — tapping it opens the box with fireworks, confetti, a chime, and your custom card!</p></details>
+        <details class="faq"><summary data-pi18n="q2">Are my personal photos or names saved on any server?</summary><p data-pi18n="a2">No! Everything runs 100% locally in your browser with zero database storage.</p></details>
+        <details class="faq"><summary data-pi18n="q3">Do all 5 occasions have unique designs?</summary><p data-pi18n="a3">Yes! New Year 2027 (fireworks &amp; 2027), Jummah (Islamic arch &amp; lanterns), Birthday (balloons &amp; candle cake), Eid (crescent &amp; stars), and Wedding/Nikah (gold rings &amp; florals).</p></details>
       </div>
     </section>
   </main>
@@ -620,8 +603,8 @@
     <div class="container">
       <div class="footer-links">
         <a href="https://ajmapps.github.io/">Home</a>
-        <a href="ai-image-studio.html">AI Image Studio</a>
-        <a href="passport-photo-maker.html">Passport Photo</a>
+        <a href="photo-editor.html">Photo Editor</a>
+        <a href="bg-remover.html">BG Remover</a>
         <a href="courses.html" data-i18n="nav_courses">Courses</a>
         <a href="privacy-policy.html" data-i18n="nav_privacy">Privacy Policy</a>
       </div>
@@ -630,329 +613,70 @@
   </footer>
 
   <script>
-    // ── REAL-TIME FULL-PAGE 8-LANGUAGE DICTIONARY (incl. Roman Urdu & Arabic RTL!) ──
     const PAGE_I18N = {
-      en: {
-        pill: '✨ 5 Unique Luxury Designs • Flowers, Lanterns, Fireworks & Camera',
-        h1_a: 'Luxury', h1_b: 'Greeting Card Studio',
-        subtitle: 'Every occasion has its own custom artwork — 2027 Fireworks, Islamic Mihrab Arch & Lanterns, Balloons & Candle Cake, Wedding Gold Rings & Botanical Flowers — download HD PNG free!',
-        l_occ: '1. Choose Occasion (Unique Design Per Card!):',
-        occ_ny: '🎆 New Year 2027', occ_jum: '🕌 Jummah Mubarak', occ_bd: '🎂 Birthday Party', occ_eid: '🌙 Eid Mubarak', occ_wed: '💍 Wedding / Nikah Mubarak',
-        l_theme: '2. Pick Luxury Color Theme:',
-        t_mid: 'Midnight', t_em: 'Emerald', t_rose: 'Velvet Rose', t_plum: 'Royal Plum', t_iv: 'Ivory Gold', t_cor: 'Sunset Coral',
-        l_title: '3. Main Heading (Any Language):', l_wish: '4. Your Wish / Dua:',
-        l_from: '5. From Name:', l_date: '6. Small Date / Tag:',
-        l_size: '7. Card Size:', sz_sq: 'Square Post / DP (1080×1080)', sz_st: 'WhatsApp Status (1080×1920)',
-        l_font: '8. Font Style:', fn_mod: 'Modern Bold', fn_ser: 'Luxury Classic Serif', fn_cln: 'Clean Minimal',
-        l_photo: '9. Photo (Camera / Gallery):', btn_cam: '📸 Camera', btn_gal: '🖼️ Gallery',
-        l_frame: '10. Photo Frame Shape:', fr_cir: 'Gold Circle', fr_rnd: 'Rounded Frame', fr_pol: 'Polaroid Style',
-        chk_fl: '🌸 Floral Corners', chk_sp: '✨ Gold Sparkles', chk_dt: '📅 Date Badge', chk_cr: '🌐 Credit Line',
-        btn_dl_card: '⬇️ Download HD Card (PNG)', btn_share: '💬 Share Directly to WhatsApp',
-        rel_tools_h2: '🧰 Related Free Web Tools', rel_tools_p: 'Create AI images, print passport sheets, compress photos & share QR codes free.',
-        rt_st_t: 'AI Image & 3D Prompt Studio', rt_st_d: 'Generate custom FLUX.1 AI artwork & 3D cartoon prompts from Roman Urdu.',
-        rt_pm_t: 'Passport Photo Sheet Maker', rt_pm_d: 'Take camera selfies & make 4×6 (6/8) or A4 (20/25/30) print sheets.',
-        rt_cp_t: 'Photo 20KB / 50KB Compressor', rt_cp_d: 'Shrink large photos & cards under 20KB–100KB JPG/WebP instantly.',
-        rt_qr_t: 'Free QR Code Generator', rt_qr_d: 'Add a permanent wedding invite, location, or WhatsApp QR code PNG.',
-        open_tool: 'Open Tool →',
-        rel_apps_h2: '📱 Related Android Apps by Ajm Apps', rel_apps_p: 'Explore creative AI tools, kids learning & smart nature apps on Google Play.',
-        ra_kids_d: '3D preschool playground with Urdu Qaida, tracing & 7 kids games.',
-        ra_ai_d: 'Generate AI images in Urdu/English, voice calls & smart wishes.',
-        ra_pl_d: 'Identify flowers & plants, cure leaf issues & use 8 farm tools.',
-        btn_dl: 'Download', btn_det: 'Details',
-        faq_h2: 'Frequently Asked Questions', faq_p: '100% private greeting card studio built for WhatsApp Status, Instagram & family wishes.',
-        q1: 'Are my selfies or family photos uploaded to any server?',
-        a1: 'No! Never. Every card, flower, lantern, ring, and photo frame is drawn 100% locally inside your phone browser.',
-        q2: 'Do all 5 occasions have completely different designs?',
-        a2: 'Yes! New Year 2027 has fireworks & shooting stars, Jummah has a geometric Islamic Mihrab arch & lanterns, Birthday has bunting flags, balloons & a cake, Eid has crescent & hanging stars, and Wedding/Nikah has interlocking gold rings & florals.',
-        q3: 'Can I write wishes in Roman Urdu, Arabic, or English?',
-        a3: 'Yes! Tap any 1-click preset wish or type your own in any language — Arabic/RTL alignment adjusts automatically.'
-      },
-      'ur-Latn': {
-        pill: '✨ 5 Alag Luxury Designs • Flowers, Lanterns, Fireworks & Camera',
-        h1_a: 'Luxury', h1_b: 'Greeting Card Studio',
-        subtitle: 'Har card ka bilkul alag design — 2027 Fireworks, Islamic Mihrab Arch & Lanterns, Balloons & Cake, Nikah Gold Rings aur Flowers — HD PNG free download karein!',
-        l_occ: '1. Occasion Chunein (Har Card Ka Alag Design!):',
-        occ_ny: '🎆 New Year 2027', occ_jum: '🕌 Jummah Mubarak', occ_bd: '🎂 Birthday Party', occ_eid: '🌙 Eid Mubarak', occ_wed: '💍 Shadi / Nikah Mubarak',
-        l_theme: '2. Luxury Color Theme Chunein:',
-        t_mid: 'Midnight', t_em: 'Emerald', t_rose: 'Velvet Rose', t_plum: 'Royal Plum', t_iv: 'Ivory Gold', t_cor: 'Sunset Coral',
-        l_title: '3. Main Heading (Koi Bhi Zubaan):', l_wish: '4. Aapki Dua / Paigham:',
-        l_from: '5. Aapka Naam:', l_date: '6. Chhoti Date / Tag:',
-        l_size: '7. Card Size:', sz_sq: 'Square Post / DP (1080×1080)', sz_st: 'WhatsApp Status (1080×1920)',
-        l_font: '8. Font Style:', fn_mod: 'Modern Bold', fn_ser: 'Luxury Classic Serif', fn_cln: 'Clean Minimal',
-        l_photo: '9. Photo (Camera / Gallery):', btn_cam: '📸 Camera', btn_gal: '🖼️ Gallery',
-        l_frame: '10. Photo Frame Shape:', fr_cir: 'Gold Circle', fr_rnd: 'Rounded Frame', fr_pol: 'Polaroid Style',
-        chk_fl: '🌸 Corner Flowers', chk_sp: '✨ Gold Sparkles', chk_dt: '📅 Date Badge', chk_cr: '🌐 Credit Line',
-        btn_dl_card: '⬇️ HD Card Download (PNG)', btn_share: '💬 Direct WhatsApp Share',
-        rel_tools_h2: '🧰 Is Se Jude Mazeed Free Tools', rel_tools_p: 'AI photos, passport print sheet, photo compress aur QR invite ek hi jagah banayein.',
-        rt_st_t: 'AI Image & 3D Prompt Studio', rt_st_d: 'Roman Urdu se custom FLUX.1 AI photos aur 3D cartoon prompts banayein.',
-        rt_pm_t: 'Passport Photo Sheet Maker', rt_pm_d: 'Camera se selfie lein aur 4×6 (6/8) ya A4 print sheet banayein.',
-        rt_cp_t: 'Photo 20KB / 50KB Compressor', rt_cp_d: 'Bari photos aur cards ko 1 second mein 20KB–100KB JPG/WebP karein.',
-        rt_qr_t: 'Free QR Code Generator', rt_qr_d: 'Shadi invite, map location ya WhatsApp QR code HD PNG banayein.',
-        open_tool: 'Tool Kholein →',
-        rel_apps_h2: '📱 Is Tool Se Jude Ajm Apps (Play Store)', rel_apps_p: 'Creative AI tools, kids learning aur smart nature apps install karein.',
-        ra_kids_d: 'Urdu Qaida, tracing aur 7 kids games ke sath 3D playground.',
-        ra_ai_d: 'Urdu/English AI images, live voice calling aur wishes likhwane wala app.',
-        ra_pl_d: 'Phool aur paude pehchanein, bimari pakrein aur 8 farming tools use karein.',
-        btn_dl: 'Download', btn_det: 'Details',
-        faq_h2: 'Aam Sawalat (FAQs)', faq_p: 'WhatsApp Status, Instagram aur family wishes ke liye 100% private studio.',
-        q1: 'Kya meri selfie ya family photo kisi server par upload hoti hai?',
-        a1: 'Bilkul nahi! Har card, flower, lantern aur photo frame 100% aapke phone browser ke andar banta hai.',
-        q2: 'Kya paanchon cards ke bilkul alag designs hain?',
-        a2: 'Haan! New Year 2027 mein fireworks & shooting star, Jummah mein Islamic Arch & lanterns, Birthday mein balloons & cake, Eid mein crescent & hanging stars, aur Nikah/Wedding mein gold rings & flowers!',
-        q3: 'Kya Roman Urdu, Arabic ya English mein dua likh sakte hain?',
-        a3: 'Haan! Preset wishes par tap karein ya apni zubaan mein likhein — Arabic/RTL khud adjust ho jata hai.'
-      },
-      ar: {
-        pill: '✨ 5 تصاميم فاخرة مختلفة • زهور وفوانيس وألعاب نارية وكاميرا',
-        h1_a: 'استوديو', h1_b: 'بطاقات التهنئة الفاخرة',
-        subtitle: 'كل مناسبة لها تصميم فني خاص — ألعاب نارية 2027، قوس إسلامي وفوانيس، بالونات وكعكة، خواتم زفاف ذهبية وزهور طبيعية — حمل PNG مجاناً!',
-        l_occ: '1. اختر المناسبة (تصميم مختلف لكل بطاقة!):',
-        occ_ny: '🎆 رأس السنة 2027', occ_jum: '🕌 جمعة مباركة', occ_bd: '🎂 عيد ميلاد', occ_eid: '🌙 عيد مبارك', occ_wed: '💍 زواج / نكاح مبارك',
-        l_theme: '2. اختر لون التصميم:',
-        t_mid: 'ليلي ذهبي', t_em: 'زمردي', t_rose: 'وردي مخملي', t_plum: 'أرجواني ملكي', t_iv: 'عاجي ذهبي', t_cor: 'مرجاني',
-        l_title: '3. العنوان الرئيسي:', l_wish: '4. التهنئة / الدعاء:',
-        l_from: '5. الاسم:', l_date: '6. التاريخ / الوسم:',
-        l_size: '7. حجم البطاقة:', sz_sq: 'مربع / صورة شخصية (1080×1080)', sz_st: 'حالة واتساب (1080×1920)',
-        l_font: '8. نمط الخط:', fn_mod: 'عصري عريض', fn_ser: 'كلاسيكي فاخر', fn_cln: 'بسيط أنيق',
-        l_photo: '9. صورة (كاميرا / معرض):', btn_cam: '📸 الكاميرا', btn_gal: '🖼️ المعرض',
-        l_frame: '10. شكل الإطار:', fr_cir: 'دائرة ذهبية', fr_rnd: 'إطار دائري', fr_pol: 'بولارويد',
-        chk_fl: '🌸 زهور الزوايا', chk_sp: '✨ بريق ذهبي', chk_dt: '📅 شارة التاريخ', chk_cr: '🌐 سطر الموقع',
-        btn_dl_card: '⬇️ تحميل البطاقة HD (PNG)', btn_share: '💬 مشاركة عبر واتساب',
-        rel_tools_h2: '🧰 أدوات مجانية ذات صلة', rel_tools_p: 'صمّم صور AI وورقة جواز السفر وضغط الصور ورموز QR.',
-        rt_st_t: 'استوديو صور AI وبرومبت 3D', rt_st_d: 'ولّد صوراً مخصصة عبر FLUX.1 وبرومبتات كرتون 3D.',
-        rt_pm_t: 'صانع ورقة صور الجواز', rt_pm_d: 'صور بالكاميرا وأنشئ ورق 4×6 أو A4 بدقة 300 DPI.',
-        rt_cp_t: 'ضغط الصور 20KB / 50KB', rt_cp_d: 'قلّل حجم الصور والبطاقات فوراً بأمان كامل.',
-        rt_qr_t: 'مولد رمز QR مجاني', rt_qr_d: 'أضف رمز QR دائم لدعوة زفاف أو موقع أو واتساب.',
-        open_tool: 'افتح الأداة ←',
-        rel_apps_h2: '📱 تطبيقات Ajm Apps ذات الصلة', rel_apps_p: 'تطبيقات إبداعية وتعليمية ذكية على Google Play.',
-        ra_kids_d: 'ملعب تعليمي ثلاثي الأبعاد مع 7 ألعاب للأطفال.',
-        ra_ai_d: 'توليد صور ذكاء اصطناعي ومكالمات صوتية وتهانٍ.',
-        ra_pl_d: 'تعرّف على الزهور والنباتات مع 8 أدوات زراعية.',
-        btn_dl: 'تحميل', btn_det: 'التفاصيل',
-        faq_h2: 'الأسئلة الشائعة', faq_p: 'استوديو خاص 100% لبطاقات واتساب وإنستغرام.',
-        q1: 'هل تُرفع صوري إلى أي خادم؟', a1: 'لا أبداً! كل شيء يُرسم محلياً داخل متصفح هاتفك.',
-        q2: 'هل لكل مناسبة تصميم مختلف تماماً؟', a2: 'نعم! كل بطاقة من الـ5 لها عناصر فنية مستقلة كلياً.',
-        q3: 'هل يدعم العربية والإنجليزية؟', a3: 'نعم! يتعدل اتجاه النص تلقائياً للغة العربية.'
-      },
-      hi: {
-        pill: '✨ 5 अलग लक्ज़री डिज़ाइन • फूल, लालटेन, आतिशबाज़ी & कैमरा',
-        h1_a: 'लक्ज़री', h1_b: 'ग्रीटिंग कार्ड स्टूडियो',
-        subtitle: 'हर अवसर का अलग शानदार डिज़ाइन — 2027 आतिशबाज़ी, इस्लामिक आर्च और लालटेन, गुब्बारे और केक, शादी की गोल्ड रिंग्स और फूल!',
-        l_occ: '1. अवसर चुनें (हर कार्ड का अलग डिज़ाइन!):',
-        occ_ny: '🎆 न्यू ईयर 2027', occ_jum: '🕌 जुम्मा मुबारक', occ_bd: '🎂 जन्मदिन', occ_eid: '🌙 ईद मुबारक', occ_wed: '💍 शादी / निकाह मुबारक',
-        l_theme: '2. कलर थीम चुनें:',
-        t_mid: 'मिडनाइट', t_em: 'एमराल्ड', t_rose: 'वेलवेट रोज़', t_plum: 'रॉयल प्लम', t_iv: 'आइवरी गोल्ड', t_cor: 'सनसेट कोरल',
-        l_title: '3. मुख्य शीर्षक:', l_wish: '4. शुभकामना / दुआ:',
-        l_from: '5. आपका नाम:', l_date: '6. तारीख / टैग:',
-        l_size: '7. कार्ड साइज़:', sz_sq: 'चौकोर पोस्ट / DP (1080×1080)', sz_st: 'WhatsApp स्टेटस (1080×1920)',
-        l_font: '8. फ़ॉन्ट स्टाइल:', fn_mod: 'मॉडर्न बोल्ड', fn_ser: 'लक्ज़री सेरिफ़', fn_cln: 'क्लीन मिनिमल',
-        l_photo: '9. फोटो (कैमरा / गैलरी):', btn_cam: '📸 कैमरा', btn_gal: '🖼️ गैलरी',
-        l_frame: '10. फोटो फ्रेम:', fr_cir: 'गोल्ड सर्कल', fr_rnd: 'राउंडेड फ्रेम', fr_pol: 'पोलरॉइड स्टाइल',
-        chk_fl: '🌸 फूलों के कोने', chk_sp: '✨ गोल्ड स्पार्कल्स', chk_dt: '📅 तारीख बैज', chk_cr: '🌐 क्रेडिट लाइन',
-        btn_dl_card: '⬇️ HD कार्ड डाउनलोड (PNG)', btn_share: '💬 WhatsApp पर शेयर करें',
-        rel_tools_h2: '🧰 जुड़े हुए अन्य फ्री टूल्स', rel_tools_p: 'AI इमेज, पासपोर्ट फोटो, कंप्रेसर और QR कोड फ्री बनाएं।',
-        rt_st_t: 'AI इमेज & 3D प्रॉम्प्ट स्टूडियो', rt_st_d: 'FLUX.1 AI आर्ट और 3D कार्टून प्रॉम्प्ट बनाएं।',
-        rt_pm_t: 'पासपोर्ट फोटो शीट मेकर', rt_pm_d: 'कैमरा से 4×6 (6/8) या A4 प्रिंट शीट बनाएं।',
-        rt_cp_t: 'फोटो 20KB / 50KB कंप्रेसर', rt_cp_d: 'बड़ी फोटो को सेकंडों में 20KB–100KB करें।',
-        rt_qr_t: 'फ्री QR कोड जनरेटर', rt_qr_d: 'शादी इनवाइट, लोकेशन या WhatsApp QR बनाएं।',
-        open_tool: 'टूल खोलें →',
-        rel_apps_h2: '📱 Ajm Apps के उपयोगी Android ऐप्स', rel_apps_p: 'Google Play से AI और लर्निंग ऐप्स डाउनलोड करें।',
-        ra_kids_d: 'उर्दू कायदा, ट्रेसिंग और 7 किड्स गेम्स वाला 3D ऐप।',
-        ra_ai_d: 'AI इमेज जनरेटर, वॉइस कॉल और स्मार्ट चैट।',
-        ra_pl_d: 'फूल-पौधे पहचानें, रोग जांचें और 8 फार्मिंग टूल्स पाएं।',
-        btn_dl: 'डाउनलोड', btn_det: 'विवरण',
-        faq_h2: 'अक्सर पूछे जाने वाले सवाल', faq_p: 'WhatsApp और परिवार की शुभकामनाओं के लिए 100% प्राइवेट स्टूडियो।',
-        q1: 'क्या मेरी फोटो किसी सर्वर पर जाती है?', a1: 'बिल्कुल नहीं! सब कुछ आपके ब्राउज़र में लोकली बनता है।',
-        q2: 'क्या सभी 5 अवसरों के डिज़ाइन अलग हैं?', a2: 'हाँ! हर कार्ड की सजावट बिल्कुल अलग है।',
-        q3: 'क्या Roman Urdu, Arabic या English में लिख सकते हैं?', a3: 'हाँ! आप किसी भी भाषा में संदेश लिख सकते हैं।'
-      },
-      es: {
-        pill: '✨ 5 Diseños Únicos • Flores, Linternas, Fuegos y Cámara',
-        h1_a: 'Estudio', h1_b: 'Tarjetas de Saludo',
-        subtitle: 'Cada ocasión tiene su propio arte: Año Nuevo 2027, Jummah, Cumpleaños con globos y pastel, Eid y Boda/Nikah con anillos dorados.',
-        l_occ: '1. Elige Ocasión (¡Diseño único por tarjeta!):',
-        occ_ny: '🎆 Año Nuevo 2027', occ_jum: '🕌 Jummah Mubarak', occ_bd: '🎂 Cumpleaños', occ_eid: '🌙 Eid Mubarak', occ_wed: '💍 Boda / Nikah',
-        l_theme: '2. Tema de Color:',
-        t_mid: 'Medianoche', t_em: 'Esmeralda', t_rose: 'Rosa', t_plum: 'Ciruela', t_iv: 'Marfil Oro', t_cor: 'Coral',
-        l_title: '3. Título Principal:', l_wish: '4. Tu Mensaje:',
-        l_from: '5. De:', l_date: '6. Fecha / Etiqueta:',
-        l_size: '7. Tamaño:', sz_sq: 'Cuadrado / DP (1080×1080)', sz_st: 'Estado WhatsApp (1080×1920)',
-        l_font: '8. Estilo de Fuente:', fn_mod: 'Moderna Negrita', fn_ser: 'Serif Clásica', fn_cln: 'Minimalista',
-        l_photo: '9. Foto (Cámara / Galería):', btn_cam: '📸 Cámara', btn_gal: '🖼️ Galería',
-        l_frame: '10. Forma del Marco:', fr_cir: 'Círculo Dorado', fr_rnd: 'Redondeado', fr_pol: 'Polaroid',
-        chk_fl: '🌸 Flores', chk_sp: '✨ Destellos', chk_dt: '📅 Fecha', chk_cr: '🌐 Crédito',
-        btn_dl_card: '⬇️ Descargar Tarjeta HD (PNG)', btn_share: '💬 Compartir en WhatsApp',
-        rel_tools_h2: '🧰 Herramientas Gratis Relacionadas', rel_tools_p: 'Crea imágenes IA, fotos carnet y códigos QR gratis.',
-        rt_st_t: 'Estudio Imagen IA y Prompts 3D', rt_st_d: 'Genera arte FLUX.1 y prompts de animación 3D.',
-        rt_pm_t: 'Fotos de Pasaporte', rt_pm_d: 'Crea hojas 4×6 u A4 a 300 DPI desde tu cámara.',
-        rt_cp_t: 'Compresor Foto 20KB / 50KB', rt_cp_d: 'Reduce imágenes al instante sin subirlas.',
-        rt_qr_t: 'Generador QR Gratis', rt_qr_d: 'Invitaciones, mapas y WhatsApp en QR permanente.',
-        open_tool: 'Abrir →',
-        rel_apps_h2: '📱 Apps Android de Ajm Apps', rel_apps_p: 'Herramientas IA y aprendizaje en Google Play.',
-        ra_kids_d: 'Aprendizaje 3D con alfabeto, trazos y 7 juegos.',
-        ra_ai_d: 'Imágenes IA, llamadas de voz y deseos inteligentes.',
-        ra_pl_d: 'Identifica flores y plantas con 8 herramientas.',
-        btn_dl: 'Descargar', btn_det: 'Detalles',
-        faq_h2: 'Preguntas Frecuentes', faq_p: 'Estudio 100% privado para estados y saludos.',
-        q1: '¿Mis fotos se suben a algún servidor?', a1: 'No, todo se dibuja localmente en tu navegador.',
-        q2: '¿Cada ocasión tiene un diseño distinto?', a2: 'Sí, los 5 diseños son únicos.',
-        q3: '¿Soporta árabe y otros idiomas?', a3: 'Sí, con ajuste automático RTL.'
-      },
-      fr: {
-        pill: '✨ 5 Designs Uniques • Fleurs, Lanternes, Feux & Caméra',
-        h1_a: 'Studio', h1_b: 'Cartes de Vœux',
-        subtitle: 'Chaque fête a son propre design : Nouvel An 2027, Jummah, Anniversaire, Aïd et Mariage/Nikah avec alliances dorées et fleurs.',
-        l_occ: '1. Choisissez l’Occasion :',
-        occ_ny: '🎆 Nouvel An 2027', occ_jum: '🕌 Jummah Mubarak', occ_bd: '🎂 Anniversaire', occ_eid: '🌙 Aïd Moubarak', occ_wed: '💍 Mariage / Nikah',
-        l_theme: '2. Thème de Couleur :',
-        t_mid: 'Minuit', t_em: 'Émeraude', t_rose: 'Rose Velours', t_plum: 'Prune Royale', t_iv: 'Ivoire Or', t_cor: 'Corail',
-        l_title: '3. Titre Principal :', l_wish: '4. Votre Message :',
-        l_from: '5. De la part de :', l_date: '6. Date / Tag :',
-        l_size: '7. Format :', sz_sq: 'Carré / DP (1080×1080)', sz_st: 'Statut WhatsApp (1080×1920)',
-        l_font: '8. Police :', fn_mod: 'Moderne Gras', fn_ser: 'Classique Luxe', fn_cln: 'Minimaliste',
-        l_photo: '9. Photo (Caméra / Galerie) :', btn_cam: '📸 Caméra', btn_gal: '🖼️ Galerie',
-        l_frame: '10. Forme du Cadre :', fr_cir: 'Cercle Doré', fr_rnd: 'Arrondi', fr_pol: 'Polaroid',
-        chk_fl: '🌸 Fleurs', chk_sp: '✨ Étincelles', chk_dt: '📅 Date', chk_cr: '🌐 Crédit',
-        btn_dl_card: '⬇️ Télécharger HD (PNG)', btn_share: '💬 Partager sur WhatsApp',
-        rel_tools_h2: '🧰 Autres Outils Gratuits', rel_tools_p: 'Images IA, photos d’identité, compression & QR codes.',
-        rt_st_t: 'Studio Image IA & Prompts 3D', rt_st_d: 'Art FLUX.1 et prompts d’animation 3D gratuits.',
-        rt_pm_t: 'Planche Photo d’Identité', rt_pm_d: 'Créez des planches 4×6 et A4 (300 DPI).',
-        rt_cp_t: 'Compresseur Photo 20KB', rt_cp_d: 'Réduisez vos photos localement sans envoi.',
-        rt_qr_t: 'Générateur QR Gratuit', rt_qr_d: 'Codes QR permanents pour invitations et liens.',
-        open_tool: 'Ouvrir →',
-        rel_apps_h2: '📱 Apps Android par Ajm Apps', rel_apps_p: 'Outils IA et éducation sur Google Play.',
-        ra_kids_d: 'Aire 3D préscolaire avec 7 mini-jeux éducatifs.',
-        ra_ai_d: 'Images IA, appels vocaux et messages intelligents.',
-        ra_pl_d: 'Identifiez fleurs et plantes avec 8 outils.',
-        btn_dl: 'Télécharger', btn_det: 'Détails',
-        faq_h2: 'Questions Fréquentes', faq_p: 'Studio privé 100% local dans votre navigateur.',
-        q1: 'Mes photos sont-elles envoyées en ligne ?', a1: 'Jamais ! Tout reste sur votre téléphone.',
-        q2: 'Les 5 designs sont-ils vraiment différents ?', a2: 'Oui, chaque occasion possède sa propre composition.',
-        q3: 'Puis-je écrire en arabe ou en français ?', a3: 'Oui, avec support RTL automatique.'
-      },
-      tr: {
-        pill: '✨ 5 Özel Lüks Tasarım • Çiçek, Fener, Havai Fişek & Kamera',
-        h1_a: 'Lüks', h1_b: 'Tebrik Kartı Stüdyosu',
-        subtitle: 'Her güne özel sanat tasarımı — 2027 Havai Fişek, İslami Kemer & Fenerler, Balon & Pasta, Düğün/Nikah Yüzükleri ve Çiçekler!',
-        l_occ: '1. Etkinlik Seçin (Her Karta Özel Tasarım!):',
-        occ_ny: '🎆 Yeni Yıl 2027', occ_jum: '🕌 Hayırlı Cumalar', occ_bd: '🎂 Doğum Günü', occ_eid: '🌙 Bayram Kutlama', occ_wed: '💍 Düğün / Nikah',
-        l_theme: '2. Renk Teması:',
-        t_mid: 'Gece Mavisi', t_em: 'Zümrüt', t_rose: 'Kadife Gül', t_plum: 'Kraliyet Moru', t_iv: 'Fildişi Altın', t_cor: 'Mercan',
-        l_title: '3. Ana Başlık:', l_wish: '4. Dileğiniz / Mesajınız:',
-        l_from: '5. Gönderen:', l_date: '6. Tarih / Etiket:',
-        l_size: '7. Kart Boyutu:', sz_sq: 'Kare / DP (1080×1080)', sz_st: 'WhatsApp Durum (1080×1920)',
-        l_font: '8. Yazı Tipi:', fn_mod: 'Modern Kalın', fn_ser: 'Klasik Lüks', fn_cln: 'Sade Minimal',
-        l_photo: '9. Fotoğraf (Kamera / Galeri):', btn_cam: '📸 Kamera', btn_gal: '🖼️ Galeri',
-        l_frame: '10. Çerçeve Şekli:', fr_cir: 'Altın Daire', fr_rnd: 'Yuvarlatılmış', fr_pol: 'Polaroid',
-        chk_fl: '🌸 Köşe Çiçekleri', chk_sp: '✨ Altın Parıltı', chk_dt: '📅 Tarih Rozeti', chk_cr: '🌐 Site İmzası',
-        btn_dl_card: '⬇️ HD Kart İndir (PNG)', btn_share: '💬 WhatsApp’ta Paylaş',
-        rel_tools_h2: '🧰 İlgili Ücretsiz Araçlar', rel_tools_p: 'AI görsel, vesikalık baskı, sıkıştırma ve QR kodlar.',
-        rt_st_t: 'AI Görsel & 3D Prompt Stüdyosu', rt_st_d: 'FLUX.1 AI sanat ve 3D animasyon promptları.',
-        rt_pm_t: 'Vesikalık Baskı Sayfası', rt_pm_d: 'Kameradan 4×6 veya A4 (300 DPI) vesikalık.',
-        rt_cp_t: 'Fotoğraf 20KB Sıkıştırıcı', rt_cp_d: 'Fotoğrafları yüklemeden saniyeler içinde küçültün.',
-        rt_qr_t: 'Ücretsiz QR Kod Oluşturucu', rt_qr_d: 'Davetiye, konum ve WhatsApp için süresiz QR.',
-        open_tool: 'Aracı Aç →',
-        rel_apps_h2: '📱 Ajm Apps Android Uygulamaları', rel_apps_p: 'Google Play’de yaratıcı AI ve eğitim uygulamaları.',
-        ra_kids_d: '7 eğlenceli oyunlu 3D okul öncesi eğitim uygulaması.',
-        ra_ai_d: 'AI görseller, sesli arama ve akıllı tebrik mesajları.',
-        ra_pl_d: 'Çiçek ve bitkileri tanı, 8 tarım aracı kullan.',
-        btn_dl: 'İndir', btn_det: 'Detay',
-        faq_h2: 'Sıkça Sorulan Sorular', faq_p: 'WhatsApp Durum ve aile paylaşımları için gizli stüdyo.',
-        q1: 'Fotoğraflarım sunucuya yükleniyor mu?', a1: 'Hayır! Tüm çizim %100 tarayıcınızda yerel yapılır.',
-        q2: '5 etkinliğin tasarımı farklı mı?', a2: 'Evet, her kartın kendine özel sanat öğeleri var.',
-        q3: 'Farklı dillerde yazabilir miyim?', a3: 'Evet, Arapça/RTL hizalama otomatik çalışır.'
-      },
-      id: {
-        pill: '✨ 5 Desain Mewah Unik • Bunga, Lentera, Kembang Api & Kamera',
-        h1_a: 'Studio', h1_b: 'Kartu Ucapan Mewah',
-        subtitle: 'Setiap momen punya karya seni sendiri — Kembang Api 2027, Lengkungan Islami & Lentera, Balon & Kue, Cincin Nikah & Bunga!',
-        l_occ: '1. Pilih Momen (Desain Unik Tiap Kartu!):',
-        occ_ny: '🎆 Tahun Baru 2027', occ_jum: '🕌 Jumat Berkah', occ_bd: '🎂 Ulang Tahun', occ_eid: '🌙 Idul Fitri', occ_wed: '💍 Pernikahan / Nikah',
-        l_theme: '2. Tema Warna Mewah:',
-        t_mid: 'Midnight', t_em: 'Zamrud', t_rose: 'Velvet Rose', t_plum: 'Royal Plum', t_iv: 'Ivory Gold', t_cor: 'Sunset Coral',
-        l_title: '3. Judul Utama:', l_wish: '4. Ucapan / Doa:',
-        l_from: '5. Nama Pengirim:', l_date: '6. Tanggal / Tag:',
-        l_size: '7. Ukuran Kartu:', sz_sq: 'Kotak / DP (1080×1080)', sz_st: 'Status WhatsApp (1080×1920)',
-        l_font: '8. Gaya Font:', fn_mod: 'Modern Tebal', fn_ser: 'Serif Klasik', fn_cln: 'Minimalis',
-        l_photo: '9. Foto (Kamera / Galeri):', btn_cam: '📸 Kamera', btn_gal: '🖼️ Galeri',
-        l_frame: '10. Bentuk Bingkai:', fr_cir: 'Lingkaran Emas', fr_rnd: 'Sudut Bulat', fr_pol: 'Polaroid',
-        chk_fl: '🌸 Bunga Sudut', chk_sp: '✨ Kilau Emas', chk_dt: '📅 Label Tanggal', chk_cr: '🌐 Kredit Web',
-        btn_dl_card: '⬇️ Unduh Kartu HD (PNG)', btn_share: '💬 Bagikan ke WhatsApp',
-        rel_tools_h2: '🧰 Alat Web Gratis Terkait', rel_tools_p: 'Gambar AI, lembar pas foto, kompresor & kode QR gratis.',
-        rt_st_t: 'Studio Gambar AI & Prompt 3D', rt_st_d: 'Buat karya FLUX.1 AI & prompt kartun 3D.',
-        rt_pm_t: 'Pembuat Lembar Pas Foto', rt_pm_d: 'Foto kamera jadi lembar 4×6 atau A4 (300 DPI).',
-        rt_cp_t: 'Kompresor Foto 20KB', rt_cp_d: 'Kecilkan ukuran foto secara privat tanpa unggah.',
-        rt_qr_t: 'Generator QR Gratis', rt_qr_d: 'Kode QR permanen untuk undangan, lokasi & WhatsApp.',
-        open_tool: 'Buka Alat →',
-        rel_apps_h2: '📱 Aplikasi Android Ajm Apps', rel_apps_p: 'Aplikasi AI kreatif & belajar gratis di Google Play.',
-        ra_kids_d: 'Taman belajar 3D dengan 7 game anak seru.',
-        ra_ai_d: 'Gambar AI, panggilan suara & ide ucapan cerdas.',
-        ra_pl_d: 'Kenali bunga & tanaman dengan 8 alat tani.',
-        btn_dl: 'Unduh', btn_det: 'Detail',
-        faq_h2: 'Pertanyaan Umum', faq_p: 'Studio kartu ucapan 100% privat di browser Anda.',
-        q1: 'Apakah foto saya diunggah ke server?', a1: 'Tidak pernah! Semua digambar lokal di HP Anda.',
-        q2: 'Apakah 5 momen punya desain berbeda?', a2: 'Ya, tiap kartu punya dekorasi artistik unik.',
-        q3: 'Bisakah menulis Arab atau bahasa lain?', a3: 'Ya, arah teks RTL otomatis menyesuaikan.'
-      }
+      en: { pill:'🎁 Tap-to-Open Magic Gift Box + 5 Luxury Card Designs', h1_a:'Magic Gift &', h1_b:'Greeting Card Studio', subtitle:'Send an interactive Tap-to-Open Gift Box link with fireworks & confetti on WhatsApp, or download HD PNG cards for New Year 2027, Jummah, Birthday, Eid & Wedding — 100% free!', l_occ:'1. Choose Occasion (Unique Design Per Card!):', occ_ny:'🎆 New Year 2027', occ_jum:'🕌 Jummah Mubarak', occ_bd:'🎂 Birthday Party', occ_eid:'🌙 Eid Mubarak', occ_wed:'💍 Wedding / Nikah Mubarak', l_theme:'2. Pick Luxury Color Theme:', t_mid:'Midnight', t_em:'Emerald', t_rose:'Velvet Rose', t_plum:'Royal Plum', t_iv:'Ivory Gold', t_cor:'Sunset Coral', l_to:'3. To (Friend Name):', l_from:'4. From (Your Name):', l_title:'5. Main Heading (Any Language):', l_wish:'6. Your Wish / Dua:', l_date:'7. Date / Tag:', l_font:'8. Font Style:', fn_mod:'Modern Bold', fn_ser:'Luxury Classic Serif', fn_cln:'Clean Minimal', l_size:'9. PNG Size:', sz_sq:'Square Post / DP (1080×1080)', sz_st:'WhatsApp Status (1080×1920)', l_frame:'10. Photo Frame:', fr_cir:'Gold Circle', fr_rnd:'Rounded Frame', fr_pol:'Polaroid Style', l_photo:'11. Add Photo for PNG Download (Optional):', btn_cam:'📸 Camera', btn_gal:'🖼️ Gallery', chk_fl:'🌸 Floral Corners', chk_sp:'✨ Gold Sparkles', chk_dt:'📅 Date Badge', chk_cr:'🌐 Credit Line', mg_h4:'🎁 Interactive Tap-to-Open Gift Box Link!', mg_p:'Send a surprise link on WhatsApp — when your friend taps the animated gift box, fireworks burst & your card pops out! (Text & theme only; use PNG below if attaching a photo).', btn_wa_gift:'🎁 Send Magic Gift on WhatsApp', btn_copy_gift:'🔗 Copy Gift Link', btn_test_gift:'👁️ Test Gift Box', btn_dl_card:'⬇️ Download HD Card (PNG)', btn_share:'💬 Share PNG Image', rel_tools_h2:'🧰 Related Free Web Tools', rel_tools_p:'Edit photos, make 4×6 passport sheets, remove backgrounds & share QR codes free.', rt_pe_t:'Pro Photo Editor Studio', rt_pe_d:'12 live filters, crop ratios, draggable text & Neon DP frames.', rt_bg_t:'Free AI Background Remover', rt_bg_d:'Cut out your photo free before putting it on a card.', rt_pm_t:'Passport Photo Sheet Maker', rt_pm_d:'Take camera selfies & make 4×6 (6/8) or A4 print sheets.', rt_cp_t:'Photo 20KB / 50KB Compressor', rt_cp_d:'Shrink photos & cards under 20KB–100KB JPG/WebP instantly.', open_tool:'Open Tool →', rel_apps_h2:'📱 Related Android Apps by Ajm Apps', rel_apps_p:'Explore creative AI tools, kids learning & smart nature apps on Google Play.', ra_kids_d:'3D preschool playground with Urdu Qaida, tracing & 7 games.', ra_ai_d:'Generate AI images in Urdu/English, voice calls & smart wishes.', ra_pl_d:'Identify flowers & plants, cure leaf issues & use 8 farm tools.', btn_dl:'Download', btn_det:'Details', faq_h2:'Frequently Asked Questions', faq_p:'100% private greeting card & animated gift link studio.', q1:'How does the Tap-to-Open Magic Gift Link work?', a1:'Your wish, names, occasion, and color theme are safely encoded inside a short link. When your friend opens it, they see a bouncing Gift Box — tapping it opens the box with fireworks, confetti, a chime, and your custom card!', q2:'Are my personal photos or names saved on any server?', a2:'No! Everything runs 100% locally in your browser with zero database storage.', q3:'Do all 5 occasions have unique designs?', a3:'Yes! New Year 2027 (fireworks & 2027), Jummah (Islamic arch & lanterns), Birthday (balloons & candle cake), Eid (crescent & stars), and Wedding/Nikah (gold rings & florals).' },
+      'ur-Latn': { pill:'🎁 Tap-to-Open Magic Gift Box + 5 Luxury Designs', h1_a:'Magic Gift &', h1_b:'Greeting Card Studio', subtitle:'WhatsApp par Tap-to-Open Animated Gift Box link bhejein (khulte hi fireworks & confetti!), ya New Year 2027, Jummah, Birthday, Eid aur Nikah ka HD PNG card download karein!', l_occ:'1. Occasion Chunein (Har Card Ka Alag Design!):', occ_ny:'🎆 New Year 2027', occ_jum:'🕌 Jummah Mubarak', occ_bd:'🎂 Birthday Party', occ_eid:'🌙 Eid Mubarak', occ_wed:'💍 Shadi / Nikah Mubarak', l_theme:'2. Luxury Color Theme Chunein:', t_mid:'Midnight', t_em:'Emerald', t_rose:'Velvet Rose', t_plum:'Royal Plum', t_iv:'Ivory Gold', t_cor:'Sunset Coral', l_to:'3. To (Dost Ka Naam):', l_from:'4. From (Aapka Naam):', l_title:'5. Main Heading (Koi Bhi Zubaan):', l_wish:'6. Aapki Dua / Paigham:', l_date:'7. Date / Tag:', l_font:'8. Font Style:', fn_mod:'Modern Bold', fn_ser:'Luxury Classic Serif', fn_cln:'Clean Minimal', l_size:'9. PNG Size:', sz_sq:'Square Post / DP (1080×1080)', sz_st:'WhatsApp Status (1080×1920)', l_frame:'10. Photo Frame:', fr_cir:'Gold Circle', fr_rnd:'Rounded Frame', fr_pol:'Polaroid Style', l_photo:'11. PNG Download Ke Liye Photo (Optional):', btn_cam:'📸 Camera', btn_gal:'🖼️ Gallery', chk_fl:'🌸 Corner Flowers', chk_sp:'✨ Gold Sparkles', chk_dt:'📅 Date Badge', chk_cr:'🌐 Credit Line', mg_h4:'🎁 Interactive Tap-to-Open Gift Box Link!', mg_p:'WhatsApp par surprise link bhejein — dost jaise hi hilte hue gift box par tap karega, fireworks aur confetti ke sath card bahar aayega! (Link mein text & theme jata hai; photo ke liye PNG download karein).', btn_wa_gift:'🎁 WhatsApp Par Magic Gift Bhejein', btn_copy_gift:'🔗 Gift Link Copy', btn_test_gift:'👁️ Gift Box Test Karein', btn_dl_card:'⬇️ HD Card Download (PNG)', btn_share:'💬 PNG Share Karein', rel_tools_h2:'🧰 Mazeed Free Tools', rel_tools_p:'Photo edit karein, passport sheets banayein, background hatayein aur QR banayein.', rt_pe_t:'Pro Photo Editor Studio', rt_pe_d:'12 live filters, crop ratios, drag text aur Neon DP frames.', rt_bg_t:'Free AI Background Remover', rt_bg_d:'Card par lagane se pehle photo ka background free hatayein.', rt_pm_t:'Passport Photo Sheet Maker', rt_pm_d:'Camera selfies se 4×6 (6/8) ya A4 print sheet banayein.', rt_cp_t:'Photo 20KB / 50KB Compressor', rt_cp_d:'Photos aur cards ko 1 second mein 20KB–100KB JPG/WebP karein.', open_tool:'Tool Kholein →', rel_apps_h2:'📱 Ajm Apps (Play Store)', rel_apps_p:'Creative AI tools, kids learning aur smart nature apps install karein.', ra_kids_d:'Urdu Qaida, tracing aur 7 games ke sath 3D playground.', ra_ai_d:'Urdu/English AI images, live voice calling aur wishes.', ra_pl_d:'Phool aur paude pehchanein aur 8 farming tools use karein.', btn_dl:'Download', btn_det:'Details', faq_h2:'Aam Sawalat (FAQs)', faq_p:'100% private greeting card aur animated gift box studio.', q1:'Tap-to-Open Magic Gift Link kaise kaam karta hai?', a1:'Aapki dua, naam aur theme ek link mein save hote hain. Jab dost link kholta hai to chamakta Gift Box dikhta hai — tap karte hi dhakkan khul kar fireworks & aapka card nikal aata hai!', q2:'Kya meri photos ya naam kisi server par save hote hain?', a2:'Bilkul nahi! Sab kuch 100% aapke apne browser mein chalta hai.', q3:'Kya paanchon occasions ke designs alag hain?', a3:'Haan! New Year 2027, Jummah, Birthday, Eid aur Nikah sab ke apne unique artworks hain.' },
+      ar: { pill:'🎁 صندوق هدايا تفاعلي + 5 تصاميم فاخرة', h1_a:'استوديو', h1_b:'الهدايا وبطاقات التهنئة', subtitle:'أرسل رابط صندوق هدايا متحرك يفتح بالنقر مع ألعاب نارية على واتساب، أو حمّل بطاقة PNG مجاناً!', l_occ:'1. اختر المناسبة:', occ_ny:'🎆 رأس السنة 2027', occ_jum:'🕌 جمعة مباركة', occ_bd:'🎂 عيد ميلاد', occ_eid:'🌙 عيد مبارك', occ_wed:'💍 زواج / نكاح', l_theme:'2. اختر اللون:', t_mid:'ليلي', t_em:'زمردي', t_rose:'وردي', t_plum:'ملكي', t_iv:'عاجي', t_cor:'مرجاني', l_to:'3. إلى (اسم الصديق):', l_from:'4. من (اسمك):', l_title:'5. العنوان:', l_wish:'6. التهنئة / الدعاء:', l_date:'7. التاريخ:', l_font:'8. الخط:', fn_mod:'عصري', fn_ser:'كلاسيكي', fn_cln:'بسيط', l_size:'9. الحجم:', sz_sq:'مربع (1080×1080)', sz_st:'واتساب (1080×1920)', l_frame:'10. الإطار:', fr_cir:'دائرة ذهبية', fr_rnd:'دائري', fr_pol:'بولارويد', l_photo:'11. صورة للتحميل PNG (اختياري):', btn_cam:'📸 كاميرا', btn_gal:'🖼️ معرض', chk_fl:'🌸 زهور', chk_sp:'✨ بريق', chk_dt:'📅 التاريخ', chk_cr:'🌐 التوقيع', mg_h4:'🎁 رابط صندوق الهدية التفاعلي!', mg_p:'عندما ينقر صديقك على الصندوق ستنطلق الألعاب النارية وتظهر بطاقتك!', btn_wa_gift:'🎁 أرسل الهدية عبر واتساب', btn_copy_gift:'🔗 نسخ الرابط', btn_test_gift:'👁️ تجربة الصندوق', btn_dl_card:'⬇️ تحميل البطاقة (PNG)', btn_share:'💬 مشاركة الصورة', rel_tools_h2:'🧰 أدوات ذات صلة', rel_tools_p:'تعديل الصور وإزالة الخلفية مجاناً.', rt_pe_t:'استوديو تعديل الصور', rt_pe_d:'12 فلتراً وإطارات نيون.', rt_bg_t:'مزيل الخلفية AI', rt_bg_d:'قص الخلفية مجاناً.', rt_pm_t:'صور جواز السفر', rt_pm_d:'ورق 4×6 و A4.', rt_cp_t:'ضغط الصور 20KB', rt_cp_d:'قلّل حجم الصور فوراً.', open_tool:'افتح ←', rel_apps_h2:'📱 تطبيقات Ajm Apps', rel_apps_p:'تطبيقات ذكية مجانية على Google Play.', ra_kids_d:'ملعب 3D مع 7 ألعاب.', ra_ai_d:'صور AI ومكالمات صوتية.', ra_pl_d:'تعرّف على النباتات.', btn_dl:'تحميل', btn_det:'التفاصيل', faq_h2:'الأسئلة الشائعة', faq_p:'استوديو خاص 100%.', q1:'كيف يعمل رابط الهدية؟', a1:'يفتح صديقك صندوقاً متحركاً بالنقر فتظهر بطاقتك.', q2:'هل تُحفظ البيانات؟', a2:'لا، كل شيء محلي.', q3:'هل التصاميم مختلفة؟', a3:'نعم، لكل مناسبة تصميم خاص.' },
+      hi: { pill:'🎁 टैप-टू-ओपन मैजिक गिफ्ट बॉक्स + 5 डिज़ाइन', h1_a:'मैजिक गिफ्ट &', h1_b:'ग्रीटिंग कार्ड स्टूडियो', subtitle:'WhatsApp पर आतिशबाज़ी वाला टैप-टू-ओपन गिफ्ट लिंक भेजें या 2027, जुम्मा, जन्मदिन, ईद व शादी कार्ड PNG डाउनलोड करें!', l_occ:'1. अवसर चुनें:', occ_ny:'🎆 न्यू ईयर 2027', occ_jum:'🕌 जुम्मा मुबारक', occ_bd:'🎂 जन्मदिन', occ_eid:'🌙 ईद मुबारक', occ_wed:'💍 शादी / निकाह', l_theme:'2. कलर थीम:', t_mid:'मिडनाइट', t_em:'एमराल्ड', t_rose:'रोज़', t_plum:'प्लम', t_iv:'आइवरी', t_cor:'कोरल', l_to:'3. किसे (दोस्त का नाम):', l_from:'4. भेजने वाला:', l_title:'5. मुख्य शीर्षक:', l_wish:'6. शुभकामना:', l_date:'7. तारीख:', l_font:'8. फ़ॉन्ट:', fn_mod:'मॉडर्न', fn_ser:'सेरिफ़', fn_cln:'मिनिमल', l_size:'9. साइज़:', sz_sq:'चौकोर (1080×1080)', sz_st:'स्टेटस (1080×1920)', l_frame:'10. फ्रेम:', fr_cir:'गोल्ड सर्कल', fr_rnd:'राउंडेड', fr_pol:'पोलरॉइड', l_photo:'11. PNG के लिए फोटो (वैकल्पिक):', btn_cam:'📸 कैमरा', btn_gal:'🖼️ गैलरी', chk_fl:'🌸 फूल', chk_sp:'✨ स्पार्कल्स', chk_dt:'📅 तारीख', chk_cr:'🌐 क्रेडिट', mg_h4:'🎁 टैप-टू-ओपन गिफ्ट बॉक्स लिंक!', mg_p:'दोस्त जैसे ही गिफ्ट बॉक्स पर टैप करेगा, आतिशबाज़ी के साथ आपका कार्ड खुलेगा!', btn_wa_gift:'🎁 WhatsApp पर गिफ्ट भेजें', btn_copy_gift:'🔗 लिंक कॉपी', btn_test_gift:'👁️ गिफ्ट टेस्ट', btn_dl_card:'⬇️ HD कार्ड डाउनलोड (PNG)', btn_share:'💬 PNG शेयर', rel_tools_h2:'🧰 अन्य फ्री टूल्स', rel_tools_p:'फोटो एडिट, बैकग्राउंड रिमूव और पासपोर्ट फोटो।', rt_pe_t:'प्रो फोटो एडिटर', rt_pe_d:'12 फिल्टर और Neon फ्रेम्स।', rt_bg_t:'AI बैकग्राउंड रिमूवर', rt_bg_d:'फोटो बैकग्राउंड फ्री हटाएं।', rt_pm_t:'पासपोर्ट शीट मेकर', rt_pm_d:'4×6 और A4 प्रिंट शीट।', rt_cp_t:'20KB कंप्रेसर', rt_cp_d:'फोटो साइज़ तुरंत कम करें।', open_tool:'खोलें →', rel_apps_h2:'📱 Ajm Apps ऐप्स', rel_apps_p:'Google Play पर फ्री ऐप्स।', ra_kids_d:'7 गेम्स वाला 3D ऐप।', ra_ai_d:'AI इमेज और वॉइस कॉल।', ra_pl_d:'पौधे पहचानें व 8 टूल्स।', btn_dl:'डाउनलोड', btn_det:'विवरण', faq_h2:'सवाल-जवाब', faq_p:'100% प्राइवेट स्टूडियो।', q1:'गिफ्ट लिंक कैसे काम करता है?', a1:'बॉक्स टैप करते ही आतिशबाज़ी के साथ कार्ड खुलता है।', q2:'क्या डेटा सेव होता है?', a2:'नहीं, सब लोकल है।', q3:'क्या सभी डिज़ाइन अलग हैं?', a3:'हाँ, 5 अनोखे डिज़ाइन हैं।' },
+      es: { pill:'🎁 Caja de Regalo Interactiva + 5 Diseños', h1_a:'Regalo Mágico &', h1_b:'Estudio de Tarjetas', subtitle:'Envía un enlace de caja sorpresa que se abre al tocar con fuegos artificiales en WhatsApp o descarga PNG HD.', l_occ:'1. Ocasión:', occ_ny:'🎆 Año Nuevo 2027', occ_jum:'🕌 Jummah', occ_bd:'🎂 Cumpleaños', occ_eid:'🌙 Eid', occ_wed:'💍 Boda / Nikah', l_theme:'2. Color:', t_mid:'Noche', t_em:'Esmeralda', t_rose:'Rosa', t_plum:'Ciruela', t_iv:'Marfil', t_cor:'Coral', l_to:'3. Para:', l_from:'4. De:', l_title:'5. Título:', l_wish:'6. Mensaje:', l_date:'7. Fecha:', l_font:'8. Fuente:', fn_mod:'Moderna', fn_ser:'Clásica', fn_cln:'Mínima', l_size:'9. Tamaño:', sz_sq:'Cuadrado', sz_st:'Estado 9:16', l_frame:'10. Marco:', fr_cir:'Círculo', fr_rnd:'Redondo', fr_pol:'Polaroid', l_photo:'11. Foto para PNG:', btn_cam:'📸 Cámara', btn_gal:'🖼️ Galería', chk_fl:'🌸 Flores', chk_sp:'✨ Brillos', chk_dt:'📅 Fecha', chk_cr:'🌐 Crédito', mg_h4:'🎁 ¡Enlace de Caja Regalo!', mg_p:'Al tocar la caja animada salen fuegos artificiales y tu tarjeta.', btn_wa_gift:'🎁 Enviar Regalo WhatsApp', btn_copy_gift:'🔗 Copiar Enlace', btn_test_gift:'👁️ Probar Caja', btn_dl_card:'⬇️ Descargar PNG', btn_share:'💬 Compartir PNG', rel_tools_h2:'🧰 Otras Herramientas', rel_tools_p:'Editor, quitar fondo y pasaporte.', rt_pe_t:'Editor Pro', rt_pe_d:'12 filtros y neón.', rt_bg_t:'Quitar Fondo IA', rt_bg_d:'Recorte gratis.', rt_pm_t:'Fotos Pasaporte', rt_pm_d:'Hojas 4×6 y A4.', rt_cp_t:'Compresor 20KB', rt_cp_d:'Reduce imágenes.', open_tool:'Abrir →', rel_apps_h2:'📱 Apps Ajm Apps', rel_apps_p:'Apps en Google Play.', ra_kids_d:'3D y 7 juegos.', ra_ai_d:'Imágenes IA y voz.', ra_pl_d:'Plantas y 8 herramientas.', btn_dl:'Descargar', btn_det:'Detalles', faq_h2:'Preguntas', faq_p:'Estudio 100% privado.', q1:'¿Cómo funciona el enlace regalo?', a1:'Muestra una caja animada que estalla en confeti al abrirse.', q2:'¿Se guardan datos?', a2:'No, es 100% local.', q3:'¿Son distintos los 5 diseños?', a3:'Sí.' },
+      fr: { pill:'🎁 Boîte Cadeau Animée + 5 Designs', h1_a:'Cadeau Magique &', h1_b:'Studio de Cartes', subtitle:'Envoyez un lien boîte cadeau interactive à ouvrir sur WhatsApp ou téléchargez votre carte HD PNG gratuitement !', l_occ:'1. Occasion :', occ_ny:'🎆 Nouvel An 2027', occ_jum:'🕌 Jummah', occ_bd:'🎂 Anniversaire', occ_eid:'🌙 Aïd', occ_wed:'💍 Mariage / Nikah', l_theme:'2. Couleur :', t_mid:'Minuit', t_em:'Émeraude', t_rose:'Rose', t_plum:'Prune', t_iv:'Ivoire', t_cor:'Corail', l_to:'3. Pour :', l_from:'4. De :', l_title:'5. Titre :', l_wish:'6. Message :', l_date:'7. Date :', l_font:'8. Police :', fn_mod:'Moderne', fn_ser:'Classique', fn_cln:'Minimale', l_size:'9. Format :', sz_sq:'Carré', sz_st:'Statut 9:16', l_frame:'10. Cadre :', fr_cir:'Cercle', fr_rnd:'Arrondi', fr_pol:'Polaroid', l_photo:'11. Photo PNG :', btn_cam:'📸 Caméra', btn_gal:'🖼️ Galerie', chk_fl:'🌸 Fleurs', chk_sp:'✨ Étincelles', chk_dt:'📅 Date', chk_cr:'🌐 Crédit', mg_h4:'🎁 Lien Boîte Cadeau Interactive !', mg_p:'Votre ami touche le cadeau : feux d’artifice et carte révélée !', btn_wa_gift:'🎁 Envoyer sur WhatsApp', btn_copy_gift:'🔗 Copier Lien', btn_test_gift:'👁️ Tester Boîte', btn_dl_card:'⬇️ Télécharger PNG', btn_share:'💬 Partager PNG', rel_tools_h2:'🧰 Outils Liés', rel_tools_p:'Éditeur, détourage & identité.', rt_pe_t:'Éditeur Pro', rt_pe_d:'12 filtres & néon.', rt_bg_t:'Suppresseur Fond IA', rt_bg_d:'Détourage gratuit.', rt_pm_t:'Planche Identité', rt_pm_d:'4×6 et A4 300 DPI.', rt_cp_t:'Compresseur 20KB', rt_cp_d:'Allégez vos images.', open_tool:'Ouvrir →', rel_apps_h2:'📱 Apps Ajm Apps', rel_apps_p:'Apps IA sur Google Play.', ra_kids_d:'Aire 3D & 7 jeux.', ra_ai_d:'Images IA & voix.', ra_pl_d:'Plantes & 8 outils.', btn_dl:'Télécharger', btn_det:'Détails', faq_h2:'Questions', faq_p:'Studio 100% privé.', q1:'Comment marche le lien cadeau ?', a1:'Un coffret animé s’ouvre au clic avec confettis.', q2:'Données sauvées ?', a2:'Non, tout est local.', q3:'5 designs différents ?', a3:'Oui.' },
+      tr: { pill:'🎁 Dokun-Aç Hediye Kutusu + 5 Lüks Tasarım', h1_a:'Sihirli Hediye &', h1_b:'Tebrik Kartı Stüdyosu', subtitle:'WhatsApp’ta dokununca havai fişeklerle açılan hediye kutusu linki gönderin veya HD PNG kart indirin!', l_occ:'1. Etkinlik:', occ_ny:'🎆 Yeni Yıl 2027', occ_jum:'🕌 Hayırlı Cumalar', occ_bd:'🎂 Doğum Günü', occ_eid:'🌙 Bayram', occ_wed:'💍 Düğün / Nikah', l_theme:'2. Renk:', t_mid:'Gece', t_em:'Zümrüt', t_rose:'Gül', t_plum:'Mor', t_iv:'Fildişi', t_cor:'Mercan', l_to:'3. Kime:', l_from:'4. Kimden:', l_title:'5. Başlık:', l_wish:'6. Dilek:', l_date:'7. Tarih:', l_font:'8. Yazı:', fn_mod:'Modern', fn_ser:'Klasik', fn_cln:'Sade', l_size:'9. Boyut:', sz_sq:'Kare', sz_st:'Durum 9:16', l_frame:'10. Çerçeve:', fr_cir:'Altın Daire', fr_rnd:'Yuvarlak', fr_pol:'Polaroid', l_photo:'11. PNG Fotoğraf:', btn_cam:'📸 Kamera', btn_gal:'🖼️ Galeri', chk_fl:'🌸 Çiçekler', chk_sp:'✨ Parıltı', chk_dt:'📅 Tarih', chk_cr:'🌐 İmza', mg_h4:'🎁 Dokun-Aç Hediye Kutusu Linki!', mg_p:'Arkadaşınız kutuya dokunduğunda konfetiler patlar ve kartınız çıkar!', btn_wa_gift:'🎁 WhatsApp’ta Hediye Gönder', btn_copy_gift:'🔗 Linki Kopyala', btn_test_gift:'👁️ Kutuyu Dene', btn_dl_card:'⬇️ HD PNG İndir', btn_share:'💬 PNG Paylaş', rel_tools_h2:'🧰 İlgili Araçlar', rel_tools_p:'Editör, arka plan silici ve vesikalık.', rt_pe_t:'Pro Editör', rt_pe_d:'12 filtre ve Neon.', rt_bg_t:'AI Arka Plan Silici', rt_bg_d:'Ücretsiz kesim.', rt_pm_t:'Vesikalık Baskı', rt_pm_d:'4×6 ve A4.', rt_cp_t:'20KB Sıkıştırıcı', rt_cp_d:'Görselleri küçült.', open_tool:'Aç →', rel_apps_h2:'📱 Ajm Apps', rel_apps_p:'Google Play’de ücretsiz.', ra_kids_d:'7 oyunlu 3D.', ra_ai_d:'AI görsel & ses.', ra_pl_d:'Bitki & 8 araç.', btn_dl:'İndir', btn_det:'Detay', faq_h2:'Sorular', faq_p:'%100 gizli stüdyo.', q1:'Hediye linki nasıl çalışır?', a1:'Kutuya dokunulunca animasyonla kart açılır.', q2:'Veri saklanır mı?', a2:'Hayır, yerel.', q3:'5 tasarım farklı mı?', a3:'Evet.' },
+      id: { pill:'🎁 Kotak Hadiah Interaktif + 5 Desain Mewah', h1_a:'Hadiah Ajaib &', h1_b:'Studio Kartu Ucapan', subtitle:'Kirim link kotak hadiah animasi yang terbuka saat diketuk di WhatsApp, atau unduh kartu HD PNG gratis!', l_occ:'1. Pilih Momen:', occ_ny:'🎆 Tahun Baru 2027', occ_jum:'🕌 Jumat Berkah', occ_bd:'🎂 Ulang Tahun', occ_eid:'🌙 Idul Fitri', occ_wed:'💍 Pernikahan', l_theme:'2. Warna:', t_mid:'Midnight', t_em:'Zamrud', t_rose:'Mawar', t_plum:'Ungu', t_iv:'Gading', t_cor:'Koral', l_to:'3. Untuk:', l_from:'4. Dari:', l_title:'5. Judul:', l_wish:'6. Ucapan:', l_date:'7. Tanggal:', l_font:'8. Font:', fn_mod:'Modern', fn_ser:'Klasik', fn_cln:'Minimal', l_size:'9. Ukuran:', sz_sq:'Kotak', sz_st:'Status 9:16', l_frame:'10. Bingkai:', fr_cir:'Lingkaran', fr_rnd:'Bulat', fr_pol:'Polaroid', l_photo:'11. Foto PNG:', btn_cam:'📸 Kamera', btn_gal:'🖼️ Galeri', chk_fl:'🌸 Bunga', chk_sp:'✨ Kilau', chk_dt:'📅 Tanggal', chk_cr:'🌐 Kredit', mg_h4:'🎁 Link Kotak Hadiah Ajaib!', mg_p:'Saat teman mengetuk kotak hadiah, kembang api meledak & kartu Anda muncul!', btn_wa_gift:'🎁 Kirim Hadiah WhatsApp', btn_copy_gift:'🔗 Salin Link', btn_test_gift:'👁️ Uji Kotak', btn_dl_card:'⬇️ Unduh PNG HD', btn_share:'💬 Bagikan PNG', rel_tools_h2:'🧰 Alat Terkait', rel_tools_p:'Editor, hapus latar & pas foto.', rt_pe_t:'Editor Pro', rt_pe_d:'12 filter & Neon.', rt_bg_t:'Hapus Latar AI', rt_bg_d:'Potong gratis.', rt_pm_t:'Lembar Pas Foto', rt_pm_d:'4×6 & A4.', rt_cp_t:'Kompresor 20KB', rt_cp_d:'Kecilkan gambar.', open_tool:'Buka →', rel_apps_h2:'📱 Ajm Apps', rel_apps_p:'Gratis di Google Play.', ra_kids_d:'3D & 7 game.', ra_ai_d:'Gambar AI & suara.', ra_pl_d:'Tanaman & 8 alat.', btn_dl:'Unduh', btn_det:'Detail', faq_h2:'Pertanyaan', faq_p:'100% privat di browser.', q1:'Bagaimana cara kerja link hadiah?', a1:'Teman mengetuk kotak animasi lalu konfeti & kartu muncul!', q2:'Apakah data disimpan?', a2:'Tidak, 100% lokal.', q3:'Apakah 5 desain unik?', a3:'Ya.' }
     };
 
     const OCCASIONS = {
-      newyear: {
-        name: 'New Year 2027', tag: '✦ WELCOME 2027 ✦', title: 'Happy New Year 2027', date: '1 Jan 2027', theme: 'midnight',
-        wishes: [
-          { lbl: 'Classic', text: 'May 2027 bring you peace, good health, barakah, and endless success for you and your loved ones!' },
-          { lbl: 'Roman Urdu', text: 'Naya saal 2027 aap aur aapki family ke liye khushiyan, sehat, kamyabi aur beshumar barkat le kar aaye!' },
-          { lbl: 'Short', text: 'New year, fresh dreams, brighter days ahead. Wishing you joy in every moment of 2027!' }
+      newyear: { name:'New Year 2027', tag:'✦ WELCOME 2027 ✦', title:'Happy New Year 2027', date:'1 Jan 2027', theme:'midnight',
+        wishes:[
+          { lbl:'Classic', text:'May 2027 bring you peace, good health, barakah, and endless success for you and your loved ones!' },
+          { lbl:'Roman Urdu', text:'Naya saal 2027 aap aur aapki family ke liye khushiyan, sehat, kamyabi aur beshumar barkat le kar aaye!' },
+          { lbl:'Short', text:'New year, fresh dreams, brighter days ahead. Wishing you joy in every moment of 2027!' }
         ]
       },
-      jummah: {
-        name: 'Jummah Mubarak', tag: '✦ BLESSED FRIDAY ✦', title: 'Jummah Mubarak', date: 'Blessed Friday', theme: 'emerald',
-        wishes: [
-          { lbl: 'Dua', text: 'May Allah bless this Friday with forgiveness, peace of heart, accepted duas, and countless mercies.' },
-          { lbl: 'Roman Urdu', text: 'Allah is mubarak Jummah ke sadqay aapki tamam jaiz duayein qabool aur ghar mein rehmat ata farmaye. Ameen!' },
-          { lbl: 'Short', text: 'Remember me in your precious duas on this blessed Jummah. Stay blessed always!' }
+      jummah: { name:'Jummah Mubarak', tag:'✦ BLESSED FRIDAY ✦', title:'Jummah Mubarak', date:'Blessed Friday', theme:'emerald',
+        wishes:[
+          { lbl:'Dua', text:'May Allah bless this Friday with forgiveness, peace of heart, accepted duas, and countless mercies.' },
+          { lbl:'Roman Urdu', text:'Allah is mubarak Jummah ke sadqay aapki tamam jaiz duayein qabool aur ghar mein rehmat ata farmaye. Ameen!' },
+          { lbl:'Short', text:'Remember me in your precious duas on this blessed Jummah. Stay blessed always!' }
         ]
       },
-      birthday: {
-        name: 'Birthday', tag: '★ CELEBRATION DAY ★', title: 'Happy Birthday!', date: 'Special Day', theme: 'rose',
-        wishes: [
-          { lbl: 'Warm', text: 'Wishing you a joyful year ahead filled with laughter, good health, and dreams coming true!' },
-          { lbl: 'Roman Urdu', text: 'Salgirah bohot bohot mubarak! Allah aapko lambi umar, sehat aur har qadam par kamyabi de!' },
-          { lbl: 'Short', text: 'Cheers to another wonderful year! May your smile shine brighter every single day.' }
+      birthday: { name:'Birthday', tag:'★ CELEBRATION DAY ★', title:'Happy Birthday!', date:'Special Day', theme:'rose',
+        wishes:[
+          { lbl:'Warm', text:'Wishing you a joyful year ahead filled with laughter, good health, and dreams coming true!' },
+          { lbl:'Roman Urdu', text:'Salgirah bohot bohot mubarak! Allah aapko lambi umar, sehat aur har qadam par kamyabi de!' },
+          { lbl:'Short', text:'Cheers to another wonderful year! May your smile shine brighter every single day.' }
         ]
       },
-      eid: {
-        name: 'Eid Mubarak', tag: '☽ EID CELEBRATION ☾', title: 'Eid Mubarak', date: 'Eid 2027', theme: 'purple',
-        wishes: [
-          { lbl: 'Traditional', text: 'Taqabbal Allahu Minna wa Minkum! Wishing you warmth, peace, prosperity, and joyful moments with family.' },
-          { lbl: 'Roman Urdu', text: 'Aapko aur aapke ghar walon ko dil ki gehraiyon se Eid Mubarak! Khushiyan aur barkatein hamesha saath rahein.' },
-          { lbl: 'Short', text: 'May the magic of Eid fill your home with love, laughter, and endless blessings.' }
+      eid: { name:'Eid Mubarak', tag:'☽ EID CELEBRATION ☾', title:'Eid Mubarak', date:'Eid 2027', theme:'purple',
+        wishes:[
+          { lbl:'Traditional', text:'Taqabbal Allahu Minna wa Minkum! Wishing you warmth, peace, prosperity, and joyful moments with family.' },
+          { lbl:'Roman Urdu', text:'Aapko aur aapke ghar walon ko dil ki gehraiyon se Eid Mubarak! Khushiyan aur barkatein hamesha saath rahein.' },
+          { lbl:'Short', text:'May the magic of Eid fill your home with love, laughter, and endless blessings.' }
         ]
       },
-      wedding: {
-        name: 'Wedding / Nikah', tag: '♥ NIKAH MUBARAK ♥', title: 'Wedding Mubarak', date: 'Blessed Union', theme: 'ivory',
-        wishes: [
-          { lbl: 'Dua', text: 'Barakallahu lakuma wa baraka alaykuma! Wishing you a lifetime of love, peace, and barakah together.' },
-          { lbl: 'Roman Urdu', text: 'Shadi / Nikah bohot bohot mubarak! Allah is jodi ko hamesha khush, aabad aur pyar se rakhe. Ameen!' },
-          { lbl: 'Short', text: 'Two hearts, one beautiful journey. Congratulations on your blessed wedding day!' }
+      wedding: { name:'Wedding / Nikah', tag:'♥ NIKAH MUBARAK ♥', title:'Wedding Mubarak', date:'Blessed Union', theme:'ivory',
+        wishes:[
+          { lbl:'Dua', text:'Barakallahu lakuma wa baraka alaykuma! Wishing you a lifetime of love, peace, and barakah together.' },
+          { lbl:'Roman Urdu', text:'Shadi / Nikah bohot bohot mubarak! Allah is jodi ko hamesha khush, aabad aur pyar se rakhe. Ameen!' },
+          { lbl:'Short', text:'Two hearts, one beautiful journey. Congratulations on your blessed wedding day!' }
         ]
       }
     };
 
     const THEMES = {
-      midnight: { bg1: '#050b1d', bg2: '#132758', bg3: '#0b183a', accent: '#f6c85f', accent2: '#38bdf8', petal1: '#f9a8d4', petal2: '#fde047', leaf: '#22c55e', text: '#f8fafc', sub: '#d6e3f5', border: '#f4c553', light: false },
-      emerald:  { bg1: '#031d13', bg2: '#0f5136', bg3: '#083221', accent: '#f5cc5d', accent2: '#4ade80', petal1: '#fde68a', petal2: '#f9a8d4', leaf: '#34d399', text: '#f8fafc', sub: '#d7f7e8', border: '#f4c553', light: false },
-      rose:     { bg1: '#230612', bg2: '#631434', bg3: '#3c0b20', accent: '#ffd166', accent2: '#fb7185', petal1: '#fda4af', petal2: '#fff1f2', leaf: '#4ade80', text: '#fff7f8', sub: '#ffe0e5', border: '#ffd166', light: false },
-      purple:   { bg1: '#18072f', bg2: '#45187a', bg3: '#2a0f4d', accent: '#fde047', accent2: '#c084fc', petal1: '#f0abfc', petal2: '#fde047', leaf: '#34d399', text: '#faf5ff', sub: '#e9d5ff', border: '#fde047', light: false },
-      ivory:    { bg1: '#f6efe0', bg2: '#fffdf7', bg3: '#e8f3ec', accent: '#b45309', accent2: '#15803d', petal1: '#f43f5e', petal2: '#f59e0b', leaf: '#16a34a', text: '#0f172a', sub: '#334155', border: '#b45309', light: true },
-      coral:    { bg1: '#2a0e0a', bg2: '#7c2d12', bg3: '#4a180d', accent: '#fde047', accent2: '#fb923c', petal1: '#fdba74', petal2: '#fef08a', leaf: '#4ade80', text: '#fff7ed', sub: '#ffedd5', border: '#facc15', light: false }
+      midnight: { bg1:'#050b1d', bg2:'#132758', bg3:'#0b183a', accent:'#f6c85f', accent2:'#38bdf8', petal1:'#f9a8d4', petal2:'#fde047', leaf:'#22c55e', text:'#f8fafc', sub:'#d6e3f5', border:'#f4c553', light:false },
+      emerald:  { bg1:'#031d13', bg2:'#0f5136', bg3:'#083221', accent:'#f5cc5d', accent2:'#4ade80', petal1:'#fde68a', petal2:'#f9a8d4', leaf:'#34d399', text:'#f8fafc', sub:'#d7f7e8', border:'#f4c553', light:false },
+      rose:     { bg1:'#230612', bg2:'#631434', bg3:'#3c0b20', accent:'#ffd166', accent2:'#fb7185', petal1:'#fda4af', petal2:'#fff1f2', leaf:'#4ade80', text:'#fff7f8', sub:'#ffe0e5', border:'#ffd166', light:false },
+      purple:   { bg1:'#18072f', bg2:'#45187a', bg3:'#2a0f4d', accent:'#fde047', accent2:'#c084fc', petal1:'#f0abfc', petal2:'#fde047', leaf:'#34d399', text:'#faf5ff', sub:'#e9d5ff', border:'#fde047', light:false },
+      ivory:    { bg1:'#f6efe0', bg2:'#fffdf7', bg3:'#e8f3ec', accent:'#b45309', accent2:'#15803d', petal1:'#f43f5e', petal2:'#f59e0b', leaf:'#16a34a', text:'#0f172a', sub:'#334155', border:'#b45309', light:true },
+      coral:    { bg1:'#2a0e0a', bg2:'#7c2d12', bg3:'#4a180d', accent:'#fde047', accent2:'#fb923c', petal1:'#fdba74', petal2:'#fef08a', leaf:'#4ade80', text:'#fff7ed', sub:'#ffedd5', border:'#facc15', light:false }
     };
 
     const canvas = document.getElementById('card-canvas');
-    const ctx = canvas.getContext('2d');
+    const giftCanvas = document.getElementById('gift-canvas');
+    const inpTo = document.getElementById('inp-to');
+    const inpFrom = document.getElementById('inp-from');
     const inpTitle = document.getElementById('inp-title');
     const inpWish = document.getElementById('inp-wish');
-    const inpFrom = document.getElementById('inp-from');
     const inpDate = document.getElementById('inp-date');
     const inpFormat = document.getElementById('inp-format');
     const inpFont = document.getElementById('inp-font');
@@ -970,12 +694,30 @@
     const stageLabel = document.getElementById('stage-label');
     const dlBtn = document.getElementById('dl-btn');
     const shareBtn = document.getElementById('share-btn');
+    const btnWaGift = document.getElementById('btn-wa-gift');
+    const btnCopyGift = document.getElementById('btn-copy-gift');
+    const btnTestGift = document.getElementById('btn-test-gift');
+
+    const giftOverlay = document.getElementById('gift-overlay');
+    const giftClosed = document.getElementById('gift-closed');
+    const giftReveal = document.getElementById('gift-reveal');
+    const giftBox = document.getElementById('gift-box');
+    const giftForTag = document.getElementById('gift-for-tag');
+    const giftHeadline = document.getElementById('gift-headline');
+    const giftSub = document.getElementById('gift-sub');
+    const tapOpenBtn = document.getElementById('tap-open-btn');
+    const giftClose = document.getElementById('gift-close');
+    const giftSave = document.getElementById('gift-save');
+    const giftReplay = document.getElementById('gift-replay');
+    const giftCreate = document.getElementById('gift-create');
+    const confCanvas = document.getElementById('confetti-canvas');
 
     let activeOcc = 'newyear';
     let activeTheme = 'midnight';
     let userImg = null;
     let userImgUrl = null;
     let curLang = localStorage.getItem('ajm_lang') || 'en';
+    let confAnimId = null;
 
     function applyPageLang(code) {
       curLang = PAGE_I18N[code] ? code : 'en';
@@ -984,38 +726,33 @@
         if (PAGE_I18N[curLang][k]) el.textContent = PAGE_I18N[curLang][k];
       });
     }
-    const htmlLangObs = new MutationObserver(() => applyPageLang(document.documentElement.lang || 'en'));
-    htmlLangObs.observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+    new MutationObserver(() => applyPageLang(document.documentElement.lang || 'en'))
+      .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
     applyPageLang(curLang);
 
-    function hasRtl(str) { return /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/.test(str || ''); }
+    function hasRtl(s) { return /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/.test(s || ''); }
     function getFontFamily() {
       if (inpFont.value === 'serif') return 'Georgia, "Times New Roman", serif';
       if (inpFont.value === 'clean') return '"Segoe UI", system-ui, sans-serif';
       return '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
     }
-
-    function rr(x, y, w, h, r) {
-      ctx.beginPath();
-      if (ctx.roundRect) ctx.roundRect(x, y, w, h, r);
+    function rr(c, x, y, w, h, r) {
+      c.beginPath();
+      if (c.roundRect) c.roundRect(x, y, w, h, r);
       else {
-        ctx.moveTo(x + r, y); ctx.lineTo(x + w - r, y);
-        ctx.quadraticCurveTo(x + w, y, x + w, y + r);
-        ctx.lineTo(x + w, y + h - r); ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
-        ctx.lineTo(x + r, y + h); ctx.quadraticCurveTo(x, y + h, x, y + h - r);
-        ctx.lineTo(x, y + r); ctx.quadraticCurveTo(x, y, x + r, y); ctx.closePath();
+        c.moveTo(x+r,y); c.lineTo(x+w-r,y); c.quadraticCurveTo(x+w,y,x+w,y+r);
+        c.lineTo(x+w,y+h-r); c.quadraticCurveTo(x+w,y+h,x+w-r,y+h);
+        c.lineTo(x+r,y+h); c.quadraticCurveTo(x,y+h,x,y+h-r);
+        c.lineTo(x,y+r); c.quadraticCurveTo(x,y,x+r,y); c.closePath();
       }
     }
-
-    function wrapText(text, maxWidth, font) {
-      ctx.font = font;
-      const lines = [];
+    function wrapText(c, text, maxW, font) {
+      c.font = font; const lines = [];
       for (const p of String(text || '').split('\n')) {
-        const words = p.trim().split(/\s+/);
-        let cur = '';
+        const words = p.trim().split(/\s+/); let cur = '';
         for (const w of words) {
           const test = cur ? cur + ' ' + w : w;
-          if (ctx.measureText(test).width > maxWidth && cur) { lines.push(cur); cur = w; }
+          if (c.measureText(test).width > maxW && cur) { lines.push(cur); cur = w; }
           else cur = test;
         }
         if (cur) lines.push(cur);
@@ -1023,443 +760,448 @@
       return lines;
     }
 
-    function drawFlower(cx, cy, r, petalCol, centerCol, petals = 6, rot = 0) {
-      ctx.save(); ctx.translate(cx, cy); ctx.rotate(rot);
+    function drawFlower(c, cx, cy, r, pCol, cCol, petals = 6, rot = 0) {
+      c.save(); c.translate(cx, cy); c.rotate(rot);
       for (let i = 0; i < petals; i++) {
-        ctx.save(); ctx.rotate((i * Math.PI * 2) / petals);
-        const pg = ctx.createRadialGradient(0, -r * 0.45, 2, 0, -r * 0.5, r * 0.72);
-        pg.addColorStop(0, '#ffffff'); pg.addColorStop(0.3, petalCol); pg.addColorStop(1, petalCol);
-        ctx.fillStyle = pg; ctx.globalAlpha = 0.92;
-        ctx.beginPath(); ctx.ellipse(0, -r * 0.52, r * 0.34, r * 0.56, 0, 0, Math.PI * 2); ctx.fill();
-        ctx.restore();
+        c.save(); c.rotate((i * Math.PI * 2) / petals);
+        const pg = c.createRadialGradient(0, -r * 0.45, 2, 0, -r * 0.5, r * 0.72);
+        pg.addColorStop(0, '#ffffff'); pg.addColorStop(0.3, pCol); pg.addColorStop(1, pCol);
+        c.fillStyle = pg; c.globalAlpha = 0.92;
+        c.beginPath(); c.ellipse(0, -r * 0.52, r * 0.34, r * 0.56, 0, 0, Math.PI * 2); c.fill(); c.restore();
       }
-      ctx.globalAlpha = 1; ctx.fillStyle = centerCol;
-      ctx.beginPath(); ctx.arc(0, 0, r * 0.28, 0, Math.PI * 2); ctx.fill();
-      ctx.fillStyle = 'rgba(255,255,255,0.6)';
-      ctx.beginPath(); ctx.arc(-r * 0.08, -r * 0.08, r * 0.09, 0, Math.PI * 2); ctx.fill();
-      ctx.restore();
+      c.globalAlpha = 1; c.fillStyle = cCol; c.beginPath(); c.arc(0, 0, r * 0.28, 0, Math.PI * 2); c.fill();
+      c.fillStyle = 'rgba(255,255,255,0.6)'; c.beginPath(); c.arc(-r * 0.08, -r * 0.08, r * 0.09, 0, Math.PI * 2); c.fill();
+      c.restore();
     }
-
-    function drawLeaf(x, y, len, ang, col) {
-      ctx.save(); ctx.translate(x, y); ctx.rotate(ang);
-      ctx.fillStyle = col; ctx.globalAlpha = 0.85;
-      ctx.beginPath(); ctx.moveTo(0, 0);
-      ctx.quadraticCurveTo(len * 0.5, -len * 0.42, len, 0);
-      ctx.quadraticCurveTo(len * 0.5, len * 0.42, 0, 0); ctx.fill();
-      ctx.strokeStyle = 'rgba(255,255,255,0.28)'; ctx.lineWidth = 1.6;
-      ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(len * 0.84, 0); ctx.stroke();
-      ctx.restore();
+    function drawLeaf(c, x, y, len, ang, col) {
+      c.save(); c.translate(x, y); c.rotate(ang); c.fillStyle = col; c.globalAlpha = 0.85;
+      c.beginPath(); c.moveTo(0, 0); c.quadraticCurveTo(len * 0.5, -len * 0.42, len, 0); c.quadraticCurveTo(len * 0.5, len * 0.42, 0, 0); c.fill();
+      c.strokeStyle = 'rgba(255,255,255,0.28)'; c.lineWidth = 1.6;
+      c.beginPath(); c.moveTo(0, 0); c.lineTo(len * 0.84, 0); c.stroke(); c.restore();
     }
-
-    function drawFloralCorner(x, y, scale, fx, fy, t) {
-      ctx.save(); ctx.translate(x, y); ctx.scale(fx * scale, fy * scale);
-      ctx.strokeStyle = t.leaf; ctx.globalAlpha = 0.65; ctx.lineWidth = 3.5;
-      ctx.beginPath(); ctx.moveTo(-10, 120); ctx.quadraticCurveTo(35, 35, 130, -6); ctx.stroke();
-      drawLeaf(12, 92, 54, -1.1, t.leaf); drawLeaf(28, 60, 48, -0.4, t.leaf);
-      drawLeaf(76, 18, 52, -0.15, t.leaf); drawLeaf(64, 30, 44, 0.72, t.leaf); drawLeaf(18, 12, 46, 0.85, t.leaf);
-      ctx.fillStyle = t.accent; ctx.globalAlpha = 0.9;
-      [[102, 5, 7], [116, 18, 5], [14, 112, 6], [30, 126, 5]].forEach(([bx, by, br]) => {
-        ctx.beginPath(); ctx.arc(bx, by, br, 0, Math.PI * 2); ctx.fill();
-      });
-      drawFlower(42, 42, 40, t.petal1, t.accent, 6, 0.2);
-      drawFlower(92, 20, 24, t.petal2, t.accent2, 5, 0.5);
-      drawFlower(22, 92, 22, t.petal2, t.accent, 5, 0.9);
-      ctx.restore();
+    function drawFloralCorner(c, x, y, scale, fx, fy, t) {
+      c.save(); c.translate(x, y); c.scale(fx * scale, fy * scale);
+      c.strokeStyle = t.leaf; c.globalAlpha = 0.65; c.lineWidth = 3.5;
+      c.beginPath(); c.moveTo(-10, 120); c.quadraticCurveTo(35, 35, 130, -6); c.stroke();
+      drawLeaf(c, 12, 92, 54, -1.1, t.leaf); drawLeaf(c, 28, 60, 48, -0.4, t.leaf);
+      drawLeaf(c, 76, 18, 52, -0.15, t.leaf); drawLeaf(c, 64, 30, 44, 0.72, t.leaf); drawLeaf(c, 18, 12, 46, 0.85, t.leaf);
+      c.fillStyle = t.accent; c.globalAlpha = 0.9;
+      [[102,5,7],[116,18,5],[14,112,6],[30,126,5]].forEach(([bx,by,br]) => { c.beginPath(); c.arc(bx,by,br,0,Math.PI*2); c.fill(); });
+      drawFlower(c, 42, 42, 40, t.petal1, t.accent, 6, 0.2);
+      drawFlower(c, 92, 20, 24, t.petal2, t.accent2, 5, 0.5);
+      drawFlower(c, 22, 92, 22, t.petal2, t.accent, 5, 0.9);
+      c.restore();
     }
-
-    function drawLattice(W, H, col, alpha) {
-      ctx.save(); ctx.strokeStyle = col; ctx.globalAlpha = alpha; ctx.lineWidth = 1.2;
-      const step = 90;
-      for (let x = 0; x <= W + H; x += step) {
-        ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(0, x); ctx.stroke();
-        ctx.beginPath(); ctx.moveTo(W - x, 0); ctx.lineTo(W, x); ctx.stroke();
-      }
-      ctx.restore();
-    }
-
-    function drawStar(cx, cy, r, col, alpha) {
-      ctx.save(); ctx.globalAlpha = alpha; ctx.fillStyle = col; ctx.beginPath();
+    function drawStar(c, cx, cy, r, col, a) {
+      c.save(); c.globalAlpha = a; c.fillStyle = col; c.beginPath();
       for (let i = 0; i < 8; i++) {
-        const a = (i * Math.PI) / 4; const rad = i % 2 === 0 ? r : r * 0.34;
-        const x = cx + Math.cos(a) * rad; const y = cy + Math.sin(a) * rad;
-        if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+        const ang = (i * Math.PI) / 4; const rad = i % 2 === 0 ? r : r * 0.34;
+        const x = cx + Math.cos(ang) * rad; const y = cy + Math.sin(ang) * rad;
+        if (i === 0) c.moveTo(x, y); else c.lineTo(x, y);
       }
-      ctx.closePath(); ctx.fill(); ctx.restore();
+      c.closePath(); c.fill(); c.restore();
     }
-
-    function drawRubElHizb(cx, cy, r, col, alpha) {
-      ctx.save(); ctx.translate(cx, cy); ctx.globalAlpha = alpha; ctx.strokeStyle = col; ctx.lineWidth = 2.6;
-      ctx.strokeRect(-r, -r, r * 2, r * 2); ctx.rotate(Math.PI / 4); ctx.strokeRect(-r, -r, r * 2, r * 2);
-      ctx.restore();
+    function drawLantern(c, x, y, len, s, goldCol, glowCol) {
+      c.save(); c.translate(x, y); c.strokeStyle = goldCol; c.lineWidth = 3 * s;
+      c.beginPath(); c.moveTo(0, 0); c.lineTo(0, len); c.stroke(); c.translate(0, len);
+      const h = c.createRadialGradient(0, 48 * s, 4, 0, 48 * s, 96 * s);
+      h.addColorStop(0, glowCol); h.addColorStop(1, 'rgba(255,200,80,0)');
+      c.fillStyle = h; c.beginPath(); c.arc(0, 48 * s, 96 * s, 0, Math.PI * 2); c.fill();
+      c.fillStyle = goldCol; c.beginPath(); c.moveTo(-26 * s, 26 * s); c.quadraticCurveTo(0, -10 * s, 26 * s, 26 * s); c.closePath(); c.fill();
+      c.fillStyle = '#fff3b0'; c.strokeStyle = goldCol; c.lineWidth = 4 * s;
+      c.beginPath(); c.moveTo(-24*s,26*s); c.lineTo(24*s,26*s); c.lineTo(30*s,60*s); c.lineTo(18*s,84*s); c.lineTo(-18*s,84*s); c.lineTo(-30*s,60*s); c.closePath(); c.fill(); c.stroke();
+      c.strokeStyle = goldCol; c.lineWidth = 2.5 * s;
+      c.beginPath(); c.moveTo(0, 26*s); c.lineTo(0, 84*s); c.moveTo(-29*s, 56*s); c.lineTo(29*s, 56*s); c.stroke();
+      c.fillStyle = goldCol; c.beginPath(); c.arc(0, 92 * s, 7 * s, 0, Math.PI * 2); c.fill(); c.restore();
     }
-
-    function drawLantern(x, y, chainLen, s, goldCol, glowCol) {
-      ctx.save(); ctx.translate(x, y); ctx.strokeStyle = goldCol; ctx.lineWidth = 3 * s;
-      ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, chainLen); ctx.stroke();
-      ctx.translate(0, chainLen);
-      const halo = ctx.createRadialGradient(0, 48 * s, 4, 0, 48 * s, 96 * s);
-      halo.addColorStop(0, glowCol); halo.addColorStop(1, 'rgba(255,200,80,0)');
-      ctx.fillStyle = halo; ctx.beginPath(); ctx.arc(0, 48 * s, 96 * s, 0, Math.PI * 2); ctx.fill();
-      ctx.fillStyle = goldCol;
-      ctx.beginPath(); ctx.moveTo(-26 * s, 26 * s); ctx.quadraticCurveTo(0, -10 * s, 26 * s, 26 * s); ctx.closePath(); ctx.fill();
-      ctx.fillStyle = '#fff3b0'; ctx.strokeStyle = goldCol; ctx.lineWidth = 4 * s;
-      ctx.beginPath();
-      ctx.moveTo(-24 * s, 26 * s); ctx.lineTo(24 * s, 26 * s); ctx.lineTo(30 * s, 60 * s);
-      ctx.lineTo(18 * s, 84 * s); ctx.lineTo(-18 * s, 84 * s); ctx.lineTo(-30 * s, 60 * s);
-      ctx.closePath(); ctx.fill(); ctx.stroke();
-      ctx.strokeStyle = goldCol; ctx.lineWidth = 2.5 * s;
-      ctx.beginPath(); ctx.moveTo(0, 26 * s); ctx.lineTo(0, 84 * s); ctx.moveTo(-29 * s, 56 * s); ctx.lineTo(29 * s, 56 * s); ctx.stroke();
-      ctx.fillStyle = goldCol; ctx.beginPath(); ctx.arc(0, 92 * s, 7 * s, 0, Math.PI * 2); ctx.fill();
-      ctx.restore();
-    }
-
-    function drawFirework(cx, cy, r, c1, c2) {
-      ctx.save();
-      const glow = ctx.createRadialGradient(cx, cy, 2, cx, cy, r * 0.9);
-      glow.addColorStop(0, c1); glow.addColorStop(1, 'rgba(0,0,0,0)');
-      ctx.globalAlpha = 0.25; ctx.fillStyle = glow; ctx.beginPath(); ctx.arc(cx, cy, r * 0.9, 0, Math.PI * 2); ctx.fill();
-      ctx.globalAlpha = 0.88;
+    function drawFirework(c, cx, cy, r, c1, c2) {
+      c.save(); const g = c.createRadialGradient(cx, cy, 2, cx, cy, r * 0.9);
+      g.addColorStop(0, c1); g.addColorStop(1, 'rgba(0,0,0,0)');
+      c.globalAlpha = 0.25; c.fillStyle = g; c.beginPath(); c.arc(cx, cy, r * 0.9, 0, Math.PI * 2); c.fill();
+      c.globalAlpha = 0.88;
       for (let i = 0; i < 20; i++) {
-        const a = (i * Math.PI * 2) / 20;
-        ctx.strokeStyle = i % 2 === 0 ? c1 : c2; ctx.lineWidth = i % 2 === 0 ? 4 : 2.5;
-        const len = i % 2 === 0 ? r : r * 0.68;
-        ctx.beginPath(); ctx.moveTo(cx + Math.cos(a) * r * 0.16, cy + Math.sin(a) * r * 0.16);
-        ctx.lineTo(cx + Math.cos(a) * len, cy + Math.sin(a) * len); ctx.stroke();
-        ctx.fillStyle = '#ffffff'; ctx.beginPath();
-        ctx.arc(cx + Math.cos(a) * len, cy + Math.sin(a) * len, 3.2, 0, Math.PI * 2); ctx.fill();
+        const a = (i * Math.PI * 2) / 20; const len = i % 2 === 0 ? r : r * 0.68;
+        c.strokeStyle = i % 2 === 0 ? c1 : c2; c.lineWidth = i % 2 === 0 ? 4 : 2.5;
+        c.beginPath(); c.moveTo(cx + Math.cos(a) * r * 0.16, cy + Math.sin(a) * r * 0.16); c.lineTo(cx + Math.cos(a) * len, cy + Math.sin(a) * len); c.stroke();
+        c.fillStyle = '#ffffff'; c.beginPath(); c.arc(cx + Math.cos(a) * len, cy + Math.sin(a) * len, 3.2, 0, Math.PI * 2); c.fill();
       }
-      ctx.restore();
+      c.restore();
     }
-
-    function drawBalloon(x, y, rx, ry, col, stringLen) {
-      ctx.save();
-      ctx.strokeStyle = 'rgba(255,255,255,0.55)'; ctx.lineWidth = 2.6;
-      ctx.beginPath(); ctx.moveTo(x, y + ry + 6);
-      ctx.bezierCurveTo(x - 18, y + ry + stringLen * 0.35, x + 22, y + ry + stringLen * 0.7, x - 4, y + ry + stringLen);
-      ctx.stroke();
-      const bg = ctx.createRadialGradient(x - rx * 0.35, y - ry * 0.35, 6, x, y, ry * 1.15);
+    function drawBalloon(c, x, y, rx, ry, col, sLen) {
+      c.save(); c.strokeStyle = 'rgba(255,255,255,0.55)'; c.lineWidth = 2.6;
+      c.beginPath(); c.moveTo(x, y + ry + 6); c.bezierCurveTo(x - 18, y + ry + sLen * 0.35, x + 22, y + ry + sLen * 0.7, x - 4, y + ry + sLen); c.stroke();
+      const bg = c.createRadialGradient(x - rx * 0.35, y - ry * 0.35, 6, x, y, ry * 1.15);
       bg.addColorStop(0, '#ffffff'); bg.addColorStop(0.22, col); bg.addColorStop(1, '#1e1b2e');
-      ctx.fillStyle = bg; ctx.beginPath(); ctx.ellipse(x, y, rx, ry, 0, 0, Math.PI * 2); ctx.fill();
-      ctx.fillStyle = 'rgba(255,255,255,0.55)';
-      ctx.beginPath(); ctx.ellipse(x - rx * 0.36, y - ry * 0.34, rx * 0.18, ry * 0.28, -0.4, 0, Math.PI * 2); ctx.fill();
-      ctx.fillStyle = col;
-      ctx.beginPath(); ctx.moveTo(x - 7, y + ry + 8); ctx.lineTo(x + 7, y + ry + 8); ctx.lineTo(x, y + ry - 2); ctx.closePath(); ctx.fill();
-      ctx.restore();
+      c.fillStyle = bg; c.beginPath(); c.ellipse(x, y, rx, ry, 0, 0, Math.PI * 2); c.fill();
+      c.fillStyle = 'rgba(255,255,255,0.55)'; c.beginPath(); c.ellipse(x - rx * 0.36, y - ry * 0.34, rx * 0.18, ry * 0.28, -0.4, 0, Math.PI * 2); c.fill();
+      c.fillStyle = col; c.beginPath(); c.moveTo(x - 7, y + ry + 8); c.lineTo(x + 7, y + ry + 8); c.lineTo(x, y + ry - 2); c.closePath(); c.fill(); c.restore();
     }
-
-    function drawBunting(W, y0, colors) {
-      ctx.save(); ctx.strokeStyle = 'rgba(255,255,255,0.45)'; ctx.lineWidth = 3;
-      ctx.beginPath(); ctx.moveTo(0, y0); ctx.quadraticCurveTo(W / 2, y0 + 115, W, y0); ctx.stroke();
-      const count = 11;
-      for (let i = 1; i < count; i++) {
-        const t = i / count; const x = W * t;
-        const y = (1 - t) * (1 - t) * y0 + 2 * (1 - t) * t * (y0 + 115) + t * t * y0;
-        ctx.fillStyle = colors[i % colors.length];
-        ctx.beginPath(); ctx.moveTo(x - 32, y - 2); ctx.lineTo(x + 32, y - 2); ctx.lineTo(x, y + 58); ctx.closePath(); ctx.fill();
+    function drawBunting(c, W, y0, colors) {
+      c.save(); c.strokeStyle = 'rgba(255,255,255,0.45)'; c.lineWidth = 3;
+      c.beginPath(); c.moveTo(0, y0); c.quadraticCurveTo(W / 2, y0 + 115, W, y0); c.stroke();
+      for (let i = 1; i < 11; i++) {
+        const t = i / 11, x = W * t, y = (1 - t) * (1 - t) * y0 + 2 * (1 - t) * t * (y0 + 115) + t * t * y0;
+        c.fillStyle = colors[i % colors.length];
+        c.beginPath(); c.moveTo(x - 32, y - 2); c.lineTo(x + 32, y - 2); c.lineTo(x, y + 58); c.closePath(); c.fill();
       }
-      ctx.restore();
+      c.restore();
     }
-
-    function drawMiniCake(cx, cy, accent, accent2) {
-      ctx.save(); ctx.translate(cx, cy);
-      const hg = ctx.createRadialGradient(0, -10, 8, 0, -10, 95);
-      hg.addColorStop(0, 'rgba(255,215,102,0.35)'); hg.addColorStop(1, 'rgba(0,0,0,0)');
-      ctx.fillStyle = hg; ctx.beginPath(); ctx.arc(0, -10, 95, 0, Math.PI * 2); ctx.fill();
-      ctx.fillStyle = 'rgba(255,255,255,0.85)'; ctx.beginPath(); ctx.ellipse(0, 48, 86, 14, 0, 0, Math.PI * 2); ctx.fill();
-      ctx.fillStyle = '#fff1f2'; rr(-64, 4, 128, 44, 10); ctx.fill();
-      ctx.fillStyle = accent2; rr(-64, 4, 128, 16, 8); ctx.fill();
-      ctx.fillStyle = '#fde68a'; rr(-44, -28, 88, 34, 8); ctx.fill();
+    function drawMiniCake(c, cx, cy, accent2) {
+      c.save(); c.translate(cx, cy);
+      const hg = c.createRadialGradient(0, -10, 8, 0, -10, 95); hg.addColorStop(0, 'rgba(255,215,102,0.35)'); hg.addColorStop(1, 'rgba(0,0,0,0)');
+      c.fillStyle = hg; c.beginPath(); c.arc(0, -10, 95, 0, Math.PI * 2); c.fill();
+      c.fillStyle = 'rgba(255,255,255,0.85)'; c.beginPath(); c.ellipse(0, 48, 86, 14, 0, 0, Math.PI * 2); c.fill();
+      c.fillStyle = '#fff1f2'; rr(c, -64, 4, 128, 44, 10); c.fill();
+      c.fillStyle = accent2; rr(c, -64, 4, 128, 16, 8); c.fill();
+      c.fillStyle = '#fde68a'; rr(c, -44, -28, 88, 34, 8); c.fill();
       [-20, 0, 20].forEach((off) => {
-        ctx.fillStyle = accent2; ctx.fillRect(off - 4, -56, 8, 28);
-        ctx.fillStyle = '#facc15'; ctx.beginPath(); ctx.ellipse(off, -65, 5, 10, 0, 0, Math.PI * 2); ctx.fill();
-        ctx.fillStyle = '#ffffff'; ctx.beginPath(); ctx.arc(off, -62, 3, 0, Math.PI * 2); ctx.fill();
+        c.fillStyle = accent2; c.fillRect(off - 4, -56, 8, 28);
+        c.fillStyle = '#facc15'; c.beginPath(); c.ellipse(off, -65, 5, 10, 0, 0, Math.PI * 2); c.fill();
+        c.fillStyle = '#ffffff'; c.beginPath(); c.arc(off, -62, 3, 0, Math.PI * 2); c.fill();
       });
-      ctx.restore();
+      c.restore();
     }
-
-    function drawWeddingRings(cx, cy, goldCol) {
-      ctx.save(); ctx.translate(cx, cy);
-      const glow = ctx.createRadialGradient(0, 0, 10, 0, 0, 125);
-      glow.addColorStop(0, 'rgba(244,180,0,0.28)'); glow.addColorStop(1, 'rgba(0,0,0,0)');
-      ctx.fillStyle = glow; ctx.beginPath(); ctx.arc(0, 0, 125, 0, Math.PI * 2); ctx.fill();
-      ctx.lineWidth = 14; ctx.strokeStyle = goldCol;
-      ctx.beginPath(); ctx.arc(-40, 0, 56, 0, Math.PI * 2); ctx.stroke();
-      ctx.beginPath(); ctx.arc(40, 0, 56, 0, Math.PI * 2); ctx.stroke();
-      // Diamond sparkle on right ring
-      drawStar(40, -60, 22, '#ffffff', 0.95);
-      drawStar(40, -60, 12, '#38bdf8', 0.85);
-      ctx.restore();
+    function drawWeddingRings(c, cx, cy, goldCol) {
+      c.save(); c.translate(cx, cy);
+      const g = c.createRadialGradient(0, 0, 10, 0, 0, 125); g.addColorStop(0, 'rgba(244,180,0,0.28)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+      c.fillStyle = g; c.beginPath(); c.arc(0, 0, 125, 0, Math.PI * 2); c.fill();
+      c.lineWidth = 14; c.strokeStyle = goldCol;
+      c.beginPath(); c.arc(-40, 0, 56, 0, Math.PI * 2); c.stroke();
+      c.beginPath(); c.arc(40, 0, 56, 0, Math.PI * 2); c.stroke();
+      drawStar(c, 40, -60, 22, '#ffffff', 0.95); drawStar(c, 40, -60, 12, '#38bdf8', 0.85);
+      c.restore();
     }
-
-    function drawIslamicArch(W, H, col, alpha) {
-      ctx.save(); ctx.strokeStyle = col; ctx.globalAlpha = alpha; ctx.lineWidth = 4;
+    function drawIslamicArch(c, W, H, col, a) {
+      c.save(); c.strokeStyle = col; c.globalAlpha = a; c.lineWidth = 4;
       const m = 66, top = 120, base = 260;
-      ctx.beginPath();
-      ctx.moveTo(m, H - m); ctx.lineTo(m, base);
-      ctx.quadraticCurveTo(m, top + 30, W / 2, top - 16);
-      ctx.quadraticCurveTo(W - m, top + 30, W - m, base);
-      ctx.lineTo(W - m, H - m); ctx.closePath(); ctx.stroke();
-      ctx.lineWidth = 1.8; ctx.globalAlpha = alpha * 0.6;
-      ctx.beginPath();
-      ctx.moveTo(m + 18, H - m - 18); ctx.lineTo(m + 18, base + 8);
-      ctx.quadraticCurveTo(m + 18, top + 50, W / 2, top + 8);
-      ctx.quadraticCurveTo(W - m - 18, top + 50, W - m - 18, base + 8);
-      ctx.lineTo(W - m - 18, H - m - 18); ctx.closePath(); ctx.stroke();
-      ctx.restore();
+      c.beginPath(); c.moveTo(m, H - m); c.lineTo(m, base);
+      c.quadraticCurveTo(m, top + 30, W / 2, top - 16); c.quadraticCurveTo(W - m, top + 30, W - m, base);
+      c.lineTo(W - m, H - m); c.closePath(); c.stroke();
+      c.lineWidth = 1.8; c.globalAlpha = a * 0.6;
+      c.beginPath(); c.moveTo(m + 18, H - m - 18); c.lineTo(m + 18, base + 8);
+      c.quadraticCurveTo(m + 18, top + 50, W / 2, top + 8); c.quadraticCurveTo(W - m - 18, top + 50, W - m - 18, base + 8);
+      c.lineTo(W - m - 18, H - m - 18); c.closePath(); c.stroke(); c.restore();
+    }
+    function drawArtDecoFrame(c, W, H, col) {
+      c.save(); c.strokeStyle = col; c.globalAlpha = 0.72; c.lineWidth = 4;
+      c.strokeRect(48, 48, W - 96, H - 96); c.globalAlpha = 0.34; c.lineWidth = 2; c.strokeRect(68, 68, W - 136, H - 136);
+      [[48,48],[W-48,48],[48,H-48],[W-48,H-48]].forEach(([x,y]) => drawStar(c, x, y, 16, col, 0.95)); c.restore();
     }
 
-    function drawArtDecoFrame(W, H, col) {
-      ctx.save(); ctx.strokeStyle = col; ctx.globalAlpha = 0.72; ctx.lineWidth = 4;
-      ctx.strokeRect(48, 48, W - 96, H - 96);
-      ctx.globalAlpha = 0.34; ctx.lineWidth = 2;
-      ctx.strokeRect(68, 68, W - 136, H - 136);
-      [[48,48],[W-48,48],[48,H-48],[W-48,H-48]].forEach(([x,y]) => drawStar(x, y, 16, col, 0.95));
-      ctx.restore();
-    }
-
-    function drawUserPhoto(W, curY, isStory, t) {
-      const frame = inpFrame.value;
-      const rad = isStory ? 174 : 120;
-      const cx = W / 2;
-      const cy = curY + rad;
-
-      if (frame === 'circle') {
-        ctx.save();
-        ctx.beginPath(); ctx.arc(cx, cy, rad + 18, 0, Math.PI * 2);
-        ctx.strokeStyle = t.accent; ctx.globalAlpha = 0.45; ctx.lineWidth = 4; ctx.stroke();
-        ctx.globalAlpha = 1; ctx.beginPath(); ctx.arc(cx, cy, rad + 10, 0, Math.PI * 2);
-        ctx.fillStyle = t.accent; ctx.fill();
-        ctx.beginPath(); ctx.arc(cx, cy, rad, 0, Math.PI * 2); ctx.closePath(); ctx.clip();
-        const sc = Math.max((rad * 2) / userImg.naturalWidth, (rad * 2) / userImg.naturalHeight);
-        ctx.drawImage(userImg, cx - (userImg.naturalWidth * sc) / 2, cy - (userImg.naturalHeight * sc) / 2, userImg.naturalWidth * sc, userImg.naturalHeight * sc);
-        ctx.restore();
-      } else if (frame === 'rounded') {
-        const s = rad * 2;
-        ctx.save();
-        ctx.fillStyle = t.accent; rr(cx - rad - 10, curY - 10, s + 20, s + 20, 38); ctx.fill();
-        rr(cx - rad, curY, s, s, 30); ctx.clip();
-        const sc = Math.max(s / userImg.naturalWidth, s / userImg.naturalHeight);
-        ctx.drawImage(userImg, cx - (userImg.naturalWidth * sc) / 2, cy - (userImg.naturalHeight * sc) / 2, userImg.naturalWidth * sc, userImg.naturalHeight * sc);
-        ctx.restore();
-      } else {
-        // Polaroid style
-        const pw = rad * 2.05;
-        const ph = rad * 2.0;
-        ctx.save();
-        ctx.shadowColor = 'rgba(0,0,0,0.35)'; ctx.shadowBlur = 24;
-        ctx.fillStyle = '#ffffff'; rr(cx - pw / 2 - 18, curY - 16, pw + 36, ph + 78, 12); ctx.fill();
-        ctx.shadowBlur = 0;
-        rr(cx - pw / 2, curY, pw, ph, 6); ctx.clip();
-        const sc = Math.max(pw / userImg.naturalWidth, ph / userImg.naturalHeight);
-        ctx.drawImage(userImg, cx - (userImg.naturalWidth * sc) / 2, curY + ph / 2 - (userImg.naturalHeight * sc) / 2, userImg.naturalWidth * sc, userImg.naturalHeight * sc);
-        ctx.restore();
-        return curY + ph + 115;
-      }
-
-      if (chkFlowers.checked) {
-        drawFlower(cx - rad * 0.72, cy + rad * 0.72, 22, t.petal1, t.accent, 6, 0.3);
-        drawFlower(cx + rad * 0.72, cy + rad * 0.72, 22, t.petal2, t.accent2, 6, 0.7);
-      }
-      return cy + rad + (isStory ? 84 : 56);
-    }
-
-    function drawCard() {
+    function renderCardTo(targetCanvas, allowUserPhoto) {
       const isStory = inpFormat.value === 'story';
-      const W = 1080;
-      const H = isStory ? 1920 : 1080;
-      canvas.width = W; canvas.height = H;
-
-      const t = THEMES[activeTheme];
-      const occ = OCCASIONS[activeOcc];
-      const ff = getFontFamily();
+      const W = 1080, H = isStory ? 1920 : 1080;
+      targetCanvas.width = W; targetCanvas.height = H;
+      const c = targetCanvas.getContext('2d');
+      const t = THEMES[activeTheme], occ = OCCASIONS[activeOcc], ff = getFontFamily();
       stageLabel.textContent = `Live HD Preview • ${occ.name} (${W}×${H})`;
 
-      const bg = ctx.createRadialGradient(W * 0.5, H * 0.30, 40, W * 0.5, H * 0.5, Math.max(W, H) * 0.80);
+      const bg = c.createRadialGradient(W * 0.5, H * 0.30, 40, W * 0.5, H * 0.5, Math.max(W, H) * 0.80);
       bg.addColorStop(0, t.bg2); bg.addColorStop(0.55, t.bg3); bg.addColorStop(1, t.bg1);
-      ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+      c.fillStyle = bg; c.fillRect(0, 0, W, H);
 
       if (activeOcc === 'jummah' || activeOcc === 'eid') {
-        drawLattice(W, H, t.accent, t.light ? 0.08 : 0.06);
+        c.save(); c.strokeStyle = t.accent; c.globalAlpha = t.light ? 0.08 : 0.06; c.lineWidth = 1.2;
+        for (let x = 0; x <= W + H; x += 90) {
+          c.beginPath(); c.moveTo(x, 0); c.lineTo(0, x); c.stroke();
+          c.beginPath(); c.moveTo(W - x, 0); c.lineTo(W, x); c.stroke();
+        }
+        c.restore();
       }
-
       if (chkSparkles.checked) {
-        ctx.save(); ctx.globalAlpha = t.light ? 0.14 : 0.2;
-        const o1 = ctx.createRadialGradient(W * 0.18, H * 0.22, 10, W * 0.18, H * 0.22, 260);
-        o1.addColorStop(0, t.accent); o1.addColorStop(1, 'transparent');
-        ctx.fillStyle = o1; ctx.fillRect(0, 0, W, H);
-        const o2 = ctx.createRadialGradient(W * 0.84, H * 0.78, 10, W * 0.84, H * 0.78, 300);
-        o2.addColorStop(0, t.accent2); o2.addColorStop(1, 'transparent');
-        ctx.fillStyle = o2; ctx.fillRect(0, 0, W, H);
-        ctx.restore();
+        c.save(); c.globalAlpha = t.light ? 0.14 : 0.2;
+        const o1 = c.createRadialGradient(W * 0.18, H * 0.22, 10, W * 0.18, H * 0.22, 260);
+        o1.addColorStop(0, t.accent); o1.addColorStop(1, 'transparent'); c.fillStyle = o1; c.fillRect(0, 0, W, H);
+        const o2 = c.createRadialGradient(W * 0.84, H * 0.78, 10, W * 0.84, H * 0.78, 300);
+        o2.addColorStop(0, t.accent2); o2.addColorStop(1, 'transparent'); c.fillStyle = o2; c.fillRect(0, 0, W, H);
+        c.restore();
       }
 
-      // Unique artwork per occasion
       if (activeOcc === 'newyear') {
-        drawArtDecoFrame(W, H, t.border);
-        // Shooting star trail
-        ctx.save();
-        const sg = ctx.createLinearGradient(120, isStory ? 220 : 120, 420, isStory ? 350 : 210);
-        sg.addColorStop(0, 'rgba(255,255,255,0)'); sg.addColorStop(1, t.accent);
-        ctx.strokeStyle = sg; ctx.lineWidth = 4; ctx.globalAlpha = 0.7;
-        ctx.beginPath(); ctx.moveTo(120, isStory ? 220 : 120); ctx.lineTo(420, isStory ? 350 : 210); ctx.stroke();
-        drawStar(420, isStory ? 350 : 210, 14, '#ffffff', 0.95);
-        ctx.restore();
-
-        ctx.save(); ctx.globalAlpha = t.light ? 0.08 : 0.09; ctx.fillStyle = t.accent;
-        ctx.font = `900 ${isStory ? 340 : 300}px ${ff}`;
-        ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-        ctx.fillText('2027', W / 2, isStory ? H * 0.44 : H * 0.50); ctx.restore();
-
-        drawFirework(190, isStory ? 310 : 190, 102, t.accent, t.accent2);
-        drawFirework(890, isStory ? 360 : 210, 88, t.accent2, t.petal1);
-        drawFirework(860, H - (isStory ? 300 : 190), 76, t.accent, '#ffffff');
-        drawFirework(210, H - (isStory ? 330 : 190), 68, t.petal1, t.accent);
+        drawArtDecoFrame(c, W, H, t.border);
+        c.save(); c.globalAlpha = t.light ? 0.08 : 0.09; c.fillStyle = t.accent;
+        c.font = `900 ${isStory ? 340 : 300}px ${ff}`; c.textAlign = 'center'; c.textBaseline = 'middle';
+        c.fillText('2027', W / 2, isStory ? H * 0.44 : H * 0.50); c.restore();
+        drawFirework(c, 190, isStory ? 310 : 190, 102, t.accent, t.accent2);
+        drawFirework(c, 890, isStory ? 360 : 210, 88, t.accent2, t.petal1);
+        drawFirework(c, 860, H - (isStory ? 300 : 190), 76, t.accent, '#ffffff');
+        drawFirework(c, 210, H - (isStory ? 330 : 190), 68, t.petal1, t.accent);
       } else if (activeOcc === 'jummah') {
-        drawIslamicArch(W, H, t.border, 0.85);
-        drawRubElHizb(150, isStory ? 280 : 165, 22, t.accent, 0.48);
-        drawRubElHizb(W - 150, isStory ? 280 : 165, 22, t.accent, 0.48);
-        drawLantern(210, 0, isStory ? 210 : 120, isStory ? 1.15 : 0.92, t.accent, 'rgba(255,220,100,0.45)');
-        drawLantern(W - 210, 0, isStory ? 210 : 120, isStory ? 1.15 : 0.92, t.accent, 'rgba(255,220,100,0.45)');
-        ctx.save(); ctx.fillStyle = t.accent;
-        const mx = W / 2, my = isStory ? 245 : 145, mr = 46;
-        ctx.beginPath(); ctx.arc(mx, my, mr, 0, Math.PI * 2); ctx.fill();
-        ctx.fillStyle = t.bg2; ctx.beginPath(); ctx.arc(mx + 16, my - 10, mr * 0.84, 0, Math.PI * 2); ctx.fill();
-        ctx.restore();
+        drawIslamicArch(c, W, H, t.border, 0.85);
+        drawLantern(c, 210, 0, isStory ? 210 : 120, isStory ? 1.15 : 0.92, t.accent, 'rgba(255,220,100,0.45)');
+        drawLantern(c, W - 210, 0, isStory ? 210 : 120, isStory ? 1.15 : 0.92, t.accent, 'rgba(255,220,100,0.45)');
+        c.save(); c.fillStyle = t.accent; const mx = W / 2, my = isStory ? 245 : 145, mr = 46;
+        c.beginPath(); c.arc(mx, my, mr, 0, Math.PI * 2); c.fill();
+        c.fillStyle = t.bg2; c.beginPath(); c.arc(mx + 16, my - 10, mr * 0.84, 0, Math.PI * 2); c.fill(); c.restore();
       } else if (activeOcc === 'birthday') {
-        drawArtDecoFrame(W, H, t.border);
-        drawBunting(W, isStory ? 110 : 62, [t.accent, t.accent2, t.petal1, '#4ade80', '#38bdf8']);
-        drawBalloon(155, isStory ? 440 : 280, 62, 78, '#fb7185', 145);
-        drawBalloon(235, isStory ? 510 : 340, 50, 64, '#facc15', 120);
-        drawBalloon(W - 155, isStory ? 440 : 280, 62, 78, '#38bdf8', 145);
-        drawBalloon(W - 235, isStory ? 520 : 345, 48, 62, '#c084fc', 115);
-        const cc = ['#ffd166', '#fb7185', '#38bdf8', '#4ade80', '#e879f9'];
-        for (let i = 0; i < 28; i++) {
-          ctx.save(); ctx.globalAlpha = 0.65; ctx.fillStyle = cc[i % cc.length];
-          ctx.beginPath(); ctx.arc(95 + ((i * 181) % (W - 190)), 120 + ((i * 251) % (H - 220)), 6 + (i % 5) * 2, 0, Math.PI * 2); ctx.fill();
-          ctx.restore();
-        }
+        drawArtDecoFrame(c, W, H, t.border);
+        drawBunting(c, W, isStory ? 110 : 62, [t.accent, t.accent2, t.petal1, '#4ade80', '#38bdf8']);
+        drawBalloon(c, 155, isStory ? 440 : 280, 62, 78, '#fb7185', 145);
+        drawBalloon(c, W - 155, isStory ? 440 : 280, 62, 78, '#38bdf8', 145);
       } else if (activeOcc === 'eid') {
-        drawIslamicArch(W, H, t.border, 0.85);
-        drawLantern(175, 0, isStory ? 260 : 155, isStory ? 1.15 : 0.9, t.accent, 'rgba(255,220,100,0.48)');
-        drawLantern(W - 175, 0, isStory ? 235 : 135, isStory ? 1.0 : 0.82, t.accent, 'rgba(255,220,100,0.45)');
-        ctx.save(); ctx.strokeStyle = t.accent; ctx.lineWidth = 2; ctx.globalAlpha = 0.7;
-        [[300, isStory ? 180 : 110], [W - 300, isStory ? 200 : 120]].forEach(([sx, sl]) => {
-          ctx.beginPath(); ctx.moveTo(sx, 0); ctx.lineTo(sx, sl); ctx.stroke();
-          drawStar(sx, sl + 10, 16, t.accent, 0.95);
-        });
-        ctx.restore();
-        ctx.save(); ctx.fillStyle = t.accent;
-        const cx = W / 2, cy = isStory ? 255 : 152, cr = 54;
-        ctx.beginPath(); ctx.arc(cx, cy, cr, 0, Math.PI * 2); ctx.fill();
-        ctx.fillStyle = t.bg2; ctx.beginPath(); ctx.arc(cx - 19, cy - 12, cr * 0.85, 0, Math.PI * 2); ctx.fill();
-        ctx.restore();
+        drawIslamicArch(c, W, H, t.border, 0.85);
+        drawLantern(c, 175, 0, isStory ? 260 : 155, isStory ? 1.15 : 0.9, t.accent, 'rgba(255,220,100,0.48)');
+        drawLantern(c, W - 175, 0, isStory ? 235 : 135, isStory ? 1.0 : 0.82, t.accent, 'rgba(255,220,100,0.45)');
+        c.save(); c.fillStyle = t.accent; const cx = W / 2, cy = isStory ? 255 : 152, cr = 54;
+        c.beginPath(); c.arc(cx, cy, cr, 0, Math.PI * 2); c.fill();
+        c.fillStyle = t.bg2; c.beginPath(); c.arc(cx - 19, cy - 12, cr * 0.85, 0, Math.PI * 2); c.fill(); c.restore();
       } else {
-        // Wedding / Nikah
-        drawArtDecoFrame(W, H, t.border);
-        drawIslamicArch(W, H, t.accent2, 0.28);
-        if (!userImg) {
-          drawWeddingRings(W / 2, isStory ? 355 : 225, t.accent);
-        }
+        drawArtDecoFrame(c, W, H, t.border);
+        drawIslamicArch(c, W, H, t.accent2, 0.28);
+        if (!allowUserPhoto || !userImg) drawWeddingRings(c, W / 2, isStory ? 355 : 225, t.accent);
       }
 
-      // Botanical Floral Corner Bouquets
       if (chkFlowers.checked) {
         const fs = activeOcc === 'wedding' ? (isStory ? 1.4 : 1.18) : (isStory ? 1.25 : 1.05);
-        drawFloralCorner(52, H - 52, fs, 1, -1, t);
-        drawFloralCorner(W - 52, H - 52, fs, -1, -1, t);
+        drawFloralCorner(c, 52, H - 52, fs, 1, -1, t);
+        drawFloralCorner(c, W - 52, H - 52, fs, -1, -1, t);
         if (activeOcc !== 'birthday') {
-          drawFloralCorner(52, 52, fs * 0.86, 1, 1, t);
-          drawFloralCorner(W - 52, 52, fs * 0.86, -1, 1, t);
+          drawFloralCorner(c, 52, 52, fs * 0.86, 1, 1, t);
+          drawFloralCorner(c, W - 52, 52, fs * 0.86, -1, 1, t);
         }
       }
 
       if (chkSparkles.checked) {
-        [[140, H * 0.45, 12], [930, H * 0.48, 10], [260, H * 0.72, 11], [820, H * 0.68, 13], [540, H - 150, 9]]
-          .forEach(([sx, sy, sr], idx) => drawStar(sx, sy, sr, idx % 2 === 0 ? t.accent : t.accent2, 0.75));
+        [[140,H*0.45,12],[930,H*0.48,10],[260,H*0.72,11],[820,H*0.68,13]].forEach(([sx,sy,sr], idx) => drawStar(c, sx, sy, sr, idx%2===0?t.accent:t.accent2, 0.75));
       }
 
-      // Photo or Icon Centerpiece
       let curY = isStory ? 410 : 240;
-      if (userImg) {
-        curY = drawUserPhoto(W, curY, isStory, t);
+      if (allowUserPhoto && userImg) {
+        const frame = inpFrame.value, rad = isStory ? 174 : 120, cx = W / 2, cy = curY + rad;
+        if (frame === 'circle') {
+          c.save(); c.beginPath(); c.arc(cx, cy, rad + 10, 0, Math.PI * 2); c.fillStyle = t.accent; c.fill();
+          c.beginPath(); c.arc(cx, cy, rad, 0, Math.PI * 2); c.closePath(); c.clip();
+          const sc = Math.max((rad*2)/userImg.naturalWidth, (rad*2)/userImg.naturalHeight);
+          c.drawImage(userImg, cx-(userImg.naturalWidth*sc)/2, cy-(userImg.naturalHeight*sc)/2, userImg.naturalWidth*sc, userImg.naturalHeight*sc);
+          c.restore(); curY = cy + rad + (isStory ? 84 : 56);
+        } else if (frame === 'rounded') {
+          const s = rad * 2; c.save(); c.fillStyle = t.accent; rr(c, cx-rad-10, curY-10, s+20, s+20, 38); c.fill();
+          rr(c, cx-rad, curY, s, s, 30); c.clip();
+          const sc = Math.max(s/userImg.naturalWidth, s/userImg.naturalHeight);
+          c.drawImage(userImg, cx-(userImg.naturalWidth*sc)/2, cy-(userImg.naturalHeight*sc)/2, userImg.naturalWidth*sc, userImg.naturalHeight*sc);
+          c.restore(); curY = cy + rad + (isStory ? 84 : 56);
+        } else {
+          const pw = rad * 2.05, ph = rad * 2.0; c.save(); c.fillStyle = '#ffffff';
+          rr(c, cx-pw/2-18, curY-16, pw+36, ph+78, 12); c.fill();
+          rr(c, cx-pw/2, curY, pw, ph, 6); c.clip();
+          const sc = Math.max(pw/userImg.naturalWidth, ph/userImg.naturalHeight);
+          c.drawImage(userImg, cx-(userImg.naturalWidth*sc)/2, curY+ph/2-(userImg.naturalHeight*sc)/2, userImg.naturalWidth*sc, userImg.naturalHeight*sc);
+          c.restore(); curY += ph + 115;
+        }
       } else if (activeOcc === 'birthday') {
-        drawMiniCake(W / 2, curY + (isStory ? 130 : 74), t.accent, t.accent2);
+        drawMiniCake(c, W / 2, curY + (isStory ? 130 : 74), t.accent2);
         curY += isStory ? 310 : 200;
       } else if (activeOcc === 'wedding') {
         curY = isStory ? 535 : 355;
       } else {
-        curY = isStory ? 590 : 330;
+        curY = isStory ? 580 : 320;
       }
 
-      // Occasion Pill
-      ctx.font = `bold 26px ${ff}`;
-      const tagW = ctx.measureText(occ.tag).width + 58;
-      ctx.save();
-      ctx.fillStyle = t.light ? 'rgba(20, 83, 45, 0.08)' : 'rgba(255,255,255,0.10)';
-      ctx.strokeStyle = t.accent; ctx.lineWidth = 2;
-      rr((W - tagW) / 2, curY - 30, tagW, 56, 28); ctx.fill(); ctx.stroke(); ctx.restore();
-      ctx.fillStyle = t.accent; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.direction = 'ltr';
-      ctx.fillText(occ.tag, W / 2, curY - 1);
-      curY += isStory ? 115 : 88;
+      c.font = `bold 26px ${ff}`;
+      const tagW = c.measureText(occ.tag).width + 58;
+      c.save(); c.fillStyle = t.light ? 'rgba(20,83,45,0.08)' : 'rgba(255,255,255,0.10)';
+      c.strokeStyle = t.accent; c.lineWidth = 2; rr(c, (W - tagW) / 2, curY - 30, tagW, 56, 28); c.fill(); c.stroke(); c.restore();
+      c.fillStyle = t.accent; c.textAlign = 'center'; c.textBaseline = 'middle'; c.direction = 'ltr';
+      c.fillText(occ.tag, W / 2, curY - 1);
+      curY += isStory ? 110 : 84;
 
-      // Title
       const titleStr = inpTitle.value.trim() || occ.title;
-      ctx.direction = hasRtl(titleStr) ? 'rtl' : 'ltr';
-      ctx.fillStyle = t.accent;
-      const tSize = titleStr.length > 24 ? 68 : 84;
+      c.direction = hasRtl(titleStr) ? 'rtl' : 'ltr';
+      c.fillStyle = t.accent;
+      const tSize = titleStr.length > 24 ? 66 : 82;
       const tFont = `900 ${tSize}px ${ff}`;
-      const tLines = wrapText(titleStr, W - 200, tFont);
-      ctx.save();
-      if (!t.light) { ctx.shadowColor = 'rgba(0,0,0,0.45)'; ctx.shadowBlur = 14; }
-      ctx.font = tFont; ctx.textAlign = 'center';
-      tLines.slice(0, 2).forEach((line) => { ctx.fillText(line, W / 2, curY); curY += tSize * 1.15; });
-      ctx.restore();
+      const tLines = wrapText(c, titleStr, W - 200, tFont);
+      c.save(); if (!t.light) { c.shadowColor = 'rgba(0,0,0,0.45)'; c.shadowBlur = 14; }
+      c.font = tFont; c.textAlign = 'center';
+      tLines.slice(0, 2).forEach((line) => { c.fillText(line, W / 2, curY); curY += tSize * 1.15; });
+      c.restore();
 
-      // Ornate divider
-      curY += 10;
-      ctx.save(); ctx.strokeStyle = t.accent; ctx.globalAlpha = 0.65; ctx.lineWidth = 3;
-      ctx.beginPath(); ctx.moveTo(W / 2 - 150, curY); ctx.lineTo(W / 2 - 22, curY); ctx.stroke();
-      ctx.beginPath(); ctx.moveTo(W / 2 + 22, curY); ctx.lineTo(W / 2 + 150, curY); ctx.stroke();
-      drawStar(W / 2, curY, 12, t.accent, 0.95); ctx.restore();
-      curY += isStory ? 76 : 56;
+      curY += 8;
+      c.save(); c.strokeStyle = t.accent; c.globalAlpha = 0.65; c.lineWidth = 3;
+      c.beginPath(); c.moveTo(W/2-150, curY); c.lineTo(W/2-22, curY); c.stroke();
+      c.beginPath(); c.moveTo(W/2+22, curY); c.lineTo(W/2+150, curY); c.stroke();
+      drawStar(c, W / 2, curY, 12, t.accent, 0.95); c.restore();
+      curY += isStory ? 68 : 50;
 
-      // Wish
+      // Optional "Dear [To Name]," line
+      const toStr = inpTo.value.trim();
+      if (toStr) {
+        c.direction = hasRtl(toStr) ? 'rtl' : 'ltr';
+        c.fillStyle = t.text;
+        c.font = `800 38px ${ff}`;
+        c.fillText(hasRtl(toStr) ? `${toStr}` : `Dear ${toStr},`, W / 2, curY);
+        curY += 54;
+      }
+
       const wishStr = inpWish.value.trim() || occ.wishes[0].text;
-      ctx.direction = hasRtl(wishStr) ? 'rtl' : 'ltr';
-      ctx.fillStyle = t.sub;
-      const wFont = `500 37px ${ff}`;
-      const wLines = wrapText(wishStr, W - 210, wFont);
-      ctx.font = wFont;
-      wLines.slice(0, 5).forEach((line) => { ctx.fillText(line, W / 2, curY); curY += 54; });
+      c.direction = hasRtl(wishStr) ? 'rtl' : 'ltr';
+      c.fillStyle = t.sub;
+      const wFont = `500 36px ${ff}`;
+      const wLines = wrapText(c, wishStr, W - 210, wFont);
+      c.font = wFont;
+      wLines.slice(0, 5).forEach((line) => { c.fillText(line, W / 2, curY); curY += 52; });
 
-      // From Name
       const fromStr = inpFrom.value.trim();
       if (fromStr) {
-        curY += isStory ? 44 : 26;
-        ctx.direction = hasRtl(fromStr) ? 'rtl' : 'ltr';
-        ctx.fillStyle = t.text;
-        ctx.font = `800 42px ${ff}`;
-        ctx.fillText(`— ${fromStr}`, W / 2, Math.min(curY, H - 195));
+        curY += isStory ? 34 : 22;
+        c.direction = hasRtl(fromStr) ? 'rtl' : 'ltr';
+        c.fillStyle = t.text; c.font = `800 40px ${ff}`;
+        c.fillText(`— ${fromStr}`, W / 2, Math.min(curY, H - 190));
       }
 
       if (chkDate.checked && inpDate.value.trim()) {
-        ctx.direction = 'ltr'; ctx.fillStyle = t.accent; ctx.globalAlpha = 0.88;
-        ctx.font = `700 26px ${ff}`;
-        ctx.fillText(inpDate.value.trim(), W / 2, H - 134); ctx.globalAlpha = 1;
+        c.direction = 'ltr'; c.fillStyle = t.accent; c.globalAlpha = 0.88;
+        c.font = `700 25px ${ff}`; c.fillText(inpDate.value.trim(), W / 2, H - 134); c.globalAlpha = 1;
       }
-
       if (chkBrand.checked) {
-        ctx.direction = 'ltr'; ctx.fillStyle = t.sub; ctx.globalAlpha = 0.72;
-        ctx.font = `600 24px ${ff}`;
-        ctx.fillText('Created free at ajmapps.github.io', W / 2, H - 94); ctx.globalAlpha = 1;
+        c.direction = 'ltr'; c.fillStyle = t.sub; c.globalAlpha = 0.72;
+        c.font = `600 23px ${ff}`; c.fillText('Created free at ajmapps.github.io', W / 2, H - 94); c.globalAlpha = 1;
       }
     }
+
+    function drawCard() { renderCardTo(canvas, true); }
+
+    // ── MAGIC GIFT BOX LINK BUILDER & UNWRAP ANIMATION ──
+    function buildMagicGiftUrl() {
+      const params = new URLSearchParams();
+      params.set('gift', '1');
+      params.set('occ', activeOcc);
+      params.set('t', activeTheme);
+      params.set('fn', inpFont.value);
+      if (inpTo.value.trim()) params.set('to', inpTo.value.trim().slice(0, 36));
+      if (inpFrom.value.trim()) params.set('from', inpFrom.value.trim().slice(0, 38));
+      params.set('title', (inpTitle.value.trim() || OCCASIONS[activeOcc].title).slice(0, 46));
+      params.set('wish', (inpWish.value.trim() || OCCASIONS[activeOcc].wishes[0].text).slice(0, 190));
+      if (chkDate.checked && inpDate.value.trim()) params.set('date', inpDate.value.trim().slice(0, 24));
+      return `${window.location.origin}${window.location.pathname}?${params.toString()}`;
+    }
+
+    function playCelebrationChime() {
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        const ac = new AudioCtx();
+        const notes = [523.25, 659.25, 783.99, 1046.5]; // C5 E5 G5 C6
+        notes.forEach((freq, idx) => {
+          const osc = ac.createOscillator();
+          const gain = ac.createGain();
+          osc.type = 'triangle';
+          osc.frequency.value = freq;
+          const t0 = ac.currentTime + idx * 0.09;
+          gain.gain.setValueAtTime(0.001, t0);
+          gain.gain.exponentialRampToValueAtTime(0.14, t0 + 0.02);
+          gain.gain.exponentialRampToValueAtTime(0.001, t0 + 0.45);
+          osc.connect(gain); gain.connect(ac.destination);
+          osc.start(t0); osc.stop(t0 + 0.46);
+        });
+      } catch (_) {}
+    }
+
+    function launchConfetti() {
+      if (confAnimId) cancelAnimationFrame(confAnimId);
+      confCanvas.width = window.innerWidth;
+      confCanvas.height = window.innerHeight;
+      const cc = confCanvas.getContext('2d');
+      const cols = ['#facc15', '#ec4899', '#2ecc71', '#38bdf8', '#fb923c', '#ffffff'];
+      const parts = Array.from({ length: 110 }, () => ({
+        x: confCanvas.width / 2 + (Math.random() - 0.5) * 90,
+        y: confCanvas.height * 0.46,
+        vx: (Math.random() - 0.5) * 16,
+        vy: -Math.random() * 14 - 4,
+        sz: 6 + Math.random() * 7,
+        rot: Math.random() * Math.PI * 2,
+        vr: (Math.random() - 0.5) * 0.25,
+        col: cols[Math.floor(Math.random() * cols.length)],
+        life: 1
+      }));
+
+      function tick() {
+        cc.clearRect(0, 0, confCanvas.width, confCanvas.height);
+        let alive = false;
+        parts.forEach((p) => {
+          p.vy += 0.36;
+          p.x += p.vx; p.y += p.vy; p.rot += p.vr;
+          p.life -= 0.0085;
+          if (p.life > 0 && p.y < confCanvas.height + 30) {
+            alive = true;
+            cc.save();
+            cc.globalAlpha = Math.max(0, p.life);
+            cc.translate(p.x, p.y); cc.rotate(p.rot);
+            cc.fillStyle = p.col;
+            cc.fillRect(-p.sz / 2, -p.sz / 3, p.sz, p.sz * 0.65);
+            cc.restore();
+          }
+        });
+        if (alive) confAnimId = requestAnimationFrame(tick);
+        else cc.clearRect(0, 0, confCanvas.width, confCanvas.height);
+      }
+      tick();
+    }
+
+    function openGiftStage() {
+      const toStr = inpTo.value.trim();
+      const fromStr = inpFrom.value.trim();
+      giftForTag.textContent = toStr ? `✨ SPECIAL SURPRISE FOR ${toStr.toUpperCase()} ✨` : '✨ SPECIAL SURPRISE FOR YOU ✨';
+      giftHeadline.textContent = fromStr ? `${fromStr} Sent You a Gift!` : 'Someone Sent You a Surprise!';
+      giftSub.textContent = 'Tap the glowing gift box below to unwrap!';
+
+      giftBox.classList.remove('opened');
+      giftClosed.style.display = 'block';
+      giftReveal.style.display = 'none';
+      giftOverlay.classList.add('active');
+    }
+
+    function unwrapGift() {
+      if (giftBox.classList.contains('opened')) return;
+      giftBox.classList.add('opened');
+      playCelebrationChime();
+      launchConfetti();
+      renderCardTo(giftCanvas, false);
+      setTimeout(() => {
+        giftClosed.style.display = 'none';
+        giftReveal.style.display = 'block';
+      }, 520);
+    }
+
+    giftBox.addEventListener('click', unwrapGift);
+    tapOpenBtn.addEventListener('click', unwrapGift);
+    giftReplay.addEventListener('click', openGiftStage);
+    giftClose.addEventListener('click', () => giftOverlay.classList.remove('active'));
+    giftCreate.addEventListener('click', () => {
+      giftOverlay.classList.remove('active');
+      if (window.location.search) {
+        window.history.replaceState({}, '', window.location.pathname);
+      }
+    });
+    giftSave.addEventListener('click', () => {
+      renderCardTo(giftCanvas, false);
+      const a = document.createElement('a');
+      a.download = `ajm-gift-${activeOcc}.png`;
+      a.href = giftCanvas.toDataURL('image/png'); a.click();
+    });
+
+    btnTestGift.addEventListener('click', openGiftStage);
+    btnCopyGift.addEventListener('click', async () => {
+      const url = buildMagicGiftUrl();
+      try {
+        await navigator.clipboard.writeText(url);
+        const old = btnCopyGift.textContent; btnCopyGift.textContent = '✅ Link Copied!';
+        setTimeout(() => { btnCopyGift.textContent = old; }, 1600);
+      } catch { prompt('Copy your Magic Gift Link:', url); }
+    });
+    btnWaGift.addEventListener('click', () => {
+      const url = buildMagicGiftUrl();
+      const toStr = inpTo.value.trim();
+      const msg = toStr
+        ? `🎁 ${toStr}, tap this link to open your special surprise Gift Box!\n${url}`
+        : `🎁 Tap this link to open your special surprise Gift Box!\n${url}`;
+      window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    });
 
     function renderWishChips() {
       wishChips.innerHTML = '';
       OCCASIONS[activeOcc].wishes.forEach((w) => {
-        const b = document.createElement('button');
-        b.type = 'button'; b.className = 'wish-chip';
+        const b = document.createElement('button'); b.type = 'button'; b.className = 'wish-chip';
         b.textContent = `Use: ${w.lbl}`;
         b.onclick = () => { inpWish.value = w.text; drawCard(); };
         wishChips.appendChild(b);
@@ -1478,8 +1220,7 @@
     document.querySelectorAll('#occ-grid .gc-occ-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
         document.querySelectorAll('#occ-grid .gc-occ-btn').forEach((b) => b.classList.remove('active'));
-        btn.classList.add('active');
-        activeOcc = btn.dataset.occ;
+        btn.classList.add('active'); activeOcc = btn.dataset.occ;
         const occ = OCCASIONS[activeOcc];
         inpTitle.value = occ.title; inpWish.value = occ.wishes[0].text; inpDate.value = occ.date;
         activeTheme = occ.theme;
@@ -1495,7 +1236,7 @@
       });
     });
 
-    [inpTitle, inpWish, inpFrom, inpDate, inpFormat, inpFont, inpFrame, chkFlowers, chkSparkles, chkDate, chkBrand].forEach((el) => {
+    [inpTo, inpFrom, inpTitle, inpWish, inpDate, inpFormat, inpFont, inpFrame, chkFlowers, chkSparkles, chkDate, chkBrand].forEach((el) => {
       el.addEventListener('input', drawCard); el.addEventListener('change', drawCard);
     });
 
@@ -1503,23 +1244,20 @@
     pickPhoto.addEventListener('click', () => inpPhoto.click());
     inpCam.addEventListener('change', () => { if (inpCam.files && inpCam.files[0]) handlePhoto(inpCam.files[0]); inpCam.value = ''; });
     inpPhoto.addEventListener('change', () => { if (inpPhoto.files && inpPhoto.files[0]) handlePhoto(inpPhoto.files[0]); inpPhoto.value = ''; });
-
     removePhoto.addEventListener('click', () => {
-      userImg = null;
-      if (userImgUrl) { URL.revokeObjectURL(userImgUrl); userImgUrl = null; }
+      userImg = null; if (userImgUrl) { URL.revokeObjectURL(userImgUrl); userImgUrl = null; }
       removePhoto.style.display = 'none'; drawCard();
     });
 
     dlBtn.addEventListener('click', () => {
       drawCard();
       const a = document.createElement('a');
-      a.download = `ajm-${activeOcc}-luxury-card.png`;
-      a.href = canvas.toDataURL('image/png'); a.click();
+      a.download = `ajm-${activeOcc}-luxury-card.png`; a.href = canvas.toDataURL('image/png'); a.click();
     });
 
     shareBtn.addEventListener('click', async () => {
       drawCard();
-      const textMsg = `${inpTitle.value.trim()} — Create your own free luxury card at https://ajmapps.github.io/greeting-card-maker.html`;
+      const textMsg = `${inpTitle.value.trim()} — Make your own free Magic Gift Card at https://ajmapps.github.io/greeting-card-maker.html`;
       if (navigator.share && canvas.toBlob) {
         canvas.toBlob(async (blob) => {
           try {
@@ -1536,8 +1274,34 @@
       }
     });
 
+    // Check URL Params for Receiver Magic Gift Mode!
+    const qp = new URLSearchParams(window.location.search);
+    if (qp.get('gift') === '1') {
+      const occQ = qp.get('occ');
+      if (occQ && OCCASIONS[occQ]) {
+        activeOcc = occQ;
+        document.querySelectorAll('#occ-grid .gc-occ-btn').forEach((b) => b.classList.toggle('active', b.dataset.occ === activeOcc));
+      }
+      const tQ = qp.get('t');
+      if (tQ && THEMES[tQ]) {
+        activeTheme = tQ;
+        document.querySelectorAll('#swatch-grid .swatch-card').forEach((s) => s.classList.toggle('active', s.dataset.t === activeTheme));
+      }
+      const fnQ = qp.get('fn');
+      if (fnQ === 'modern' || fnQ === 'serif' || fnQ === 'clean') inpFont.value = fnQ;
+      if (qp.get('to')) inpTo.value = qp.get('to').slice(0, 36);
+      if (qp.get('from')) inpFrom.value = qp.get('from').slice(0, 38);
+      if (qp.get('title')) inpTitle.value = qp.get('title').slice(0, 46);
+      if (qp.get('wish')) inpWish.value = qp.get('wish').slice(0, 190);
+      if (qp.get('date')) inpDate.value = qp.get('date').slice(0, 24);
+    }
+
     renderWishChips();
     drawCard();
+
+    if (qp.get('gift') === '1') {
+      openGiftStage();
+    }
   </script>
 
   <script src="lang.js"></script>
