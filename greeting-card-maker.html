@@ -7,8 +7,8 @@
   <meta name="description" content="Send a Tap-to-Open Animated Gift Box link or download HD greeting cards for New Year 2027, Jummah Mubarak, Birthday, Eid &amp; Nikah with flowers, fireworks, lanterns &amp; photo — 100% free &amp; private." />
   <meta name="keywords" content="animated gift box greeting card link, happy new year 2027 surprise card whatsapp, tap to open gift card online free, jummah eid birthday nikah card maker, ajm apps" />
   <meta name="author" content="Ajm Apps &amp; Tech With Waqar" />
+  <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://ajmapps.github.io/greeting-card-maker.html" />
-
   <link rel="icon" type="image/png" href="icons/logo.png" />
   <link rel="apple-touch-icon" href="icons/logo.png" />
 
@@ -17,360 +17,361 @@
   <meta property="og:description" content="Someone sent you a special surprise! Open your animated gift box or create your own free card." />
   <meta property="og:url" content="https://ajmapps.github.io/greeting-card-maker.html" />
   <meta property="og:image" content="https://ajmapps.github.io/icons/logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Magic Gift Box &amp; Greeting Card Studio — 2027" />
+  <meta name="twitter:description" content="Animated tap-to-open gift box links &amp; HD PNG cards for New Year 2027, Jummah, Birthday, Eid &amp; Nikah." />
 
   <script>
     const initTheme = localStorage.getItem('ajm_theme');
     if (initTheme === 'light') document.documentElement.setAttribute('data-theme', 'light');
     else if (initTheme === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
   </script>
-
   <link rel="stylesheet" href="style.css" />
 
   <style>
     :root {
-      --gc-card: #0c1d15; --gc-soft: #132a20; --gc-border: rgba(255,255,255,0.14);
-      --gc-heading: #f8fafc; --gc-text: #dce8e2; --gc-muted: #a6bfb3;
-      --gc-input-bg: #08130e; --gc-input-text: #f8fafc; --gc-placeholder: #7a9488;
-      --gc-chip-bg: #162e23; --gc-chip-text: #e2f1ea;
-      --gc-accent: #f4b400; --gc-accent-text: #1c1300;
-      --gc-green: #2ecc71; --gc-green-text: #04140b;
-      --gc-badge-bg: rgba(244,180,0,0.18); --gc-badge-text: #fde047;
-      --gc-orb: rgba(244,180,0,0.16); --gc-shadow: 0 18px 44px rgba(0,0,0,0.34);
+      --gc-card: rgba(11, 27, 20, 0.84); --gc-soft: rgba(19, 42, 32, 0.84);
+      --gc-border: rgba(253, 224, 71, 0.16); --gc-border-strong: rgba(245, 158, 11, 0.42);
+      --gc-heading: #f8fafc; --gc-text: #dcebe3; --gc-muted: #9eb9ac;
+      --gc-input-bg: #06110c; --gc-input-text: #f8fafc; --gc-placeholder: #6e8a7d;
+      --gc-chip-bg: rgba(22, 46, 35, 0.92); --gc-chip-text: #e2f5eb;
+      --gc-accent: #f59e0b; --gc-accent-text: #1c1200;
+      --gc-green: #22c55e; --gc-green-text: #03150b;
+      --gc-badge-bg: rgba(245, 158, 11, 0.16); --gc-badge-text: #fde047;
+      --gc-orb-1: rgba(245, 158, 11, 0.22); --gc-orb-2: rgba(236, 72, 153, 0.16);
+      --gc-grid: rgba(253, 224, 71, 0.05);
+      --gc-shadow: 0 24px 60px rgba(0,0,0,0.44), inset 0 1px 0 rgba(255,255,255,0.06);
+      --gc-shadow-sm: 0 10px 28px rgba(0,0,0,0.28), inset 0 1px 0 rgba(255,255,255,0.05);
+      --gc-ring: 0 0 0 3px rgba(245, 158, 11, 0.28);
     }
     @media (prefers-color-scheme: light) {
       :root:not([data-theme="dark"]) {
-        --gc-card: #ffffff; --gc-soft: #f1f5f9; --gc-border: #cbd5e1;
-        --gc-heading: #0f172a; --gc-text: #1e293b; --gc-muted: #475569;
-        --gc-input-bg: #f8fafc; --gc-input-text: #0f172a; --gc-placeholder: #64748b;
+        --gc-card: rgba(255,255,255,0.92); --gc-soft: #f6f4ef;
+        --gc-border: rgba(15,23,42,0.10); --gc-border-strong: rgba(217,119,6,0.38);
+        --gc-heading: #0b1720; --gc-text: #1e293b; --gc-muted: #4b6172;
+        --gc-input-bg: #fbfaf7; --gc-input-text: #0f172a; --gc-placeholder: #64748b;
         --gc-chip-bg: #f1f5f9; --gc-chip-text: #0f172a;
         --gc-accent: #d97706; --gc-accent-text: #ffffff;
-        --gc-green: #15803d; --gc-green-text: #ffffff;
+        --gc-green: #16a34a; --gc-green-text: #ffffff;
         --gc-badge-bg: #fef3c7; --gc-badge-text: #92400e;
-        --gc-orb: rgba(245,158,11,0.13); --gc-shadow: 0 12px 32px rgba(15,23,42,0.08);
+        --gc-orb-1: rgba(245,158,11,0.15); --gc-orb-2: rgba(236,72,153,0.11);
+        --gc-grid: rgba(15,23,42,0.04);
+        --gc-shadow: 0 20px 50px rgba(15,23,42,0.09), inset 0 1px 0 rgba(255,255,255,0.85);
+        --gc-shadow-sm: 0 8px 22px rgba(15,23,42,0.06);
+        --gc-ring: 0 0 0 3px rgba(217,119,6,0.22);
       }
     }
     :root[data-theme="light"] {
-      --gc-card: #ffffff; --gc-soft: #f1f5f9; --gc-border: #cbd5e1;
-      --gc-heading: #0f172a; --gc-text: #1e293b; --gc-muted: #475569;
-      --gc-input-bg: #f8fafc; --gc-input-text: #0f172a; --gc-placeholder: #64748b;
+      --gc-card: rgba(255,255,255,0.92); --gc-soft: #f6f4ef;
+      --gc-border: rgba(15,23,42,0.10); --gc-border-strong: rgba(217,119,6,0.38);
+      --gc-heading: #0b1720; --gc-text: #1e293b; --gc-muted: #4b6172;
+      --gc-input-bg: #fbfaf7; --gc-input-text: #0f172a; --gc-placeholder: #64748b;
       --gc-chip-bg: #f1f5f9; --gc-chip-text: #0f172a;
       --gc-accent: #d97706; --gc-accent-text: #ffffff;
-      --gc-green: #15803d; --gc-green-text: #ffffff;
+      --gc-green: #16a34a; --gc-green-text: #ffffff;
       --gc-badge-bg: #fef3c7; --gc-badge-text: #92400e;
-      --gc-orb: rgba(245,158,11,0.13); --gc-shadow: 0 12px 32px rgba(15,23,42,0.08);
+      --gc-orb-1: rgba(245,158,11,0.15); --gc-orb-2: rgba(236,72,153,0.11);
+      --gc-grid: rgba(15,23,42,0.04);
+      --gc-shadow: 0 20px 50px rgba(15,23,42,0.09), inset 0 1px 0 rgba(255,255,255,0.85);
+      --gc-shadow-sm: 0 8px 22px rgba(15,23,42,0.06);
+      --gc-ring: 0 0 0 3px rgba(217,119,6,0.22);
     }
 
-    .brand-mark { overflow: hidden; padding: 0; }
+    .sr-file { position: fixed; left: -9999px; top: -9999px; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+    .brand-mark { overflow: hidden; padding: 0; border-radius: 12px; }
     .brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
 
-    header { position: sticky; top: 0; z-index: 100; }
+    header { position: sticky; top: 0; z-index: 100; backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
     header::after {
-      content: ""; display: block; height: 2.5px; width: 100%;
-      background: linear-gradient(90deg, transparent, #facc15, #ec4899, #2ecc71, #38bdf8, #facc15, transparent);
-      background-size: 220% 100%; animation: laserSlide 3.8s linear infinite;
+      content: ""; display: block; height: 2px; width: 100%;
+      background: linear-gradient(90deg, transparent, #facc15, #ec4899, #22c55e, #38bdf8, #facc15, transparent);
+      background-size: 240% 100%; animation: laserSlide 4.5s linear infinite;
     }
     @keyframes laserSlide { 0% { background-position: -120% 0; } 100% { background-position: 120% 0; } }
 
-    .gc-hero { position: relative; overflow: hidden; padding: 34px 0 24px; text-align: center; }
+    .nav-back {
+      padding: 7px 15px !important; font-size: 0.82rem !important; font-weight: 700 !important;
+      background: var(--gc-soft) !important; border: 1px solid var(--gc-border) !important;
+      color: var(--gc-heading) !important; border-radius: 999px !important;
+    }
+
+    .gc-hero { position: relative; overflow: hidden; padding: 40px 0 28px; text-align: center; }
     .gc-hero::before {
-      content: ""; position: absolute; top: -80px; left: 50%; transform: translateX(-50%);
-      width: 500px; height: 270px; background: radial-gradient(circle, var(--gc-orb), transparent 70%);
-      pointer-events: none; z-index: 0;
+      content: ""; position: absolute; inset: -40px -20px auto; height: 420px; pointer-events: none; z-index: 0;
+      background: radial-gradient(ellipse 360px 210px at 30% 15%, var(--gc-orb-1), transparent 72%),
+                  radial-gradient(ellipse 340px 200px at 70% 12%, var(--gc-orb-2), transparent 72%);
+      animation: orbFloat 10s ease-in-out infinite alternate;
     }
+    .gc-hero::after {
+      content: ""; position: absolute; inset: 0; height: 340px; pointer-events: none; z-index: 0;
+      background-image: linear-gradient(to right, var(--gc-grid) 1px, transparent 1px),
+                        linear-gradient(to bottom, var(--gc-grid) 1px, transparent 1px);
+      background-size: 36px 36px;
+      -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 0%, #000 35%, transparent 100%);
+      mask-image: radial-gradient(ellipse 80% 70% at 50% 0%, #000 35%, transparent 100%);
+    }
+    @keyframes orbFloat { 0% { transform: translateY(0) scale(1); } 100% { transform: translateY(10px) scale(1.04); } }
     .gc-hero > * { position: relative; z-index: 1; }
-    .grad-text { background-size: 240% auto !important; animation: shimmerTxt 4.2s ease-in-out infinite; }
-    @keyframes shimmerTxt { 0%, 100% { background-position: 0% center; } 50% { background-position: 100% center; } }
 
-    .gc-hero h1 { font-size: clamp(1.72rem, 4.2vw, 2.55rem); margin: 10px 0 10px; line-height: 1.2; color: var(--gc-heading); }
-    .gc-hero > p { color: var(--gc-muted); max-width: 690px; margin: 0 auto 22px; font-size: 0.96rem; }
     .gc-pill {
-      display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 999px;
-      background: var(--gc-badge-bg); color: var(--gc-badge-text); border: 1px solid var(--gc-border);
-      font-size: 0.8rem; font-weight: 700;
+      display: inline-flex; align-items: center; gap: 7px; padding: 6px 15px; border-radius: 999px;
+      background: var(--gc-badge-bg); color: var(--gc-badge-text); border: 1px solid var(--gc-border-strong);
+      font-size: 0.78rem; font-weight: 800; backdrop-filter: blur(10px);
     }
+    .gc-hero h1 { font-size: clamp(1.85rem, 4.6vw, 2.85rem); margin: 14px 0 12px; line-height: 1.16; letter-spacing: -0.025em; font-weight: 900; color: var(--gc-heading); }
+    .grad-text {
+      background: linear-gradient(120deg, #facc15, #ec4899, #22c55e, #f59e0b);
+      background-size: 240% auto !important; -webkit-background-clip: text; background-clip: text; color: transparent;
+      animation: shimmerTxt 4.8s ease-in-out infinite;
+    }
+    @keyframes shimmerTxt { 0%, 100% { background-position: 0% center; } 50% { background-position: 100% center; } }
+    .gc-hero > p { color: var(--gc-muted); max-width: 700px; margin: 0 auto 24px; font-size: clamp(0.92rem, 2vw, 1.02rem); line-height: 1.65; }
 
-    .gc-layout {
-      max-width: 1060px; margin: 0 auto;
-      display: grid; grid-template-columns: 1.06fr 0.94fr;
-      gap: 20px; align-items: start; text-align: start;
-    }
+    .gc-layout { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 1.06fr 0.94fr; gap: 20px; align-items: start; text-align: start; }
     .gc-box {
-      background: var(--gc-card); border: 1px solid var(--gc-border);
-      border-radius: 24px; padding: 22px 18px; box-shadow: var(--gc-shadow);
+      position: relative; overflow: hidden; background: var(--gc-card);
+      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--gc-border); border-radius: 26px; padding: 24px 20px; box-shadow: var(--gc-shadow);
+    }
+    .gc-box::before {
+      content: ""; position: absolute; top: 0; left: 10%; right: 10%; height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(250,204,21,0.58), rgba(236,72,153,0.52), transparent);
     }
 
     .gc-label { display: block; font-size: 0.83rem; font-weight: 800; color: var(--gc-heading); margin: 14px 0 7px; }
     .gc-label:first-child { margin-top: 0; }
     .gc-occ-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
     .gc-occ-btn {
-      display: flex; align-items: center; gap: 7px; padding: 10px 11px; border-radius: 13px;
+      display: flex; align-items: center; gap: 7px; padding: 10px 12px; border-radius: 13px;
       border: 1px solid var(--gc-border); background: var(--gc-chip-bg); color: var(--gc-chip-text);
-      font-size: 0.82rem; font-weight: 700; cursor: pointer;
+      font-size: 0.82rem; font-weight: 800; cursor: pointer; transition: all 0.16s ease;
     }
-    .gc-occ-btn.active { background: var(--gc-accent); color: var(--gc-accent-text); border-color: var(--gc-accent); box-shadow: 0 6px 18px rgba(244,180,0,0.28); }
+    .gc-occ-btn:hover { border-color: var(--gc-border-strong); transform: translateY(-1px); }
+    .gc-occ-btn.active { background: linear-gradient(135deg, #facc15, #f59e0b); color: #1c1200; border-color: #f59e0b; box-shadow: 0 7px 18px rgba(245,158,11,0.30); }
     .gc-occ-btn.span-2 { grid-column: 1 / -1; justify-content: center; }
 
     .swatch-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
     .swatch-card {
-      display: flex; align-items: center; gap: 7px; padding: 7px 9px; border-radius: 12px;
+      display: flex; align-items: center; gap: 7px; padding: 8px 9px; border-radius: 12px;
       border: 1.5px solid var(--gc-border); background: var(--gc-soft); color: var(--gc-heading);
-      font-size: 0.76rem; font-weight: 700; cursor: pointer;
+      font-size: 0.77rem; font-weight: 700; cursor: pointer; transition: all 0.16s ease;
     }
-    .swatch-card.active { border-color: var(--gc-accent); box-shadow: 0 0 0 2px rgba(244,180,0,0.28); }
+    .swatch-card.active { border-color: var(--gc-accent); box-shadow: 0 0 0 2px rgba(245,158,11,0.28); }
     .swatch-dot { width: 21px; height: 21px; border-radius: 50%; flex-shrink: 0; border: 2px solid rgba(255,255,255,0.65); }
 
     .gc-input, .gc-select, .gc-textarea {
       width: 100%; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--gc-border);
-      background: var(--gc-input-bg); color: var(--gc-input-text); font-size: 0.92rem; font-family: inherit; outline: none;
+      background: var(--gc-input-bg); color: var(--gc-input-text); font-size: 0.91rem; font-family: inherit; outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
     }
-    .gc-input:focus, .gc-select:focus, .gc-textarea:focus { border-color: var(--gc-accent); }
+    .gc-input:focus, .gc-select:focus, .gc-textarea:focus { border-color: var(--gc-accent); box-shadow: var(--gc-ring); }
     .gc-input::placeholder, .gc-textarea::placeholder { color: var(--gc-placeholder); }
     .gc-textarea { min-height: 76px; resize: vertical; }
     .gc-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 
     .wish-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 7px; }
     .wish-chip {
-      padding: 4px 10px; border-radius: 999px; border: 1px dashed var(--gc-border); background: transparent;
+      padding: 4px 10px; border-radius: 999px; border: 1px dashed var(--gc-border-strong); background: transparent;
       color: var(--gc-muted); font-size: 0.75rem; font-weight: 700; cursor: pointer;
     }
     .wish-chip:hover { color: var(--gc-heading); border-color: var(--gc-accent); }
 
-    .photo-btns { display: grid; grid-template-columns: 1fr 1fr auto; gap: 7px; margin-top: 4px; }
-    .gc-btn-cam { padding: 9px 10px; border-radius: 11px; border: none; background: linear-gradient(135deg, #0ea5e9, #2563eb); color: #ffffff; font-size: 0.8rem; font-weight: 800; cursor: pointer; }
+    .photo-btns { display: grid; grid-template-columns: 1fr 1fr auto; gap: 8px; margin-top: 4px; }
+    .gc-btn-cam {
+      padding: 10px 10px; border-radius: 12px; border: none; text-align: center; cursor: pointer;
+      background: linear-gradient(135deg, #0ea5e9, #2563eb); color: #ffffff; font-size: 0.81rem; font-weight: 800;
+      display: inline-flex; justify-content: center; align-items: center; gap: 4px;
+    }
     .gc-btn-sec {
-      padding: 9px 12px; border-radius: 11px; border: 1px solid var(--gc-border);
+      padding: 10px 12px; border-radius: 12px; border: 1px solid var(--gc-border);
       background: var(--gc-soft); color: var(--gc-heading); font-size: 0.8rem; font-weight: 700;
       cursor: pointer; text-decoration: none; text-align: center;
       display: inline-flex; justify-content: center; align-items: center; gap: 4px;
+      transition: transform 0.16s ease, border-color 0.16s ease;
     }
-    .gc-btn-sec:hover { border-color: var(--gc-accent); }
+    .gc-btn-sec:hover { border-color: var(--gc-border-strong); transform: translateY(-1px); }
 
     .toggles-grid {
       display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
-      margin-top: 12px; padding: 12px; border-radius: 14px; background: var(--gc-soft); border: 1px solid var(--gc-border);
+      margin-top: 13px; padding: 12px; border-radius: 15px; background: var(--gc-input-bg); border: 1px solid var(--gc-border);
     }
-    .gc-check { display: flex; align-items: center; gap: 7px; font-size: 0.79rem; font-weight: 600; color: var(--gc-text); cursor: pointer; }
-    .gc-check input { accent-color: #f4b400; width: 15px; height: 15px; }
+    .gc-check { display: flex; align-items: center; gap: 8px; padding: 6px 8px; border-radius: 9px; background: var(--gc-soft); font-size: 0.79rem; font-weight: 700; color: var(--gc-text); cursor: pointer; }
+    .gc-check input { accent-color: #f59e0b; width: 15px; height: 15px; }
 
     .gc-preview { text-align: center; position: sticky; top: 82px; }
-    .stage-label { font-size: 0.79rem; font-weight: 700; color: var(--gc-muted); margin-bottom: 10px; }
+    .stage-label { font-size: 0.8rem; font-weight: 700; color: var(--gc-muted); margin-bottom: 10px; }
     #card-canvas {
-      display: block; margin: 0 auto; width: 100%; max-width: 396px; height: auto;
-      border-radius: 18px; box-shadow: 0 20px 44px rgba(0,0,0,0.44); border: 1px solid var(--gc-border);
+      display: block; margin: 0 auto; width: 100%; max-width: 400px; height: auto;
+      border-radius: 18px; box-shadow: 0 22px 48px rgba(0,0,0,0.45); border: 1.5px solid var(--gc-border-strong);
     }
 
-    /* Magic Gift Link Box inside Preview */
     .magic-box {
-      margin-top: 14px; padding: 14px; border-radius: 16px; text-align: start;
-      background: linear-gradient(135deg, rgba(236,72,153,0.14), rgba(244,180,0,0.12));
-      border: 1px solid rgba(236,72,153,0.4);
+      margin-top: 15px; padding: 15px; border-radius: 18px; text-align: start;
+      background: linear-gradient(135deg, rgba(236,72,153,0.14), rgba(245,158,11,0.12));
+      border: 1px solid rgba(236,72,153,0.42);
     }
-    .magic-box h4 { font-size: 0.92rem; color: var(--gc-heading); margin: 0 0 4px; }
-    .magic-box p { font-size: 0.78rem; color: var(--gc-muted); margin: 0 0 10px; line-height: 1.4; }
+    .magic-box h4 { font-size: 0.93rem; color: var(--gc-heading); margin: 0 0 4px; }
+    .magic-box p { font-size: 0.78rem; color: var(--gc-muted); margin: 0 0 11px; line-height: 1.45; }
     .magic-btn {
-      position: relative; overflow: hidden;
-      width: 100%; padding: 12px 14px; border-radius: 12px; border: none;
+      position: relative; overflow: hidden; width: 100%; padding: 13px 14px; border-radius: 13px; border: none;
       background: linear-gradient(135deg, #ec4899, #f59e0b); color: #ffffff;
-      font-size: 0.9rem; font-weight: 800; cursor: pointer;
-      box-shadow: 0 8px 20px rgba(236,72,153,0.30);
+      font-size: 0.92rem; font-weight: 900; cursor: pointer; box-shadow: 0 10px 24px rgba(236,72,153,0.32);
     }
     .magic-btn::after, .gc-btn-main::after {
       content: ""; position: absolute; top: 0; left: -80%; width: 46%; height: 100%;
-      background: linear-gradient(120deg, transparent, rgba(255,255,255,0.42), transparent);
+      background: linear-gradient(120deg, transparent, rgba(255,255,255,0.4), transparent);
       transform: skewX(-20deg); animation: btnShine 4.2s ease-in-out infinite;
     }
     @keyframes btnShine { 0% { left: -80%; } 35%, 100% { left: 155%; } }
     .magic-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
 
     .gc-btn-main {
-      position: relative; overflow: hidden;
-      width: 100%; margin-top: 12px; padding: 13px 18px;
-      border-radius: 14px; border: none;
-      background: linear-gradient(135deg, #2ecc71, #16a34a);
-      color: #04140b; font-size: 0.94rem; font-weight: 800; cursor: pointer;
+      position: relative; overflow: hidden; width: 100%; margin-top: 12px; padding: 14px 18px;
+      border-radius: 14px; border: none; background: linear-gradient(135deg, #22c55e, #10b981);
+      color: #03150b; font-size: 0.95rem; font-weight: 900; cursor: pointer;
+      box-shadow: 0 10px 22px rgba(34,197,94,0.28);
     }
     .gc-share-btn {
-      width: 100%; margin-top: 8px; padding: 10px 16px;
-      border-radius: 12px; border: 1px solid var(--gc-border);
-      background: var(--gc-soft); color: var(--gc-heading); font-size: 0.86rem; font-weight: 700; cursor: pointer;
+      width: 100%; margin-top: 8px; padding: 10px 16px; border-radius: 12px;
+      border: 1px solid var(--gc-border); background: var(--gc-soft); color: var(--gc-heading);
+      font-size: 0.85rem; font-weight: 700; cursor: pointer;
     }
 
-    /* ── FULLSCREEN ANIMATED GIFT BOX UNWRAP STAGE ── */
+    /* Fullscreen Gift Unwrap Overlay */
     .gift-overlay {
       display: none; position: fixed; inset: 0; z-index: 999;
-      background: radial-gradient(circle at center, #14284b 0%, #050a18 75%);
-      overflow-y: auto; padding: 24px 16px 40px;
-      text-align: center;
+      background: radial-gradient(circle at center, #182b52 0%, #050915 76%);
+      overflow-y: auto; padding: 24px 16px 40px; text-align: center;
     }
     .gift-overlay.active { display: flex; flex-direction: column; align-items: center; justify-content: center; }
     #confetti-canvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1001; }
-
     .gift-close {
-      position: fixed; top: 14px; right: 14px; z-index: 1005;
-      padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.25);
-      background: rgba(0,0,0,0.55); color: #ffffff; font-size: 0.8rem; font-weight: 700; cursor: pointer;
-      backdrop-filter: blur(8px);
+      position: fixed; top: 14px; right: 14px; z-index: 1005; padding: 7px 14px; border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.25); background: rgba(0,0,0,0.55); color: #fff;
+      font-size: 0.8rem; font-weight: 700; cursor: pointer; backdrop-filter: blur(8px);
     }
-
     .gift-inner { position: relative; z-index: 1002; max-width: 480px; width: 100%; margin: auto; }
-    .gift-for {
-      display: inline-block; padding: 6px 16px; border-radius: 999px;
-      background: rgba(244,180,0,0.2); border: 1px solid rgba(244,180,0,0.5);
-      color: #fde047; font-size: 0.84rem; font-weight: 800; margin-bottom: 10px;
-    }
-    .gift-headline { font-size: clamp(1.35rem, 4vw, 1.9rem); color: #ffffff; font-weight: 900; margin: 0 0 6px; }
+    .gift-for { display: inline-block; padding: 6px 16px; border-radius: 999px; background: rgba(244,180,0,0.2); border: 1px solid rgba(244,180,0,0.5); color: #fde047; font-size: 0.84rem; font-weight: 800; margin-bottom: 10px; }
+    .gift-headline { font-size: clamp(1.35rem, 4vw, 1.9rem); color: #fff; font-weight: 900; margin: 0 0 6px; }
     .gift-sub { color: #cbd5e1; font-size: 0.94rem; margin: 0 0 28px; }
-
-    /* 3D CSS Animated Gift Box */
-    .gift-box-wrap {
-      position: relative; width: 190px; height: 190px; margin: 20px auto 26px;
-      cursor: pointer; user-select: none;
-      animation: giftBounce 1.8s ease-in-out infinite;
-    }
-    .gift-box-wrap:hover { transform: scale(1.04); }
-    @keyframes giftBounce {
-      0%, 100% { transform: translateY(0) rotate(0deg); }
-      25% { transform: translateY(-10px) rotate(-2.5deg); }
-      50% { transform: translateY(0) rotate(2.5deg); }
-      75% { transform: translateY(-6px) rotate(-1.5deg); }
-    }
-    .gift-glow {
-      position: absolute; inset: -24px; border-radius: 50%;
-      background: radial-gradient(circle, rgba(250,204,21,0.42), rgba(236,72,153,0.18) 50%, transparent 72%);
-      filter: blur(12px); animation: glowPulse 2s ease-in-out infinite;
-    }
-    @keyframes glowPulse { 0%, 100% { opacity: 0.7; transform: scale(0.95); } 50% { opacity: 1; transform: scale(1.1); } }
-
-    .gift-lid {
-      position: relative; z-index: 3; width: 206px; height: 48px; left: -8px; top: 8px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, #fb7185, #be123c);
-      box-shadow: 0 10px 22px rgba(0,0,0,0.45);
-      transition: transform 0.65s cubic-bezier(0.22, 1.25, 0.36, 1), opacity 0.55s ease;
-    }
-    .gift-lid::before {
-      content: ""; position: absolute; left: 50%; transform: translateX(-50%);
-      width: 34px; height: 100%; background: linear-gradient(90deg, #fde047, #f59e0b, #fde047);
-    }
-    .gift-bow {
-      position: absolute; top: -26px; left: 50%; transform: translateX(-50%);
-      width: 84px; height: 32px;
-    }
-    .gift-bow::before, .gift-bow::after {
-      content: ""; position: absolute; width: 40px; height: 28px;
-      border: 6px solid #fde047; border-radius: 50% 50% 0 50%;
-      background: rgba(250,204,21,0.28);
-    }
+    .gift-box-wrap { position: relative; width: 190px; height: 190px; margin: 20px auto 26px; cursor: pointer; user-select: none; animation: giftBounce 1.8s ease-in-out infinite; outline: none; }
+    .gift-box-wrap:focus-visible { box-shadow: 0 0 0 4px #facc15; border-radius: 22px; }
+    @keyframes giftBounce { 0%,100%{transform:translateY(0) rotate(0)} 25%{transform:translateY(-10px) rotate(-2.5deg)} 50%{transform:translateY(0) rotate(2.5deg)} 75%{transform:translateY(-6px) rotate(-1.5deg)} }
+    .gift-glow { position: absolute; inset: -24px; border-radius: 50%; background: radial-gradient(circle, rgba(250,204,21,0.42), rgba(236,72,153,0.18) 50%, transparent 72%); filter: blur(12px); }
+    .gift-lid { position: relative; z-index: 3; width: 206px; height: 48px; left: -8px; top: 8px; border-radius: 12px; background: linear-gradient(135deg, #fb7185, #be123c); box-shadow: 0 10px 22px rgba(0,0,0,0.45); transition: transform 0.65s cubic-bezier(0.22,1.25,0.36,1), opacity 0.55s ease; }
+    .gift-lid::before { content: ""; position: absolute; left: 50%; transform: translateX(-50%); width: 34px; height: 100%; background: linear-gradient(90deg, #fde047, #f59e0b, #fde047); }
+    .gift-bow { position: absolute; top: -26px; left: 50%; transform: translateX(-50%); width: 84px; height: 32px; }
+    .gift-bow::before, .gift-bow::after { content: ""; position: absolute; width: 40px; height: 28px; border: 6px solid #fde047; border-radius: 50% 50% 0 50%; background: rgba(250,204,21,0.28); }
     .gift-bow::before { left: 0; transform: rotate(-14deg); }
     .gift-bow::after { right: 0; border-radius: 50% 50% 50% 0; transform: rotate(14deg); }
-
-    .gift-body {
-      position: relative; z-index: 2; width: 190px; height: 136px; top: 4px;
-      border-radius: 0 0 18px 18px;
-      background: linear-gradient(160deg, #f43f5e, #881337);
-      box-shadow: 0 22px 44px rgba(0,0,0,0.55);
-      overflow: hidden;
-    }
-    .gift-body::before {
-      content: ""; position: absolute; left: 50%; transform: translateX(-50%);
-      width: 34px; height: 100%; background: linear-gradient(90deg, #fde047, #f59e0b, #fde047);
-    }
-    .gift-body::after {
-      content: ""; position: absolute; top: 50%; transform: translateY(-50%);
-      width: 100%; height: 26px; background: linear-gradient(180deg, #fde047, #eab308);
-    }
-
+    .gift-body { position: relative; z-index: 2; width: 190px; height: 136px; top: 4px; border-radius: 0 0 18px 18px; background: linear-gradient(160deg, #f43f5e, #881337); box-shadow: 0 22px 44px rgba(0,0,0,0.55); overflow: hidden; }
+    .gift-body::before { content: ""; position: absolute; left: 50%; transform: translateX(-50%); width: 34px; height: 100%; background: linear-gradient(90deg, #fde047, #f59e0b, #fde047); }
+    .gift-body::after { content: ""; position: absolute; top: 50%; transform: translateY(-50%); width: 100%; height: 26px; background: linear-gradient(180deg, #fde047, #eab308); }
     .gift-box-wrap.opened { animation: none; }
     .gift-box-wrap.opened .gift-lid { transform: translateY(-95px) rotate(-22deg) scale(0.9); opacity: 0; }
     .gift-box-wrap.opened .gift-body { transform: scale(0.85); opacity: 0; transition: all 0.55s ease 0.12s; }
-
-    .tap-btn {
-      padding: 13px 28px; border-radius: 999px; border: none;
-      background: linear-gradient(135deg, #facc15, #f59e0b); color: #1c1300;
-      font-size: 1rem; font-weight: 900; cursor: pointer;
-      box-shadow: 0 10px 26px rgba(250,204,21,0.4);
-    }
-
-    /* Revealed Card */
-    .gift-reveal {
-      display: none;
-      animation: cardReveal 0.7s cubic-bezier(0.22, 1.15, 0.36, 1) forwards;
-    }
-    @keyframes cardReveal {
-      from { opacity: 0; transform: scale(0.55) translateY(60px); }
-      to   { opacity: 1; transform: scale(1) translateY(0); }
-    }
-    #gift-canvas {
-      width: 100%; max-width: 390px; height: auto; border-radius: 18px;
-      box-shadow: 0 24px 60px rgba(0,0,0,0.65); border: 2px solid rgba(250,204,21,0.55);
-      display: block; margin: 0 auto 16px;
-    }
+    .tap-btn { padding: 13px 28px; border-radius: 999px; border: none; background: linear-gradient(135deg, #facc15, #f59e0b); color: #1c1300; font-size: 1rem; font-weight: 900; cursor: pointer; box-shadow: 0 10px 26px rgba(250,204,21,0.4); }
+    .gift-reveal { display: none; animation: cardReveal 0.7s cubic-bezier(0.22,1.15,0.36,1) forwards; }
+    @keyframes cardReveal { from { opacity: 0; transform: scale(0.55) translateY(60px); } to { opacity: 1; transform: scale(1) translateY(0); } }
+    #gift-canvas { width: 100%; max-width: 390px; height: auto; border-radius: 18px; box-shadow: 0 24px 60px rgba(0,0,0,0.65); border: 2px solid rgba(250,204,21,0.55); display: block; margin: 0 auto 16px; }
     .gift-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; max-width: 390px; margin: 0 auto; }
-    .ga-save {
-      padding: 12px; border-radius: 12px; border: none;
-      background: linear-gradient(135deg, #2ecc71, #16a34a); color: #04140b; font-weight: 800; font-size: 0.88rem; cursor: pointer;
-    }
-    .ga-create {
-      grid-column: 1 / -1; padding: 13px; border-radius: 12px; border: none;
-      background: linear-gradient(135deg, #ec4899, #f59e0b); color: #ffffff; font-weight: 800; font-size: 0.94rem; cursor: pointer;
-    }
-    .ga-replay {
-      padding: 12px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.25);
-      background: rgba(255,255,255,0.1); color: #ffffff; font-weight: 700; font-size: 0.88rem; cursor: pointer;
-    }
+    .ga-save { padding: 12px; border-radius: 12px; border: none; background: linear-gradient(135deg, #22c55e, #16a34a); color: #03150b; font-weight: 800; font-size: 0.88rem; cursor: pointer; }
+    .ga-create { grid-column: 1 / -1; padding: 13px; border-radius: 12px; border: none; background: linear-gradient(135deg, #ec4899, #f59e0b); color: #fff; font-weight: 800; font-size: 0.94rem; cursor: pointer; }
+    .ga-replay { padding: 12px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.25); background: rgba(255,255,255,0.1); color: #fff; font-weight: 700; font-size: 0.88rem; cursor: pointer; }
 
-    /* Related Tools & Apps */
-    .rel-section { max-width: 1060px; margin: 34px auto 0; text-align: start; }
-    .rel-head { margin-bottom: 14px; }
-    .rel-head h2 { font-size: clamp(1.25rem, 3vw, 1.55rem); color: var(--gc-heading); margin-bottom: 4px; }
+    /* Trust Strip, Related, Guide & FAQs */
+    .trust-grid { max-width: 1080px; margin: 18px auto 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 11px; }
+    .trust-item { background: var(--gc-card); border: 1px solid var(--gc-border); border-radius: 16px; padding: 13px 12px; text-align: center; box-shadow: var(--gc-shadow-sm); }
+    .trust-item strong { display: block; font-size: 0.86rem; color: var(--gc-heading); margin-top: 3px; }
+    .trust-item small { display: block; font-size: 0.74rem; color: var(--gc-muted); margin-top: 2px; }
+
+    .rel-section { max-width: 1080px; margin: 38px auto 0; text-align: start; }
+    .rel-head { margin-bottom: 15px; }
+    .rel-head h2 { font-size: clamp(1.25rem, 3vw, 1.58rem); color: var(--gc-heading); margin: 0 0 4px; }
     .rel-head p { font-size: 0.9rem; color: var(--gc-muted); margin: 0; }
-    .rel-tools-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
-    .rel-tool-card {
-      background: var(--gc-card); border: 1px solid var(--gc-border); border-radius: 18px; padding: 16px;
-      display: flex; flex-direction: column; justify-content: space-between; gap: 12px; box-shadow: var(--gc-shadow);
-    }
-    .rt-top { display: flex; align-items: center; gap: 12px; }
-    .rt-ico { width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0; display: grid; place-items: center; font-size: 1.3rem; }
-    .rt-title { font-size: 0.98rem; font-weight: 800; color: var(--gc-heading); margin: 0 0 2px; }
-    .rt-desc { font-size: 0.82rem; color: var(--gc-muted); margin: 0; line-height: 1.45; }
-
-    .rel-apps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-    .rel-app-card {
-      background: var(--gc-card); border: 1px solid var(--gc-border); border-radius: 18px; padding: 16px;
-      display: flex; flex-direction: column; justify-content: space-between; gap: 12px; box-shadow: var(--gc-shadow);
-    }
-    .ra-top { display: flex; align-items: center; gap: 11px; }
-    .ra-icon { width: 48px; height: 48px; border-radius: 13px; overflow: hidden; flex-shrink: 0; background: var(--gc-soft); display: grid; place-items: center; font-size: 1.4rem; }
+    .rel-tools-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 13px; }
+    .rel-tool-card, .rel-app-card { background: var(--gc-card); border: 1px solid var(--gc-border); border-radius: 20px; padding: 17px; display: flex; flex-direction: column; justify-content: space-between; gap: 13px; box-shadow: var(--gc-shadow-sm); transition: transform 0.2s ease, border-color 0.2s ease; }
+    .rel-tool-card:hover, .rel-app-card:hover { transform: translateY(-3px); border-color: var(--gc-border-strong); }
+    .rt-top, .ra-top { display: flex; align-items: center; gap: 12px; }
+    .rt-ico { width: 46px; height: 46px; border-radius: 13px; flex-shrink: 0; display: grid; place-items: center; font-size: 1.35rem; color: #fff; }
+    .rt-title { font-size: 0.98rem; font-weight: 800; color: var(--gc-heading); margin: 0 0 3px; }
+    .rt-desc { font-size: 0.82rem; color: var(--gc-muted); margin: 0; line-height: 1.48; }
+    .rel-apps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; }
+    .ra-icon { width: 50px; height: 50px; border-radius: 14px; overflow: hidden; flex-shrink: 0; background: var(--gc-soft); display: grid; place-items: center; font-size: 1.4rem; border: 1px solid var(--gc-border); }
     .ra-icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .ra-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
-    .ra-play { padding: 8px 10px; border-radius: 10px; background: var(--gc-green); color: var(--gc-green-text); font-size: 0.78rem; font-weight: 800; text-decoration: none; text-align: center; }
-    .ra-det { padding: 8px 10px; border-radius: 10px; border: 1px solid var(--gc-border); background: var(--gc-soft); color: var(--gc-heading); font-size: 0.78rem; font-weight: 700; text-decoration: none; text-align: center; }
+    .ra-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .ra-play { padding: 9px 10px; border-radius: 11px; background: var(--gc-green); color: var(--gc-green-text); font-size: 0.79rem; font-weight: 800; text-decoration: none; text-align: center; }
+    .ra-det { padding: 9px 10px; border-radius: 11px; border: 1px solid var(--gc-border); background: var(--gc-soft); color: var(--gc-heading); font-size: 0.79rem; font-weight: 700; text-decoration: none; text-align: center; }
 
-    .gc-faq { max-width: 1060px; margin: 0 auto; }
-    .gc-faq h2 { color: var(--gc-heading); }
-    .gc-faq p { color: var(--gc-muted); }
+    .gc-guide-wrap { max-width: 1080px; margin: 40px auto 0; text-align: start; background: var(--gc-card); border: 1px solid var(--gc-border); border-radius: 24px; padding: 28px 24px; box-shadow: var(--gc-shadow-sm); }
+    .gc-guide-wrap h2 { font-size: clamp(1.25rem, 3vw, 1.6rem); color: var(--gc-heading); margin: 0 0 10px; }
+    .gc-guide-wrap h3 { font-size: 1.06rem; color: var(--gc-accent); margin: 24px 0 10px; font-weight: 800; }
+    .gc-guide-wrap p { font-size: 0.94rem; color: var(--gc-text); line-height: 1.72; margin: 0 0 10px; }
+    .guide-steps { list-style: none; padding: 0; margin: 12px 0 0; counter-reset: gs; display: grid; grid-template-columns: repeat(2, 1fr); gap: 11px; }
+    .guide-steps li { counter-increment: gs; background: var(--gc-soft); border: 1px solid var(--gc-border); border-radius: 15px; padding: 14px 15px; font-size: 0.87rem; line-height: 1.55; color: var(--gc-text); }
+    .guide-steps li::before { content: "Step " counter(gs); display: inline-block; font-size: 0.72rem; font-weight: 900; text-transform: uppercase; color: var(--gc-accent-text); background: var(--gc-accent); padding: 2px 9px; border-radius: 999px; margin-bottom: 6px; }
+    .guide-steps li strong { display: block; color: var(--gc-heading); margin-bottom: 3px; font-size: 0.91rem; }
+    .guide-table-wrap { overflow-x: auto; margin-top: 10px; border-radius: 14px; border: 1px solid var(--gc-border); }
+    .guide-table { width: 100%; border-collapse: collapse; font-size: 0.87rem; }
+    .guide-table th, .guide-table td { padding: 11px 13px; text-align: start; border-bottom: 1px solid var(--gc-border); }
+    .guide-table tr:last-child td { border-bottom: none; }
+    .guide-table th { background: var(--gc-soft); color: var(--gc-heading); font-weight: 800; }
+    .guide-table td { color: var(--gc-text); }
+    .tips-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 11px; margin-top: 10px; }
+    .tip-card { background: var(--gc-soft); border: 1px solid var(--gc-border); border-radius: 15px; padding: 14px; }
+    .tip-card strong { display: block; color: var(--gc-heading); font-size: 0.9rem; margin-bottom: 4px; }
+    .tip-card p { font-size: 0.82rem; color: var(--gc-muted); margin: 0; line-height: 1.55; }
 
-    @media (max-width: 860px) { .gc-layout, .rel-apps-grid { grid-template-columns: 1fr; } .gc-preview { position: static; } }
-    @media (max-width: 560px) {
-      .swatch-grid { grid-template-columns: repeat(2, 1fr); }
-      .gc-row, .toggles-grid, .rel-tools-grid, .magic-row { grid-template-columns: 1fr; }
-      .photo-btns { grid-template-columns: 1fr 1fr; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      header::after, .grad-text, .magic-btn::after, .gc-btn-main::after, .gift-box-wrap, .gift-glow { animation: none !important; }
-    }
+    .gc-faq { max-width: 1080px; margin: 0 auto; padding: 38px 0 64px; }
+    .gc-faq .section-head { text-align: center; margin-bottom: 22px; }
+    .gc-faq h2 { color: var(--gc-heading); font-size: clamp(1.25rem, 3vw, 1.65rem); margin-bottom: 6px; }
+    .gc-faq .section-head p { color: var(--gc-muted); margin: 0; font-size: 0.92rem; }
+    .gc-faq .faq-list { display: grid; gap: 10px; max-width: 1080px; margin: 0 auto; }
+    .gc-faq details.faq { background: var(--gc-card); border: 1px solid var(--gc-border); border-radius: 16px; padding: 15px 18px; box-shadow: var(--gc-shadow-sm); }
+    .gc-faq details.faq[open] { border-color: var(--gc-border-strong); }
+    .gc-faq details.faq summary { list-style: none; cursor: pointer; font-weight: 800; color: var(--gc-heading); font-size: 0.94rem; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .gc-faq details.faq summary::-webkit-details-marker { display: none; }
+    .gc-faq details.faq summary::after { content: "+"; width: 26px; height: 26px; border-radius: 8px; flex-shrink: 0; display: grid; place-items: center; background: var(--gc-soft); color: var(--gc-accent); font-size: 1.1rem; font-weight: 800; }
+    .gc-faq details.faq[open] summary::after { content: "−"; background: var(--gc-badge-bg); }
+    .gc-faq details.faq p { color: var(--gc-muted); margin: 10px 0 0; font-size: 0.89rem; line-height: 1.65; }
+
+    @media (max-width: 860px) { .gc-layout, .rel-apps-grid, .tips-grid { grid-template-columns: 1fr; } .gc-preview { position: static; } .trust-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .gc-box, .gc-guide-wrap { padding: 18px 15px; border-radius: 20px; } .swatch-grid { grid-template-columns: repeat(2, 1fr); } .gc-row, .toggles-grid, .rel-tools-grid, .magic-row, .guide-steps { grid-template-columns: 1fr; } .photo-btns { grid-template-columns: 1fr 1fr; } }
+    @media (prefers-reduced-motion: reduce) { header::after, .grad-text, .magic-btn::after, .gc-btn-main::after, .gift-box-wrap, .gc-hero::before { animation: none !important; } }
   </style>
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "Magic Gift Box & Greeting Card Studio",
-    "url": "https://ajmapps.github.io/greeting-card-maker.html",
-    "applicationCategory": "DesignApplication",
-    "operatingSystem": "All",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-    "publisher": { "@type": "Organization", "name": "Ajm Apps", "url": "https://ajmapps.github.io/" }
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Magic Gift Box & Greeting Card Studio",
+        "url": "https://ajmapps.github.io/greeting-card-maker.html",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "All",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "publisher": { "@type": "Organization", "name": "Ajm Apps", "url": "https://ajmapps.github.io/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ajmapps.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "Magic Gift Box & Greeting Card Studio", "item": "https://ajmapps.github.io/greeting-card-maker.html" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "How does the Tap-to-Open Magic Gift Link work?", "acceptedAnswer": { "@type": "Answer", "text": "Your wish, names, occasion, and color theme are safely encoded inside a short link. When your friend opens it, they see a bouncing Gift Box — tapping it opens the box with fireworks, confetti, a chime, and your custom card." } },
+          { "@type": "Question", "name": "Are my personal photos or names saved on any server?", "acceptedAnswer": { "@type": "Answer", "text": "No! Everything runs 100% locally in your browser with zero database storage." } },
+          { "@type": "Question", "name": "Do all 5 occasions have unique designs?", "acceptedAnswer": { "@type": "Answer", "text": "Yes! New Year 2027 (fireworks & 2027), Jummah (Islamic arch & lanterns), Birthday (balloons & candle cake), Eid (crescent & stars), and Wedding/Nikah (gold rings & florals)." } },
+          { "@type": "Question", "name": "Can I write wishes in Urdu or Arabic?", "acceptedAnswer": { "@type": "Answer", "text": "Yes! Urdu and Arabic text are automatically detected and rendered Right-to-Left (RTL) cleanly on both the live preview and downloaded PNG." } },
+          { "@type": "Question", "name": "Why is my attached photo not included inside the Magic Gift Link?", "acceptedAnswer": { "@type": "Answer", "text": "Because this tool stores zero photos on any server. Gift Links carry text, occasion, and theme privately inside the URL. To send a card with your photo, tap Download HD Card (PNG) and share the image directly." } },
+          { "@type": "Question", "name": "What size should I pick for WhatsApp Status vs Instagram Post?", "acceptedAnswer": { "@type": "Answer", "text": "Pick Square Post / DP (1080×1080) for profile pictures, Facebook, and Instagram posts. Pick WhatsApp Status (1080×1920) for full-screen vertical statuses and Reels." } }
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -380,24 +381,18 @@
   <div class="gift-overlay" id="gift-overlay" role="dialog" aria-modal="true" aria-label="Surprise Gift Card">
     <canvas id="confetti-canvas"></canvas>
     <button type="button" class="gift-close" id="gift-close">✕ Studio</button>
-
     <div class="gift-inner">
-      <!-- Closed Gift View -->
       <div id="gift-closed">
         <span class="gift-for" id="gift-for-tag">&#x2728; SPECIAL SURPRISE FOR YOU &#x2728;</span>
         <h2 class="gift-headline" id="gift-headline">Someone Sent You a Gift!</h2>
         <p class="gift-sub" id="gift-sub">Tap the gift box below to unwrap your card</p>
-
         <div class="gift-box-wrap" id="gift-box" role="button" tabindex="0" aria-label="Tap to open gift">
           <div class="gift-glow"></div>
           <div class="gift-lid"><div class="gift-bow"></div></div>
           <div class="gift-body"></div>
         </div>
-
         <button type="button" class="tap-btn" id="tap-open-btn">&#x1F381; Tap to Open Gift!</button>
       </div>
-
-      <!-- Revealed Card View -->
       <div class="gift-reveal" id="gift-reveal">
         <canvas id="gift-canvas" width="1080" height="1080" aria-label="Unwrapped surprise card"></canvas>
         <div class="gift-actions">
@@ -415,9 +410,7 @@
         <span class="brand-mark"><img src="icons/logo.png" alt="Ajm Apps Logo" onerror="this.parentNode.innerHTML='A'" /></span>
         <div>Ajm <span>Apps</span></div>
       </a>
-      <a class="btn" href="https://ajmapps.github.io/" data-i18n="back_home" style="padding: 6px 14px; font-size: 0.82rem; background: var(--gc-soft); border: 1px solid var(--gc-border); color: var(--gc-heading);">
-        ← Back to Home
-      </a>
+      <a class="btn nav-back" href="https://ajmapps.github.io/" data-i18n="back_home">← Back to Home</a>
     </div>
   </header>
 
@@ -450,14 +443,8 @@
           </div>
 
           <div class="gc-row">
-            <div>
-              <label class="gc-label" for="inp-to" data-pi18n="l_to">3. To (Friend Name):</label>
-              <input type="text" id="inp-to" class="gc-input" maxlength="36" placeholder="e.g. Ali" />
-            </div>
-            <div>
-              <label class="gc-label" for="inp-from" data-pi18n="l_from">4. From (Your Name):</label>
-              <input type="text" id="inp-from" class="gc-input" maxlength="38" placeholder="e.g. Waqar" />
-            </div>
+            <div><label class="gc-label" for="inp-to" data-pi18n="l_to">3. To (Friend Name):</label><input type="text" id="inp-to" class="gc-input" maxlength="36" placeholder="e.g. Ali" /></div>
+            <div><label class="gc-label" for="inp-from" data-pi18n="l_from">4. From (Your Name):</label><input type="text" id="inp-from" class="gc-input" maxlength="38" placeholder="e.g. Waqar" /></div>
           </div>
 
           <label class="gc-label" for="inp-title" data-pi18n="l_title">5. Main Heading (Any Language):</label>
@@ -468,45 +455,22 @@
           <div class="wish-chips" id="wish-chips"></div>
 
           <div class="gc-row">
-            <div>
-              <label class="gc-label" for="inp-date" data-pi18n="l_date">7. Date / Tag:</label>
-              <input type="text" id="inp-date" class="gc-input" maxlength="24" value="1 Jan 2027" />
-            </div>
-            <div>
-              <label class="gc-label" for="inp-font" data-pi18n="l_font">8. Font Style:</label>
-              <select id="inp-font" class="gc-select">
-                <option value="modern" selected data-pi18n="fn_mod">Modern Bold</option>
-                <option value="serif" data-pi18n="fn_ser">Luxury Classic Serif</option>
-                <option value="clean" data-pi18n="fn_cln">Clean Minimal</option>
-              </select>
-            </div>
+            <div><label class="gc-label" for="inp-date" data-pi18n="l_date">7. Date / Tag:</label><input type="text" id="inp-date" class="gc-input" maxlength="24" value="1 Jan 2027" /></div>
+            <div><label class="gc-label" for="inp-font" data-pi18n="l_font">8. Font Style:</label><select id="inp-font" class="gc-select"><option value="modern" selected data-pi18n="fn_mod">Modern Bold</option><option value="serif" data-pi18n="fn_ser">Luxury Classic Serif</option><option value="clean" data-pi18n="fn_cln">Clean Minimal</option></select></div>
           </div>
 
           <div class="gc-row">
-            <div>
-              <label class="gc-label" for="inp-format" data-pi18n="l_size">9. PNG Size:</label>
-              <select id="inp-format" class="gc-select">
-                <option value="square" data-pi18n="sz_sq">Square Post / DP (1080×1080)</option>
-                <option value="story" data-pi18n="sz_st">WhatsApp Status (1080×1920)</option>
-              </select>
-            </div>
-            <div>
-              <label class="gc-label" for="inp-frame" data-pi18n="l_frame">10. Photo Frame:</label>
-              <select id="inp-frame" class="gc-select">
-                <option value="circle" selected data-pi18n="fr_cir">Gold Circle</option>
-                <option value="rounded" data-pi18n="fr_rnd">Rounded Frame</option>
-                <option value="polaroid" data-pi18n="fr_pol">Polaroid Style</option>
-              </select>
-            </div>
+            <div><label class="gc-label" for="inp-format" data-pi18n="l_size">9. PNG Size:</label><select id="inp-format" class="gc-select"><option value="square" data-pi18n="sz_sq">Square Post / DP (1080×1080)</option><option value="story" data-pi18n="sz_st">WhatsApp Status (1080×1920)</option></select></div>
+            <div><label class="gc-label" for="inp-frame" data-pi18n="l_frame">10. Photo Frame:</label><select id="inp-frame" class="gc-select"><option value="circle" selected data-pi18n="fr_cir">Gold Circle</option><option value="rounded" data-pi18n="fr_rnd">Rounded Frame</option><option value="polaroid" data-pi18n="fr_pol">Polaroid Style</option></select></div>
           </div>
 
           <span class="gc-label" data-pi18n="l_photo">11. Add Photo for PNG Download (Optional):</span>
-          <input type="file" id="inp-cam" accept="image/*" capture="user" style="display: none;" />
-          <input type="file" id="inp-photo" accept="image/*" style="display: none;" />
+          <input type="file" id="inp-cam" class="sr-file" accept="image/*" capture="user" />
+          <input type="file" id="inp-photo" class="sr-file" accept="image/*" />
           <div class="photo-btns">
-            <button type="button" id="pick-cam" class="gc-btn-cam" data-pi18n="btn_cam">&#x1F4F8; Camera</button>
-            <button type="button" id="pick-photo" class="gc-btn-sec" data-pi18n="btn_gal">&#x1F5BC;&#xFE0F; Gallery</button>
-            <button type="button" id="remove-photo" class="gc-btn-sec" style="display: none;">&#x2715;</button>
+            <label for="inp-cam" id="pick-cam" class="gc-btn-cam" data-pi18n="btn_cam">&#x1F4F8; Camera</label>
+            <label for="inp-photo" id="pick-photo" class="gc-btn-sec" data-pi18n="btn_gal">&#x1F5BC;&#xFE0F; Gallery</label>
+            <button type="button" id="remove-photo" class="gc-btn-sec" style="display:none;">&#x2715;</button>
           </div>
 
           <div class="toggles-grid">
@@ -517,7 +481,7 @@
           </div>
         </div>
 
-        <!-- Right Live Preview + Magic Gift Link -->
+        <!-- Right Live Preview -->
         <div class="gc-box gc-preview">
           <div class="stage-label" id="stage-label">Live HD Preview &bull; New Year 2027 (1080×1080)</div>
           <canvas id="card-canvas" width="1080" height="1080" aria-label="Greeting card live preview"></canvas>
@@ -537,64 +501,77 @@
         </div>
       </div>
 
+      <!-- Mini Trust Highlights -->
+      <div class="trust-grid">
+        <div class="trust-item"><div>&#x1F381;</div><strong>Tap-to-Open Link</strong><small>3D animated surprise</small></div>
+        <div class="trust-item"><div>&#x1F386;</div><strong>Confetti + Sound</strong><small>Built-in celebration</small></div>
+        <div class="trust-item"><div>&#x1F512;</div><strong>100% On-Device</strong><small>Zero photo uploads</small></div>
+        <div class="trust-item"><div>&#x1F30D;</div><strong>8 Live Languages</strong><small>RTL Urdu &amp; Arabic</small></div>
+      </div>
+
       <!-- Related Tools -->
       <section class="rel-section">
-        <div class="rel-head">
-          <h2 data-pi18n="rel_tools_h2">&#x1F9F0; Related Free Web Tools</h2>
-          <p data-pi18n="rel_tools_p">Edit photos, make 4×6 passport sheets, remove backgrounds &amp; share QR codes free.</p>
-        </div>
+        <div class="rel-head"><h2 data-pi18n="rel_tools_h2">&#x1F9F0; Related Free Web Tools</h2><p data-pi18n="rel_tools_p">Edit photos, make 4×6 passport sheets, remove backgrounds &amp; share QR codes free.</p></div>
         <div class="rel-tools-grid">
-          <div class="rel-tool-card">
-            <div class="rt-top"><div class="rt-ico" style="background:linear-gradient(135deg,#0ea5e9,#8b5cf6);">&#x1F3A8;</div><div><div class="rt-title" data-pi18n="rt_pe_t">Pro Photo Editor Studio</div><p class="rt-desc" data-pi18n="rt_pe_d">12 live filters, crop ratios, draggable text &amp; Neon DP frames.</p></div></div>
-            <a class="gc-btn-sec" href="photo-editor.html" data-pi18n="open_tool">Open Tool →</a>
-          </div>
-          <div class="rel-tool-card">
-            <div class="rt-top"><div class="rt-ico" style="background:linear-gradient(135deg,#8b5cf6,#ec4899);">&#x1FA84;</div><div><div class="rt-title" data-pi18n="rt_bg_t">Free AI Background Remover</div><p class="rt-desc" data-pi18n="rt_bg_d">Cut out your photo free before putting it on a card.</p></div></div>
-            <a class="gc-btn-sec" href="bg-remover.html" data-pi18n="open_tool">Open Tool →</a>
-          </div>
-          <div class="rel-tool-card">
-            <div class="rt-top"><div class="rt-ico" style="background:linear-gradient(135deg,#0ea5e9,#10b981);">&#x1F933;</div><div><div class="rt-title" data-pi18n="rt_pm_t">Passport Photo Sheet Maker</div><p class="rt-desc" data-pi18n="rt_pm_d">Take camera selfies &amp; make 4×6 (6/8) or A4 print sheets.</p></div></div>
-            <a class="gc-btn-sec" href="passport-photo-maker.html" data-pi18n="open_tool">Open Tool →</a>
-          </div>
-          <div class="rel-tool-card">
-            <div class="rt-top"><div class="rt-ico" style="background:linear-gradient(135deg,#22c55e,#0d9488);">&#x1F5DC;&#xFE0F;</div><div><div class="rt-title" data-pi18n="rt_cp_t">Photo 20KB / 50KB Compressor</div><p class="rt-desc" data-pi18n="rt_cp_d">Shrink photos &amp; cards under 20KB–100KB JPG/WebP instantly.</p></div></div>
-            <a class="gc-btn-sec" href="image-compressor.html" data-pi18n="open_tool">Open Tool →</a>
-          </div>
+          <div class="rel-tool-card"><div class="rt-top"><div class="rt-ico" style="background:linear-gradient(135deg,#0ea5e9,#8b5cf6);">&#x1F3A8;</div><div><div class="rt-title" data-pi18n="rt_pe_t">Pro Photo Editor Studio</div><p class="rt-desc" data-pi18n="rt_pe_d">12 live filters, crop ratios, draggable text &amp; Neon DP frames.</p></div></div><a class="gc-btn-sec" href="photo-editor.html" data-pi18n="open_tool">Open Tool →</a></div>
+          <div class="rel-tool-card"><div class="rt-top"><div class="rt-ico" style="background:linear-gradient(135deg,#8b5cf6,#ec4899);">&#x1FA84;</div><div><div class="rt-title" data-pi18n="rt_bg_t">Free AI Background Remover</div><p class="rt-desc" data-pi18n="rt_bg_d">Cut out your photo free before putting it on a card.</p></div></div><a class="gc-btn-sec" href="bg-remover.html" data-pi18n="open_tool">Open Tool →</a></div>
+          <div class="rel-tool-card"><div class="rt-top"><div class="rt-ico" style="background:linear-gradient(135deg,#0ea5e9,#10b981);">&#x1F933;</div><div><div class="rt-title" data-pi18n="rt_pm_t">Passport Photo Sheet Maker</div><p class="rt-desc" data-pi18n="rt_pm_d">Take camera selfies &amp; make 4×6 (6/8) or A4 print sheets.</p></div></div><a class="gc-btn-sec" href="passport-photo-maker.html" data-pi18n="open_tool">Open Tool →</a></div>
+          <div class="rel-tool-card"><div class="rt-top"><div class="rt-ico" style="background:linear-gradient(135deg,#22c55e,#0d9488);">&#x1F5DC;&#xFE0F;</div><div><div class="rt-title" data-pi18n="rt_cp_t">Photo 20KB / 50KB Compressor</div><p class="rt-desc" data-pi18n="rt_cp_d">Shrink photos &amp; cards under 20KB–100KB JPG/WebP instantly.</p></div></div><a class="gc-btn-sec" href="image-compressor.html" data-pi18n="open_tool">Open Tool →</a></div>
         </div>
       </section>
 
       <!-- Related Apps -->
       <section class="rel-section">
-        <div class="rel-head">
-          <h2 data-pi18n="rel_apps_h2">&#x1F4F1; Related Android Apps by Ajm Apps</h2>
-          <p data-pi18n="rel_apps_p">Explore creative AI tools, kids learning &amp; smart nature apps on Google Play.</p>
-        </div>
+        <div class="rel-head"><h2 data-pi18n="rel_apps_h2">&#x1F4F1; Related Android Apps by Ajm Apps</h2><p data-pi18n="rel_apps_p">Explore creative AI tools, kids learning &amp; smart nature apps on Google Play.</p></div>
         <div class="rel-apps-grid">
-          <div class="rel-app-card">
-            <div class="ra-top"><div class="ra-icon"><img src="icons/kids-abc.png" alt="Kids ABC" onerror="this.parentNode.innerHTML='&#x1F4DA;'" /></div><div><div class="rt-title">Kids ABC: Urdu Qaida &amp; 123</div><p class="rt-desc" data-pi18n="ra_kids_d">3D preschool playground with Urdu Qaida, tracing &amp; 7 games.</p></div></div>
-            <div class="ra-btns"><a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajm.kidsabc" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a><a class="ra-det" href="apps/kids-abc.html" data-pi18n="btn_det">Details</a></div>
-          </div>
-          <div class="rel-app-card">
-            <div class="ra-top"><div class="ra-icon"><img src="icons/ai-assistant.png" alt="AI Assistant" onerror="this.parentNode.innerHTML='&#x1F916;'" /></div><div><div class="rt-title">AI Assistant: Smart Chatbot</div><p class="rt-desc" data-pi18n="ra_ai_d">Generate AI images in Urdu/English, voice calls &amp; smart wishes.</p></div></div>
-            <div class="ra-btns"><a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajmappslabs.aiassistant" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a><a class="ra-det" href="apps/ai-assistant.html" data-pi18n="btn_det">Details</a></div>
-          </div>
-          <div class="rel-app-card">
-            <div class="ra-top"><div class="ra-icon"><img src="icons/plant-doctor.png" alt="Plant Doctor" onerror="this.parentNode.innerHTML='&#x1F331;'" /></div><div><div class="rt-title">AI Plant Identifier &amp; Doctor</div><p class="rt-desc" data-pi18n="ra_pl_d">Identify flowers &amp; plants, cure leaf issues &amp; use 8 farm tools.</p></div></div>
-            <div class="ra-btns"><a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajm.plant.geniusai" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a><a class="ra-det" href="apps/ai-plant-identifier.html" data-pi18n="btn_det">Details</a></div>
-          </div>
+          <div class="rel-app-card"><div class="ra-top"><div class="ra-icon"><img src="icons/kids-abc.png" alt="Kids ABC" onerror="this.parentNode.innerHTML='&#x1F4DA;'" /></div><div><div class="rt-title">Kids ABC: Urdu Qaida &amp; 123</div><p class="rt-desc" data-pi18n="ra_kids_d">3D preschool playground with Urdu Qaida, tracing &amp; 7 games.</p></div></div><div class="ra-btns"><a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajm.kidsabc" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a><a class="ra-det" href="apps/kids-abc.html" data-pi18n="btn_det">Details</a></div></div>
+          <div class="rel-app-card"><div class="ra-top"><div class="ra-icon"><img src="icons/ai-assistant.png" alt="AI Assistant" onerror="this.parentNode.innerHTML='&#x1F916;'" /></div><div><div class="rt-title">AI Assistant: Smart Chatbot</div><p class="rt-desc" data-pi18n="ra_ai_d">Generate AI images in Urdu/English, voice calls &amp; smart wishes.</p></div></div><div class="ra-btns"><a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajmappslabs.aiassistant" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a><a class="ra-det" href="apps/ai-assistant.html" data-pi18n="btn_det">Details</a></div></div>
+          <div class="rel-app-card"><div class="ra-top"><div class="ra-icon"><img src="icons/plant-doctor.png" alt="Plant Doctor" onerror="this.parentNode.innerHTML='&#x1F331;'" /></div><div><div class="rt-title">AI Plant Identifier &amp; Doctor</div><p class="rt-desc" data-pi18n="ra_pl_d">Identify flowers &amp; plants, cure leaf issues &amp; use 8 farm tools.</p></div></div><div class="ra-btns"><a class="ra-play" href="https://play.google.com/store/apps/details?id=com.ajm.plant.geniusai" target="_blank" rel="noopener noreferrer" data-pi18n="btn_dl">Download</a><a class="ra-det" href="apps/ai-plant-identifier.html" data-pi18n="btn_det">Details</a></div></div>
         </div>
       </section>
+
+      <!-- SEO & AdSense User Guide -->
+      <article class="gc-guide-wrap" aria-labelledby="gc-guide-h2">
+        <h2 id="gc-guide-h2" data-pi18n="gd_h2">&#x1F4D8; Complete Guide: How to Create &amp; Share Magic Gift Box Greeting Cards</h2>
+        <p data-pi18n="gd_intro">Create unforgettable personalized wishes for New Year 2027, Jummah Mubarak, Birthdays, Eid, and Nikah right from your phone. Choose between an interactive Tap-to-Open Gift Box surprise link (complete with confetti burst and chime) or an HD PNG download with your own photo frame — 100% free and private.</p>
+        <h3 data-pi18n="gd_steps_h3">Step-by-Step Instructions</h3>
+        <ol class="guide-steps">
+          <li><strong data-pi18n="gd_s1_t">Pick Occasion &amp; Theme</strong><span data-pi18n="gd_s1_d">Choose from 5 bespoke canvas artworks and 6 luxury color palettes (Midnight, Emerald, Velvet Rose, Royal Plum, Ivory Gold, or Sunset Coral).</span></li>
+          <li><strong data-pi18n="gd_s2_t">Personalize Your Message</strong><span data-pi18n="gd_s2_d">Type your friend’s name, your name, and a custom wish in English, Roman Urdu, Urdu, or Arabic — or tap one of the ready-made wish chips.</span></li>
+          <li><strong data-pi18n="gd_s3_t">Add Optional Photo Frame</strong><span data-pi18n="gd_s3_d">For PNG downloads, pick a photo from Camera or Gallery and frame it in a Gold Circle, Rounded Square, or Polaroid layout.</span></li>
+          <li><strong data-pi18n="gd_s4_t">Send Magic Link or Save PNG</strong><span data-pi18n="gd_s4_d">Tap Send Magic Gift on WhatsApp for the animated unwrap experience, or Download HD Card (PNG) for Status, Instagram, or print.</span></li>
+        </ol>
+        <h3 data-pi18n="gd_tbl_h3">Occasions &amp; Artwork Reference</h3>
+        <div class="guide-table-wrap">
+          <table class="guide-table">
+            <thead><tr><th data-pi18n="gt_c1">Occasion</th><th data-pi18n="gt_c2">Unique Artwork</th><th data-pi18n="gt_c3">Best Output</th></tr></thead>
+            <tbody>
+              <tr><td>New Year 2027</td><td>Fireworks, Art-Deco frame &amp; 2027 backdrop</td><td>Magic Link + 1080×1920 Status</td></tr>
+              <tr><td>Jummah Mubarak</td><td>Islamic arch, hanging lanterns &amp; crescent</td><td>1080×1080 WhatsApp / FB Post</td></tr>
+              <tr><td>Birthday Party</td><td>Bunting, balloons &amp; 3-candle cake</td><td>Magic Gift Link + Photo PNG</td></tr>
+              <tr><td>Eid Mubarak</td><td>Crescent moon, dual lanterns &amp; geometric mesh</td><td>Magic Link + Family Group PNG</td></tr>
+              <tr><td>Wedding / Nikah</td><td>Interlocking gold rings, arch &amp; corner florals</td><td>Ivory Gold 1080×1080 / Status</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3 data-pi18n="gd_tips_h3">Pro Sharing Tips</h3>
+        <div class="tips-grid">
+          <div class="tip-card"><strong data-pi18n="tip1_t">&#x1F381; Test Before Sending</strong><p data-pi18n="tip1_d">Tap Test Gift Box to preview the full animation, fireworks, and sound effect before sharing on WhatsApp.</p></div>
+          <div class="tip-card"><strong data-pi18n="tip2_t">&#x1F5BC;&#xFE0F; Photos Need PNG Download</strong><p data-pi18n="tip2_d">Magic Links never upload photos to any server. Always use Download HD Card (PNG) when adding a personal portrait.</p></div>
+          <div class="tip-card"><strong data-pi18n="tip3_t">&#x1F4DD; Auto RTL Urdu &amp; Arabic</strong><p data-pi18n="tip3_d">Type Urdu or Arabic text directly — the canvas automatically detects Right-to-Left script for crisp alignment.</p></div>
+        </div>
+      </article>
     </section>
 
-    <section class="gc-faq" style="padding: 36px 0 60px;">
-      <div class="section-head" style="text-align: center; margin-bottom: 20px;">
-        <h2 data-pi18n="faq_h2">Frequently Asked Questions</h2>
-        <p data-pi18n="faq_p">100% private greeting card &amp; animated gift link studio.</p>
-      </div>
-      <div class="faq-list" style="margin: 0 auto;">
+    <section class="gc-faq">
+      <div class="section-head"><h2 data-pi18n="faq_h2">Frequently Asked Questions</h2><p data-pi18n="faq_p">100% private greeting card &amp; animated gift link studio.</p></div>
+      <div class="faq-list">
         <details class="faq"><summary data-pi18n="q1">How does the Tap-to-Open Magic Gift Link work?</summary><p data-pi18n="a1">Your wish, names, occasion, and color theme are safely encoded inside a short link. When your friend opens it, they see a bouncing Gift Box — tapping it opens the box with fireworks, confetti, a chime, and your custom card!</p></details>
         <details class="faq"><summary data-pi18n="q2">Are my personal photos or names saved on any server?</summary><p data-pi18n="a2">No! Everything runs 100% locally in your browser with zero database storage.</p></details>
         <details class="faq"><summary data-pi18n="q3">Do all 5 occasions have unique designs?</summary><p data-pi18n="a3">Yes! New Year 2027 (fireworks &amp; 2027), Jummah (Islamic arch &amp; lanterns), Birthday (balloons &amp; candle cake), Eid (crescent &amp; stars), and Wedding/Nikah (gold rings &amp; florals).</p></details>
+        <details class="faq"><summary data-pi18n="q4">Can I write wishes in Urdu or Arabic?</summary><p data-pi18n="a4">Yes! Urdu and Arabic text are automatically detected and rendered Right-to-Left (RTL) cleanly on both the live preview and downloaded PNG.</p></details>
+        <details class="faq"><summary data-pi18n="q5">Why is my attached photo not included inside the Magic Gift Link?</summary><p data-pi18n="a5">Because this tool stores zero photos on any server. Gift Links carry text, occasion, and theme privately inside the URL. To send a card with your photo, tap Download HD Card (PNG) and share the image directly.</p></details>
+        <details class="faq"><summary data-pi18n="q6">What size should I pick for WhatsApp Status vs Instagram Post?</summary><p data-pi18n="a6">Pick Square Post / DP (1080×1080) for profile pictures, Facebook, and Instagram posts. Pick WhatsApp Status (1080×1920) for full-screen vertical statuses and Reels.</p></details>
       </div>
     </section>
   </main>
@@ -608,14 +585,14 @@
         <a href="courses.html" data-i18n="nav_courses">Courses</a>
         <a href="privacy-policy.html" data-i18n="nav_privacy">Privacy Policy</a>
       </div>
-      <p data-i18n="foot_copy">&copy; 2026 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
+      <p data-i18n="foot_copy">&copy; 2027 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
     </div>
   </footer>
 
   <script>
     const PAGE_I18N = {
-      en: { pill:'🎁 Tap-to-Open Magic Gift Box + 5 Luxury Card Designs', h1_a:'Magic Gift &', h1_b:'Greeting Card Studio', subtitle:'Send an interactive Tap-to-Open Gift Box link with fireworks & confetti on WhatsApp, or download HD PNG cards for New Year 2027, Jummah, Birthday, Eid & Wedding — 100% free!', l_occ:'1. Choose Occasion (Unique Design Per Card!):', occ_ny:'🎆 New Year 2027', occ_jum:'🕌 Jummah Mubarak', occ_bd:'🎂 Birthday Party', occ_eid:'🌙 Eid Mubarak', occ_wed:'💍 Wedding / Nikah Mubarak', l_theme:'2. Pick Luxury Color Theme:', t_mid:'Midnight', t_em:'Emerald', t_rose:'Velvet Rose', t_plum:'Royal Plum', t_iv:'Ivory Gold', t_cor:'Sunset Coral', l_to:'3. To (Friend Name):', l_from:'4. From (Your Name):', l_title:'5. Main Heading (Any Language):', l_wish:'6. Your Wish / Dua:', l_date:'7. Date / Tag:', l_font:'8. Font Style:', fn_mod:'Modern Bold', fn_ser:'Luxury Classic Serif', fn_cln:'Clean Minimal', l_size:'9. PNG Size:', sz_sq:'Square Post / DP (1080×1080)', sz_st:'WhatsApp Status (1080×1920)', l_frame:'10. Photo Frame:', fr_cir:'Gold Circle', fr_rnd:'Rounded Frame', fr_pol:'Polaroid Style', l_photo:'11. Add Photo for PNG Download (Optional):', btn_cam:'📸 Camera', btn_gal:'🖼️ Gallery', chk_fl:'🌸 Floral Corners', chk_sp:'✨ Gold Sparkles', chk_dt:'📅 Date Badge', chk_cr:'🌐 Credit Line', mg_h4:'🎁 Interactive Tap-to-Open Gift Box Link!', mg_p:'Send a surprise link on WhatsApp — when your friend taps the animated gift box, fireworks burst & your card pops out! (Text & theme only; use PNG below if attaching a photo).', btn_wa_gift:'🎁 Send Magic Gift on WhatsApp', btn_copy_gift:'🔗 Copy Gift Link', btn_test_gift:'👁️ Test Gift Box', btn_dl_card:'⬇️ Download HD Card (PNG)', btn_share:'💬 Share PNG Image', rel_tools_h2:'🧰 Related Free Web Tools', rel_tools_p:'Edit photos, make 4×6 passport sheets, remove backgrounds & share QR codes free.', rt_pe_t:'Pro Photo Editor Studio', rt_pe_d:'12 live filters, crop ratios, draggable text & Neon DP frames.', rt_bg_t:'Free AI Background Remover', rt_bg_d:'Cut out your photo free before putting it on a card.', rt_pm_t:'Passport Photo Sheet Maker', rt_pm_d:'Take camera selfies & make 4×6 (6/8) or A4 print sheets.', rt_cp_t:'Photo 20KB / 50KB Compressor', rt_cp_d:'Shrink photos & cards under 20KB–100KB JPG/WebP instantly.', open_tool:'Open Tool →', rel_apps_h2:'📱 Related Android Apps by Ajm Apps', rel_apps_p:'Explore creative AI tools, kids learning & smart nature apps on Google Play.', ra_kids_d:'3D preschool playground with Urdu Qaida, tracing & 7 games.', ra_ai_d:'Generate AI images in Urdu/English, voice calls & smart wishes.', ra_pl_d:'Identify flowers & plants, cure leaf issues & use 8 farm tools.', btn_dl:'Download', btn_det:'Details', faq_h2:'Frequently Asked Questions', faq_p:'100% private greeting card & animated gift link studio.', q1:'How does the Tap-to-Open Magic Gift Link work?', a1:'Your wish, names, occasion, and color theme are safely encoded inside a short link. When your friend opens it, they see a bouncing Gift Box — tapping it opens the box with fireworks, confetti, a chime, and your custom card!', q2:'Are my personal photos or names saved on any server?', a2:'No! Everything runs 100% locally in your browser with zero database storage.', q3:'Do all 5 occasions have unique designs?', a3:'Yes! New Year 2027 (fireworks & 2027), Jummah (Islamic arch & lanterns), Birthday (balloons & candle cake), Eid (crescent & stars), and Wedding/Nikah (gold rings & florals).' },
-      'ur-Latn': { pill:'🎁 Tap-to-Open Magic Gift Box + 5 Luxury Designs', h1_a:'Magic Gift &', h1_b:'Greeting Card Studio', subtitle:'WhatsApp par Tap-to-Open Animated Gift Box link bhejein (khulte hi fireworks & confetti!), ya New Year 2027, Jummah, Birthday, Eid aur Nikah ka HD PNG card download karein!', l_occ:'1. Occasion Chunein (Har Card Ka Alag Design!):', occ_ny:'🎆 New Year 2027', occ_jum:'🕌 Jummah Mubarak', occ_bd:'🎂 Birthday Party', occ_eid:'🌙 Eid Mubarak', occ_wed:'💍 Shadi / Nikah Mubarak', l_theme:'2. Luxury Color Theme Chunein:', t_mid:'Midnight', t_em:'Emerald', t_rose:'Velvet Rose', t_plum:'Royal Plum', t_iv:'Ivory Gold', t_cor:'Sunset Coral', l_to:'3. To (Dost Ka Naam):', l_from:'4. From (Aapka Naam):', l_title:'5. Main Heading (Koi Bhi Zubaan):', l_wish:'6. Aapki Dua / Paigham:', l_date:'7. Date / Tag:', l_font:'8. Font Style:', fn_mod:'Modern Bold', fn_ser:'Luxury Classic Serif', fn_cln:'Clean Minimal', l_size:'9. PNG Size:', sz_sq:'Square Post / DP (1080×1080)', sz_st:'WhatsApp Status (1080×1920)', l_frame:'10. Photo Frame:', fr_cir:'Gold Circle', fr_rnd:'Rounded Frame', fr_pol:'Polaroid Style', l_photo:'11. PNG Download Ke Liye Photo (Optional):', btn_cam:'📸 Camera', btn_gal:'🖼️ Gallery', chk_fl:'🌸 Corner Flowers', chk_sp:'✨ Gold Sparkles', chk_dt:'📅 Date Badge', chk_cr:'🌐 Credit Line', mg_h4:'🎁 Interactive Tap-to-Open Gift Box Link!', mg_p:'WhatsApp par surprise link bhejein — dost jaise hi hilte hue gift box par tap karega, fireworks aur confetti ke sath card bahar aayega! (Link mein text & theme jata hai; photo ke liye PNG download karein).', btn_wa_gift:'🎁 WhatsApp Par Magic Gift Bhejein', btn_copy_gift:'🔗 Gift Link Copy', btn_test_gift:'👁️ Gift Box Test Karein', btn_dl_card:'⬇️ HD Card Download (PNG)', btn_share:'💬 PNG Share Karein', rel_tools_h2:'🧰 Mazeed Free Tools', rel_tools_p:'Photo edit karein, passport sheets banayein, background hatayein aur QR banayein.', rt_pe_t:'Pro Photo Editor Studio', rt_pe_d:'12 live filters, crop ratios, drag text aur Neon DP frames.', rt_bg_t:'Free AI Background Remover', rt_bg_d:'Card par lagane se pehle photo ka background free hatayein.', rt_pm_t:'Passport Photo Sheet Maker', rt_pm_d:'Camera selfies se 4×6 (6/8) ya A4 print sheet banayein.', rt_cp_t:'Photo 20KB / 50KB Compressor', rt_cp_d:'Photos aur cards ko 1 second mein 20KB–100KB JPG/WebP karein.', open_tool:'Tool Kholein →', rel_apps_h2:'📱 Ajm Apps (Play Store)', rel_apps_p:'Creative AI tools, kids learning aur smart nature apps install karein.', ra_kids_d:'Urdu Qaida, tracing aur 7 games ke sath 3D playground.', ra_ai_d:'Urdu/English AI images, live voice calling aur wishes.', ra_pl_d:'Phool aur paude pehchanein aur 8 farming tools use karein.', btn_dl:'Download', btn_det:'Details', faq_h2:'Aam Sawalat (FAQs)', faq_p:'100% private greeting card aur animated gift box studio.', q1:'Tap-to-Open Magic Gift Link kaise kaam karta hai?', a1:'Aapki dua, naam aur theme ek link mein save hote hain. Jab dost link kholta hai to chamakta Gift Box dikhta hai — tap karte hi dhakkan khul kar fireworks & aapka card nikal aata hai!', q2:'Kya meri photos ya naam kisi server par save hote hain?', a2:'Bilkul nahi! Sab kuch 100% aapke apne browser mein chalta hai.', q3:'Kya paanchon occasions ke designs alag hain?', a3:'Haan! New Year 2027, Jummah, Birthday, Eid aur Nikah sab ke apne unique artworks hain.' },
+      en: { pill:'🎁 Tap-to-Open Magic Gift Box + 5 Luxury Card Designs', h1_a:'Magic Gift &', h1_b:'Greeting Card Studio', subtitle:'Send an interactive Tap-to-Open Gift Box link with fireworks & confetti on WhatsApp, or download HD PNG cards for New Year 2027, Jummah, Birthday, Eid & Wedding — 100% free!', l_occ:'1. Choose Occasion (Unique Design Per Card!):', occ_ny:'🎆 New Year 2027', occ_jum:'🕌 Jummah Mubarak', occ_bd:'🎂 Birthday Party', occ_eid:'🌙 Eid Mubarak', occ_wed:'💍 Wedding / Nikah Mubarak', l_theme:'2. Pick Luxury Color Theme:', t_mid:'Midnight', t_em:'Emerald', t_rose:'Velvet Rose', t_plum:'Royal Plum', t_iv:'Ivory Gold', t_cor:'Sunset Coral', l_to:'3. To (Friend Name):', l_from:'4. From (Your Name):', l_title:'5. Main Heading (Any Language):', l_wish:'6. Your Wish / Dua:', l_date:'7. Date / Tag:', l_font:'8. Font Style:', fn_mod:'Modern Bold', fn_ser:'Luxury Classic Serif', fn_cln:'Clean Minimal', l_size:'9. PNG Size:', sz_sq:'Square Post / DP (1080×1080)', sz_st:'WhatsApp Status (1080×1920)', l_frame:'10. Photo Frame:', fr_cir:'Gold Circle', fr_rnd:'Rounded Frame', fr_pol:'Polaroid Style', l_photo:'11. Add Photo for PNG Download (Optional):', btn_cam:'📸 Camera', btn_gal:'🖼️ Gallery', chk_fl:'🌸 Floral Corners', chk_sp:'✨ Gold Sparkles', chk_dt:'📅 Date Badge', chk_cr:'🌐 Credit Line', mg_h4:'🎁 Interactive Tap-to-Open Gift Box Link!', mg_p:'Send a surprise link on WhatsApp — when your friend taps the animated gift box, fireworks burst & your card pops out! (Text & theme only; use PNG below if attaching a photo).', btn_wa_gift:'🎁 Send Magic Gift on WhatsApp', btn_copy_gift:'🔗 Copy Gift Link', btn_test_gift:'👁️ Test Gift Box', btn_dl_card:'⬇️ Download HD Card (PNG)', btn_share:'💬 Share PNG Image', rel_tools_h2:'🧰 Related Free Web Tools', rel_tools_p:'Edit photos, make 4×6 passport sheets, remove backgrounds & share QR codes free.', rt_pe_t:'Pro Photo Editor Studio', rt_pe_d:'12 live filters, crop ratios, draggable text & Neon DP frames.', rt_bg_t:'Free AI Background Remover', rt_bg_d:'Cut out your photo free before putting it on a card.', rt_pm_t:'Passport Photo Sheet Maker', rt_pm_d:'Take camera selfies & make 4×6 (6/8) or A4 print sheets.', rt_cp_t:'Photo 20KB / 50KB Compressor', rt_cp_d:'Shrink photos & cards under 20KB–100KB JPG/WebP instantly.', open_tool:'Open Tool →', rel_apps_h2:'📱 Related Android Apps by Ajm Apps', rel_apps_p:'Explore creative AI tools, kids learning & smart nature apps on Google Play.', ra_kids_d:'3D preschool playground with Urdu Qaida, tracing & 7 games.', ra_ai_d:'Generate AI images in Urdu/English, voice calls & smart wishes.', ra_pl_d:'Identify flowers & plants, cure leaf issues & use 8 farm tools.', btn_dl:'Download', btn_det:'Details', gd_h2:'📘 Complete Guide: How to Create & Share Magic Gift Box Greeting Cards', gd_intro:'Create unforgettable personalized wishes for New Year 2027, Jummah Mubarak, Birthdays, Eid, and Nikah right from your phone. Choose between an interactive Tap-to-Open Gift Box surprise link (complete with confetti burst and chime) or an HD PNG download with your own photo frame — 100% free and private.', gd_steps_h3:'Step-by-Step Instructions', gd_s1_t:'Pick Occasion & Theme', gd_s1_d:'Choose from 5 bespoke canvas artworks and 6 luxury color palettes (Midnight, Emerald, Velvet Rose, Royal Plum, Ivory Gold, or Sunset Coral).', gd_s2_t:'Personalize Your Message', gd_s2_d:'Type your friend’s name, your name, and a custom wish in English, Roman Urdu, Urdu, or Arabic — or tap one of the ready-made wish chips.', gd_s3_t:'Add Optional Photo Frame', gd_s3_d:'For PNG downloads, pick a photo from Camera or Gallery and frame it in a Gold Circle, Rounded Square, or Polaroid layout.', gd_s4_t:'Send Magic Link or Save PNG', gd_s4_d:'Tap Send Magic Gift on WhatsApp for the animated unwrap experience, or Download HD Card (PNG) for Status, Instagram, or print.', gd_tbl_h3:'Occasions & Artwork Reference', gt_c1:'Occasion', gt_c2:'Unique Artwork', gt_c3:'Best Output', gd_tips_h3:'Pro Sharing Tips', tip1_t:'🎁 Test Before Sending', tip1_d:'Tap Test Gift Box to preview the full animation, fireworks, and sound effect before sharing on WhatsApp.', tip2_t:'🖼️ Photos Need PNG Download', tip2_d:'Magic Links never upload photos to any server. Always use Download HD Card (PNG) when adding a personal portrait.', tip3_t:'📝 Auto RTL Urdu & Arabic', tip3_d:'Type Urdu or Arabic text directly — the canvas automatically detects Right-to-Left script for crisp alignment.', faq_h2:'Frequently Asked Questions', faq_p:'100% private greeting card & animated gift link studio.', q1:'How does the Tap-to-Open Magic Gift Link work?', a1:'Your wish, names, occasion, and color theme are safely encoded inside a short link. When your friend opens it, they see a bouncing Gift Box — tapping it opens the box with fireworks, confetti, a chime, and your custom card!', q2:'Are my personal photos or names saved on any server?', a2:'No! Everything runs 100% locally in your browser with zero database storage.', q3:'Do all 5 occasions have unique designs?', a3:'Yes! New Year 2027 (fireworks & 2027), Jummah (Islamic arch & lanterns), Birthday (balloons & candle cake), Eid (crescent & stars), and Wedding/Nikah (gold rings & florals).', q4:'Can I write wishes in Urdu or Arabic?', a4:'Yes! Urdu and Arabic text are automatically detected and rendered Right-to-Left (RTL) cleanly on both the live preview and downloaded PNG.', q5:'Why is my attached photo not included inside the Magic Gift Link?', a5:'Because this tool stores zero photos on any server. Gift Links carry text, occasion, and theme privately inside the URL. To send a card with your photo, tap Download HD Card (PNG) and share the image directly.', q6:'What size should I pick for WhatsApp Status vs Instagram Post?', a6:'Pick Square Post / DP (1080×1080) for profile pictures, Facebook, and Instagram posts. Pick WhatsApp Status (1080×1920) for full-screen vertical statuses and Reels.' },
+      'ur-Latn': { pill:'🎁 Tap-to-Open Magic Gift Box + 5 Luxury Designs', h1_a:'Magic Gift &', h1_b:'Greeting Card Studio', subtitle:'WhatsApp par Tap-to-Open Animated Gift Box link bhejein (khulte hi fireworks & confetti!), ya New Year 2027, Jummah, Birthday, Eid aur Nikah ka HD PNG card download karein!', l_occ:'1. Occasion Chunein (Har Card Ka Alag Design!):', occ_ny:'🎆 New Year 2027', occ_jum:'🕌 Jummah Mubarak', occ_bd:'🎂 Birthday Party', occ_eid:'🌙 Eid Mubarak', occ_wed:'💍 Shadi / Nikah Mubarak', l_theme:'2. Luxury Color Theme Chunein:', t_mid:'Midnight', t_em:'Emerald', t_rose:'Velvet Rose', t_plum:'Royal Plum', t_iv:'Ivory Gold', t_cor:'Sunset Coral', l_to:'3. To (Dost Ka Naam):', l_from:'4. From (Aapka Naam):', l_title:'5. Main Heading (Koi Bhi Zubaan):', l_wish:'6. Aapki Dua / Paigham:', l_date:'7. Date / Tag:', l_font:'8. Font Style:', fn_mod:'Modern Bold', fn_ser:'Luxury Classic Serif', fn_cln:'Clean Minimal', l_size:'9. PNG Size:', sz_sq:'Square Post / DP (1080×1080)', sz_st:'WhatsApp Status (1080×1920)', l_frame:'10. Photo Frame:', fr_cir:'Gold Circle', fr_rnd:'Rounded Frame', fr_pol:'Polaroid Style', l_photo:'11. PNG Download Ke Liye Photo (Optional):', btn_cam:'📸 Camera', btn_gal:'🖼️ Gallery', chk_fl:'🌸 Corner Flowers', chk_sp:'✨ Gold Sparkles', chk_dt:'📅 Date Badge', chk_cr:'🌐 Credit Line', mg_h4:'🎁 Interactive Tap-to-Open Gift Box Link!', mg_p:'WhatsApp par surprise link bhejein — dost jaise hi hilte hue gift box par tap karega, fireworks aur confetti ke sath card bahar aayega! (Link mein text & theme jata hai; photo ke liye PNG download karein).', btn_wa_gift:'🎁 WhatsApp Par Magic Gift Bhejein', btn_copy_gift:'🔗 Gift Link Copy', btn_test_gift:'👁️ Gift Box Test Karein', btn_dl_card:'⬇️ HD Card Download (PNG)', btn_share:'💬 PNG Share Karein', rel_tools_h2:'🧰 Mazeed Free Tools', rel_tools_p:'Photo edit karein, passport sheets banayein, background hatayein aur QR banayein.', rt_pe_t:'Pro Photo Editor Studio', rt_pe_d:'12 live filters, crop ratios, drag text aur Neon DP frames.', rt_bg_t:'Free AI Background Remover', rt_bg_d:'Card par lagane se pehle photo ka background free hatayein.', rt_pm_t:'Passport Photo Sheet Maker', rt_pm_d:'Camera selfies se 4×6 (6/8) ya A4 print sheet banayein.', rt_cp_t:'Photo 20KB / 50KB Compressor', rt_cp_d:'Photos aur cards ko 1 second mein 20KB–100KB JPG/WebP karein.', open_tool:'Tool Kholein →', rel_apps_h2:'📱 Ajm Apps (Play Store)', rel_apps_p:'Creative AI tools, kids learning aur smart nature apps install karein.', ra_kids_d:'Urdu Qaida, tracing aur 7 games ke sath 3D playground.', ra_ai_d:'Urdu/English AI images, live voice calling aur wishes.', ra_pl_d:'Phool aur paude pehchanein aur 8 farming tools use karein.', btn_dl:'Download', btn_det:'Details', gd_h2:'📘 Mukammal Guide: Magic Gift Box Greeting Card Kaise Banayein', gd_intro:'New Year 2027, Jummah Mubarak, Birthday, Eid aur Shadi/Nikah ke liye phone se khoobsurat Tap-to-Open Gift Box links ya photo ke sath HD PNG cards bilkul free banayein — bina kisi server upload ke.', gd_steps_h3:'Step-by-Step Tareeqa', gd_s1_t:'Occasion Aur Theme Chunein', gd_s1_d:'5 alag designs aur 6 luxury themes mein se apna pasandeeda card style select karein.', gd_s2_t:'Naam Aur Dua Likhein', gd_s2_d:'Dost ka naam, apna naam aur English, Roman Urdu, Urdu ya Arabic mein paigham likhein ya ready-made wish chip dabayein.', gd_s3_t:'Photo Frame Lagayein (Optional)', gd_s3_d:'PNG download ke liye Camera ya Gallery se photo le kar Gold Circle, Rounded ya Polaroid frame mein sajayein.', gd_s4_t:'Magic Link Ya HD PNG Bhejein', gd_s4_d:'Animated surprise ke liye WhatsApp Magic Gift link bhejein, ya photo wale card ke liye HD PNG download karein.', gd_tbl_h3:'5 Occasions Aur Designs', gt_c1:'Occasion', gt_c2:'Unique Artwork', gt_c3:'Best Output', gd_tips_h3:'Behtar Sharing Tips', tip1_t:'🎁 Bhejne Se Pehle Test Karein', tip1_d:'Test Gift Box daba kar fireworks aur sound pehle khud check kar lein.', tip2_t:'🖼️ Photo Sirf PNG Mein Aati Hai', tip2_d:'Privacy ki wajah se photos upload nahi hotin; photo wale card ke liye Download HD PNG use karein.', tip3_t:'📝 Auto RTL Urdu & Arabic', tip3_d:'Seedha Urdu ya Arabic likhein — canvas khud Right-to-Left (RTL) sahi set kar deta hai.', faq_h2:'Aam Sawalat (FAQs)', faq_p:'100% private greeting card aur animated gift box studio.', q1:'Tap-to-Open Magic Gift Link kaise kaam karta hai?', a1:'Aapki dua, naam aur theme ek link mein save hote hain. Jab dost link kholta hai to chamakta Gift Box dikhta hai — tap karte hi dhakkan khul kar fireworks & aapka card nikal aata hai!', q2:'Kya meri photos ya naam kisi server par save hote hain?', a2:'Bilkul nahi! Sab kuch 100% aapke apne browser mein chalta hai.', q3:'Kya paanchon occasions ke designs alag hain?', a3:'Haan! New Year 2027, Jummah, Birthday, Eid aur Nikah sab ke apne unique artworks hain.', q4:'Kya main Urdu ya Arabic mein wish likh sakta hoon?', a4:'Haan! Urdu aur Arabic automatically Right-to-Left (RTL) sahi render hoti hai.', q5:'Meri lagayi hui photo Magic Gift Link mein kyun nahi jati?', a5:'Kyunki hum kisi server par photo save nahi karte. Photo wala card bhejne ke liye Download HD Card (PNG) use karein.', q6:'WhatsApp Status aur Instagram Post ke liye kaunsa size best hai?', a6:'DP aur FB/Insta post ke liye 1080×1080, aur full-screen WhatsApp Status ke liye 1080×1920 best hai.' },
       ar: { pill:'🎁 صندوق هدايا تفاعلي + 5 تصاميم فاخرة', h1_a:'استوديو', h1_b:'الهدايا وبطاقات التهنئة', subtitle:'أرسل رابط صندوق هدايا متحرك يفتح بالنقر مع ألعاب نارية على واتساب، أو حمّل بطاقة PNG مجاناً!', l_occ:'1. اختر المناسبة:', occ_ny:'🎆 رأس السنة 2027', occ_jum:'🕌 جمعة مباركة', occ_bd:'🎂 عيد ميلاد', occ_eid:'🌙 عيد مبارك', occ_wed:'💍 زواج / نكاح', l_theme:'2. اختر اللون:', t_mid:'ليلي', t_em:'زمردي', t_rose:'وردي', t_plum:'ملكي', t_iv:'عاجي', t_cor:'مرجاني', l_to:'3. إلى (اسم الصديق):', l_from:'4. من (اسمك):', l_title:'5. العنوان:', l_wish:'6. التهنئة / الدعاء:', l_date:'7. التاريخ:', l_font:'8. الخط:', fn_mod:'عصري', fn_ser:'كلاسيكي', fn_cln:'بسيط', l_size:'9. الحجم:', sz_sq:'مربع (1080×1080)', sz_st:'واتساب (1080×1920)', l_frame:'10. الإطار:', fr_cir:'دائرة ذهبية', fr_rnd:'دائري', fr_pol:'بولارويد', l_photo:'11. صورة للتحميل PNG (اختياري):', btn_cam:'📸 كاميرا', btn_gal:'🖼️ معرض', chk_fl:'🌸 زهور', chk_sp:'✨ بريق', chk_dt:'📅 التاريخ', chk_cr:'🌐 التوقيع', mg_h4:'🎁 رابط صندوق الهدية التفاعلي!', mg_p:'عندما ينقر صديقك على الصندوق ستنطلق الألعاب النارية وتظهر بطاقتك!', btn_wa_gift:'🎁 أرسل الهدية عبر واتساب', btn_copy_gift:'🔗 نسخ الرابط', btn_test_gift:'👁️ تجربة الصندوق', btn_dl_card:'⬇️ تحميل البطاقة (PNG)', btn_share:'💬 مشاركة الصورة', rel_tools_h2:'🧰 أدوات ذات صلة', rel_tools_p:'تعديل الصور وإزالة الخلفية مجاناً.', rt_pe_t:'استوديو تعديل الصور', rt_pe_d:'12 فلتراً وإطارات نيون.', rt_bg_t:'مزيل الخلفية AI', rt_bg_d:'قص الخلفية مجاناً.', rt_pm_t:'صور جواز السفر', rt_pm_d:'ورق 4×6 و A4.', rt_cp_t:'ضغط الصور 20KB', rt_cp_d:'قلّل حجم الصور فوراً.', open_tool:'افتح ←', rel_apps_h2:'📱 تطبيقات Ajm Apps', rel_apps_p:'تطبيقات ذكية مجانية على Google Play.', ra_kids_d:'ملعب 3D مع 7 ألعاب.', ra_ai_d:'صور AI ومكالمات صوتية.', ra_pl_d:'تعرّف على النباتات.', btn_dl:'تحميل', btn_det:'التفاصيل', faq_h2:'الأسئلة الشائعة', faq_p:'استوديو خاص 100%.', q1:'كيف يعمل رابط الهدية؟', a1:'يفتح صديقك صندوقاً متحركاً بالنقر فتظهر بطاقتك.', q2:'هل تُحفظ البيانات؟', a2:'لا، كل شيء محلي.', q3:'هل التصاميم مختلفة؟', a3:'نعم، لكل مناسبة تصميم خاص.' },
       hi: { pill:'🎁 टैप-टू-ओपन मैजिक गिफ्ट बॉक्स + 5 डिज़ाइन', h1_a:'मैजिक गिफ्ट &', h1_b:'ग्रीटिंग कार्ड स्टूडियो', subtitle:'WhatsApp पर आतिशबाज़ी वाला टैप-टू-ओपन गिफ्ट लिंक भेजें या 2027, जुम्मा, जन्मदिन, ईद व शादी कार्ड PNG डाउनलोड करें!', l_occ:'1. अवसर चुनें:', occ_ny:'🎆 न्यू ईयर 2027', occ_jum:'🕌 जुम्मा मुबारक', occ_bd:'🎂 जन्मदिन', occ_eid:'🌙 ईद मुबारक', occ_wed:'💍 शादी / निकाह', l_theme:'2. कलर थीम:', t_mid:'मिडनाइट', t_em:'एमराल्ड', t_rose:'रोज़', t_plum:'प्लम', t_iv:'आइवरी', t_cor:'कोरल', l_to:'3. किसे (दोस्त का नाम):', l_from:'4. भेजने वाला:', l_title:'5. मुख्य शीर्षक:', l_wish:'6. शुभकामना:', l_date:'7. तारीख:', l_font:'8. फ़ॉन्ट:', fn_mod:'मॉडर्न', fn_ser:'सेरिफ़', fn_cln:'मिनिमल', l_size:'9. साइज़:', sz_sq:'चौकोर (1080×1080)', sz_st:'स्टेटस (1080×1920)', l_frame:'10. फ्रेम:', fr_cir:'गोल्ड सर्कल', fr_rnd:'राउंडेड', fr_pol:'पोलरॉइड', l_photo:'11. PNG के लिए फोटो (वैकल्पिक):', btn_cam:'📸 कैमरा', btn_gal:'🖼️ गैलरी', chk_fl:'🌸 फूल', chk_sp:'✨ स्पार्कल्स', chk_dt:'📅 तारीख', chk_cr:'🌐 क्रेडिट', mg_h4:'🎁 टैप-टू-ओपन गिफ्ट बॉक्स लिंक!', mg_p:'दोस्त जैसे ही गिफ्ट बॉक्स पर टैप करेगा, आतिशबाज़ी के साथ आपका कार्ड खुलेगा!', btn_wa_gift:'🎁 WhatsApp पर गिफ्ट भेजें', btn_copy_gift:'🔗 लिंक कॉपी', btn_test_gift:'👁️ गिफ्ट टेस्ट', btn_dl_card:'⬇️ HD कार्ड डाउनलोड (PNG)', btn_share:'💬 PNG शेयर', rel_tools_h2:'🧰 अन्य फ्री टूल्स', rel_tools_p:'फोटो एडिट, बैकग्राउंड रिमूव और पासपोर्ट फोटो।', rt_pe_t:'प्रो फोटो एडिटर', rt_pe_d:'12 फिल्टर और Neon फ्रेम्स।', rt_bg_t:'AI बैकग्राउंड रिमूवर', rt_bg_d:'फोटो बैकग्राउंड फ्री हटाएं।', rt_pm_t:'पासपोर्ट शीट मेकर', rt_pm_d:'4×6 और A4 प्रिंट शीट।', rt_cp_t:'20KB कंप्रेसर', rt_cp_d:'फोटो साइज़ तुरंत कम करें।', open_tool:'खोलें →', rel_apps_h2:'📱 Ajm Apps ऐप्स', rel_apps_p:'Google Play पर फ्री ऐप्स।', ra_kids_d:'7 गेम्स वाला 3D ऐप।', ra_ai_d:'AI इमेज और वॉइस कॉल।', ra_pl_d:'पौधे पहचानें व 8 टूल्स।', btn_dl:'डाउनलोड', btn_det:'विवरण', faq_h2:'सवाल-जवाब', faq_p:'100% प्राइवेट स्टूडियो।', q1:'गिफ्ट लिंक कैसे काम करता है?', a1:'बॉक्स टैप करते ही आतिशबाज़ी के साथ कार्ड खुलता है।', q2:'क्या डेटा सेव होता है?', a2:'नहीं, सब लोकल है।', q3:'क्या सभी डिज़ाइन अलग हैं?', a3:'हाँ, 5 अनोखे डिज़ाइन हैं।' },
       es: { pill:'🎁 Caja de Regalo Interactiva + 5 Diseños', h1_a:'Regalo Mágico &', h1_b:'Estudio de Tarjetas', subtitle:'Envía un enlace de caja sorpresa que se abre al tocar con fuegos artificiales en WhatsApp o descarga PNG HD.', l_occ:'1. Ocasión:', occ_ny:'🎆 Año Nuevo 2027', occ_jum:'🕌 Jummah', occ_bd:'🎂 Cumpleaños', occ_eid:'🌙 Eid', occ_wed:'💍 Boda / Nikah', l_theme:'2. Color:', t_mid:'Noche', t_em:'Esmeralda', t_rose:'Rosa', t_plum:'Ciruela', t_iv:'Marfil', t_cor:'Coral', l_to:'3. Para:', l_from:'4. De:', l_title:'5. Título:', l_wish:'6. Mensaje:', l_date:'7. Fecha:', l_font:'8. Fuente:', fn_mod:'Moderna', fn_ser:'Clásica', fn_cln:'Mínima', l_size:'9. Tamaño:', sz_sq:'Cuadrado', sz_st:'Estado 9:16', l_frame:'10. Marco:', fr_cir:'Círculo', fr_rnd:'Redondo', fr_pol:'Polaroid', l_photo:'11. Foto para PNG:', btn_cam:'📸 Cámara', btn_gal:'🖼️ Galería', chk_fl:'🌸 Flores', chk_sp:'✨ Brillos', chk_dt:'📅 Fecha', chk_cr:'🌐 Crédito', mg_h4:'🎁 ¡Enlace de Caja Regalo!', mg_p:'Al tocar la caja animada salen fuegos artificiales y tu tarjeta.', btn_wa_gift:'🎁 Enviar Regalo WhatsApp', btn_copy_gift:'🔗 Copiar Enlace', btn_test_gift:'👁️ Probar Caja', btn_dl_card:'⬇️ Descargar PNG', btn_share:'💬 Compartir PNG', rel_tools_h2:'🧰 Otras Herramientas', rel_tools_p:'Editor, quitar fondo y pasaporte.', rt_pe_t:'Editor Pro', rt_pe_d:'12 filtros y neón.', rt_bg_t:'Quitar Fondo IA', rt_bg_d:'Recorte gratis.', rt_pm_t:'Fotos Pasaporte', rt_pm_d:'Hojas 4×6 y A4.', rt_cp_t:'Compresor 20KB', rt_cp_d:'Reduce imágenes.', open_tool:'Abrir →', rel_apps_h2:'📱 Apps Ajm Apps', rel_apps_p:'Apps en Google Play.', ra_kids_d:'3D y 7 juegos.', ra_ai_d:'Imágenes IA y voz.', ra_pl_d:'Plantas y 8 herramientas.', btn_dl:'Descargar', btn_det:'Detalles', faq_h2:'Preguntas', faq_p:'Estudio 100% privado.', q1:'¿Cómo funciona el enlace regalo?', a1:'Muestra una caja animada que estalla en confeti al abrirse.', q2:'¿Se guardan datos?', a2:'No, es 100% local.', q3:'¿Son distintos los 5 diseños?', a3:'Sí.' },
@@ -625,41 +602,11 @@
     };
 
     const OCCASIONS = {
-      newyear: { name:'New Year 2027', tag:'✦ WELCOME 2027 ✦', title:'Happy New Year 2027', date:'1 Jan 2027', theme:'midnight',
-        wishes:[
-          { lbl:'Classic', text:'May 2027 bring you peace, good health, barakah, and endless success for you and your loved ones!' },
-          { lbl:'Roman Urdu', text:'Naya saal 2027 aap aur aapki family ke liye khushiyan, sehat, kamyabi aur beshumar barkat le kar aaye!' },
-          { lbl:'Short', text:'New year, fresh dreams, brighter days ahead. Wishing you joy in every moment of 2027!' }
-        ]
-      },
-      jummah: { name:'Jummah Mubarak', tag:'✦ BLESSED FRIDAY ✦', title:'Jummah Mubarak', date:'Blessed Friday', theme:'emerald',
-        wishes:[
-          { lbl:'Dua', text:'May Allah bless this Friday with forgiveness, peace of heart, accepted duas, and countless mercies.' },
-          { lbl:'Roman Urdu', text:'Allah is mubarak Jummah ke sadqay aapki tamam jaiz duayein qabool aur ghar mein rehmat ata farmaye. Ameen!' },
-          { lbl:'Short', text:'Remember me in your precious duas on this blessed Jummah. Stay blessed always!' }
-        ]
-      },
-      birthday: { name:'Birthday', tag:'★ CELEBRATION DAY ★', title:'Happy Birthday!', date:'Special Day', theme:'rose',
-        wishes:[
-          { lbl:'Warm', text:'Wishing you a joyful year ahead filled with laughter, good health, and dreams coming true!' },
-          { lbl:'Roman Urdu', text:'Salgirah bohot bohot mubarak! Allah aapko lambi umar, sehat aur har qadam par kamyabi de!' },
-          { lbl:'Short', text:'Cheers to another wonderful year! May your smile shine brighter every single day.' }
-        ]
-      },
-      eid: { name:'Eid Mubarak', tag:'☽ EID CELEBRATION ☾', title:'Eid Mubarak', date:'Eid 2027', theme:'purple',
-        wishes:[
-          { lbl:'Traditional', text:'Taqabbal Allahu Minna wa Minkum! Wishing you warmth, peace, prosperity, and joyful moments with family.' },
-          { lbl:'Roman Urdu', text:'Aapko aur aapke ghar walon ko dil ki gehraiyon se Eid Mubarak! Khushiyan aur barkatein hamesha saath rahein.' },
-          { lbl:'Short', text:'May the magic of Eid fill your home with love, laughter, and endless blessings.' }
-        ]
-      },
-      wedding: { name:'Wedding / Nikah', tag:'♥ NIKAH MUBARAK ♥', title:'Wedding Mubarak', date:'Blessed Union', theme:'ivory',
-        wishes:[
-          { lbl:'Dua', text:'Barakallahu lakuma wa baraka alaykuma! Wishing you a lifetime of love, peace, and barakah together.' },
-          { lbl:'Roman Urdu', text:'Shadi / Nikah bohot bohot mubarak! Allah is jodi ko hamesha khush, aabad aur pyar se rakhe. Ameen!' },
-          { lbl:'Short', text:'Two hearts, one beautiful journey. Congratulations on your blessed wedding day!' }
-        ]
-      }
+      newyear: { name:'New Year 2027', tag:'✦ WELCOME 2027 ✦', title:'Happy New Year 2027', date:'1 Jan 2027', theme:'midnight', wishes:[{lbl:'Classic',text:'May 2027 bring you peace, good health, barakah, and endless success for you and your loved ones!'},{lbl:'Roman Urdu',text:'Naya saal 2027 aap aur aapki family ke liye khushiyan, sehat, kamyabi aur beshumar barkat le kar aaye!'},{lbl:'Short',text:'New year, fresh dreams, brighter days ahead. Wishing you joy in every moment of 2027!'}] },
+      jummah: { name:'Jummah Mubarak', tag:'✦ BLESSED FRIDAY ✦', title:'Jummah Mubarak', date:'Blessed Friday', theme:'emerald', wishes:[{lbl:'Dua',text:'May Allah bless this Friday with forgiveness, peace of heart, accepted duas, and countless mercies.'},{lbl:'Roman Urdu',text:'Allah is mubarak Jummah ke sadqay aapki tamam jaiz duayein qabool aur ghar mein rehmat ata farmaye. Ameen!'},{lbl:'Short',text:'Remember me in your precious duas on this blessed Jummah. Stay blessed always!'}] },
+      birthday: { name:'Birthday', tag:'★ CELEBRATION DAY ★', title:'Happy Birthday!', date:'Special Day', theme:'rose', wishes:[{lbl:'Warm',text:'Wishing you a joyful year ahead filled with laughter, good health, and dreams coming true!'},{lbl:'Roman Urdu',text:'Salgirah bohot bohot mubarak! Allah aapko lambi umar, sehat aur har qadam par kamyabi de!'},{lbl:'Short',text:'Cheers to another wonderful year! May your smile shine brighter every single day.'}] },
+      eid: { name:'Eid Mubarak', tag:'☽ EID CELEBRATION ☾', title:'Eid Mubarak', date:'Eid 2027', theme:'purple', wishes:[{lbl:'Traditional',text:'Taqabbal Allahu Minna wa Minkum! Wishing you warmth, peace, prosperity, and joyful moments with family.'},{lbl:'Roman Urdu',text:'Aapko aur aapke ghar walon ko dil ki gehraiyon se Eid Mubarak! Khushiyan aur barkatein hamesha saath rahein.'},{lbl:'Short',text:'May the magic of Eid fill your home with love, laughter, and endless blessings.'}] },
+      wedding: { name:'Wedding / Nikah', tag:'♥ NIKAH MUBARAK ♥', title:'Wedding Mubarak', date:'Blessed Union', theme:'ivory', wishes:[{lbl:'Dua',text:'Barakallahu lakuma wa baraka alaykuma! Wishing you a lifetime of love, peace, and barakah together.'},{lbl:'Roman Urdu',text:'Shadi / Nikah bohot bohot mubarak! Allah is jodi ko hamesha khush, aabad aur pyar se rakhe. Ameen!'},{lbl:'Short',text:'Two hearts, one beautiful journey. Congratulations on your blessed wedding day!'}] }
     };
 
     const THEMES = {
@@ -671,695 +618,173 @@
       coral:    { bg1:'#2a0e0a', bg2:'#7c2d12', bg3:'#4a180d', accent:'#fde047', accent2:'#fb923c', petal1:'#fdba74', petal2:'#fef08a', leaf:'#4ade80', text:'#fff7ed', sub:'#ffedd5', border:'#facc15', light:false }
     };
 
-    const canvas = document.getElementById('card-canvas');
-    const giftCanvas = document.getElementById('gift-canvas');
-    const inpTo = document.getElementById('inp-to');
-    const inpFrom = document.getElementById('inp-from');
-    const inpTitle = document.getElementById('inp-title');
-    const inpWish = document.getElementById('inp-wish');
-    const inpDate = document.getElementById('inp-date');
-    const inpFormat = document.getElementById('inp-format');
-    const inpFont = document.getElementById('inp-font');
-    const inpFrame = document.getElementById('inp-frame');
-    const inpCam = document.getElementById('inp-cam');
-    const inpPhoto = document.getElementById('inp-photo');
-    const pickCam = document.getElementById('pick-cam');
-    const pickPhoto = document.getElementById('pick-photo');
+    const canvas = document.getElementById('card-canvas'), giftCanvas = document.getElementById('gift-canvas');
+    const inpTo = document.getElementById('inp-to'), inpFrom = document.getElementById('inp-from');
+    const inpTitle = document.getElementById('inp-title'), inpWish = document.getElementById('inp-wish');
+    const inpDate = document.getElementById('inp-date'), inpFormat = document.getElementById('inp-format');
+    const inpFont = document.getElementById('inp-font'), inpFrame = document.getElementById('inp-frame');
+    const inpCam = document.getElementById('inp-cam'), inpPhoto = document.getElementById('inp-photo');
     const removePhoto = document.getElementById('remove-photo');
-    const chkFlowers = document.getElementById('chk-flowers');
-    const chkSparkles = document.getElementById('chk-sparkles');
-    const chkDate = document.getElementById('chk-date');
-    const chkBrand = document.getElementById('chk-brand');
-    const wishChips = document.getElementById('wish-chips');
-    const stageLabel = document.getElementById('stage-label');
-    const dlBtn = document.getElementById('dl-btn');
-    const shareBtn = document.getElementById('share-btn');
-    const btnWaGift = document.getElementById('btn-wa-gift');
-    const btnCopyGift = document.getElementById('btn-copy-gift');
-    const btnTestGift = document.getElementById('btn-test-gift');
-
-    const giftOverlay = document.getElementById('gift-overlay');
-    const giftClosed = document.getElementById('gift-closed');
-    const giftReveal = document.getElementById('gift-reveal');
-    const giftBox = document.getElementById('gift-box');
-    const giftForTag = document.getElementById('gift-for-tag');
-    const giftHeadline = document.getElementById('gift-headline');
-    const giftSub = document.getElementById('gift-sub');
-    const tapOpenBtn = document.getElementById('tap-open-btn');
-    const giftClose = document.getElementById('gift-close');
-    const giftSave = document.getElementById('gift-save');
-    const giftReplay = document.getElementById('gift-replay');
-    const giftCreate = document.getElementById('gift-create');
+    const chkFlowers = document.getElementById('chk-flowers'), chkSparkles = document.getElementById('chk-sparkles');
+    const chkDate = document.getElementById('chk-date'), chkBrand = document.getElementById('chk-brand');
+    const wishChips = document.getElementById('wish-chips'), stageLabel = document.getElementById('stage-label');
+    const dlBtn = document.getElementById('dl-btn'), shareBtn = document.getElementById('share-btn');
+    const btnWaGift = document.getElementById('btn-wa-gift'), btnCopyGift = document.getElementById('btn-copy-gift'), btnTestGift = document.getElementById('btn-test-gift');
+    const giftOverlay = document.getElementById('gift-overlay'), giftClosed = document.getElementById('gift-closed'), giftReveal = document.getElementById('gift-reveal');
+    const giftBox = document.getElementById('gift-box'), giftForTag = document.getElementById('gift-for-tag'), giftHeadline = document.getElementById('gift-headline'), giftSub = document.getElementById('gift-sub');
+    const tapOpenBtn = document.getElementById('tap-open-btn'), giftClose = document.getElementById('gift-close'), giftSave = document.getElementById('gift-save'), giftReplay = document.getElementById('gift-replay'), giftCreate = document.getElementById('gift-create');
     const confCanvas = document.getElementById('confetti-canvas');
 
-    let activeOcc = 'newyear';
-    let activeTheme = 'midnight';
-    let userImg = null;
-    let userImgUrl = null;
-    let curLang = localStorage.getItem('ajm_lang') || 'en';
-    let confAnimId = null;
+    let activeOcc = 'newyear', activeTheme = 'midnight', userImg = null, userImgUrl = null, curLang = localStorage.getItem('ajm_lang') || 'en', confAnimId = null;
 
     function applyPageLang(code) {
       curLang = PAGE_I18N[code] ? code : 'en';
       document.querySelectorAll('[data-pi18n]').forEach((el) => {
         const k = el.getAttribute('data-pi18n');
-        if (PAGE_I18N[curLang][k]) el.textContent = PAGE_I18N[curLang][k];
+        const val = (PAGE_I18N[curLang] && PAGE_I18N[curLang][k]) || PAGE_I18N.en[k];
+        if (val) el.textContent = val;
       });
     }
-    new MutationObserver(() => applyPageLang(document.documentElement.lang || 'en'))
-      .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+    new MutationObserver(() => applyPageLang(document.documentElement.lang || 'en')).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
     applyPageLang(curLang);
 
     function hasRtl(s) { return /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/.test(s || ''); }
-    function getFontFamily() {
-      if (inpFont.value === 'serif') return 'Georgia, "Times New Roman", serif';
-      if (inpFont.value === 'clean') return '"Segoe UI", system-ui, sans-serif';
-      return '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
-    }
-    function rr(c, x, y, w, h, r) {
-      c.beginPath();
-      if (c.roundRect) c.roundRect(x, y, w, h, r);
-      else {
-        c.moveTo(x+r,y); c.lineTo(x+w-r,y); c.quadraticCurveTo(x+w,y,x+w,y+r);
-        c.lineTo(x+w,y+h-r); c.quadraticCurveTo(x+w,y+h,x+w-r,y+h);
-        c.lineTo(x+r,y+h); c.quadraticCurveTo(x,y+h,x,y+h-r);
-        c.lineTo(x,y+r); c.quadraticCurveTo(x,y,x+r,y); c.closePath();
-      }
-    }
-    function wrapText(c, text, maxW, font) {
-      c.font = font; const lines = [];
-      for (const p of String(text || '').split('\n')) {
-        const words = p.trim().split(/\s+/); let cur = '';
-        for (const w of words) {
-          const test = cur ? cur + ' ' + w : w;
-          if (c.measureText(test).width > maxW && cur) { lines.push(cur); cur = w; }
-          else cur = test;
-        }
-        if (cur) lines.push(cur);
-      }
-      return lines;
-    }
+    function getFontFamily() { return inpFont.value === 'serif' ? 'Georgia,"Times New Roman",serif' : inpFont.value === 'clean' ? '"Segoe UI",system-ui,sans-serif' : '-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif'; }
+    function rr(c,x,y,w,h,r){c.beginPath();if(c.roundRect)c.roundRect(x,y,w,h,r);else{c.moveTo(x+r,y);c.lineTo(x+w-r,y);c.quadraticCurveTo(x+w,y,x+w,y+r);c.lineTo(x+w,y+h-r);c.quadraticCurveTo(x+w,y+h,x+w-r,y+h);c.lineTo(x+r,y+h);c.quadraticCurveTo(x,y+h,x,y+h-r);c.lineTo(x,y+r);c.quadraticCurveTo(x,y,x+r,y);c.closePath();}}
+    function wrapText(c,text,maxW,font){c.font=font;const lines=[];for(const p of String(text||'').split('\n')){const words=p.trim().split(/\s+/);let cur='';for(const w of words){const test=cur?cur+' '+w:w;if(c.measureText(test).width>maxW&&cur){lines.push(cur);cur=w;}else cur=test;}if(cur)lines.push(cur);}return lines;}
 
-    function drawFlower(c, cx, cy, r, pCol, cCol, petals = 6, rot = 0) {
-      c.save(); c.translate(cx, cy); c.rotate(rot);
-      for (let i = 0; i < petals; i++) {
-        c.save(); c.rotate((i * Math.PI * 2) / petals);
-        const pg = c.createRadialGradient(0, -r * 0.45, 2, 0, -r * 0.5, r * 0.72);
-        pg.addColorStop(0, '#ffffff'); pg.addColorStop(0.3, pCol); pg.addColorStop(1, pCol);
-        c.fillStyle = pg; c.globalAlpha = 0.92;
-        c.beginPath(); c.ellipse(0, -r * 0.52, r * 0.34, r * 0.56, 0, 0, Math.PI * 2); c.fill(); c.restore();
-      }
-      c.globalAlpha = 1; c.fillStyle = cCol; c.beginPath(); c.arc(0, 0, r * 0.28, 0, Math.PI * 2); c.fill();
-      c.fillStyle = 'rgba(255,255,255,0.6)'; c.beginPath(); c.arc(-r * 0.08, -r * 0.08, r * 0.09, 0, Math.PI * 2); c.fill();
-      c.restore();
-    }
-    function drawLeaf(c, x, y, len, ang, col) {
-      c.save(); c.translate(x, y); c.rotate(ang); c.fillStyle = col; c.globalAlpha = 0.85;
-      c.beginPath(); c.moveTo(0, 0); c.quadraticCurveTo(len * 0.5, -len * 0.42, len, 0); c.quadraticCurveTo(len * 0.5, len * 0.42, 0, 0); c.fill();
-      c.strokeStyle = 'rgba(255,255,255,0.28)'; c.lineWidth = 1.6;
-      c.beginPath(); c.moveTo(0, 0); c.lineTo(len * 0.84, 0); c.stroke(); c.restore();
-    }
-    function drawFloralCorner(c, x, y, scale, fx, fy, t) {
-      c.save(); c.translate(x, y); c.scale(fx * scale, fy * scale);
-      c.strokeStyle = t.leaf; c.globalAlpha = 0.65; c.lineWidth = 3.5;
-      c.beginPath(); c.moveTo(-10, 120); c.quadraticCurveTo(35, 35, 130, -6); c.stroke();
-      drawLeaf(c, 12, 92, 54, -1.1, t.leaf); drawLeaf(c, 28, 60, 48, -0.4, t.leaf);
-      drawLeaf(c, 76, 18, 52, -0.15, t.leaf); drawLeaf(c, 64, 30, 44, 0.72, t.leaf); drawLeaf(c, 18, 12, 46, 0.85, t.leaf);
-      c.fillStyle = t.accent; c.globalAlpha = 0.9;
-      [[102,5,7],[116,18,5],[14,112,6],[30,126,5]].forEach(([bx,by,br]) => { c.beginPath(); c.arc(bx,by,br,0,Math.PI*2); c.fill(); });
-      drawFlower(c, 42, 42, 40, t.petal1, t.accent, 6, 0.2);
-      drawFlower(c, 92, 20, 24, t.petal2, t.accent2, 5, 0.5);
-      drawFlower(c, 22, 92, 22, t.petal2, t.accent, 5, 0.9);
-      c.restore();
-    }
-    function drawStar(c, cx, cy, r, col, a) {
-      c.save(); c.globalAlpha = a; c.fillStyle = col; c.beginPath();
-      for (let i = 0; i < 8; i++) {
-        const ang = (i * Math.PI) / 4; const rad = i % 2 === 0 ? r : r * 0.34;
-        const x = cx + Math.cos(ang) * rad; const y = cy + Math.sin(ang) * rad;
-        if (i === 0) c.moveTo(x, y); else c.lineTo(x, y);
-      }
-      c.closePath(); c.fill(); c.restore();
-    }
-    function drawLantern(c, x, y, len, s, goldCol, glowCol) {
-      c.save(); c.translate(x, y); c.strokeStyle = goldCol; c.lineWidth = 3 * s;
-      c.beginPath(); c.moveTo(0, 0); c.lineTo(0, len); c.stroke(); c.translate(0, len);
-      const h = c.createRadialGradient(0, 48 * s, 4, 0, 48 * s, 96 * s);
-      h.addColorStop(0, glowCol); h.addColorStop(1, 'rgba(255,200,80,0)');
-      c.fillStyle = h; c.beginPath(); c.arc(0, 48 * s, 96 * s, 0, Math.PI * 2); c.fill();
-      c.fillStyle = goldCol; c.beginPath(); c.moveTo(-26 * s, 26 * s); c.quadraticCurveTo(0, -10 * s, 26 * s, 26 * s); c.closePath(); c.fill();
-      c.fillStyle = '#fff3b0'; c.strokeStyle = goldCol; c.lineWidth = 4 * s;
-      c.beginPath(); c.moveTo(-24*s,26*s); c.lineTo(24*s,26*s); c.lineTo(30*s,60*s); c.lineTo(18*s,84*s); c.lineTo(-18*s,84*s); c.lineTo(-30*s,60*s); c.closePath(); c.fill(); c.stroke();
-      c.strokeStyle = goldCol; c.lineWidth = 2.5 * s;
-      c.beginPath(); c.moveTo(0, 26*s); c.lineTo(0, 84*s); c.moveTo(-29*s, 56*s); c.lineTo(29*s, 56*s); c.stroke();
-      c.fillStyle = goldCol; c.beginPath(); c.arc(0, 92 * s, 7 * s, 0, Math.PI * 2); c.fill(); c.restore();
-    }
-    function drawFirework(c, cx, cy, r, c1, c2) {
-      c.save(); const g = c.createRadialGradient(cx, cy, 2, cx, cy, r * 0.9);
-      g.addColorStop(0, c1); g.addColorStop(1, 'rgba(0,0,0,0)');
-      c.globalAlpha = 0.25; c.fillStyle = g; c.beginPath(); c.arc(cx, cy, r * 0.9, 0, Math.PI * 2); c.fill();
-      c.globalAlpha = 0.88;
-      for (let i = 0; i < 20; i++) {
-        const a = (i * Math.PI * 2) / 20; const len = i % 2 === 0 ? r : r * 0.68;
-        c.strokeStyle = i % 2 === 0 ? c1 : c2; c.lineWidth = i % 2 === 0 ? 4 : 2.5;
-        c.beginPath(); c.moveTo(cx + Math.cos(a) * r * 0.16, cy + Math.sin(a) * r * 0.16); c.lineTo(cx + Math.cos(a) * len, cy + Math.sin(a) * len); c.stroke();
-        c.fillStyle = '#ffffff'; c.beginPath(); c.arc(cx + Math.cos(a) * len, cy + Math.sin(a) * len, 3.2, 0, Math.PI * 2); c.fill();
-      }
-      c.restore();
-    }
-    function drawBalloon(c, x, y, rx, ry, col, sLen) {
-      c.save(); c.strokeStyle = 'rgba(255,255,255,0.55)'; c.lineWidth = 2.6;
-      c.beginPath(); c.moveTo(x, y + ry + 6); c.bezierCurveTo(x - 18, y + ry + sLen * 0.35, x + 22, y + ry + sLen * 0.7, x - 4, y + ry + sLen); c.stroke();
-      const bg = c.createRadialGradient(x - rx * 0.35, y - ry * 0.35, 6, x, y, ry * 1.15);
-      bg.addColorStop(0, '#ffffff'); bg.addColorStop(0.22, col); bg.addColorStop(1, '#1e1b2e');
-      c.fillStyle = bg; c.beginPath(); c.ellipse(x, y, rx, ry, 0, 0, Math.PI * 2); c.fill();
-      c.fillStyle = 'rgba(255,255,255,0.55)'; c.beginPath(); c.ellipse(x - rx * 0.36, y - ry * 0.34, rx * 0.18, ry * 0.28, -0.4, 0, Math.PI * 2); c.fill();
-      c.fillStyle = col; c.beginPath(); c.moveTo(x - 7, y + ry + 8); c.lineTo(x + 7, y + ry + 8); c.lineTo(x, y + ry - 2); c.closePath(); c.fill(); c.restore();
-    }
-    function drawBunting(c, W, y0, colors) {
-      c.save(); c.strokeStyle = 'rgba(255,255,255,0.45)'; c.lineWidth = 3;
-      c.beginPath(); c.moveTo(0, y0); c.quadraticCurveTo(W / 2, y0 + 115, W, y0); c.stroke();
-      for (let i = 1; i < 11; i++) {
-        const t = i / 11, x = W * t, y = (1 - t) * (1 - t) * y0 + 2 * (1 - t) * t * (y0 + 115) + t * t * y0;
-        c.fillStyle = colors[i % colors.length];
-        c.beginPath(); c.moveTo(x - 32, y - 2); c.lineTo(x + 32, y - 2); c.lineTo(x, y + 58); c.closePath(); c.fill();
-      }
-      c.restore();
-    }
-    function drawMiniCake(c, cx, cy, accent2) {
-      c.save(); c.translate(cx, cy);
-      const hg = c.createRadialGradient(0, -10, 8, 0, -10, 95); hg.addColorStop(0, 'rgba(255,215,102,0.35)'); hg.addColorStop(1, 'rgba(0,0,0,0)');
-      c.fillStyle = hg; c.beginPath(); c.arc(0, -10, 95, 0, Math.PI * 2); c.fill();
-      c.fillStyle = 'rgba(255,255,255,0.85)'; c.beginPath(); c.ellipse(0, 48, 86, 14, 0, 0, Math.PI * 2); c.fill();
-      c.fillStyle = '#fff1f2'; rr(c, -64, 4, 128, 44, 10); c.fill();
-      c.fillStyle = accent2; rr(c, -64, 4, 128, 16, 8); c.fill();
-      c.fillStyle = '#fde68a'; rr(c, -44, -28, 88, 34, 8); c.fill();
-      [-20, 0, 20].forEach((off) => {
-        c.fillStyle = accent2; c.fillRect(off - 4, -56, 8, 28);
-        c.fillStyle = '#facc15'; c.beginPath(); c.ellipse(off, -65, 5, 10, 0, 0, Math.PI * 2); c.fill();
-        c.fillStyle = '#ffffff'; c.beginPath(); c.arc(off, -62, 3, 0, Math.PI * 2); c.fill();
-      });
-      c.restore();
-    }
-    function drawWeddingRings(c, cx, cy, goldCol) {
-      c.save(); c.translate(cx, cy);
-      const g = c.createRadialGradient(0, 0, 10, 0, 0, 125); g.addColorStop(0, 'rgba(244,180,0,0.28)'); g.addColorStop(1, 'rgba(0,0,0,0)');
-      c.fillStyle = g; c.beginPath(); c.arc(0, 0, 125, 0, Math.PI * 2); c.fill();
-      c.lineWidth = 14; c.strokeStyle = goldCol;
-      c.beginPath(); c.arc(-40, 0, 56, 0, Math.PI * 2); c.stroke();
-      c.beginPath(); c.arc(40, 0, 56, 0, Math.PI * 2); c.stroke();
-      drawStar(c, 40, -60, 22, '#ffffff', 0.95); drawStar(c, 40, -60, 12, '#38bdf8', 0.85);
-      c.restore();
-    }
-    function drawIslamicArch(c, W, H, col, a) {
-      c.save(); c.strokeStyle = col; c.globalAlpha = a; c.lineWidth = 4;
-      const m = 66, top = 120, base = 260;
-      c.beginPath(); c.moveTo(m, H - m); c.lineTo(m, base);
-      c.quadraticCurveTo(m, top + 30, W / 2, top - 16); c.quadraticCurveTo(W - m, top + 30, W - m, base);
-      c.lineTo(W - m, H - m); c.closePath(); c.stroke();
-      c.lineWidth = 1.8; c.globalAlpha = a * 0.6;
-      c.beginPath(); c.moveTo(m + 18, H - m - 18); c.lineTo(m + 18, base + 8);
-      c.quadraticCurveTo(m + 18, top + 50, W / 2, top + 8); c.quadraticCurveTo(W - m - 18, top + 50, W - m - 18, base + 8);
-      c.lineTo(W - m - 18, H - m - 18); c.closePath(); c.stroke(); c.restore();
-    }
-    function drawArtDecoFrame(c, W, H, col) {
-      c.save(); c.strokeStyle = col; c.globalAlpha = 0.72; c.lineWidth = 4;
-      c.strokeRect(48, 48, W - 96, H - 96); c.globalAlpha = 0.34; c.lineWidth = 2; c.strokeRect(68, 68, W - 136, H - 136);
-      [[48,48],[W-48,48],[48,H-48],[W-48,H-48]].forEach(([x,y]) => drawStar(c, x, y, 16, col, 0.95)); c.restore();
-    }
+    function drawFlower(c,cx,cy,r,pCol,cCol,petals=6,rot=0){c.save();c.translate(cx,cy);c.rotate(rot);for(let i=0;i<petals;i++){c.save();c.rotate((i*Math.PI*2)/petals);const pg=c.createRadialGradient(0,-r*0.45,2,0,-r*0.5,r*0.72);pg.addColorStop(0,'#fff');pg.addColorStop(0.3,pCol);pg.addColorStop(1,pCol);c.fillStyle=pg;c.globalAlpha=0.92;c.beginPath();c.ellipse(0,-r*0.52,r*0.34,r*0.56,0,0,Math.PI*2);c.fill();c.restore();}c.globalAlpha=1;c.fillStyle=cCol;c.beginPath();c.arc(0,0,r*0.28,0,Math.PI*2);c.fill();c.fillStyle='rgba(255,255,255,0.6)';c.beginPath();c.arc(-r*0.08,-r*0.08,r*0.09,0,Math.PI*2);c.fill();c.restore();}
+    function drawLeaf(c,x,y,len,ang,col){c.save();c.translate(x,y);c.rotate(ang);c.fillStyle=col;c.globalAlpha=0.85;c.beginPath();c.moveTo(0,0);c.quadraticCurveTo(len*0.5,-len*0.42,len,0);c.quadraticCurveTo(len*0.5,len*0.42,0,0);c.fill();c.strokeStyle='rgba(255,255,255,0.28)';c.lineWidth=1.6;c.beginPath();c.moveTo(0,0);c.lineTo(len*0.84,0);c.stroke();c.restore();}
+    function drawFloralCorner(c,x,y,scale,fx,fy,t){c.save();c.translate(x,y);c.scale(fx*scale,fy*scale);c.strokeStyle=t.leaf;c.globalAlpha=0.65;c.lineWidth=3.5;c.beginPath();c.moveTo(-10,120);c.quadraticCurveTo(35,35,130,-6);c.stroke();drawLeaf(c,12,92,54,-1.1,t.leaf);drawLeaf(c,28,60,48,-0.4,t.leaf);drawLeaf(c,76,18,52,-0.15,t.leaf);drawLeaf(c,64,30,44,0.72,t.leaf);drawLeaf(c,18,12,46,0.85,t.leaf);c.fillStyle=t.accent;c.globalAlpha=0.9;[[102,5,7],[116,18,5],[14,112,6],[30,126,5]].forEach(([bx,by,br])=>{c.beginPath();c.arc(bx,by,br,0,Math.PI*2);c.fill();});drawFlower(c,42,42,40,t.petal1,t.accent,6,0.2);drawFlower(c,92,20,24,t.petal2,t.accent2,5,0.5);drawFlower(c,22,92,22,t.petal2,t.accent,5,0.9);c.restore();}
+    function drawStar(c,cx,cy,r,col,a){c.save();c.globalAlpha=a;c.fillStyle=col;c.beginPath();for(let i=0;i<8;i++){const ang=(i*Math.PI)/4,rad=i%2===0?r:r*0.34,x=cx+Math.cos(ang)*rad,y=cy+Math.sin(ang)*rad;if(i===0)c.moveTo(x,y);else c.lineTo(x,y);}c.closePath();c.fill();c.restore();}
+    function drawLantern(c,x,y,len,s,goldCol,glowCol){c.save();c.translate(x,y);c.strokeStyle=goldCol;c.lineWidth=3*s;c.beginPath();c.moveTo(0,0);c.lineTo(0,len);c.stroke();c.translate(0,len);const h=c.createRadialGradient(0,48*s,4,0,48*s,96*s);h.addColorStop(0,glowCol);h.addColorStop(1,'rgba(255,200,80,0)');c.fillStyle=h;c.beginPath();c.arc(0,48*s,96*s,0,Math.PI*2);c.fill();c.fillStyle=goldCol;c.beginPath();c.moveTo(-26*s,26*s);c.quadraticCurveTo(0,-10*s,26*s,26*s);c.closePath();c.fill();c.fillStyle='#fff3b0';c.strokeStyle=goldCol;c.lineWidth=4*s;c.beginPath();c.moveTo(-24*s,26*s);c.lineTo(24*s,26*s);c.lineTo(30*s,60*s);c.lineTo(18*s,84*s);c.lineTo(-18*s,84*s);c.lineTo(-30*s,60*s);c.closePath();c.fill();c.stroke();c.strokeStyle=goldCol;c.lineWidth=2.5*s;c.beginPath();c.moveTo(0,26*s);c.lineTo(0,84*s);c.moveTo(-29*s,56*s);c.lineTo(29*s,56*s);c.stroke();c.fillStyle=goldCol;c.beginPath();c.arc(0,92*s,7*s,0,Math.PI*2);c.fill();c.restore();}
+    function drawFirework(c,cx,cy,r,c1,c2){c.save();const g=c.createRadialGradient(cx,cy,2,cx,cy,r*0.9);g.addColorStop(0,c1);g.addColorStop(1,'rgba(0,0,0,0)');c.globalAlpha=0.25;c.fillStyle=g;c.beginPath();c.arc(cx,cy,r*0.9,0,Math.PI*2);c.fill();c.globalAlpha=0.88;for(let i=0;i<20;i++){const a=(i*Math.PI*2)/20,len=i%2===0?r:r*0.68;c.strokeStyle=i%2===0?c1:c2;c.lineWidth=i%2===0?4:2.5;c.beginPath();c.moveTo(cx+Math.cos(a)*r*0.16,cy+Math.sin(a)*r*0.16);c.lineTo(cx+Math.cos(a)*len,cy+Math.sin(a)*len);c.stroke();c.fillStyle='#fff';c.beginPath();c.arc(cx+Math.cos(a)*len,cy+Math.sin(a)*len,3.2,0,Math.PI*2);c.fill();}c.restore();}
+    function drawBalloon(c,x,y,rx,ry,col,sLen){c.save();c.strokeStyle='rgba(255,255,255,0.55)';c.lineWidth=2.6;c.beginPath();c.moveTo(x,y+ry+6);c.bezierCurveTo(x-18,y+ry+sLen*0.35,x+22,y+ry+sLen*0.7,x-4,y+ry+sLen);c.stroke();const bg=c.createRadialGradient(x-rx*0.35,y-ry*0.35,6,x,y,ry*1.15);bg.addColorStop(0,'#fff');bg.addColorStop(0.22,col);bg.addColorStop(1,'#1e1b2e');c.fillStyle=bg;c.beginPath();c.ellipse(x,y,rx,ry,0,0,Math.PI*2);c.fill();c.fillStyle='rgba(255,255,255,0.55)';c.beginPath();c.ellipse(x-rx*0.36,y-ry*0.34,rx*0.18,ry*0.28,-0.4,0,Math.PI*2);c.fill();c.fillStyle=col;c.beginPath();c.moveTo(x-7,y+ry+8);c.lineTo(x+7,y+ry+8);c.lineTo(x,y+ry-2);c.closePath();c.fill();c.restore();}
+    function drawBunting(c,W,y0,colors){c.save();c.strokeStyle='rgba(255,255,255,0.45)';c.lineWidth=3;c.beginPath();c.moveTo(0,y0);c.quadraticCurveTo(W/2,y0+115,W,y0);c.stroke();for(let i=1;i<11;i++){const t=i/11,x=W*t,y=(1-t)*(1-t)*y0+2*(1-t)*t*(y0+115)+t*t*y0;c.fillStyle=colors[i%colors.length];c.beginPath();c.moveTo(x-32,y-2);c.lineTo(x+32,y-2);c.lineTo(x,y+58);c.closePath();c.fill();}c.restore();}
+    function drawMiniCake(c,cx,cy,accent2){c.save();c.translate(cx,cy);const hg=c.createRadialGradient(0,-10,8,0,-10,95);hg.addColorStop(0,'rgba(255,215,102,0.35)');hg.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=hg;c.beginPath();c.arc(0,-10,95,0,Math.PI*2);c.fill();c.fillStyle='rgba(255,255,255,0.85)';c.beginPath();c.ellipse(0,48,86,14,0,0,Math.PI*2);c.fill();c.fillStyle='#fff1f2';rr(c,-64,4,128,44,10);c.fill();c.fillStyle=accent2;rr(c,-64,4,128,16,8);c.fill();c.fillStyle='#fde68a';rr(c,-44,-28,88,34,8);c.fill();[-20,0,20].forEach((off)=>{c.fillStyle=accent2;c.fillRect(off-4,-56,8,28);c.fillStyle='#facc15';c.beginPath();c.ellipse(off,-65,5,10,0,0,Math.PI*2);c.fill();c.fillStyle='#fff';c.beginPath();c.arc(off,-62,3,0,Math.PI*2);c.fill();});c.restore();}
+    function drawWeddingRings(c,cx,cy,goldCol){c.save();c.translate(cx,cy);const g=c.createRadialGradient(0,0,10,0,0,125);g.addColorStop(0,'rgba(244,180,0,0.28)');g.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=g;c.beginPath();c.arc(0,0,125,0,Math.PI*2);c.fill();c.lineWidth=14;c.strokeStyle=goldCol;c.beginPath();c.arc(-40,0,56,0,Math.PI*2);c.stroke();c.beginPath();c.arc(40,0,56,0,Math.PI*2);c.stroke();drawStar(c,40,-60,22,'#fff',0.95);drawStar(c,40,-60,12,'#38bdf8',0.85);c.restore();}
+    function drawIslamicArch(c,W,H,col,a){c.save();c.strokeStyle=col;c.globalAlpha=a;c.lineWidth=4;const m=66,top=120,base=260;c.beginPath();c.moveTo(m,H-m);c.lineTo(m,base);c.quadraticCurveTo(m,top+30,W/2,top-16);c.quadraticCurveTo(W-m,top+30,W-m,base);c.lineTo(W-m,H-m);c.closePath();c.stroke();c.lineWidth=1.8;c.globalAlpha=a*0.6;c.beginPath();c.moveTo(m+18,H-m-18);c.lineTo(m+18,base+8);c.quadraticCurveTo(m+18,top+50,W/2,top+8);c.quadraticCurveTo(W-m-18,top+50,W-m-18,base+8);c.lineTo(W-m-18,H-m-18);c.closePath();c.stroke();c.restore();}
+    function drawArtDecoFrame(c,W,H,col){c.save();c.strokeStyle=col;c.globalAlpha=0.72;c.lineWidth=4;c.strokeRect(48,48,W-96,H-96);c.globalAlpha=0.34;c.lineWidth=2;c.strokeRect(68,68,W-136,H-136);[[48,48],[W-48,48],[48,H-48],[W-48,H-48]].forEach(([x,y])=>drawStar(c,x,y,16,col,0.95));c.restore();}
 
     function renderCardTo(targetCanvas, allowUserPhoto) {
-      const isStory = inpFormat.value === 'story';
-      const W = 1080, H = isStory ? 1920 : 1080;
+      const isStory = inpFormat.value === 'story', W = 1080, H = isStory ? 1920 : 1080;
       targetCanvas.width = W; targetCanvas.height = H;
-      const c = targetCanvas.getContext('2d');
-      const t = THEMES[activeTheme], occ = OCCASIONS[activeOcc], ff = getFontFamily();
+      const c = targetCanvas.getContext('2d'), t = THEMES[activeTheme], occ = OCCASIONS[activeOcc], ff = getFontFamily();
       stageLabel.textContent = `Live HD Preview • ${occ.name} (${W}×${H})`;
+      const bg = c.createRadialGradient(W*0.5,H*0.30,40,W*0.5,H*0.5,Math.max(W,H)*0.80);
+      bg.addColorStop(0,t.bg2); bg.addColorStop(0.55,t.bg3); bg.addColorStop(1,t.bg1);
+      c.fillStyle = bg; c.fillRect(0,0,W,H);
 
-      const bg = c.createRadialGradient(W * 0.5, H * 0.30, 40, W * 0.5, H * 0.5, Math.max(W, H) * 0.80);
-      bg.addColorStop(0, t.bg2); bg.addColorStop(0.55, t.bg3); bg.addColorStop(1, t.bg1);
-      c.fillStyle = bg; c.fillRect(0, 0, W, H);
+      if (activeOcc==='jummah'||activeOcc==='eid') { c.save(); c.strokeStyle=t.accent; c.globalAlpha=t.light?0.08:0.06; c.lineWidth=1.2; for(let x=0;x<=W+H;x+=90){c.beginPath();c.moveTo(x,0);c.lineTo(0,x);c.stroke();c.beginPath();c.moveTo(W-x,0);c.lineTo(W,x);c.stroke();} c.restore(); }
+      if (chkSparkles.checked) { c.save(); c.globalAlpha=t.light?0.14:0.2; const o1=c.createRadialGradient(W*0.18,H*0.22,10,W*0.18,H*0.22,260); o1.addColorStop(0,t.accent); o1.addColorStop(1,'transparent'); c.fillStyle=o1; c.fillRect(0,0,W,H); const o2=c.createRadialGradient(W*0.84,H*0.78,10,W*0.84,H*0.78,300); o2.addColorStop(0,t.accent2); o2.addColorStop(1,'transparent'); c.fillStyle=o2; c.fillRect(0,0,W,H); c.restore(); }
 
-      if (activeOcc === 'jummah' || activeOcc === 'eid') {
-        c.save(); c.strokeStyle = t.accent; c.globalAlpha = t.light ? 0.08 : 0.06; c.lineWidth = 1.2;
-        for (let x = 0; x <= W + H; x += 90) {
-          c.beginPath(); c.moveTo(x, 0); c.lineTo(0, x); c.stroke();
-          c.beginPath(); c.moveTo(W - x, 0); c.lineTo(W, x); c.stroke();
-        }
-        c.restore();
-      }
-      if (chkSparkles.checked) {
-        c.save(); c.globalAlpha = t.light ? 0.14 : 0.2;
-        const o1 = c.createRadialGradient(W * 0.18, H * 0.22, 10, W * 0.18, H * 0.22, 260);
-        o1.addColorStop(0, t.accent); o1.addColorStop(1, 'transparent'); c.fillStyle = o1; c.fillRect(0, 0, W, H);
-        const o2 = c.createRadialGradient(W * 0.84, H * 0.78, 10, W * 0.84, H * 0.78, 300);
-        o2.addColorStop(0, t.accent2); o2.addColorStop(1, 'transparent'); c.fillStyle = o2; c.fillRect(0, 0, W, H);
-        c.restore();
-      }
+      if (activeOcc==='newyear') { drawArtDecoFrame(c,W,H,t.border); c.save(); c.globalAlpha=t.light?0.08:0.09; c.fillStyle=t.accent; c.font=`900 ${isStory?340:300}px ${ff}`; c.textAlign='center'; c.textBaseline='middle'; c.fillText('2027',W/2,isStory?H*0.44:H*0.50); c.restore(); drawFirework(c,190,isStory?310:190,102,t.accent,t.accent2); drawFirework(c,890,isStory?360:210,88,t.accent2,t.petal1); drawFirework(c,860,H-(isStory?300:190),76,t.accent,'#fff'); drawFirework(c,210,H-(isStory?330:190),68,t.petal1,t.accent); }
+      else if (activeOcc==='jummah') { drawIslamicArch(c,W,H,t.border,0.85); drawLantern(c,210,0,isStory?210:120,isStory?1.15:0.92,t.accent,'rgba(255,220,100,0.45)'); drawLantern(c,W-210,0,isStory?210:120,isStory?1.15:0.92,t.accent,'rgba(255,220,100,0.45)'); c.save(); c.fillStyle=t.accent; const mx=W/2,my=isStory?245:145,mr=46; c.beginPath(); c.arc(mx,my,mr,0,Math.PI*2); c.fill(); c.fillStyle=t.bg2; c.beginPath(); c.arc(mx+16,my-10,mr*0.84,0,Math.PI*2); c.fill(); c.restore(); }
+      else if (activeOcc==='birthday') { drawArtDecoFrame(c,W,H,t.border); drawBunting(c,W,isStory?110:62,[t.accent,t.accent2,t.petal1,'#4ade80','#38bdf8']); drawBalloon(c,155,isStory?440:280,62,78,'#fb7185',145); drawBalloon(c,W-155,isStory?440:280,62,78,'#38bdf8',145); }
+      else if (activeOcc==='eid') { drawIslamicArch(c,W,H,t.border,0.85); drawLantern(c,175,0,isStory?260:155,isStory?1.15:0.9,t.accent,'rgba(255,220,100,0.48)'); drawLantern(c,W-175,0,isStory?235:135,isStory?1.0:0.82,t.accent,'rgba(255,220,100,0.45)'); c.save(); c.fillStyle=t.accent; const cx=W/2,cy=isStory?255:152,cr=54; c.beginPath(); c.arc(cx,cy,cr,0,Math.PI*2); c.fill(); c.fillStyle=t.bg2; c.beginPath(); c.arc(cx-19,cy-12,cr*0.85,0,Math.PI*2); c.fill(); c.restore(); }
+      else { drawArtDecoFrame(c,W,H,t.border); drawIslamicArch(c,W,H,t.accent2,0.28); if(!allowUserPhoto||!userImg) drawWeddingRings(c,W/2,isStory?355:225,t.accent); }
 
-      if (activeOcc === 'newyear') {
-        drawArtDecoFrame(c, W, H, t.border);
-        c.save(); c.globalAlpha = t.light ? 0.08 : 0.09; c.fillStyle = t.accent;
-        c.font = `900 ${isStory ? 340 : 300}px ${ff}`; c.textAlign = 'center'; c.textBaseline = 'middle';
-        c.fillText('2027', W / 2, isStory ? H * 0.44 : H * 0.50); c.restore();
-        drawFirework(c, 190, isStory ? 310 : 190, 102, t.accent, t.accent2);
-        drawFirework(c, 890, isStory ? 360 : 210, 88, t.accent2, t.petal1);
-        drawFirework(c, 860, H - (isStory ? 300 : 190), 76, t.accent, '#ffffff');
-        drawFirework(c, 210, H - (isStory ? 330 : 190), 68, t.petal1, t.accent);
-      } else if (activeOcc === 'jummah') {
-        drawIslamicArch(c, W, H, t.border, 0.85);
-        drawLantern(c, 210, 0, isStory ? 210 : 120, isStory ? 1.15 : 0.92, t.accent, 'rgba(255,220,100,0.45)');
-        drawLantern(c, W - 210, 0, isStory ? 210 : 120, isStory ? 1.15 : 0.92, t.accent, 'rgba(255,220,100,0.45)');
-        c.save(); c.fillStyle = t.accent; const mx = W / 2, my = isStory ? 245 : 145, mr = 46;
-        c.beginPath(); c.arc(mx, my, mr, 0, Math.PI * 2); c.fill();
-        c.fillStyle = t.bg2; c.beginPath(); c.arc(mx + 16, my - 10, mr * 0.84, 0, Math.PI * 2); c.fill(); c.restore();
-      } else if (activeOcc === 'birthday') {
-        drawArtDecoFrame(c, W, H, t.border);
-        drawBunting(c, W, isStory ? 110 : 62, [t.accent, t.accent2, t.petal1, '#4ade80', '#38bdf8']);
-        drawBalloon(c, 155, isStory ? 440 : 280, 62, 78, '#fb7185', 145);
-        drawBalloon(c, W - 155, isStory ? 440 : 280, 62, 78, '#38bdf8', 145);
-      } else if (activeOcc === 'eid') {
-        drawIslamicArch(c, W, H, t.border, 0.85);
-        drawLantern(c, 175, 0, isStory ? 260 : 155, isStory ? 1.15 : 0.9, t.accent, 'rgba(255,220,100,0.48)');
-        drawLantern(c, W - 175, 0, isStory ? 235 : 135, isStory ? 1.0 : 0.82, t.accent, 'rgba(255,220,100,0.45)');
-        c.save(); c.fillStyle = t.accent; const cx = W / 2, cy = isStory ? 255 : 152, cr = 54;
-        c.beginPath(); c.arc(cx, cy, cr, 0, Math.PI * 2); c.fill();
-        c.fillStyle = t.bg2; c.beginPath(); c.arc(cx - 19, cy - 12, cr * 0.85, 0, Math.PI * 2); c.fill(); c.restore();
-      } else {
-        drawArtDecoFrame(c, W, H, t.border);
-        drawIslamicArch(c, W, H, t.accent2, 0.28);
-        if (!allowUserPhoto || !userImg) drawWeddingRings(c, W / 2, isStory ? 355 : 225, t.accent);
-      }
-
-      if (chkFlowers.checked) {
-        const fs = activeOcc === 'wedding' ? (isStory ? 1.4 : 1.18) : (isStory ? 1.25 : 1.05);
-        drawFloralCorner(c, 52, H - 52, fs, 1, -1, t);
-        drawFloralCorner(c, W - 52, H - 52, fs, -1, -1, t);
-        if (activeOcc !== 'birthday') {
-          drawFloralCorner(c, 52, 52, fs * 0.86, 1, 1, t);
-          drawFloralCorner(c, W - 52, 52, fs * 0.86, -1, 1, t);
-        }
-      }
-
-      if (chkSparkles.checked) {
-        [[140,H*0.45,12],[930,H*0.48,10],[260,H*0.72,11],[820,H*0.68,13]].forEach(([sx,sy,sr], idx) => drawStar(c, sx, sy, sr, idx%2===0?t.accent:t.accent2, 0.75));
-      }
+      if (chkFlowers.checked) { const fs=activeOcc==='wedding'?(isStory?1.4:1.18):(isStory?1.25:1.05); drawFloralCorner(c,52,H-52,fs,1,-1,t); drawFloralCorner(c,W-52,H-52,fs,-1,-1,t); if(activeOcc!=='birthday'){drawFloralCorner(c,52,52,fs*0.86,1,1,t);drawFloralCorner(c,W-52,52,fs*0.86,-1,1,t);} }
+      if (chkSparkles.checked) { [[140,H*0.45,12],[930,H*0.48,10],[260,H*0.72,11],[820,H*0.68,13]].forEach(([sx,sy,sr],idx)=>drawStar(c,sx,sy,sr,idx%2===0?t.accent:t.accent2,0.75)); }
 
       let curY = isStory ? 410 : 240;
       if (allowUserPhoto && userImg) {
-        const frame = inpFrame.value, rad = isStory ? 174 : 120, cx = W / 2, cy = curY + rad;
-        if (frame === 'circle') {
-          c.save(); c.beginPath(); c.arc(cx, cy, rad + 10, 0, Math.PI * 2); c.fillStyle = t.accent; c.fill();
-          c.beginPath(); c.arc(cx, cy, rad, 0, Math.PI * 2); c.closePath(); c.clip();
-          const sc = Math.max((rad*2)/userImg.naturalWidth, (rad*2)/userImg.naturalHeight);
-          c.drawImage(userImg, cx-(userImg.naturalWidth*sc)/2, cy-(userImg.naturalHeight*sc)/2, userImg.naturalWidth*sc, userImg.naturalHeight*sc);
-          c.restore(); curY = cy + rad + (isStory ? 84 : 56);
-        } else if (frame === 'rounded') {
-          const s = rad * 2; c.save(); c.fillStyle = t.accent; rr(c, cx-rad-10, curY-10, s+20, s+20, 38); c.fill();
-          rr(c, cx-rad, curY, s, s, 30); c.clip();
-          const sc = Math.max(s/userImg.naturalWidth, s/userImg.naturalHeight);
-          c.drawImage(userImg, cx-(userImg.naturalWidth*sc)/2, cy-(userImg.naturalHeight*sc)/2, userImg.naturalWidth*sc, userImg.naturalHeight*sc);
-          c.restore(); curY = cy + rad + (isStory ? 84 : 56);
-        } else {
-          const pw = rad * 2.05, ph = rad * 2.0; c.save(); c.fillStyle = '#ffffff';
-          rr(c, cx-pw/2-18, curY-16, pw+36, ph+78, 12); c.fill();
-          rr(c, cx-pw/2, curY, pw, ph, 6); c.clip();
-          const sc = Math.max(pw/userImg.naturalWidth, ph/userImg.naturalHeight);
-          c.drawImage(userImg, cx-(userImg.naturalWidth*sc)/2, curY+ph/2-(userImg.naturalHeight*sc)/2, userImg.naturalWidth*sc, userImg.naturalHeight*sc);
-          c.restore(); curY += ph + 115;
-        }
-      } else if (activeOcc === 'birthday') {
-        drawMiniCake(c, W / 2, curY + (isStory ? 130 : 74), t.accent2);
-        curY += isStory ? 310 : 200;
-      } else if (activeOcc === 'wedding') {
-        curY = isStory ? 535 : 355;
-      } else {
-        curY = isStory ? 580 : 320;
-      }
+        const frame=inpFrame.value, rad=isStory?174:120, cx=W/2, cy=curY+rad;
+        if (frame==='circle') { c.save(); c.beginPath(); c.arc(cx,cy,rad+10,0,Math.PI*2); c.fillStyle=t.accent; c.fill(); c.beginPath(); c.arc(cx,cy,rad,0,Math.PI*2); c.closePath(); c.clip(); const sc=Math.max((rad*2)/userImg.naturalWidth,(rad*2)/userImg.naturalHeight); c.drawImage(userImg,cx-(userImg.naturalWidth*sc)/2,cy-(userImg.naturalHeight*sc)/2,userImg.naturalWidth*sc,userImg.naturalHeight*sc); c.restore(); curY=cy+rad+(isStory?84:56); }
+        else if (frame==='rounded') { const s=rad*2; c.save(); c.fillStyle=t.accent; rr(c,cx-rad-10,curY-10,s+20,s+20,38); c.fill(); rr(c,cx-rad,curY,s,s,30); c.clip(); const sc=Math.max(s/userImg.naturalWidth,s/userImg.naturalHeight); c.drawImage(userImg,cx-(userImg.naturalWidth*sc)/2,cy-(userImg.naturalHeight*sc)/2,userImg.naturalWidth*sc,userImg.naturalHeight*sc); c.restore(); curY=cy+rad+(isStory?84:56); }
+        else { const pw=rad*2.05,ph=rad*2.0; c.save(); c.fillStyle='#fff'; rr(c,cx-pw/2-18,curY-16,pw+36,ph+78,12); c.fill(); rr(c,cx-pw/2,curY,pw,ph,6); c.clip(); const sc=Math.max(pw/userImg.naturalWidth,ph/userImg.naturalHeight); c.drawImage(userImg,cx-(userImg.naturalWidth*sc)/2,curY+ph/2-(userImg.naturalHeight*sc)/2,userImg.naturalWidth*sc,userImg.naturalHeight*sc); c.restore(); curY+=ph+115; }
+      } else if (activeOcc==='birthday') { drawMiniCake(c,W/2,curY+(isStory?130:74),t.accent2); curY+=isStory?310:200; }
+      else if (activeOcc==='wedding') curY = isStory?535:355;
+      else curY = isStory?580:320;
 
       c.font = `bold 26px ${ff}`;
       const tagW = c.measureText(occ.tag).width + 58;
-      c.save(); c.fillStyle = t.light ? 'rgba(20,83,45,0.08)' : 'rgba(255,255,255,0.10)';
-      c.strokeStyle = t.accent; c.lineWidth = 2; rr(c, (W - tagW) / 2, curY - 30, tagW, 56, 28); c.fill(); c.stroke(); c.restore();
-      c.fillStyle = t.accent; c.textAlign = 'center'; c.textBaseline = 'middle'; c.direction = 'ltr';
-      c.fillText(occ.tag, W / 2, curY - 1);
-      curY += isStory ? 110 : 84;
+      c.save(); c.fillStyle = t.light?'rgba(20,83,45,0.08)':'rgba(255,255,255,0.10)'; c.strokeStyle = t.accent; c.lineWidth = 2; rr(c,(W-tagW)/2,curY-30,tagW,56,28); c.fill(); c.stroke(); c.restore();
+      c.fillStyle=t.accent; c.textAlign='center'; c.textBaseline='middle'; c.direction='ltr'; c.fillText(occ.tag,W/2,curY-1); curY+=isStory?110:84;
 
-      const titleStr = inpTitle.value.trim() || occ.title;
-      c.direction = hasRtl(titleStr) ? 'rtl' : 'ltr';
-      c.fillStyle = t.accent;
-      const tSize = titleStr.length > 24 ? 66 : 82;
-      const tFont = `900 ${tSize}px ${ff}`;
-      const tLines = wrapText(c, titleStr, W - 200, tFont);
-      c.save(); if (!t.light) { c.shadowColor = 'rgba(0,0,0,0.45)'; c.shadowBlur = 14; }
-      c.font = tFont; c.textAlign = 'center';
-      tLines.slice(0, 2).forEach((line) => { c.fillText(line, W / 2, curY); curY += tSize * 1.15; });
-      c.restore();
+      const titleStr=inpTitle.value.trim()||occ.title; c.direction=hasRtl(titleStr)?'rtl':'ltr'; c.fillStyle=t.accent;
+      const tSize=titleStr.length>24?66:82, tFont=`900 ${tSize}px ${ff}`, tLines=wrapText(c,titleStr,W-200,tFont);
+      c.save(); if(!t.light){c.shadowColor='rgba(0,0,0,0.45)';c.shadowBlur=14;} c.font=tFont; c.textAlign='center';
+      tLines.slice(0,2).forEach((line)=>{c.fillText(line,W/2,curY);curY+=tSize*1.15;}); c.restore();
 
-      curY += 8;
-      c.save(); c.strokeStyle = t.accent; c.globalAlpha = 0.65; c.lineWidth = 3;
-      c.beginPath(); c.moveTo(W/2-150, curY); c.lineTo(W/2-22, curY); c.stroke();
-      c.beginPath(); c.moveTo(W/2+22, curY); c.lineTo(W/2+150, curY); c.stroke();
-      drawStar(c, W / 2, curY, 12, t.accent, 0.95); c.restore();
-      curY += isStory ? 68 : 50;
+      curY+=8; c.save(); c.strokeStyle=t.accent; c.globalAlpha=0.65; c.lineWidth=3; c.beginPath(); c.moveTo(W/2-150,curY); c.lineTo(W/2-22,curY); c.stroke(); c.beginPath(); c.moveTo(W/2+22,curY); c.lineTo(W/2+150,curY); c.stroke(); drawStar(c,W/2,curY,12,t.accent,0.95); c.restore(); curY+=isStory?68:50;
 
-      // Optional "Dear [To Name]," line
-      const toStr = inpTo.value.trim();
-      if (toStr) {
-        c.direction = hasRtl(toStr) ? 'rtl' : 'ltr';
-        c.fillStyle = t.text;
-        c.font = `800 38px ${ff}`;
-        c.fillText(hasRtl(toStr) ? `${toStr}` : `Dear ${toStr},`, W / 2, curY);
-        curY += 54;
-      }
+      const toStr=inpTo.value.trim();
+      if(toStr){c.direction=hasRtl(toStr)?'rtl':'ltr';c.fillStyle=t.text;c.font=`800 38px ${ff}`;c.fillText(hasRtl(toStr)?toStr:`Dear ${toStr},`,W/2,curY);curY+=54;}
 
-      const wishStr = inpWish.value.trim() || occ.wishes[0].text;
-      c.direction = hasRtl(wishStr) ? 'rtl' : 'ltr';
-      c.fillStyle = t.sub;
-      const wFont = `500 36px ${ff}`;
-      const wLines = wrapText(c, wishStr, W - 210, wFont);
-      c.font = wFont;
-      wLines.slice(0, 5).forEach((line) => { c.fillText(line, W / 2, curY); curY += 52; });
+      const wishStr=inpWish.value.trim()||occ.wishes[0].text; c.direction=hasRtl(wishStr)?'rtl':'ltr'; c.fillStyle=t.sub;
+      const wFont=`500 36px ${ff}`, wLines=wrapText(c,wishStr,W-210,wFont); c.font=wFont;
+      wLines.slice(0,5).forEach((line)=>{c.fillText(line,W/2,curY);curY+=52;});
 
-      const fromStr = inpFrom.value.trim();
-      if (fromStr) {
-        curY += isStory ? 34 : 22;
-        c.direction = hasRtl(fromStr) ? 'rtl' : 'ltr';
-        c.fillStyle = t.text; c.font = `800 40px ${ff}`;
-        c.fillText(`— ${fromStr}`, W / 2, Math.min(curY, H - 190));
-      }
-
-      if (chkDate.checked && inpDate.value.trim()) {
-        c.direction = 'ltr'; c.fillStyle = t.accent; c.globalAlpha = 0.88;
-        c.font = `700 25px ${ff}`; c.fillText(inpDate.value.trim(), W / 2, H - 134); c.globalAlpha = 1;
-      }
-      if (chkBrand.checked) {
-        c.direction = 'ltr'; c.fillStyle = t.sub; c.globalAlpha = 0.72;
-        c.font = `600 23px ${ff}`; c.fillText('Created free at ajmapps.github.io', W / 2, H - 94); c.globalAlpha = 1;
-      }
+      const fromStr=inpFrom.value.trim();
+      if(fromStr){curY+=isStory?34:22;c.direction=hasRtl(fromStr)?'rtl':'ltr';c.fillStyle=t.text;c.font=`800 40px ${ff}`;c.fillText(`— ${fromStr}`,W/2,Math.min(curY,H-190));}
+      if(chkDate.checked&&inpDate.value.trim()){c.direction='ltr';c.fillStyle=t.accent;c.globalAlpha=0.88;c.font=`700 25px ${ff}`;c.fillText(inpDate.value.trim(),W/2,H-134);c.globalAlpha=1;}
+      if(chkBrand.checked){c.direction='ltr';c.fillStyle=t.sub;c.globalAlpha=0.72;c.font=`600 23px ${ff}`;c.fillText('Created free at ajmapps.github.io',W/2,H-94);c.globalAlpha=1;}
     }
 
     function drawCard() { renderCardTo(canvas, true); }
 
-    // ── MAGIC GIFT BOX LINK BUILDER & UNWRAP ANIMATION ──
-    const OCC_KEYS = ['newyear', 'jummah', 'birthday', 'eid', 'wedding'];
-    const THM_KEYS = ['midnight', 'emerald', 'rose', 'purple', 'ivory', 'coral'];
-    const FNT_KEYS = ['modern', 'serif', 'clean'];
-
-    function b64uEnc(str) {
-      const bytes = new TextEncoder().encode(str);
-      let bin = '';
-      bytes.forEach((b) => { bin += String.fromCharCode(b); });
-      return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
-    }
-    function b64uDec(b64) {
-      const pad = b64.replace(/-/g, '+').replace(/_/g, '/') + '==='.slice((b64.length + 3) % 4);
-      const bin = atob(pad);
-      return new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0)));
-    }
+    const OCC_KEYS=['newyear','jummah','birthday','eid','wedding'], THM_KEYS=['midnight','emerald','rose','purple','ivory','coral'], FNT_KEYS=['modern','serif','clean'];
+    function b64uEnc(str){const bytes=new TextEncoder().encode(str);let bin='';bytes.forEach((b)=>{bin+=String.fromCharCode(b);});return btoa(bin).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');}
+    function b64uDec(b64){const pad=b64.replace(/-/g,'+').replace(/_/g,'/')+'==='.slice((b64.length+3)%4);const bin=atob(pad);return new TextDecoder().decode(Uint8Array.from(bin,(c)=>c.charCodeAt(0)));}
 
     function buildMagicGiftUrl() {
-      const oi = Math.max(0, OCC_KEYS.indexOf(activeOcc));
-      const ti = Math.max(0, THM_KEYS.indexOf(activeTheme));
-      const fi = Math.max(0, FNT_KEYS.indexOf(inpFont.value));
-      const occ = OCCASIONS[activeOcc];
-      const curWish = inpWish.value.trim();
-      const wi = occ.wishes.findIndex((w) => w.text.trim() === curWish);
-
-      const params = new URLSearchParams();
-      params.set('g', `${oi}${ti}${fi}${wi >= 0 ? wi : 'x'}`);
-      if (inpTo.value.trim()) params.set('to', inpTo.value.trim().slice(0, 36));
-      if (inpFrom.value.trim()) params.set('fr', inpFrom.value.trim().slice(0, 38));
-
-      const curTitle = inpTitle.value.trim();
-      if (curTitle && curTitle !== occ.title) params.set('ti', curTitle.slice(0, 46));
-      if (wi < 0 && curWish) params.set('wi', b64uEnc(curWish.slice(0, 190)));
-
-      const curDate = inpDate.value.trim();
-      if (!chkDate.checked) params.set('dt', '-');
-      else if (curDate && curDate !== occ.date) params.set('dt', curDate.slice(0, 24));
-
-      const base = window.location.origin + window.location.pathname.replace(/greeting-card-maker\.html$/, 'g.html');
-      return `${base}?${params.toString()}`;
+      const oi=Math.max(0,OCC_KEYS.indexOf(activeOcc)), ti=Math.max(0,THM_KEYS.indexOf(activeTheme)), fi=Math.max(0,FNT_KEYS.indexOf(inpFont.value));
+      const occ=OCCASIONS[activeOcc], curWish=inpWish.value.trim(), wi=occ.wishes.findIndex((w)=>w.text.trim()===curWish);
+      const params=new URLSearchParams(); params.set('g',`${oi}${ti}${fi}${wi>=0?wi:'x'}`);
+      if(inpTo.value.trim()) params.set('to',inpTo.value.trim().slice(0,36));
+      if(inpFrom.value.trim()) params.set('fr',inpFrom.value.trim().slice(0,38));
+      const curTitle=inpTitle.value.trim(); if(curTitle&&curTitle!==occ.title) params.set('ti',curTitle.slice(0,46));
+      if(wi<0&&curWish) params.set('wi',b64uEnc(curWish.slice(0,190)));
+      const curDate=inpDate.value.trim(); if(!chkDate.checked) params.set('dt','-'); else if(curDate&&curDate!==occ.date) params.set('dt',curDate.slice(0,24));
+      return `${window.location.origin+window.location.pathname.replace(/greeting-card-maker\.html$/,'g.html')}?${params.toString()}`;
     }
 
-    function playCelebrationChime() {
-      try {
-        const AudioCtx = window.AudioContext || window.webkitAudioContext;
-        if (!AudioCtx) return;
-        const ac = new AudioCtx();
-        const notes = [523.25, 659.25, 783.99, 1046.5]; // C5 E5 G5 C6
-        notes.forEach((freq, idx) => {
-          const osc = ac.createOscillator();
-          const gain = ac.createGain();
-          osc.type = 'triangle';
-          osc.frequency.value = freq;
-          const t0 = ac.currentTime + idx * 0.09;
-          gain.gain.setValueAtTime(0.001, t0);
-          gain.gain.exponentialRampToValueAtTime(0.14, t0 + 0.02);
-          gain.gain.exponentialRampToValueAtTime(0.001, t0 + 0.45);
-          osc.connect(gain); gain.connect(ac.destination);
-          osc.start(t0); osc.stop(t0 + 0.46);
-        });
-      } catch (_) {}
+    function playCelebrationChime(){try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;const ac=new AC();[523.25,659.25,783.99,1046.5].forEach((freq,idx)=>{const o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.value=freq;const t0=ac.currentTime+idx*0.09;g.gain.setValueAtTime(0.001,t0);g.gain.exponentialRampToValueAtTime(0.14,t0+0.02);g.gain.exponentialRampToValueAtTime(0.001,t0+0.45);o.connect(g);g.connect(ac.destination);o.start(t0);o.stop(t0+0.46);});}catch(_){}}
+    function launchConfetti(){if(confAnimId)cancelAnimationFrame(confAnimId);confCanvas.width=window.innerWidth;confCanvas.height=window.innerHeight;const cc=confCanvas.getContext('2d'),cols=['#facc15','#ec4899','#22c55e','#38bdf8','#fb923c','#fff'];const parts=Array.from({length:110},()=>({x:confCanvas.width/2+(Math.random()-0.5)*90,y:confCanvas.height*0.46,vx:(Math.random()-0.5)*16,vy:-Math.random()*14-4,sz:6+Math.random()*7,rot:Math.random()*Math.PI*2,vr:(Math.random()-0.5)*0.25,col:cols[Math.floor(Math.random()*cols.length)],life:1}));function tick(){cc.clearRect(0,0,confCanvas.width,confCanvas.height);let alive=false;parts.forEach((p)=>{p.vy+=0.36;p.x+=p.vx;p.y+=p.vy;p.rot+=p.vr;p.life-=0.0085;if(p.life>0&&p.y<confCanvas.height+30){alive=true;cc.save();cc.globalAlpha=Math.max(0,p.life);cc.translate(p.x,p.y);cc.rotate(p.rot);cc.fillStyle=p.col;cc.fillRect(-p.sz/2,-p.sz/3,p.sz,p.sz*0.65);cc.restore();}});if(alive)confAnimId=requestAnimationFrame(tick);else cc.clearRect(0,0,confCanvas.width,confCanvas.height);}tick();}
+
+    function openGiftStage(){
+      const toStr=inpTo.value.trim(), fromStr=inpFrom.value.trim();
+      giftForTag.textContent=toStr?`✨ SPECIAL SURPRISE FOR ${toStr.toUpperCase()} ✨`:'✨ SPECIAL SURPRISE FOR YOU ✨';
+      giftHeadline.textContent=fromStr?`${fromStr} Sent You a Gift!`:'Someone Sent You a Surprise!';
+      giftSub.textContent='Tap the glowing gift box below to unwrap!';
+      giftBox.classList.remove('opened'); giftClosed.style.display='block'; giftReveal.style.display='none'; giftOverlay.classList.add('active');
     }
-
-    function launchConfetti() {
-      if (confAnimId) cancelAnimationFrame(confAnimId);
-      confCanvas.width = window.innerWidth;
-      confCanvas.height = window.innerHeight;
-      const cc = confCanvas.getContext('2d');
-      const cols = ['#facc15', '#ec4899', '#2ecc71', '#38bdf8', '#fb923c', '#ffffff'];
-      const parts = Array.from({ length: 110 }, () => ({
-        x: confCanvas.width / 2 + (Math.random() - 0.5) * 90,
-        y: confCanvas.height * 0.46,
-        vx: (Math.random() - 0.5) * 16,
-        vy: -Math.random() * 14 - 4,
-        sz: 6 + Math.random() * 7,
-        rot: Math.random() * Math.PI * 2,
-        vr: (Math.random() - 0.5) * 0.25,
-        col: cols[Math.floor(Math.random() * cols.length)],
-        life: 1
-      }));
-
-      function tick() {
-        cc.clearRect(0, 0, confCanvas.width, confCanvas.height);
-        let alive = false;
-        parts.forEach((p) => {
-          p.vy += 0.36;
-          p.x += p.vx; p.y += p.vy; p.rot += p.vr;
-          p.life -= 0.0085;
-          if (p.life > 0 && p.y < confCanvas.height + 30) {
-            alive = true;
-            cc.save();
-            cc.globalAlpha = Math.max(0, p.life);
-            cc.translate(p.x, p.y); cc.rotate(p.rot);
-            cc.fillStyle = p.col;
-            cc.fillRect(-p.sz / 2, -p.sz / 3, p.sz, p.sz * 0.65);
-            cc.restore();
-          }
-        });
-        if (alive) confAnimId = requestAnimationFrame(tick);
-        else cc.clearRect(0, 0, confCanvas.width, confCanvas.height);
-      }
-      tick();
-    }
-
-    function openGiftStage() {
-      const toStr = inpTo.value.trim();
-      const fromStr = inpFrom.value.trim();
-      giftForTag.textContent = toStr ? `✨ SPECIAL SURPRISE FOR ${toStr.toUpperCase()} ✨` : '✨ SPECIAL SURPRISE FOR YOU ✨';
-      giftHeadline.textContent = fromStr ? `${fromStr} Sent You a Gift!` : 'Someone Sent You a Surprise!';
-      giftSub.textContent = 'Tap the glowing gift box below to unwrap!';
-
-      giftBox.classList.remove('opened');
-      giftClosed.style.display = 'block';
-      giftReveal.style.display = 'none';
-      giftOverlay.classList.add('active');
-    }
-
-    function unwrapGift() {
-      if (giftBox.classList.contains('opened')) return;
-      giftBox.classList.add('opened');
-      playCelebrationChime();
-      launchConfetti();
-      renderCardTo(giftCanvas, false);
-      setTimeout(() => {
-        giftClosed.style.display = 'none';
-        giftReveal.style.display = 'block';
-      }, 520);
-    }
+    function unwrapGift(){if(giftBox.classList.contains('opened'))return;giftBox.classList.add('opened');playCelebrationChime();launchConfetti();renderCardTo(giftCanvas,false);setTimeout(()=>{giftClosed.style.display='none';giftReveal.style.display='block';},520);}
 
     giftBox.addEventListener('click', unwrapGift);
+    giftBox.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); unwrapGift(); } });
     tapOpenBtn.addEventListener('click', unwrapGift);
     giftReplay.addEventListener('click', openGiftStage);
     giftClose.addEventListener('click', () => giftOverlay.classList.remove('active'));
-    giftCreate.addEventListener('click', () => {
-      giftOverlay.classList.remove('active');
-      if (window.location.search) {
-        window.history.replaceState({}, '', window.location.pathname);
-      }
-    });
-    giftSave.addEventListener('click', () => {
-      renderCardTo(giftCanvas, false);
-      const a = document.createElement('a');
-      a.download = `ajm-gift-${activeOcc}.png`;
-      a.href = giftCanvas.toDataURL('image/png'); a.click();
-    });
+    giftCreate.addEventListener('click', () => { giftOverlay.classList.remove('active'); if (window.location.search) window.history.replaceState({}, '', window.location.pathname); });
+    giftSave.addEventListener('click', () => { renderCardTo(giftCanvas, false); const a=document.createElement('a'); a.download=`ajm-gift-${activeOcc}.png`; a.href=giftCanvas.toDataURL('image/png'); a.click(); });
 
     btnTestGift.addEventListener('click', openGiftStage);
-    btnCopyGift.addEventListener('click', async () => {
-      const url = buildMagicGiftUrl();
-      try {
-        await navigator.clipboard.writeText(url);
-        const old = btnCopyGift.textContent; btnCopyGift.textContent = '✅ Link Copied!';
-        setTimeout(() => { btnCopyGift.textContent = old; }, 1600);
-      } catch { prompt('Copy your Magic Gift Link:', url); }
-    });
-    btnWaGift.addEventListener('click', () => {
-      const url = buildMagicGiftUrl();
-      const toStr = inpTo.value.trim();
-      const msg = toStr
-        ? `🎁 ${toStr}, tap this link to open your special surprise Gift Box!\n${url}`
-        : `🎁 Tap this link to open your special surprise Gift Box!\n${url}`;
-      window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
-    });
+    btnCopyGift.addEventListener('click', async () => { const url=buildMagicGiftUrl(); try{await navigator.clipboard.writeText(url);const old=btnCopyGift.textContent;btnCopyGift.textContent='✅ Link Copied!';setTimeout(()=>{btnCopyGift.textContent=old;},1600);}catch{prompt('Copy your Magic Gift Link:',url);} });
+    btnWaGift.addEventListener('click', () => { const url=buildMagicGiftUrl(),toStr=inpTo.value.trim(),msg=toStr?`🎁 ${toStr}, tap this link to open your special surprise Gift Box!\n${url}`:`🎁 Tap this link to open your special surprise Gift Box!\n${url}`; window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`,'_blank','noopener'); });
 
-    function renderWishChips() {
-      wishChips.innerHTML = '';
-      OCCASIONS[activeOcc].wishes.forEach((w) => {
-        const b = document.createElement('button'); b.type = 'button'; b.className = 'wish-chip';
-        b.textContent = `Use: ${w.lbl}`;
-        b.onclick = () => { inpWish.value = w.text; drawCard(); };
-        wishChips.appendChild(b);
-      });
-    }
+    function renderWishChips(){wishChips.innerHTML='';OCCASIONS[activeOcc].wishes.forEach((w)=>{const b=document.createElement('button');b.type='button';b.className='wish-chip';b.textContent=`Use: ${w.lbl}`;b.onclick=()=>{inpWish.value=w.text;drawCard();};wishChips.appendChild(b);});}
+    function handlePhoto(file){if(!file||!file.type.startsWith('image/'))return;if(userImgUrl)URL.revokeObjectURL(userImgUrl);userImgUrl=URL.createObjectURL(file);const img=new Image();img.onload=()=>{userImg=img;removePhoto.style.display='inline-flex';drawCard();};img.src=userImgUrl;}
 
-    function handlePhoto(file) {
-      if (!file || !file.type.startsWith('image/')) return;
-      if (userImgUrl) URL.revokeObjectURL(userImgUrl);
-      userImgUrl = URL.createObjectURL(file);
-      const img = new Image();
-      img.onload = () => { userImg = img; removePhoto.style.display = 'inline-flex'; drawCard(); };
-      img.src = userImgUrl;
-    }
+    document.querySelectorAll('#occ-grid .gc-occ-btn').forEach((btn)=>btn.addEventListener('click',()=>{document.querySelectorAll('#occ-grid .gc-occ-btn').forEach((b)=>b.classList.remove('active'));btn.classList.add('active');activeOcc=btn.dataset.occ;const occ=OCCASIONS[activeOcc];inpTitle.value=occ.title;inpWish.value=occ.wishes[0].text;inpDate.value=occ.date;activeTheme=occ.theme;document.querySelectorAll('#swatch-grid .swatch-card').forEach((s)=>s.classList.toggle('active',s.dataset.t===activeTheme));renderWishChips();drawCard();}));
+    document.querySelectorAll('#swatch-grid .swatch-card').forEach((sw)=>sw.addEventListener('click',()=>{document.querySelectorAll('#swatch-grid .swatch-card').forEach((s)=>s.classList.remove('active'));sw.classList.add('active');activeTheme=sw.dataset.t;drawCard();}));
+    [inpTo,inpFrom,inpTitle,inpWish,inpDate,inpFormat,inpFont,inpFrame,chkFlowers,chkSparkles,chkDate,chkBrand].forEach((el)=>{el.addEventListener('input',drawCard);el.addEventListener('change',drawCard);});
 
-    document.querySelectorAll('#occ-grid .gc-occ-btn').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('#occ-grid .gc-occ-btn').forEach((b) => b.classList.remove('active'));
-        btn.classList.add('active'); activeOcc = btn.dataset.occ;
-        const occ = OCCASIONS[activeOcc];
-        inpTitle.value = occ.title; inpWish.value = occ.wishes[0].text; inpDate.value = occ.date;
-        activeTheme = occ.theme;
-        document.querySelectorAll('#swatch-grid .swatch-card').forEach((s) => s.classList.toggle('active', s.dataset.t === activeTheme));
-        renderWishChips(); drawCard();
-      });
-    });
+    inpCam.addEventListener('change',()=>{if(inpCam.files&&inpCam.files[0])handlePhoto(inpCam.files[0]);inpCam.value='';});
+    inpPhoto.addEventListener('change',()=>{if(inpPhoto.files&&inpPhoto.files[0])handlePhoto(inpPhoto.files[0]);inpPhoto.value='';});
+    removePhoto.addEventListener('click',()=>{userImg=null;if(userImgUrl){URL.revokeObjectURL(userImgUrl);userImgUrl=null;}removePhoto.style.display='none';drawCard();});
 
-    document.querySelectorAll('#swatch-grid .swatch-card').forEach((sw) => {
-      sw.addEventListener('click', () => {
-        document.querySelectorAll('#swatch-grid .swatch-card').forEach((s) => s.classList.remove('active'));
-        sw.classList.add('active'); activeTheme = sw.dataset.t; drawCard();
-      });
-    });
+    dlBtn.addEventListener('click',()=>{drawCard();const a=document.createElement('a');a.download=`ajm-${activeOcc}-luxury-card.png`;a.href=canvas.toDataURL('image/png');a.click();});
+    shareBtn.addEventListener('click',async()=>{drawCard();const textMsg=`${inpTitle.value.trim()} — Make your own free Magic Gift Card at https://ajmapps.github.io/greeting-card-maker.html`;if(navigator.share&&canvas.toBlob){canvas.toBlob(async(blob)=>{try{const file=new File([blob],`ajm-${activeOcc}-card.png`,{type:'image/png'});if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({title:inpTitle.value,text:textMsg,files:[file]});return;}}catch(_){}window.open(`https://wa.me/?text=${encodeURIComponent(textMsg)}`,'_blank','noopener');},'image/png');}else{window.open(`https://wa.me/?text=${encodeURIComponent(textMsg)}`,'_blank','noopener');}});
 
-    [inpTo, inpFrom, inpTitle, inpWish, inpDate, inpFormat, inpFont, inpFrame, chkFlowers, chkSparkles, chkDate, chkBrand].forEach((el) => {
-      el.addEventListener('input', drawCard); el.addEventListener('change', drawCard);
-    });
+    const qp=new URLSearchParams(window.location.search),gCode=qp.get('g');let autoOpenGift=false;
+    if(gCode&&/^[0-4][0-5][0-2][0-9x]$/.test(gCode)){autoOpenGift=true;activeOcc=OCC_KEYS[Number(gCode[0])]||'newyear';activeTheme=THM_KEYS[Number(gCode[1])]||OCCASIONS[activeOcc].theme;inpFont.value=FNT_KEYS[Number(gCode[2])]||'modern';const occ=OCCASIONS[activeOcc];inpTitle.value=occ.title;inpDate.value=occ.date;const wIdx=gCode[3];if(wIdx!=='x'&&occ.wishes[Number(wIdx)])inpWish.value=occ.wishes[Number(wIdx)].text;else if(qp.get('wi')){try{inpWish.value=b64uDec(qp.get('wi')).slice(0,190);}catch(_){}}if(qp.get('to'))inpTo.value=qp.get('to').slice(0,36);if(qp.get('fr'))inpFrom.value=qp.get('fr').slice(0,38);if(qp.get('ti'))inpTitle.value=qp.get('ti').slice(0,46);if(qp.get('dt')==='-')chkDate.checked=false;else if(qp.get('dt'))inpDate.value=qp.get('dt').slice(0,24);document.querySelectorAll('#occ-grid .gc-occ-btn').forEach((b)=>b.classList.toggle('active',b.dataset.occ===activeOcc));document.querySelectorAll('#swatch-grid .swatch-card').forEach((s)=>s.classList.toggle('active',s.dataset.t===activeTheme));}
+    else if(qp.get('gift')==='1'){autoOpenGift=true;const occQ=qp.get('occ');if(occQ&&OCCASIONS[occQ]){activeOcc=occQ;document.querySelectorAll('#occ-grid .gc-occ-btn').forEach((b)=>b.classList.toggle('active',b.dataset.occ===activeOcc));}const tQ=qp.get('t');if(tQ&&THEMES[tQ]){activeTheme=tQ;document.querySelectorAll('#swatch-grid .swatch-card').forEach((s)=>s.classList.toggle('active',s.dataset.t===activeTheme));}const fnQ=qp.get('fn');if(fnQ==='modern'||fnQ==='serif'||fnQ==='clean')inpFont.value=fnQ;if(qp.get('to'))inpTo.value=qp.get('to').slice(0,36);if(qp.get('from'))inpFrom.value=qp.get('from').slice(0,38);if(qp.get('title'))inpTitle.value=qp.get('title').slice(0,46);if(qp.get('wish'))inpWish.value=qp.get('wish').slice(0,190);if(qp.get('date'))inpDate.value=qp.get('date').slice(0,24);}
 
-    pickCam.addEventListener('click', () => inpCam.click());
-    pickPhoto.addEventListener('click', () => inpPhoto.click());
-    inpCam.addEventListener('change', () => { if (inpCam.files && inpCam.files[0]) handlePhoto(inpCam.files[0]); inpCam.value = ''; });
-    inpPhoto.addEventListener('change', () => { if (inpPhoto.files && inpPhoto.files[0]) handlePhoto(inpPhoto.files[0]); inpPhoto.value = ''; });
-    removePhoto.addEventListener('click', () => {
-      userImg = null; if (userImgUrl) { URL.revokeObjectURL(userImgUrl); userImgUrl = null; }
-      removePhoto.style.display = 'none'; drawCard();
-    });
-
-    dlBtn.addEventListener('click', () => {
-      drawCard();
-      const a = document.createElement('a');
-      a.download = `ajm-${activeOcc}-luxury-card.png`; a.href = canvas.toDataURL('image/png'); a.click();
-    });
-
-    shareBtn.addEventListener('click', async () => {
-      drawCard();
-      const textMsg = `${inpTitle.value.trim()} — Make your own free Magic Gift Card at https://ajmapps.github.io/greeting-card-maker.html`;
-      if (navigator.share && canvas.toBlob) {
-        canvas.toBlob(async (blob) => {
-          try {
-            const file = new File([blob], `ajm-${activeOcc}-card.png`, { type: 'image/png' });
-            if (navigator.canShare && navigator.canShare({ files: [file] })) {
-              await navigator.share({ title: inpTitle.value, text: textMsg, files: [file] });
-              return;
-            }
-          } catch (_) {}
-          window.open(`https://wa.me/?text=${encodeURIComponent(textMsg)}`, '_blank', 'noopener');
-        }, 'image/png');
-      } else {
-        window.open(`https://wa.me/?text=${encodeURIComponent(textMsg)}`, '_blank', 'noopener');
-      }
-    });
-
-    // Check URL Params for Receiver Magic Gift Mode!
-    // Supports BOTH new ultra-short ?g=... links AND old ?gift=1 links!
-    const qp = new URLSearchParams(window.location.search);
-    const gCode = qp.get('g');
-    let autoOpenGift = false;
-
-    if (gCode && /^[0-4][0-5][0-2][0-9x]$/.test(gCode)) {
-      autoOpenGift = true;
-      activeOcc = OCC_KEYS[Number(gCode[0])] || 'newyear';
-      activeTheme = THM_KEYS[Number(gCode[1])] || OCCASIONS[activeOcc].theme;
-      inpFont.value = FNT_KEYS[Number(gCode[2])] || 'modern';
-
-      const occ = OCCASIONS[activeOcc];
-      inpTitle.value = occ.title;
-      inpDate.value = occ.date;
-      const wIdx = gCode[3];
-      if (wIdx !== 'x' && occ.wishes[Number(wIdx)]) {
-        inpWish.value = occ.wishes[Number(wIdx)].text;
-      } else if (qp.get('wi')) {
-        try { inpWish.value = b64uDec(qp.get('wi')).slice(0, 190); } catch (_) {}
-      }
-
-      if (qp.get('to')) inpTo.value = qp.get('to').slice(0, 36);
-      if (qp.get('fr')) inpFrom.value = qp.get('fr').slice(0, 38);
-      if (qp.get('ti')) inpTitle.value = qp.get('ti').slice(0, 46);
-      if (qp.get('dt') === '-') chkDate.checked = false;
-      else if (qp.get('dt')) inpDate.value = qp.get('dt').slice(0, 24);
-
-      document.querySelectorAll('#occ-grid .gc-occ-btn').forEach((b) => b.classList.toggle('active', b.dataset.occ === activeOcc));
-      document.querySelectorAll('#swatch-grid .swatch-card').forEach((s) => s.classList.toggle('active', s.dataset.t === activeTheme));
-    } else if (qp.get('gift') === '1') {
-      autoOpenGift = true;
-      const occQ = qp.get('occ');
-      if (occQ && OCCASIONS[occQ]) {
-        activeOcc = occQ;
-        document.querySelectorAll('#occ-grid .gc-occ-btn').forEach((b) => b.classList.toggle('active', b.dataset.occ === activeOcc));
-      }
-      const tQ = qp.get('t');
-      if (tQ && THEMES[tQ]) {
-        activeTheme = tQ;
-        document.querySelectorAll('#swatch-grid .swatch-card').forEach((s) => s.classList.toggle('active', s.dataset.t === activeTheme));
-      }
-      const fnQ = qp.get('fn');
-      if (fnQ === 'modern' || fnQ === 'serif' || fnQ === 'clean') inpFont.value = fnQ;
-      if (qp.get('to')) inpTo.value = qp.get('to').slice(0, 36);
-      if (qp.get('from')) inpFrom.value = qp.get('from').slice(0, 38);
-      if (qp.get('title')) inpTitle.value = qp.get('title').slice(0, 46);
-      if (qp.get('wish')) inpWish.value = qp.get('wish').slice(0, 190);
-      if (qp.get('date')) inpDate.value = qp.get('date').slice(0, 24);
-    }
-
-    renderWishChips();
-    drawCard();
-
-    if (autoOpenGift) {
-      openGiftStage();
-    }
+    renderWishChips(); drawCard();
+    if(autoOpenGift) openGiftStage();
   </script>
-
   <script src="lang.js"></script>
 </body>
 </html>
