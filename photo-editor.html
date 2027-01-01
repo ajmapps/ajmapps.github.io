@@ -1526,20 +1526,86 @@
       if (activeTab === 'export') updateExportEstimate();
     }
 
+    function makeDefaultThumb() {
+      const tc = document.createElement('canvas');
+      tc.width = 140;
+      tc.height = 140;
+      const d = tc.getContext('2d');
+
+      // Colorful sunset sky so all 12 CSS filters look visibly different
+      const sky = d.createLinearGradient(0, 0, 0, 96);
+      sky.addColorStop(0, '#0f172a');
+      sky.addColorStop(0.45, '#db2777');
+      sky.addColorStop(0.82, '#fb923c');
+      sky.addColorStop(1, '#fef08a');
+      d.fillStyle = sky;
+      d.fillRect(0, 0, 140, 140);
+
+      // Sun glow
+      const sun = d.createRadialGradient(70, 74, 4, 70, 74, 38);
+      sun.addColorStop(0, '#ffffff');
+      sun.addColorStop(0.45, '#fde047');
+      sun.addColorStop(1, 'rgba(251,146,60,0)');
+      d.fillStyle = sun;
+      d.fillRect(0, 0, 140, 140);
+
+      // Mountains
+      d.fillStyle = '#1e1b4b';
+      d.beginPath();
+      d.moveTo(0, 96);
+      d.lineTo(34, 68);
+      d.lineTo(68, 86);
+      d.lineTo(104, 60);
+      d.lineTo(140, 90);
+      d.lineTo(140, 140);
+      d.lineTo(0, 140);
+      d.closePath();
+      d.fill();
+
+      // Sea + reflection
+      const sea = d.createLinearGradient(0, 92, 0, 140);
+      sea.addColorStop(0, '#0ea5e9');
+      sea.addColorStop(1, '#0b1120');
+      d.fillStyle = sea;
+      d.fillRect(0, 92, 140, 48);
+
+      d.fillStyle = 'rgba(253, 224, 71, 0.55)';
+      d.fillRect(54, 98, 32, 4);
+      d.fillRect(59, 106, 22, 3);
+      d.fillRect(63, 113, 14, 3);
+
+      // Lush foreground hill (makes Emerald / Vivid / Warm pop!)
+      d.fillStyle = '#16a34a';
+      d.beginPath();
+      d.moveTo(0, 118);
+      d.quadraticCurveTo(42, 102, 86, 126);
+      d.lineTo(86, 140);
+      d.lineTo(0, 140);
+      d.closePath();
+      d.fill();
+
+      return tc.toDataURL('image/jpeg', 0.82);
+    }
+
     function buildFilterThumbnails() {
       const grid = document.getElementById('filter-grid');
       grid.innerHTML = '';
+      const previewSrc = thumbDataUrl || makeDefaultThumb();
+
       FILTER_PRESETS.forEach((p) => {
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.className = 'flt-card' + (state.filterId === p.id ? ' active' : '');
+
         const img = document.createElement('img');
         img.className = 'flt-thumb';
         img.alt = p.name;
         img.style.filter = p.css;
-        if (thumbDataUrl) img.src = thumbDataUrl;
+        img.src = previewSrc;
+
         const lbl = document.createElement('span');
         lbl.textContent = p.name;
+
         btn.appendChild(img);
         btn.appendChild(lbl);
         btn.onclick = () => {
