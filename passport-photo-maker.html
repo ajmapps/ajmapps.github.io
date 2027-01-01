@@ -7,378 +7,535 @@
   <meta name="description" content="Take a selfie with your phone camera or upload from gallery to make 300 DPI print-ready passport photos free online. 6 or 8 photos on 4×6, 20/25/30 on A4, with studio filters, mirror flip, rotate, cut lines &amp; 8 live languages incl. Roman Urdu." />
   <meta name="keywords" content="passport size photo maker with camera, 8 passport photos on 4x6 sheet, 6 passport photos 4x6 print, pakistan passport photo 35x45mm online free, a4 passport photo sheet 30 photos, nadra visa photo maker mobile, ajm apps" />
   <meta name="author" content="Ajm Apps &amp; Tech With Waqar" />
+  <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://ajmapps.github.io/passport-photo-maker.html" />
 
   <link rel="icon" type="image/png" href="icons/logo.png" />
   <link rel="apple-touch-icon" href="icons/logo.png" />
 
+  <!-- Open Graph / Twitter Share Preview -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Passport Photo Print Sheet Studio — Camera + 300 DPI" />
+  <meta property="og:title" content="Passport Photo Print Sheet Studio — Camera + 300 DPI | Ajm Apps" />
   <meta property="og:description" content="Direct camera capture, mirror flip, studio filters, 4×6 &amp; A4 300 DPI print sheets &amp; 8 live languages — 100% private &amp; free!" />
   <meta property="og:url" content="https://ajmapps.github.io/passport-photo-maker.html" />
   <meta property="og:image" content="https://ajmapps.github.io/icons/logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Passport Photo Print Sheet Studio — 300 DPI Free Online" />
+  <meta name="twitter:description" content="Make 6/8 photos on 4×6 or 20/25/30 on A4 with phone camera. 100% local &amp; free." />
 
   <!-- Instant Theme Follow Script -->
   <script>
     const initTheme = localStorage.getItem('ajm_theme');
-    if (initTheme === 'light') {
-      document.documentElement.setAttribute('data-theme', 'light');
-    } else if (initTheme === 'dark') {
-      document.documentElement.setAttribute('data-theme', 'dark');
-    }
+    if (initTheme === 'light') document.documentElement.setAttribute('data-theme', 'light');
+    else if (initTheme === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
   </script>
 
   <link rel="stylesheet" href="style.css" />
 
-  <!-- Self-Contained High-Contrast Dark & Light Tokens + Animations -->
   <style>
     :root {
-      --pm-card: #0c1d15;
-      --pm-soft: #132a20;
-      --pm-border: rgba(255, 255, 255, 0.14);
+      --pm-bg: #040b0a;
+      --pm-card: rgba(11, 27, 22, 0.84);
+      --pm-soft: rgba(18, 42, 34, 0.84);
+      --pm-border: rgba(125, 211, 252, 0.14);
+      --pm-border-strong: rgba(34, 197, 94, 0.36);
       --pm-heading: #f8fafc;
-      --pm-text: #dce8e2;
-      --pm-muted: #a6bfb3;
-      --pm-input-bg: #08130e;
+      --pm-text: #dcebe5;
+      --pm-muted: #9eb9b0;
+      --pm-input-bg: #06120f;
       --pm-input-text: #f8fafc;
-      --pm-chip-bg: #162e23;
-      --pm-chip-text: #e2f1ea;
-      --pm-accent: #2ecc71;
-      --pm-accent-text: #04140b;
-      --pm-badge-bg: rgba(46, 204, 113, 0.18);
+      --pm-chip-bg: rgba(20, 46, 38, 0.92);
+      --pm-chip-text: #e2f5ee;
+      --pm-accent: #22c55e;
+      --pm-accent-2: #0ea5e9;
+      --pm-accent-text: #03150b;
+      --pm-badge-bg: rgba(34, 197, 94, 0.14);
       --pm-badge-text: #86efac;
-      --pm-drop-bg: rgba(14, 165, 233, 0.08);
-      --pm-drop-border: rgba(56, 189, 248, 0.45);
-      --pm-orb: rgba(14, 165, 233, 0.16);
-      --pm-shadow: 0 18px 44px rgba(0, 0, 0, 0.34);
+      --pm-drop-bg: linear-gradient(145deg, rgba(14, 165, 233, 0.09), rgba(34, 197, 94, 0.06));
+      --pm-drop-border: rgba(56, 189, 248, 0.46);
+      --pm-orb-1: rgba(14, 165, 233, 0.22);
+      --pm-orb-2: rgba(34, 197, 94, 0.18);
+      --pm-grid: rgba(125, 211, 252, 0.06);
+      --pm-shadow: 0 24px 60px rgba(0, 0, 0, 0.44), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+      --pm-shadow-sm: 0 10px 28px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+      --pm-ring: 0 0 0 3px rgba(34, 197, 94, 0.28);
     }
     @media (prefers-color-scheme: light) {
       :root:not([data-theme="dark"]) {
-        --pm-card: #ffffff;
-        --pm-soft: #f1f5f9;
-        --pm-border: #cbd5e1;
-        --pm-heading: #0f172a;
+        --pm-bg: #f4f9fc;
+        --pm-card: rgba(255, 255, 255, 0.92);
+        --pm-soft: #f0f7fa;
+        --pm-border: rgba(15, 23, 42, 0.10);
+        --pm-border-strong: rgba(21, 128, 61, 0.34);
+        --pm-heading: #0b1720;
         --pm-text: #1e293b;
-        --pm-muted: #475569;
-        --pm-input-bg: #f8fafc;
+        --pm-muted: #4b6172;
+        --pm-input-bg: #f8fbfc;
         --pm-input-text: #0f172a;
-        --pm-chip-bg: #f1f5f9;
+        --pm-chip-bg: #ecf4f7;
         --pm-chip-text: #0f172a;
-        --pm-accent: #15803d;
+        --pm-accent: #16a34a;
+        --pm-accent-2: #0284c7;
         --pm-accent-text: #ffffff;
         --pm-badge-bg: #dcfce7;
         --pm-badge-text: #166534;
-        --pm-drop-bg: #f0f9ff;
+        --pm-drop-bg: linear-gradient(145deg, #f0f9ff, #f0fdf4);
         --pm-drop-border: #38bdf8;
-        --pm-orb: rgba(14, 165, 233, 0.12);
-        --pm-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+        --pm-orb-1: rgba(14, 165, 233, 0.14);
+        --pm-orb-2: rgba(22, 163, 74, 0.12);
+        --pm-grid: rgba(15, 23, 42, 0.045);
+        --pm-shadow: 0 20px 50px rgba(15, 23, 42, 0.09), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+        --pm-shadow-sm: 0 8px 22px rgba(15, 23, 42, 0.06);
+        --pm-ring: 0 0 0 3px rgba(22, 163, 74, 0.22);
       }
     }
     :root[data-theme="light"] {
-      --pm-card: #ffffff;
-      --pm-soft: #f1f5f9;
-      --pm-border: #cbd5e1;
-      --pm-heading: #0f172a;
+      --pm-bg: #f4f9fc;
+      --pm-card: rgba(255, 255, 255, 0.92);
+      --pm-soft: #f0f7fa;
+      --pm-border: rgba(15, 23, 42, 0.10);
+      --pm-border-strong: rgba(21, 128, 61, 0.34);
+      --pm-heading: #0b1720;
       --pm-text: #1e293b;
-      --pm-muted: #475569;
-      --pm-input-bg: #f8fafc;
+      --pm-muted: #4b6172;
+      --pm-input-bg: #f8fbfc;
       --pm-input-text: #0f172a;
-      --pm-chip-bg: #f1f5f9;
+      --pm-chip-bg: #ecf4f7;
       --pm-chip-text: #0f172a;
-      --pm-accent: #15803d;
+      --pm-accent: #16a34a;
+      --pm-accent-2: #0284c7;
       --pm-accent-text: #ffffff;
       --pm-badge-bg: #dcfce7;
       --pm-badge-text: #166534;
-      --pm-drop-bg: #f0f9ff;
+      --pm-drop-bg: linear-gradient(145deg, #f0f9ff, #f0fdf4);
       --pm-drop-border: #38bdf8;
-      --pm-orb: rgba(14, 165, 233, 0.12);
-      --pm-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      --pm-orb-1: rgba(14, 165, 233, 0.14);
+      --pm-orb-2: rgba(22, 163, 74, 0.12);
+      --pm-grid: rgba(15, 23, 42, 0.045);
+      --pm-shadow: 0 20px 50px rgba(15, 23, 42, 0.09), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+      --pm-shadow-sm: 0 8px 22px rgba(15, 23, 42, 0.06);
+      --pm-ring: 0 0 0 3px rgba(22, 163, 74, 0.22);
     }
 
-    .brand-mark { overflow: hidden; padding: 0; }
+    /* Native accessible offscreen file input (100% Android Chrome reliable) */
+    .sr-file {
+      position: fixed; left: -9999px; top: -9999px;
+      width: 1px; height: 1px; opacity: 0; pointer-events: none;
+    }
+
+    .brand-mark { overflow: hidden; padding: 0; border-radius: 12px; }
     .brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
 
-    /* Sliding neon laser line under sticky header */
-    header { position: sticky; top: 0; z-index: 100; }
+    header { position: sticky; top: 0; z-index: 100; backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
     header::after {
-      content: ""; display: block; height: 2.5px; width: 100%;
-      background: linear-gradient(90deg, transparent, #0ea5e9, #2ecc71, #facc15, #0ea5e9, transparent);
-      background-size: 220% 100%;
-      animation: laserSlide 3.8s linear infinite;
+      content: ""; display: block; height: 2px; width: 100%;
+      background: linear-gradient(90deg, transparent, #0ea5e9, #22c55e, #facc15, #0ea5e9, transparent);
+      background-size: 240% 100%; animation: laserSlide 4.5s linear infinite;
     }
-    @keyframes laserSlide {
-      0% { background-position: -120% 0; }
-      100% { background-position: 120% 0; }
-    }
+    @keyframes laserSlide { 0% { background-position: -120% 0; } 100% { background-position: 120% 0; } }
 
-    .pm-hero {
-      position: relative; overflow: hidden;
-      padding: 34px 0 24px; text-align: center;
+    .nav-back {
+      padding: 7px 15px !important; font-size: 0.82rem !important; font-weight: 700 !important;
+      background: var(--pm-soft) !important; border: 1px solid var(--pm-border) !important;
+      color: var(--pm-heading) !important; border-radius: 999px !important;
+      transition: transform 0.2s ease, border-color 0.2s ease;
     }
+    .nav-back:hover { transform: translateY(-1px); border-color: var(--pm-border-strong) !important; }
+
+    /* Hero 2027 Aurora + Grid */
+    .pm-hero { position: relative; overflow: hidden; padding: 40px 0 28px; text-align: center; }
     .pm-hero::before {
-      content: ""; position: absolute; top: -80px; left: 50%; transform: translateX(-50%);
-      width: 480px; height: 260px;
-      background: radial-gradient(circle, var(--pm-orb), transparent 70%);
-      pointer-events: none; z-index: 0;
+      content: ""; position: absolute; inset: -40px -20px auto; height: 420px; pointer-events: none; z-index: 0;
+      background:
+        radial-gradient(ellipse 360px 210px at 30% 15%, var(--pm-orb-1), transparent 72%),
+        radial-gradient(ellipse 340px 200px at 70% 12%, var(--pm-orb-2), transparent 72%);
+      animation: orbFloat 10s ease-in-out infinite alternate;
     }
+    .pm-hero::after {
+      content: ""; position: absolute; inset: 0; height: 340px; pointer-events: none; z-index: 0;
+      background-image:
+        linear-gradient(to right, var(--pm-grid) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--pm-grid) 1px, transparent 1px);
+      background-size: 36px 36px;
+      -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 0%, #000 35%, transparent 100%);
+      mask-image: radial-gradient(ellipse 80% 70% at 50% 0%, #000 35%, transparent 100%);
+    }
+    @keyframes orbFloat { 0% { transform: translateY(0) scale(1); } 100% { transform: translateY(10px) scale(1.04); } }
     .pm-hero > * { position: relative; z-index: 1; }
 
-    .grad-text {
-      background-size: 240% auto !important;
-      animation: shimmerTxt 4.2s ease-in-out infinite;
-    }
-    @keyframes shimmerTxt {
-      0%, 100% { background-position: 0% center; }
-      50% { background-position: 100% center; }
-    }
-
-    .pm-hero h1 { font-size: clamp(1.7rem, 4.2vw, 2.55rem); margin: 10px 0 10px; line-height: 1.2; color: var(--pm-heading); }
-    .pm-hero > p { color: var(--pm-muted); max-width: 680px; margin: 0 auto 22px; font-size: 0.96rem; }
-
     .pm-pill {
-      display: inline-flex; align-items: center; gap: 6px;
-      padding: 6px 14px; border-radius: 999px;
-      background: var(--pm-badge-bg); color: var(--pm-badge-text);
-      border: 1px solid var(--pm-border);
-      font-size: 0.8rem; font-weight: 700;
+      display: inline-flex; align-items: center; gap: 7px; padding: 6px 15px; border-radius: 999px;
+      background: var(--pm-badge-bg); color: var(--pm-badge-text); border: 1px solid var(--pm-border-strong);
+      font-size: 0.78rem; font-weight: 800; backdrop-filter: blur(10px);
+    }
+    .pm-pill::before {
+      content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--pm-accent-2);
+      box-shadow: 0 0 0 4px rgba(14, 165, 233, 0.24); animation: pulseDot 2s ease-in-out infinite;
+    }
+    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+
+    .pm-hero h1 {
+      font-size: clamp(1.85rem, 4.6vw, 2.85rem); margin: 14px 0 12px;
+      line-height: 1.16; letter-spacing: -0.025em; font-weight: 900; color: var(--pm-heading);
+    }
+    .grad-text {
+      background: linear-gradient(120deg, #0ea5e9, #22c55e, #38bdf8, #4ade80);
+      background-size: 240% auto !important;
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      animation: shimmerTxt 4.8s ease-in-out infinite;
+    }
+    @keyframes shimmerTxt { 0%, 100% { background-position: 0% center; } 50% { background-position: 100% center; } }
+
+    .pm-hero > p { color: var(--pm-muted); max-width: 680px; margin: 0 auto 18px; font-size: clamp(0.92rem, 2vw, 1.02rem); line-height: 1.65; }
+
+    /* One-Click Quick Presets */
+    .quick-strip {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 7px;
+      max-width: 820px; margin: 0 auto 24px;
+    }
+    .quick-tag {
+      padding: 6px 13px; border-radius: 999px; background: var(--pm-card);
+      border: 1px solid var(--pm-border); color: var(--pm-text);
+      font-size: 0.76rem; font-weight: 700; cursor: pointer; backdrop-filter: blur(8px);
+      transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease, color 0.18s ease;
+    }
+    .quick-tag:hover { transform: translateY(-2px); border-color: var(--pm-border-strong); color: var(--pm-accent); }
+    .quick-tag.active-preset {
+      background: var(--pm-accent); color: var(--pm-accent-text); border-color: var(--pm-accent);
+      box-shadow: 0 6px 18px rgba(34, 197, 94, 0.28);
     }
 
+    /* Main Split Glass Layout */
     .pm-layout {
-      max-width: 1060px; margin: 0 auto;
+      max-width: 1080px; margin: 0 auto;
       display: grid; grid-template-columns: 1.06fr 0.94fr;
       gap: 20px; align-items: start; text-align: start;
     }
     .pm-box {
-      background: var(--pm-card); border: 1px solid var(--pm-border);
-      border-radius: 24px; padding: 22px 18px; box-shadow: var(--pm-shadow);
+      position: relative; overflow: hidden;
+      background: var(--pm-card); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--pm-border); border-radius: 26px;
+      padding: 24px 20px; box-shadow: var(--pm-shadow);
+    }
+    .pm-box::before {
+      content: ""; position: absolute; top: 0; left: 10%; right: 10%; height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.58), rgba(52, 211, 153, 0.55), transparent);
     }
 
     .step-title {
-      display: flex; align-items: center; gap: 8px;
-      font-size: 0.93rem; font-weight: 800; color: var(--pm-heading);
-      margin: 16px 0 9px;
+      display: flex; align-items: center; gap: 10px;
+      font-size: 0.95rem; font-weight: 800; color: var(--pm-heading);
+      margin: 20px 0 10px; letter-spacing: -0.01em;
     }
     .step-title:first-child { margin-top: 0; }
     .step-num {
-      width: 24px; height: 24px; border-radius: 50%;
-      background: var(--pm-accent); color: var(--pm-accent-text);
-      display: grid; place-items: center; font-size: 0.78rem; font-weight: 900; flex-shrink: 0;
+      width: 27px; height: 27px; border-radius: 9px;
+      background: linear-gradient(135deg, #0ea5e9, #22c55e); color: #03150b;
+      display: grid; place-items: center; font-size: 0.8rem; font-weight: 900; flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(14, 165, 233, 0.28);
     }
 
     .source-box {
-      border: 2px dashed var(--pm-drop-border);
-      background: var(--pm-drop-bg);
-      border-radius: 18px; padding: 16px; text-align: center;
+      border: 2px dashed var(--pm-drop-border); background: var(--pm-drop-bg);
+      border-radius: 20px; padding: 17px; text-align: center;
+      transition: border-color 0.2s ease, transform 0.2s ease;
     }
-    .source-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .source-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 11px; }
     .src-btn {
-      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px;
-      padding: 14px 10px; border-radius: 14px; border: none;
-      font-size: 0.88rem; font-weight: 800; cursor: pointer;
-      transition: transform 0.15s ease;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+      padding: 16px 12px; border-radius: 16px; border: 1px solid rgba(255, 255, 255, 0.14);
+      font-size: 0.9rem; font-weight: 800; cursor: pointer; user-select: none;
+      transition: transform 0.2s ease, filter 0.2s ease;
     }
-    .src-btn:hover { transform: translateY(-2px); }
-    .src-ico { font-size: 1.55rem; line-height: 1; }
-    .src-cam { background: linear-gradient(135deg, #0ea5e9, #2563eb); color: #ffffff; box-shadow: 0 8px 20px rgba(37, 99, 235, 0.28); }
-    .src-gal { background: linear-gradient(135deg, #22c55e, #0d9488); color: #04140b; box-shadow: 0 8px 20px rgba(34, 197, 94, 0.24); }
-    .src-note { font-size: 0.78rem; color: var(--pm-muted); margin-top: 10px; }
+    .src-btn:hover { transform: translateY(-2px); filter: brightness(1.06); }
+    .src-btn:active { transform: scale(0.985); }
+    .src-ico { font-size: 1.65rem; line-height: 1; }
+    .src-cam { background: linear-gradient(135deg, #0ea5e9, #2563eb); color: #ffffff; box-shadow: 0 10px 24px rgba(37, 99, 235, 0.28); }
+    .src-gal { background: linear-gradient(135deg, #22c55e, #0d9488); color: #03150b; box-shadow: 0 10px 24px rgba(34, 197, 94, 0.25); }
+    .src-note { font-size: 0.78rem; color: var(--pm-muted); margin-top: 11px; font-weight: 600; }
 
     .pm-label {
       display: flex; justify-content: space-between; align-items: center;
       font-size: 0.82rem; font-weight: 700; color: var(--pm-heading);
-      margin: 11px 0 4px;
+      margin: 12px 0 5px;
     }
-    .pm-label span { color: var(--pm-muted); font-weight: 600; font-size: 0.77rem; }
+    .pm-label span { color: var(--pm-accent); font-weight: 800; font-size: 0.79rem; }
 
     .pm-select, .pm-input {
       width: 100%; padding: 10px 12px; border-radius: 12px;
-      border: 1px solid var(--pm-border);
-      background: var(--pm-input-bg); color: var(--pm-input-text);
-      font-size: 0.9rem; font-family: inherit; outline: none;
+      border: 1px solid var(--pm-border); background: var(--pm-input-bg);
+      color: var(--pm-input-text); font-size: 0.9rem; font-family: inherit; outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
     }
-    .pm-range { width: 100%; accent-color: var(--pm-accent); cursor: pointer; }
-    .pm-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .pm-select:focus, .pm-input:focus { border-color: var(--pm-accent); box-shadow: var(--pm-ring); }
+    .pm-range { width: 100%; accent-color: var(--pm-accent); cursor: pointer; height: 6px; }
+    .pm-row { display: grid; grid-template-columns: 1fr 1fr; gap: 11px; }
 
-    .transform-bar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; margin-top: 10px; }
+    .transform-bar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 10px; }
     .t-btn {
-      padding: 9px 6px; border-radius: 11px;
-      border: 1px solid var(--pm-border);
-      background: var(--pm-soft); color: var(--pm-heading);
-      font-size: 0.77rem; font-weight: 700; cursor: pointer;
+      padding: 9px 6px; border-radius: 11px; border: 1px solid var(--pm-border);
+      background: var(--pm-soft); color: var(--pm-heading); font-size: 0.78rem; font-weight: 700;
+      cursor: pointer; transition: transform 0.16s ease, border-color 0.16s ease;
     }
+    .t-btn:hover { transform: translateY(-1px); border-color: var(--pm-border-strong); }
     .t-btn.active { background: var(--pm-accent); color: var(--pm-accent-text); border-color: var(--pm-accent); }
 
-    .chip-row { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 4px; }
+    .chip-row { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 5px; }
     .pm-chip {
-      padding: 6px 12px; border-radius: 999px;
-      border: 1px solid var(--pm-border);
-      background: var(--pm-chip-bg); color: var(--pm-chip-text);
-      font-size: 0.79rem; font-weight: 700; cursor: pointer;
+      padding: 7px 13px; border-radius: 999px; border: 1px solid var(--pm-border);
+      background: var(--pm-chip-bg); color: var(--pm-chip-text); font-size: 0.8rem; font-weight: 700;
+      cursor: pointer; transition: all 0.16s ease;
     }
-    .pm-chip.active { background: var(--pm-accent); color: var(--pm-accent-text); border-color: var(--pm-accent); }
+    .pm-chip:hover { border-color: var(--pm-border-strong); transform: translateY(-1px); }
+    .pm-chip.active { background: var(--pm-accent); color: var(--pm-accent-text); border-color: var(--pm-accent); box-shadow: 0 5px 14px rgba(34, 197, 94, 0.25); }
 
     .bg-swatches { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
     .bg-dot {
-      display: inline-flex; align-items: center; gap: 6px;
-      padding: 5px 10px; border-radius: 999px;
-      border: 1.5px solid var(--pm-border);
-      background: var(--pm-soft); color: var(--pm-heading);
-      font-size: 0.76rem; font-weight: 700; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 6px; padding: 6px 11px; border-radius: 999px;
+      border: 1.5px solid var(--pm-border); background: var(--pm-soft); color: var(--pm-heading);
+      font-size: 0.77rem; font-weight: 700; cursor: pointer; transition: border-color 0.16s ease, transform 0.16s ease;
     }
-    .bg-dot.active { border-color: var(--pm-accent); }
-    .bg-dot i { width: 14px; height: 14px; border-radius: 50%; display: inline-block; border: 1px solid rgba(0,0,0,0.2); }
+    .bg-dot:hover { transform: translateY(-1px); }
+    .bg-dot.active { border-color: var(--pm-accent); box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.22); }
+    .bg-dot i { width: 14px; height: 14px; border-radius: 50%; display: inline-block; border: 1px solid rgba(0, 0, 0, 0.22); }
 
     .toggles-box {
       display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
-      margin-top: 12px; padding: 12px; border-radius: 14px;
-      background: var(--pm-soft); border: 1px solid var(--pm-border);
+      margin-top: 13px; padding: 12px; border-radius: 15px;
+      background: var(--pm-input-bg); border: 1px solid var(--pm-border);
     }
     .pm-check {
-      display: flex; align-items: center; gap: 7px;
-      font-size: 0.79rem; font-weight: 600; color: var(--pm-text); cursor: pointer;
+      display: flex; align-items: center; gap: 8px; padding: 7px 9px; border-radius: 10px;
+      background: var(--pm-soft); font-size: 0.79rem; font-weight: 700; color: var(--pm-text); cursor: pointer;
     }
-    .pm-check input { accent-color: #22c55e; width: 15px; height: 15px; }
+    .pm-check input { accent-color: #22c55e; width: 15px; height: 15px; flex-shrink: 0; }
 
     /* Live Preview Column */
     .pm-preview-col { position: sticky; top: 82px; }
-    .pm-preview-title { font-size: 0.85rem; font-weight: 800; color: var(--pm-heading); margin: 0 0 8px; text-align: center; }
+    .pm-preview-title { font-size: 0.85rem; font-weight: 800; color: var(--pm-heading); margin: 0 0 9px; text-align: center; }
     .pm-single-wrap {
-      position: relative; width: 196px; margin: 0 auto 16px;
-      border-radius: 12px; overflow: hidden;
-      border: 2px solid var(--pm-border); background: #ffffff;
-      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
+      position: relative; width: 204px; margin: 0 auto 18px;
+      border-radius: 14px; overflow: hidden; border: 2px solid var(--pm-border-strong);
+      background: #ffffff; box-shadow: 0 14px 30px rgba(0, 0, 0, 0.30);
     }
     #single-canvas { display: block; width: 100%; height: auto; }
     .face-guide { position: absolute; inset: 0; pointer-events: none; display: flex; align-items: center; justify-content: center; }
     .face-guide::before {
       content: ""; width: 58%; height: 60%;
-      border: 2px dashed rgba(22, 163, 74, 0.8);
-      border-radius: 50%; transform: translateY(-7%);
+      border: 2px dashed rgba(22, 163, 74, 0.85); border-radius: 50%; transform: translateY(-7%);
     }
     .face-guide::after {
       content: ""; position: absolute; left: 10%; right: 10%; top: 41%;
-      border-top: 1px dashed rgba(56, 189, 248, 0.8);
+      border-top: 1.5px dashed rgba(14, 165, 233, 0.88);
     }
 
     .pm-sheet-wrap {
-      background: var(--pm-soft); border: 1px solid var(--pm-border);
-      border-radius: 16px; padding: 12px; text-align: center;
+      background: var(--pm-input-bg); border: 1px solid var(--pm-border);
+      border-radius: 18px; padding: 14px; text-align: center;
     }
     #sheet-canvas {
-      display: block; margin: 0 auto;
-      max-width: 100%; max-height: 360px; width: auto; height: auto;
-      border-radius: 6px; background: #ffffff;
-      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.24);
+      display: block; margin: 0 auto; max-width: 100%; max-height: 360px; width: auto; height: auto;
+      border-radius: 7px; background: #ffffff; box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
     }
-    .pm-meta { font-size: 0.78rem; color: var(--pm-muted); margin-top: 8px; font-weight: 600; }
+    .pm-meta { font-size: 0.78rem; color: var(--pm-muted); margin-top: 9px; font-weight: 700; }
 
     .pm-btn-main {
-      position: relative; overflow: hidden;
-      width: 100%; margin-top: 14px; padding: 14px 18px;
-      border-radius: 14px; border: none;
-      background: linear-gradient(135deg, #2ecc71, #16a34a);
-      color: #04140b; font-size: 0.96rem; font-weight: 800; cursor: pointer;
-      box-shadow: 0 8px 22px rgba(46, 204, 113, 0.28);
+      position: relative; overflow: hidden; width: 100%; margin-top: 15px; padding: 15px 18px;
+      border-radius: 15px; border: none;
+      background: linear-gradient(135deg, #22c55e 0%, #10b981 55%, #0ea5e9 100%);
+      background-size: 180% 180%; color: #03150b; font-size: 0.98rem; font-weight: 900;
+      cursor: pointer; box-shadow: 0 12px 26px rgba(34, 197, 94, 0.30);
+      transition: transform 0.2s ease, background-position 0.35s ease;
     }
+    .pm-btn-main:hover:not(:disabled) { transform: translateY(-2px); background-position: 100% 50%; }
     .pm-btn-main::after {
       content: ""; position: absolute; top: 0; left: -80%; width: 46%; height: 100%;
-      background: linear-gradient(120deg, transparent, rgba(255,255,255,0.45), transparent);
-      transform: skewX(-20deg);
-      animation: btnShine 4.2s ease-in-out infinite;
+      background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.42), transparent);
+      transform: skewX(-20deg); animation: btnShine 4.2s ease-in-out infinite;
     }
-    @keyframes btnShine {
-      0% { left: -80%; }
-      35%, 100% { left: 155%; }
-    }
+    @keyframes btnShine { 0% { left: -80%; } 35%, 100% { left: 155%; } }
     .pm-btn-main:disabled { opacity: 0.5; cursor: not-allowed; }
-    .pm-btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+    .pm-btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-top: 9px; }
     .pm-btn-sec {
       width: 100%; padding: 10px 12px; border-radius: 12px;
-      border: 1px solid var(--pm-border);
-      background: var(--pm-soft); color: var(--pm-heading);
-      font-size: 0.82rem; font-weight: 700; cursor: pointer;
-      text-decoration: none; text-align: center;
+      border: 1px solid var(--pm-border); background: var(--pm-soft); color: var(--pm-heading);
+      font-size: 0.82rem; font-weight: 700; cursor: pointer; text-decoration: none; text-align: center;
       display: inline-flex; justify-content: center; align-items: center; gap: 5px;
-    }
-    .pm-btn-sec:hover { border-color: var(--pm-accent); }
-    .pm-btn-sec:disabled { opacity: 0.45; cursor: not-allowed; }
-
-    /* Related Web Tools & Related Apps Showcases */
-    .rel-section { max-width: 1060px; margin: 34px auto 0; text-align: start; }
-    .rel-head { margin-bottom: 14px; }
-    .rel-head h2 { font-size: clamp(1.25rem, 3vw, 1.55rem); color: var(--pm-heading); margin-bottom: 4px; }
-    .rel-head p { font-size: 0.9rem; color: var(--pm-muted); margin: 0; }
-
-    .rel-tools-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
-    .rel-tool-card {
-      background: var(--pm-card); border: 1px solid var(--pm-border);
-      border-radius: 18px; padding: 16px;
-      display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
-      box-shadow: var(--pm-shadow);
       transition: transform 0.18s ease, border-color 0.18s ease;
     }
-    .rel-tool-card:hover { transform: translateY(-2px); border-color: var(--pm-accent); }
-    .rt-top { display: flex; align-items: center; gap: 12px; }
-    .rt-ico {
-      width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0;
-      display: grid; place-items: center; font-size: 1.3rem;
-    }
-    .rt-title { font-size: 0.98rem; font-weight: 800; color: var(--pm-heading); margin: 0 0 2px; }
-    .rt-desc { font-size: 0.82rem; color: var(--pm-muted); margin: 0; line-height: 1.45; }
+    .pm-btn-sec:hover:not(:disabled) { border-color: var(--pm-border-strong); transform: translateY(-1px); }
+    .pm-btn-sec:disabled { opacity: 0.45; cursor: not-allowed; }
 
-    .rel-apps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-    .rel-app-card {
-      background: var(--pm-card); border: 1px solid var(--pm-border);
-      border-radius: 18px; padding: 16px;
-      display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
-      box-shadow: var(--pm-shadow);
+    /* Trust Bento Strip */
+    .trust-grid {
+      max-width: 1080px; margin: 18px auto 0;
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 11px;
     }
-    .ra-top { display: flex; align-items: center; gap: 11px; }
-    .ra-icon {
-      width: 48px; height: 48px; border-radius: 13px; overflow: hidden; flex-shrink: 0;
-      background: var(--pm-soft); display: grid; place-items: center; font-size: 1.4rem;
+    .trust-item {
+      background: var(--pm-card); border: 1px solid var(--pm-border); border-radius: 16px;
+      padding: 13px 12px; text-align: center; box-shadow: var(--pm-shadow-sm);
     }
+    .trust-item strong { display: block; font-size: 0.86rem; color: var(--pm-heading); margin-top: 3px; }
+    .trust-item small { display: block; font-size: 0.74rem; color: var(--pm-muted); margin-top: 2px; }
+
+    /* Related Tools & Apps */
+    .rel-section { max-width: 1080px; margin: 38px auto 0; text-align: start; }
+    .rel-head { margin-bottom: 15px; }
+    .rel-head h2 { font-size: clamp(1.25rem, 3vw, 1.58rem); color: var(--pm-heading); margin: 0 0 4px; letter-spacing: -0.015em; }
+    .rel-head p { font-size: 0.9rem; color: var(--pm-muted); margin: 0; }
+    .rel-tools-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 13px; }
+    .rel-tool-card, .rel-app-card {
+      background: var(--pm-card); border: 1px solid var(--pm-border); border-radius: 20px;
+      padding: 17px; display: flex; flex-direction: column; justify-content: space-between; gap: 13px;
+      box-shadow: var(--pm-shadow-sm); transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .rel-tool-card:hover, .rel-app-card:hover { transform: translateY(-3px); border-color: var(--pm-border-strong); }
+    .rt-top, .ra-top { display: flex; align-items: center; gap: 12px; }
+    .rt-ico { width: 46px; height: 46px; border-radius: 13px; flex-shrink: 0; display: grid; place-items: center; font-size: 1.35rem; color: #fff; }
+    .rt-title { font-size: 0.98rem; font-weight: 800; color: var(--pm-heading); margin: 0 0 3px; }
+    .rt-desc { font-size: 0.82rem; color: var(--pm-muted); margin: 0; line-height: 1.48; }
+
+    .rel-apps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; }
+    .ra-icon { width: 50px; height: 50px; border-radius: 14px; overflow: hidden; flex-shrink: 0; background: var(--pm-soft); display: grid; place-items: center; font-size: 1.4rem; border: 1px solid var(--pm-border); }
     .ra-icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .ra-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
-    .ra-play {
-      padding: 8px 10px; border-radius: 10px;
-      background: var(--pm-accent); color: var(--pm-accent-text);
-      font-size: 0.78rem; font-weight: 800; text-decoration: none; text-align: center;
-    }
-    .ra-det {
-      padding: 8px 10px; border-radius: 10px;
-      border: 1px solid var(--pm-border); background: var(--pm-soft);
-      color: var(--pm-heading); font-size: 0.78rem; font-weight: 700; text-decoration: none; text-align: center;
-    }
+    .ra-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .ra-play { padding: 9px 10px; border-radius: 11px; background: var(--pm-accent); color: var(--pm-accent-text); font-size: 0.79rem; font-weight: 800; text-decoration: none; text-align: center; }
+    .ra-det { padding: 9px 10px; border-radius: 11px; border: 1px solid var(--pm-border); background: var(--pm-soft); color: var(--pm-heading); font-size: 0.79rem; font-weight: 700; text-decoration: none; text-align: center; }
 
-    .pm-faq { max-width: 1060px; margin: 0 auto; }
-    .pm-faq h2 { color: var(--pm-heading); }
-    .pm-faq p { color: var(--pm-muted); }
+    /* SEO & AdSense User Guide */
+    .pm-guide-wrap {
+      max-width: 1080px; margin: 40px auto 0; text-align: start;
+      background: var(--pm-card); border: 1px solid var(--pm-border);
+      border-radius: 24px; padding: 28px 24px; box-shadow: var(--pm-shadow-sm);
+    }
+    .pm-guide-wrap h2 { font-size: clamp(1.25rem, 3vw, 1.6rem); color: var(--pm-heading); margin: 0 0 10px; letter-spacing: -0.015em; }
+    .pm-guide-wrap h3 { font-size: 1.06rem; color: var(--pm-accent); margin: 24px 0 10px; font-weight: 800; }
+    .pm-guide-wrap p { font-size: 0.94rem; color: var(--pm-text); line-height: 1.72; margin: 0 0 10px; }
+    .guide-steps {
+      list-style: none; padding: 0; margin: 12px 0 0; counter-reset: gs;
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 11px;
+    }
+    .guide-steps li {
+      counter-increment: gs; background: var(--pm-soft); border: 1px solid var(--pm-border);
+      border-radius: 15px; padding: 14px 15px; font-size: 0.87rem; line-height: 1.55; color: var(--pm-text);
+    }
+    .guide-steps li::before {
+      content: "Step " counter(gs); display: inline-block; font-size: 0.72rem; font-weight: 900;
+      text-transform: uppercase; letter-spacing: 0.04em; color: var(--pm-accent-text);
+      background: var(--pm-accent); padding: 2px 9px; border-radius: 999px; margin-bottom: 6px;
+    }
+    .guide-steps li strong { display: block; color: var(--pm-heading); margin-bottom: 3px; font-size: 0.91rem; }
+
+    .guide-table-wrap { overflow-x: auto; margin-top: 10px; border-radius: 14px; border: 1px solid var(--pm-border); }
+    .guide-table { width: 100%; border-collapse: collapse; font-size: 0.87rem; }
+    .guide-table th, .guide-table td { padding: 11px 13px; text-align: start; border-bottom: 1px solid var(--pm-border); }
+    .guide-table tr:last-child td { border-bottom: none; }
+    .guide-table th { background: var(--pm-soft); color: var(--pm-heading); font-weight: 800; }
+    .guide-table td { color: var(--pm-text); }
+    .dpi-badge { display: inline-block; padding: 2px 9px; border-radius: 999px; background: var(--pm-badge-bg); color: var(--pm-badge-text); font-weight: 800; font-size: 0.78rem; }
+
+    .tips-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 11px; margin-top: 10px; }
+    .tip-card { background: var(--pm-soft); border: 1px solid var(--pm-border); border-radius: 15px; padding: 14px; }
+    .tip-card strong { display: block; color: var(--pm-heading); font-size: 0.9rem; margin-bottom: 4px; }
+    .tip-card p { font-size: 0.82rem; color: var(--pm-muted); margin: 0; line-height: 1.55; }
+
+    /* Styled FAQs */
+    .pm-faq { max-width: 1080px; margin: 0 auto; padding: 38px 0 64px; }
+    .pm-faq .section-head { text-align: center; margin-bottom: 22px; }
+    .pm-faq h2 { color: var(--pm-heading); font-size: clamp(1.25rem, 3vw, 1.65rem); margin-bottom: 6px; }
+    .pm-faq .section-head p { color: var(--pm-muted); margin: 0; font-size: 0.92rem; }
+    .pm-faq .faq-list { display: grid; gap: 10px; max-width: 1080px; margin: 0 auto; }
+    .pm-faq details.faq {
+      background: var(--pm-card); border: 1px solid var(--pm-border); border-radius: 16px;
+      padding: 15px 18px; box-shadow: var(--pm-shadow-sm); transition: border-color 0.2s ease;
+    }
+    .pm-faq details.faq[open] { border-color: var(--pm-border-strong); }
+    .pm-faq details.faq summary {
+      list-style: none; cursor: pointer; font-weight: 800; color: var(--pm-heading);
+      font-size: 0.94rem; display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    }
+    .pm-faq details.faq summary::-webkit-details-marker { display: none; }
+    .pm-faq details.faq summary::after {
+      content: "+"; width: 26px; height: 26px; border-radius: 8px; flex-shrink: 0;
+      display: grid; place-items: center; background: var(--pm-soft); color: var(--pm-accent);
+      font-size: 1.1rem; font-weight: 800;
+    }
+    .pm-faq details.faq[open] summary::after { content: "−"; background: var(--pm-badge-bg); }
+    .pm-faq details.faq p { color: var(--pm-muted); margin: 10px 0 0; font-size: 0.89rem; line-height: 1.65; }
 
     @media (max-width: 860px) {
       .pm-layout { grid-template-columns: 1fr; }
       .pm-preview-col { position: static; }
-      .rel-apps-grid { grid-template-columns: 1fr; }
+      .rel-apps-grid, .tips-grid { grid-template-columns: 1fr; }
+      .trust-grid { grid-template-columns: repeat(2, 1fr); }
     }
     @media (max-width: 600px) {
-      .pm-row, .source-btns, .toggles-box, .pm-btn-row, .rel-tools-grid { grid-template-columns: 1fr; }
+      .pm-box, .pm-guide-wrap { padding: 18px 15px; border-radius: 20px; }
+      .pm-row, .source-btns, .toggles-box, .pm-btn-row, .rel-tools-grid, .guide-steps { grid-template-columns: 1fr; }
       .transform-bar { grid-template-columns: repeat(2, 1fr); }
     }
     @media (prefers-reduced-motion: reduce) {
-      header::after, .grad-text, .pm-btn-main::after { animation: none !important; }
+      header::after, .grad-text, .pm-btn-main::after, .pm-hero::before { animation: none !important; }
     }
   </style>
 
+  <!-- Structured Data: WebApplication + Breadcrumb + FAQPage -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "Passport Photo Print Sheet Studio (Camera + 300 DPI 4x6 & A4)",
-    "url": "https://ajmapps.github.io/passport-photo-maker.html",
-    "applicationCategory": "PhotographyApplication",
-    "operatingSystem": "All",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-    "publisher": { "@type": "Organization", "name": "Ajm Apps", "url": "https://ajmapps.github.io/" }
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Passport Photo Print Sheet Studio (Camera + 300 DPI 4x6 & A4)",
+        "url": "https://ajmapps.github.io/passport-photo-maker.html",
+        "applicationCategory": "PhotographyApplication",
+        "operatingSystem": "All",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "publisher": { "@type": "Organization", "name": "Ajm Apps", "url": "https://ajmapps.github.io/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ajmapps.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "Passport Photo Print Sheet Studio", "item": "https://ajmapps.github.io/passport-photo-maker.html" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I capture a photo directly with my phone camera?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes! Tap Open Camera to launch your phone camera immediately. Use Flip Mirror if your selfie looks mirrored." }
+          },
+          {
+            "@type": "Question",
+            "name": "Are my camera photos or selfies uploaded anywhere?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No! Never. Every crop, filter, and 300 DPI sheet is built 100% locally inside your browser — your photos never leave your device." }
+          },
+          {
+            "@type": "Question",
+            "name": "What should I tell the photo/print shop?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Send the downloaded JPG on WhatsApp and ask them to print on 4×6 inch glossy photo paper at 100% (no cropping) — or A4 photo paper at Actual Size for 20/25/30-photo sheets." }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the standard passport photo size in Pakistan?",
+            "acceptedAnswer": { "@type": "Answer", "text": "The standard size for Pakistan passports, NADRA, CNIC, and most visa applications is 35 × 45 mm (413 × 531 px at 300 DPI)." }
+          },
+          {
+            "@type": "Question",
+            "name": "Will the green oval and blue eye-line appear on my downloaded sheet?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No! The alignment oval and eye-line appear only in your live preview to help center your face properly and are never printed on downloaded JPGs." }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I make my downloaded passport photo under 20KB for online portals?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Download the Single Photo JPG here, then open our free 20KB / 50KB Image Compressor Studio to shrink it to exact portal KB limits." }
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -390,7 +547,7 @@
         <span class="brand-mark"><img src="icons/logo.png" alt="Ajm Apps Logo" onerror="this.parentNode.innerHTML='A'" /></span>
         <div>Ajm <span>Apps</span></div>
       </a>
-      <a class="btn" href="https://ajmapps.github.io/" data-i18n="back_home" style="padding: 6px 14px; font-size: 0.82rem; background: var(--pm-soft); border: 1px solid var(--pm-border); color: var(--pm-heading);">
+      <a class="btn nav-back" href="https://ajmapps.github.io/" data-i18n="back_home">
         ← Back to Home
       </a>
     </div>
@@ -405,23 +562,34 @@
       </h1>
       <p data-pi18n="subtitle">Capture directly with your phone camera or pick from gallery — create print-ready 4×6 (6 or 8 photos) &amp; A4 (20 / 25 / 30 photos) sheets in seconds!</p>
 
+      <!-- One-Click Interactive Country & Sheet Presets -->
+      <div class="quick-strip" aria-label="Quick Passport Presets">
+        <button type="button" class="quick-tag active-preset" data-qp="pk8">&#x26A1; PK / NADRA • 4×6 (8)</button>
+        <button type="button" class="quick-tag" data-qp="pk6">Visa White • 4×6 (6)</button>
+        <button type="button" class="quick-tag" data-qp="us6">US 2×2 Square • 4×6</button>
+        <button type="button" class="quick-tag" data-qp="a430">School / Bulk • A4 (30)</button>
+        <button type="button" class="quick-tag" data-qp="cn8">Official 33×48mm</button>
+      </div>
+
       <div class="pm-layout">
         <!-- Left Controls -->
         <div class="pm-box">
           <div class="step-title"><span class="step-num">1</span> <span data-pi18n="step1">Capture or Choose Photo</span></div>
-          <input type="file" id="inp-camera" accept="image/*" capture="user" style="display: none;" />
-          <input type="file" id="inp-gallery" accept="image/*" style="display: none;" />
+
+          <!-- Offscreen inputs paired with native <label for="..."> for 100% Android Chrome compatibility -->
+          <input type="file" id="inp-camera" class="sr-file" accept="image/*" capture="user" />
+          <input type="file" id="inp-gallery" class="sr-file" accept="image/*" />
 
           <div class="source-box">
             <div class="source-btns">
-              <button type="button" id="btn-camera" class="src-btn src-cam">
+              <label for="inp-camera" id="btn-camera" class="src-btn src-cam">
                 <span class="src-ico">&#x1F4F8;</span>
                 <span data-pi18n="btn_cam">Open Camera</span>
-              </button>
-              <button type="button" id="btn-gallery" class="src-btn src-gal">
+              </label>
+              <label for="inp-gallery" id="btn-gallery" class="src-btn src-gal">
                 <span class="src-ico">&#x1F5BC;&#xFE0F;</span>
                 <span data-pi18n="btn_gal">Choose Gallery</span>
-              </button>
+              </label>
             </div>
             <div class="src-note" id="src-note" data-pi18n="src_note">Tip: Stand facing good light in front of a plain white or light-blue wall. Photo NEVER leaves your phone!</div>
           </div>
@@ -512,7 +680,7 @@
             </div>
             <div>
               <label class="pm-label" for="pm-stamp" data-pi18n="lbl_stamp">Name / Date Strip (Optional):</label>
-              <input type="text" id="pm-stamp" class="pm-input" maxlength="22" placeholder="e.g. 27 Dec 2026" />
+              <input type="text" id="pm-stamp" class="pm-input" maxlength="22" placeholder="e.g. 01 Jan 2027" />
             </div>
           </div>
 
@@ -545,7 +713,15 @@
         </div>
       </div>
 
-      <!-- Tool-Related OTHER WEB TOOLS -->
+      <!-- Mini Trust Highlights -->
+      <div class="trust-grid" aria-label="Key Highlights">
+        <div class="trust-item"><div>&#x1F512;</div><strong>100% On-Device</strong><small>Selfies stay private</small></div>
+        <div class="trust-item"><div>&#x1F5A8;&#xFE0F;</div><strong>True 300 DPI</strong><small>Studio-sharp print files</small></div>
+        <div class="trust-item"><div>&#x2702;&#xFE0F;</div><strong>Smart Cut Guides</strong><small>Clean scissor spacing</small></div>
+        <div class="trust-item"><div>&#x1F30D;</div><strong>8 Live Languages</strong><small>Includes Roman Urdu</small></div>
+      </div>
+
+      <!-- Related Web Tools -->
       <section class="rel-section">
         <div class="rel-head">
           <h2 data-pi18n="rel_tools_h2">&#x1F9F0; Related Free Web Tools</h2>
@@ -599,7 +775,7 @@
         </div>
       </section>
 
-      <!-- Tool-Related AJM APPS (Google Play) -->
+      <!-- Related Android Apps -->
       <section class="rel-section">
         <div class="rel-head">
           <h2 data-pi18n="rel_apps_h2">&#x1F4F1; Related Android Apps by Ajm Apps</h2>
@@ -650,14 +826,98 @@
           </div>
         </div>
       </section>
+
+      <!-- Complete SEO & AdSense Guide -->
+      <article class="pm-guide-wrap" aria-labelledby="pm-guide-h2">
+        <h2 id="pm-guide-h2" data-pi18n="gd_h2">&#x1F4D8; Complete Guide: How to Make Passport Size Photos on Mobile &amp; Print at 300 DPI</h2>
+        <p data-pi18n="gd_intro">
+          Skip expensive photo studio trips. With Passport Photo Print Sheet Studio, you can take a clean portrait right from your phone camera, align your head and eyes using the built-in studio guide, apply crisp lighting filters, and generate a true 300 DPI 4×6 or A4 print sheet — completely free and 100% private inside your browser.
+        </p>
+
+        <h3 data-pi18n="gd_steps_h3">Step-by-Step Instructions</h3>
+        <ol class="guide-steps">
+          <li><strong data-pi18n="gd_s1_t">Choose a Preset &amp; Take Photo</strong><span data-pi18n="gd_s1_d">Tap a quick preset button (like PK / NADRA 4×6 or US 2×2), then tap Open Camera for a fresh selfie or Choose Gallery for an existing portrait.</span></li>
+          <li><strong data-pi18n="gd_s2_t">Align Eyes &amp; Fix Lighting</strong><span data-pi18n="gd_s2_d">Use Zoom, Left/Right, and Up/Down sliders so your face sits inside the oval and eyes touch the blue line. Tap Flip Mirror if your selfie looks reversed.</span></li>
+          <li><strong data-pi18n="gd_s3_t">Select Size, Cut Lines &amp; Date</strong><span data-pi18n="gd_s3_d">Pick 35×45 mm, 2×2 inch, or 1.5×2 inch, choose 4×6 (6 or 8 photos) or A4 (20/25/30 photos), and optionally add a Name/Date strip at the bottom.</span></li>
+          <li><strong data-pi18n="gd_s4_t">Download &amp; Print at 100% Scale</strong><span data-pi18n="gd_s4_d">Tap Download Print Sheet (JPG) or Share to Print Shop via WhatsApp. Ask for 4×6 glossy photo paper (or A4 photo paper) printed at 100% Actual Size.</span></li>
+        </ol>
+
+        <h3 data-pi18n="gd_tbl_h3">Official Passport &amp; Print Sheet Reference Table</h3>
+        <div class="guide-table-wrap">
+          <table class="guide-table">
+            <thead>
+              <tr>
+                <th data-pi18n="gt_c1">Size / Sheet Preset</th>
+                <th data-pi18n="gt_c2">Dimensions</th>
+                <th data-pi18n="gt_c3">Pixels (300 DPI)</th>
+                <th data-pi18n="gt_c4">Best For</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Pakistan / NADRA / Visa</td>
+                <td>35 × 45 mm</td>
+                <td><span class="dpi-badge">413 × 531 px</span></td>
+                <td>Passport, CNIC, Jobs &amp; Schengen Visa</td>
+              </tr>
+              <tr>
+                <td>US / International Square</td>
+                <td>2 × 2 inch</td>
+                <td><span class="dpi-badge">600 × 600 px</span></td>
+                <td>US Visa, DV Lottery &amp; Global IDs</td>
+              </tr>
+              <tr>
+                <td>School / Exam Form</td>
+                <td>1.5 × 2 inch</td>
+                <td><span class="dpi-badge">450 × 600 px</span></td>
+                <td>Board Exams, Colleges &amp; Student Cards</td>
+              </tr>
+              <tr>
+                <td>Official Visa Size</td>
+                <td>33 × 48 mm</td>
+                <td><span class="dpi-badge">390 × 567 px</span></td>
+                <td>China &amp; Selected Official Applications</td>
+              </tr>
+              <tr>
+                <td>4×6 Print Sheet (6 or 8)</td>
+                <td>4 × 6 inch</td>
+                <td><span class="dpi-badge">1800 × 1200 px</span></td>
+                <td>Standard Photo Lab Glossy Print</td>
+              </tr>
+              <tr>
+                <td>A4 Bulk Sheet (20 / 25 / 30)</td>
+                <td>210 × 297 mm</td>
+                <td><span class="dpi-badge">2480 × 3508 px</span></td>
+                <td>Home Printer / Bulk Office Needs</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 data-pi18n="gd_tips_h3">Pro Tips for Studio-Grade Prints</h3>
+        <div class="tips-grid">
+          <div class="tip-card">
+            <strong data-pi18n="tip1_t">&#x1F4A1; No Harsh Shadows</strong>
+            <p data-pi18n="tip1_d">Stand 2 feet away from a plain white or light-blue wall facing a window so shadows disappear behind your ears and neck.</p>
+          </div>
+          <div class="tip-card">
+            <strong data-pi18n="tip2_t">&#x1F5A8;&#xFE0F; Tell Shop "No Crop"</strong>
+            <p data-pi18n="tip2_d">Always tell the printer: "Print at 100% / Actual Size on 4×6 glossy paper with Fit-to-Page turned OFF" so exact mm sizing stays true.</p>
+          </div>
+          <div class="tip-card">
+            <strong data-pi18n="tip3_t">&#x1FA84; Need Blue/White BG?</strong>
+            <p data-pi18n="tip3_d">Remove a messy wall first with our free AI Background Remover tool, download the clean blue/white portrait, and import it right here.</p>
+          </div>
+        </div>
+      </article>
     </section>
 
-    <section class="pm-faq" style="padding: 36px 0 60px;">
-      <div class="section-head" style="text-align: center; margin-bottom: 20px;">
+    <section class="pm-faq">
+      <div class="section-head">
         <h2 data-pi18n="faq_h2">Frequently Asked Questions</h2>
         <p data-pi18n="faq_p">Print studio-sharp passport photos right from your phone camera.</p>
       </div>
-      <div class="faq-list" style="margin: 0 auto;">
+      <div class="faq-list">
         <details class="faq">
           <summary data-pi18n="q1">Can I capture a photo directly with my phone camera?</summary>
           <p data-pi18n="a1">Yes! Tap Open Camera to launch your phone camera immediately (you can switch front/rear inside the camera app). Use Flip Mirror if your selfie looks mirrored.</p>
@@ -669,6 +929,18 @@
         <details class="faq">
           <summary data-pi18n="q3">What should I tell the photo/print shop?</summary>
           <p data-pi18n="a3">Send the downloaded JPG on WhatsApp and ask them to print on 4×6 inch glossy photo paper at 100% (no cropping) — or A4 photo paper at Actual Size for 20/25/30-photo sheets.</p>
+        </details>
+        <details class="faq">
+          <summary data-pi18n="q4">What is the standard passport photo size in Pakistan?</summary>
+          <p data-pi18n="a4">The standard size for Pakistan passports, NADRA, CNIC, and most visa applications is 35 × 45 mm (413 × 531 px at 300 DPI).</p>
+        </details>
+        <details class="faq">
+          <summary data-pi18n="q5">Will the green oval and blue eye-line appear on my downloaded sheet?</summary>
+          <p data-pi18n="a5">No! The alignment oval and eye-line appear only in your live preview to help center your face properly and are never printed on downloaded JPGs.</p>
+        </details>
+        <details class="faq">
+          <summary data-pi18n="q6">How can I make my downloaded passport photo under 20KB for online portals?</summary>
+          <p data-pi18n="a6">Download the Single Photo JPG here, then open our free 20KB / 50KB Image Compressor Studio to shrink it to exact portal KB limits.</p>
         </details>
       </div>
     </section>
@@ -683,7 +955,7 @@
         <a href="courses.html" data-i18n="nav_courses">Courses</a>
         <a href="privacy-policy.html" data-i18n="nav_privacy">Privacy Policy</a>
       </div>
-      <p data-i18n="foot_copy">&copy; 2026 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
+      <p data-i18n="foot_copy">&copy; 2027 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
     </div>
   </footer>
 
@@ -727,13 +999,32 @@
         ra_ai_d: 'Visual photo scanner, PDF chat, AI images & voice calls.',
         ra_pl_d: 'Scan plant leaves, diagnose diseases & use 8 farming tools.',
         btn_dl: 'Download', btn_det: 'Details',
+        gd_h2: '📘 Complete Guide: How to Make Passport Size Photos on Mobile & Print at 300 DPI',
+        gd_intro: 'Skip expensive photo studio trips. With Passport Photo Print Sheet Studio, you can take a clean portrait right from your phone camera, align your head and eyes using the built-in studio guide, apply crisp lighting filters, and generate a true 300 DPI 4×6 or A4 print sheet — completely free and 100% private inside your browser.',
+        gd_steps_h3: 'Step-by-Step Instructions',
+        gd_s1_t: 'Choose a Preset & Take Photo', gd_s1_d: 'Tap a quick preset button (like PK / NADRA 4×6 or US 2×2), then tap Open Camera for a fresh selfie or Choose Gallery for an existing portrait.',
+        gd_s2_t: 'Align Eyes & Fix Lighting', gd_s2_d: 'Use Zoom, Left/Right, and Up/Down sliders so your face sits inside the oval and eyes touch the blue line. Tap Flip Mirror if your selfie looks reversed.',
+        gd_s3_t: 'Select Size, Cut Lines & Date', gd_s3_d: 'Pick 35×45 mm, 2×2 inch, or 1.5×2 inch, choose 4×6 (6 or 8 photos) or A4 (20/25/30 photos), and optionally add a Name/Date strip at the bottom.',
+        gd_s4_t: 'Download & Print at 100% Scale', gd_s4_d: 'Tap Download Print Sheet (JPG) or Share to Print Shop via WhatsApp. Ask for 4×6 glossy photo paper (or A4 photo paper) printed at 100% Actual Size.',
+        gd_tbl_h3: 'Official Passport & Print Sheet Reference Table',
+        gt_c1: 'Size / Sheet Preset', gt_c2: 'Dimensions', gt_c3: 'Pixels (300 DPI)', gt_c4: 'Best For',
+        gd_tips_h3: 'Pro Tips for Studio-Grade Prints',
+        tip1_t: '💡 No Harsh Shadows', tip1_d: 'Stand 2 feet away from a plain white or light-blue wall facing a window so shadows disappear behind your ears and neck.',
+        tip2_t: '🖨️ Tell Shop "No Crop"', tip2_d: 'Always tell the printer: "Print at 100% / Actual Size on 4×6 glossy paper with Fit-to-Page turned OFF" so exact mm sizing stays true.',
+        tip3_t: '🪄 Need Blue/White BG?', tip3_d: 'Remove a messy wall first with our free AI Background Remover tool, download the clean blue/white portrait, and import it right here.',
         faq_h2: 'Frequently Asked Questions', faq_p: 'Print studio-sharp passport photos right from your phone camera.',
         q1: 'Can I capture a photo directly with my phone camera?',
         a1: 'Yes! Tap Open Camera to launch your phone camera immediately (you can switch front/rear inside the camera app). Use Flip Mirror if your selfie looks mirrored.',
         q2: 'Are my camera photos or selfies uploaded anywhere?',
         a2: 'No! Never. Every crop, filter, and 300 DPI sheet is built 100% locally inside your browser — your photos never leave your device.',
         q3: 'What should I tell the photo/print shop?',
-        a3: 'Send the downloaded JPG on WhatsApp and ask them to print on 4×6 inch glossy photo paper at 100% (no cropping) — or A4 photo paper at Actual Size for 20/25/30-photo sheets.'
+        a3: 'Send the downloaded JPG on WhatsApp and ask them to print on 4×6 inch glossy photo paper at 100% (no cropping) — or A4 photo paper at Actual Size for 20/25/30-photo sheets.',
+        q4: 'What is the standard passport photo size in Pakistan?',
+        a4: 'The standard size for Pakistan passports, NADRA, CNIC, and most visa applications is 35 × 45 mm (413 × 531 px at 300 DPI).',
+        q5: 'Will the green oval and blue eye-line appear on my downloaded sheet?',
+        a5: 'No! The alignment oval and eye-line appear only in your live preview to help center your face properly and are never printed on downloaded JPGs.',
+        q6: 'How can I make my downloaded passport photo under 20KB for online portals?',
+        a6: 'Download the Single Photo JPG here, then open our free 20KB / 50KB Image Compressor Studio to shrink it to exact portal KB limits.'
       },
       'ur-Latn': {
         pill: '📸 Direct Camera + Gallery • 300 DPI • 100% Private',
@@ -772,13 +1063,32 @@
         ra_ai_d: 'Photo scanner, PDF chat, AI images aur live voice calling ek app mein.',
         ra_pl_d: 'Paudon ke patte scan karein, bimari pakrein aur 8 farming tools use karein.',
         btn_dl: 'Download', btn_det: 'Details',
+        gd_h2: '📘 Mukammal Guide: Mobile Se Passport Size Photo Print Sheet Kaise Banayein',
+        gd_intro: 'Ab mehenge photo studio jane ki zaroorat nahi! Passport Photo Print Sheet Studio se aap seedha mobile camera se saaf photo le kar, studio eye-line se frame set kar ke, asli 300 DPI 4×6 ya A4 sheet ghar baithe free bana sakte hain — bina kisi server upload ke.',
+        gd_steps_h3: 'Step-by-Step Tareeqa',
+        gd_s1_t: 'Preset Chunein Aur Photo Lein', gd_s1_d: 'Upar se quick preset (jaise PK / NADRA 4×6 ya US 2×2) dabayein, phir Open Camera ya Gallery se portrait select karein.',
+        gd_s2_t: 'Aankhein Align Aur Light Set Karein', gd_s2_d: 'Zoom aur Left/Right/Up/Down se chehra oval ke andar aur aankhein blue line par rakhein. Ulti selfie seedhi karne ke liye Flip Mirror dabayein.',
+        gd_s3_t: 'Size, Cut Lines Aur Date Lagayein', gd_s3_d: '35×45 mm ya 2×2 inch aur 4×6 (6/8 photos) ya A4 (20/25/30 photos) chunein. Chahein to neeche Naam/Date strip bhi add karein.',
+        gd_s4_t: 'Download Aur 100% Scale Print', gd_s4_d: 'JPG download karein ya WhatsApp par Print Shop ko bhej kar 4×6 glossy paper (ya A4) par 100% Actual Size print karwayein.',
+        gd_tbl_h3: 'Official Passport & Sheet Size Reference',
+        gt_c1: 'Size / Sheet', gt_c2: 'Dimensions', gt_c3: 'Pixels (300 DPI)', gt_c4: 'Kis Kaam Ke Liye',
+        gd_tips_h3: 'Studio Jaisi Print Quality Ke Tips',
+        tip1_t: '💡 Sayon Se Bachein', tip1_d: 'Saaf white ya light-blue diwar se 2 foot door khidki ki taraf munh kar ke khade hon taake kaan aur gardan par saya na pare.',
+        tip2_t: '🖨️ Shop Ko "No Crop" Bolein', tip2_d: 'Print shop wale ko hamesha kahein: "4×6 glossy paper par 100% Actual Size (Fit-to-Page OFF) print karein."',
+        tip3_t: '🪄 Blue/White BG Chahiye?', tip3_d: 'Pehle hamare free AI Background Remover tool se peeche ki diwar hata kar plain blue/white photo yahan import karein.',
         faq_h2: 'Aam Sawalat (FAQs)', faq_p: 'Apne phone camera se seedha studio-sharp passport photos print karein.',
         q1: 'Kya direct phone camera se photo khinch kar add kar sakte hain?',
         a1: 'Haan! Open Camera par tap karte hi camera khul jayega. Agar selfie ulti lage to Flip Mirror daba kar seedha kar lein.',
         q2: 'Kya meri camera photos ya selfies kahin upload hoti hain?',
         a2: 'Bilkul nahi! Har crop, filter aur 300 DPI sheet 100% aapke phone browser ke andar banti hai.',
         q3: 'Print shop wale ko kya kehna hai?',
-        a3: 'Download JPG WhatsApp par bhej kar kahein: 4×6 glossy photo paper par 100% (no cropping) print karein — ya A4 sheet ko Actual Size par!'
+        a3: 'Download JPG WhatsApp par bhej kar kahein: 4×6 glossy photo paper par 100% (no cropping) print karein — ya A4 sheet ko Actual Size par!',
+        q4: 'Pakistan mein standard passport photo size kya hai?',
+        a4: 'Pakistan passport, NADRA, CNIC aur aksar visa ke liye standard size 35 × 45 mm (413 × 531 px at 300 DPI) hota hai.',
+        q5: 'Kya green oval aur blue eye-line print par bhi aayegi?',
+        a5: 'Bilkul nahi! Ye lines sirf preview mein aapki madad ke liye hain, download JPG par bilkul nahi aatin.',
+        q6: 'Online job portal ke liye is photo ko 20KB se kam kaise karein?',
+        a6: 'Yahan se Single Photo JPG download karein aur phir hamare free 20KB / 50KB Image Compressor tool mein exact KB bana lein.'
       },
       ar: {
         pill: '📸 كاميرا مباشرة + المعرض • 300 DPI • خاص 100%',
@@ -1057,7 +1367,8 @@
       curLang = PAGE_I18N[code] ? code : 'en';
       document.querySelectorAll('[data-pi18n]').forEach((el) => {
         const k = el.getAttribute('data-pi18n');
-        if (PAGE_I18N[curLang][k]) el.textContent = PAGE_I18N[curLang][k];
+        const val = (PAGE_I18N[curLang] && PAGE_I18N[curLang][k]) || PAGE_I18N.en[k];
+        if (val) el.textContent = val;
       });
     }
 
@@ -1091,10 +1402,16 @@
       bw:      { bright: 108, contrast: 116, sat: 0 }
     };
 
+    const QUICK_PASSPORT_PRESETS = {
+      pk8:  { size: 'pk', sheet: '4x6-8', bg: '#e6f2fc' },
+      pk6:  { size: 'pk', sheet: '4x6-6', bg: '#ffffff' },
+      us6:  { size: 'us', sheet: '4x6-6', bg: '#ffffff' },
+      a430: { size: 'pk', sheet: 'a4-30', bg: '#e6f2fc' },
+      cn8:  { size: 'cn', sheet: '4x6-8', bg: '#ffffff' }
+    };
+
     const inpCamera = document.getElementById('inp-camera');
     const inpGallery = document.getElementById('inp-gallery');
-    const btnCamera = document.getElementById('btn-camera');
-    const btnGallery = document.getElementById('btn-gallery');
     const srcNote = document.getElementById('src-note');
 
     const btnRotL = document.getElementById('btn-rot-l');
@@ -1244,10 +1561,23 @@
       img.src = userUrl;
     }
 
-    btnCamera.addEventListener('click', () => inpCamera.click());
-    btnGallery.addEventListener('click', () => inpGallery.click());
     inpCamera.addEventListener('change', () => { if (inpCamera.files && inpCamera.files[0]) handleImageFile(inpCamera.files[0]); inpCamera.value = ''; });
     inpGallery.addEventListener('change', () => { if (inpGallery.files && inpGallery.files[0]) handleImageFile(inpGallery.files[0]); inpGallery.value = ''; });
+
+    // One-Click Quick Passport Presets
+    document.querySelectorAll('[data-qp]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const cfg = QUICK_PASSPORT_PRESETS[btn.dataset.qp];
+        if (!cfg) return;
+        document.querySelectorAll('[data-qp]').forEach((b) => b.classList.remove('active-preset'));
+        btn.classList.add('active-preset');
+        sizeSel.value = cfg.size;
+        sheetSel.value = cfg.sheet;
+        bgFill = cfg.bg;
+        document.querySelectorAll('#bg-swatches .bg-dot').forEach((d) => d.classList.toggle('active', d.dataset.bg === cfg.bg));
+        renderAll();
+      });
+    });
 
     btnRotL.addEventListener('click', () => { rotDeg = (rotDeg + 270) % 360; renderAll(); });
     btnRotR.addEventListener('click', () => { rotDeg = (rotDeg + 90) % 360; renderAll(); });
