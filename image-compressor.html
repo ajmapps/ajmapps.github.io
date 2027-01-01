@@ -5,9 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Smart Image Compressor — 20KB, 50KB, 100KB JPG/WebP + Batch &amp; Camera | Ajm Apps</title>
   <meta name="description" content="Compress single or multiple photos to exact 20KB, 30KB, 50KB, or 100KB JPG/WebP free online. Direct camera scan, rotate, B&amp;W CNIC/document boost, Before/After preview &amp; 8 live languages incl. Roman Urdu." />
-  <meta name="keywords" content="compress image to 20kb online, reduce photo size 50kb fpsc ppsc nts, mdcat photo compressor, batch image compressor free, cnic photo size reducer bw scan, ajm apps" />
+  <meta name="keywords" content="compress image to 20kb online, reduce photo size 50kb fpsc ppsc spsc nts, mdcat photo compressor, batch image compressor free, cnic photo size reducer bw scan, passport photo 413x531, ajm apps" />
   <meta name="author" content="Ajm Apps &amp; Tech With Waqar" />
+  <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://ajmapps.github.io/image-compressor.html" />
+
+  <!-- Open Graph / WhatsApp / Facebook Share Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Smart Image Compressor — 20KB, 50KB, 100KB Free Online | Ajm Apps" />
+  <meta property="og:description" content="100% private photo compressor for FPSC, PPSC, SPSC, NTS, MDCAT &amp; CNIC. Camera scan, batch compress, B&amp;W boost &amp; zero upload!" />
+  <meta property="og:url" content="https://ajmapps.github.io/image-compressor.html" />
+  <meta property="og:image" content="https://ajmapps.github.io/icons/logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Smart Image Compressor — 20KB, 50KB, 100KB | Ajm Apps" />
+  <meta name="twitter:description" content="Resize &amp; compress photos privately in your browser. Zero upload, Camera + Batch, 8 languages." />
 
   <link rel="icon" type="image/png" href="icons/logo.png" />
   <link rel="apple-touch-icon" href="icons/logo.png" />
@@ -22,220 +33,567 @@
 
   <style>
     :root {
-      --ic-card: #0c1d15; --ic-soft: #132a20; --ic-border: rgba(255,255,255,0.14);
-      --ic-heading: #f8fafc; --ic-text: #dce8e2; --ic-muted: #a6bfb3;
-      --ic-input-bg: #08130e; --ic-input-text: #f8fafc;
-      --ic-chip-bg: #162e23; --ic-chip-text: #e2f1ea;
-      --ic-accent: #2ecc71; --ic-accent-text: #04140b;
-      --ic-badge-bg: rgba(46,204,113,0.18); --ic-badge-text: #86efac;
-      --ic-drop-bg: rgba(46,204,113,0.06); --ic-drop-border: rgba(46,204,113,0.45);
-      --ic-info-bg: rgba(56,189,248,0.14); --ic-info-text: #7dd3fc;
-      --ic-warn-bg: rgba(244,180,0,0.16); --ic-warn-text: #fde047;
-      --ic-orb: rgba(46,204,113,0.18); --ic-shadow: 0 18px 44px rgba(0,0,0,0.34);
-    }
-    @media (prefers-color-scheme: light) {
-      :root:not([data-theme="dark"]) {
-        --ic-card: #ffffff; --ic-soft: #f1f5f9; --ic-border: #cbd5e1;
-        --ic-heading: #0f172a; --ic-text: #1e293b; --ic-muted: #475569;
-        --ic-input-bg: #f8fafc; --ic-input-text: #0f172a;
-        --ic-chip-bg: #f1f5f9; --ic-chip-text: #0f172a;
-        --ic-accent: #15803d; --ic-accent-text: #ffffff;
-        --ic-badge-bg: #dcfce7; --ic-badge-text: #166534;
-        --ic-drop-bg: #f0fdf4; --ic-drop-border: #4ade80;
-        --ic-info-bg: #e0f2fe; --ic-info-text: #075985;
-        --ic-warn-bg: #fef3c7; --ic-warn-text: #92400e;
-        --ic-orb: rgba(22,163,74,0.11); --ic-shadow: 0 12px 32px rgba(15,23,42,0.08);
-      }
-    }
-    :root[data-theme="light"] {
-      --ic-card: #ffffff; --ic-soft: #f1f5f9; --ic-border: #cbd5e1;
-      --ic-heading: #0f172a; --ic-text: #1e293b; --ic-muted: #475569;
-      --ic-input-bg: #f8fafc; --ic-input-text: #0f172a;
-      --ic-chip-bg: #f1f5f9; --ic-chip-text: #0f172a;
-      --ic-accent: #15803d; --ic-accent-text: #ffffff;
-      --ic-badge-bg: #dcfce7; --ic-badge-text: #166534;
-      --ic-drop-bg: #f0fdf4; --ic-drop-border: #4ade80;
-      --ic-info-bg: #e0f2fe; --ic-info-text: #075985;
-      --ic-warn-bg: #fef3c7; --ic-warn-text: #92400e;
-      --ic-orb: rgba(22,163,74,0.11); --ic-shadow: 0 12px 32px rgba(15,23,42,0.08);
+      --ic-bg: #040b08;
+      --ic-card: rgba(11, 27, 20, 0.84);
+      --ic-card-solid: #0b1b14;
+      --ic-soft: rgba(19, 44, 33, 0.82);
+      --ic-border: rgba(134, 239, 172, 0.14);
+      --ic-border-strong: rgba(52, 211, 153, 0.34);
+      --ic-heading: #f8fafc;
+      --ic-text: #dcebe3;
+      --ic-muted: #9eb9ac;
+      --ic-input-bg: #06110c;
+      --ic-input-text: #f8fafc;
+      --ic-chip-bg: rgba(22, 48, 36, 0.9);
+      --ic-chip-text: #e2f5eb;
+      --ic-accent: #22c55e;
+      --ic-accent-2: #06b6d4;
+      --ic-accent-text: #03150b;
+      --ic-badge-bg: rgba(34, 197, 94, 0.14);
+      --ic-badge-text: #86efac;
+      --ic-drop-bg: linear-gradient(145deg, rgba(34, 197, 94, 0.08), rgba(6, 182, 212, 0.05));
+      --ic-drop-border: rgba(52, 211, 153, 0.44);
+      --ic-info-bg: rgba(14, 165, 233, 0.15);
+      --ic-info-text: #7dd3fc;
+      --ic-warn-bg: rgba(250, 204, 21, 0.14);
+      --ic-warn-text: #fde047;
+      --ic-orb-1: rgba(34, 197, 94, 0.22);
+      --ic-orb-2: rgba(14, 165, 233, 0.16);
+      --ic-grid: rgba(134, 239, 172, 0.06);
+      --ic-shadow: 0 24px 60px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+      --ic-shadow-sm: 0 10px 28px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+      --ic-ring: 0 0 0 3px rgba(34, 197, 94, 0.28);
     }
 
-    /* Native accessible offscreen file input (NEVER use display:none on Android Chrome!) */
+    @media (prefers-color-scheme: light) {
+      :root:not([data-theme="dark"]) {
+        --ic-bg: #f4f9f6;
+        --ic-card: rgba(255, 255, 255, 0.92);
+        --ic-card-solid: #ffffff;
+        --ic-soft: #f1f7f4;
+        --ic-border: rgba(15, 23, 42, 0.10);
+        --ic-border-strong: rgba(21, 128, 61, 0.34);
+        --ic-heading: #0b1720;
+        --ic-text: #1e293b;
+        --ic-muted: #4b6172;
+        --ic-input-bg: #f8fbfa;
+        --ic-input-text: #0f172a;
+        --ic-chip-bg: #eef5f1;
+        --ic-chip-text: #0f172a;
+        --ic-accent: #16a34a;
+        --ic-accent-2: #0284c7;
+        --ic-accent-text: #ffffff;
+        --ic-badge-bg: #dcfce7;
+        --ic-badge-text: #166534;
+        --ic-drop-bg: linear-gradient(145deg, #f0fdf4, #eff6ff);
+        --ic-drop-border: #22c55e;
+        --ic-info-bg: #e0f2fe;
+        --ic-info-text: #075985;
+        --ic-warn-bg: #fef3c7;
+        --ic-warn-text: #92400e;
+        --ic-orb-1: rgba(22, 163, 74, 0.14);
+        --ic-orb-2: rgba(2, 132, 199, 0.11);
+        --ic-grid: rgba(15, 23, 42, 0.045);
+        --ic-shadow: 0 20px 50px rgba(15, 23, 42, 0.09), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+        --ic-shadow-sm: 0 8px 22px rgba(15, 23, 42, 0.06);
+        --ic-ring: 0 0 0 3px rgba(22, 163, 74, 0.22);
+      }
+    }
+
+    :root[data-theme="light"] {
+      --ic-bg: #f4f9f6;
+      --ic-card: rgba(255, 255, 255, 0.92);
+      --ic-card-solid: #ffffff;
+      --ic-soft: #f1f7f4;
+      --ic-border: rgba(15, 23, 42, 0.10);
+      --ic-border-strong: rgba(21, 128, 61, 0.34);
+      --ic-heading: #0b1720;
+      --ic-text: #1e293b;
+      --ic-muted: #4b6172;
+      --ic-input-bg: #f8fbfa;
+      --ic-input-text: #0f172a;
+      --ic-chip-bg: #eef5f1;
+      --ic-chip-text: #0f172a;
+      --ic-accent: #16a34a;
+      --ic-accent-2: #0284c7;
+      --ic-accent-text: #ffffff;
+      --ic-badge-bg: #dcfce7;
+      --ic-badge-text: #166534;
+      --ic-drop-bg: linear-gradient(145deg, #f0fdf4, #eff6ff);
+      --ic-drop-border: #22c55e;
+      --ic-info-bg: #e0f2fe;
+      --ic-info-text: #075985;
+      --ic-warn-bg: #fef3c7;
+      --ic-warn-text: #92400e;
+      --ic-orb-1: rgba(22, 163, 74, 0.14);
+      --ic-orb-2: rgba(2, 132, 199, 0.11);
+      --ic-grid: rgba(15, 23, 42, 0.045);
+      --ic-shadow: 0 20px 50px rgba(15, 23, 42, 0.09), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+      --ic-shadow-sm: 0 8px 22px rgba(15, 23, 42, 0.06);
+      --ic-ring: 0 0 0 3px rgba(22, 163, 74, 0.22);
+    }
+
+    /* Native accessible offscreen file input (safe for Android Chrome) */
     .sr-file {
       position: fixed; left: -9999px; top: -9999px;
       width: 1px; height: 1px; opacity: 0; pointer-events: none;
     }
 
-    .brand-mark { overflow: hidden; padding: 0; }
+    body { position: relative; }
+    .brand-mark { overflow: hidden; padding: 0; border-radius: 12px; }
     .brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
 
-    header { position: sticky; top: 0; z-index: 100; }
+    header {
+      position: sticky; top: 0; z-index: 100;
+      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+    }
     header::after {
-      content: ""; display: block; height: 2.5px; width: 100%;
-      background: linear-gradient(90deg, transparent, #2ecc71, #facc15, #38bdf8, #2ecc71, transparent);
-      background-size: 220% 100%; animation: laserSlide 3.8s linear infinite;
+      content: ""; display: block; height: 2px; width: 100%;
+      background: linear-gradient(90deg, transparent, #22c55e, #38bdf8, #facc15, #22c55e, transparent);
+      background-size: 240% 100%; animation: laserSlide 4.5s linear infinite;
     }
     @keyframes laserSlide { 0% { background-position: -120% 0; } 100% { background-position: 120% 0; } }
 
-    .ic-hero { position: relative; overflow: hidden; padding: 34px 0 24px; text-align: center; }
-    .ic-hero::before {
-      content: ""; position: absolute; top: -80px; left: 50%; transform: translateX(-50%);
-      width: 460px; height: 260px; background: radial-gradient(circle, var(--ic-orb), transparent 70%);
-      pointer-events: none; z-index: 0;
+    .nav-back {
+      padding: 7px 15px !important; font-size: 0.82rem !important; font-weight: 700 !important;
+      background: var(--ic-soft) !important; border: 1px solid var(--ic-border) !important;
+      color: var(--ic-heading) !important; border-radius: 999px !important;
+      transition: transform 0.2s ease, border-color 0.2s ease;
     }
+    .nav-back:hover { transform: translateY(-1px); border-color: var(--ic-border-strong) !important; }
+
+    /* Hero 2027 Aurora + Grid */
+    .ic-hero {
+      position: relative; overflow: hidden; padding: 40px 0 28px; text-align: center;
+    }
+    .ic-hero::before {
+      content: ""; position: absolute; inset: -40px -20px auto; height: 420px; pointer-events: none; z-index: 0;
+      background:
+        radial-gradient(ellipse 360px 210px at 32% 15%, var(--ic-orb-1), transparent 72%),
+        radial-gradient(ellipse 340px 200px at 68% 12%, var(--ic-orb-2), transparent 72%);
+      animation: orbFloat 10s ease-in-out infinite alternate;
+    }
+    .ic-hero::after {
+      content: ""; position: absolute; inset: 0; height: 340px; pointer-events: none; z-index: 0;
+      background-image:
+        linear-gradient(to right, var(--ic-grid) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--ic-grid) 1px, transparent 1px);
+      background-size: 36px 36px;
+      -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 0%, #000 35%, transparent 100%);
+      mask-image: radial-gradient(ellipse 80% 70% at 50% 0%, #000 35%, transparent 100%);
+    }
+    @keyframes orbFloat { 0% { transform: translateY(0) scale(1); } 100% { transform: translateY(10px) scale(1.04); } }
     .ic-hero > * { position: relative; z-index: 1; }
-    .grad-text { background-size: 240% auto !important; animation: shimmerTxt 4.2s ease-in-out infinite; }
+
+    .ic-pill {
+      display: inline-flex; align-items: center; gap: 7px; padding: 6px 15px; border-radius: 999px;
+      background: var(--ic-badge-bg); color: var(--ic-badge-text); border: 1px solid var(--ic-border-strong);
+      font-size: 0.78rem; font-weight: 800; letter-spacing: 0.01em;
+      backdrop-filter: blur(10px);
+    }
+    .ic-pill::before {
+      content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--ic-accent);
+      box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.22); animation: pulseDot 2s ease-in-out infinite;
+    }
+    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+
+    .ic-hero h1 {
+      font-size: clamp(1.85rem, 4.6vw, 2.85rem); margin: 14px 0 12px;
+      line-height: 1.16; letter-spacing: -0.025em; font-weight: 900; color: var(--ic-heading);
+    }
+    .grad-text {
+      background: linear-gradient(120deg, #22c55e, #38bdf8, #4ade80, #06b6d4);
+      background-size: 240% auto !important;
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      animation: shimmerTxt 4.8s ease-in-out infinite;
+    }
     @keyframes shimmerTxt { 0%, 100% { background-position: 0% center; } 50% { background-position: 100% center; } }
 
-    .ic-hero h1 { font-size: clamp(1.7rem, 4.2vw, 2.55rem); margin: 10px 0 10px; line-height: 1.2; color: var(--ic-heading); }
-    .ic-hero > p { color: var(--ic-muted); max-width: 680px; margin: 0 auto 14px; font-size: 0.96rem; }
-    .ic-pill {
-      display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 999px;
-      background: var(--ic-badge-bg); color: var(--ic-badge-text); border: 1px solid var(--ic-border);
-      font-size: 0.8rem; font-weight: 700;
-    }
-    .portal-strip { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-bottom: 22px; }
-    .portal-tag {
-      padding: 4px 10px; border-radius: 999px; background: var(--ic-soft);
-      border: 1px solid var(--ic-border); color: var(--ic-muted); font-size: 0.75rem; font-weight: 700;
+    .ic-hero > p {
+      color: var(--ic-muted); max-width: 680px; margin: 0 auto 18px;
+      font-size: clamp(0.92rem, 2vw, 1.02rem); line-height: 1.65;
     }
 
-    .ic-box {
-      max-width: 900px; margin: 0 auto; background: var(--ic-card);
-      border: 1px solid var(--ic-border); border-radius: 24px;
-      padding: 24px 20px; box-shadow: var(--ic-shadow); text-align: start;
+    /* Interactive One-Click Portal Presets */
+    .portal-strip {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 7px;
+      max-width: 780px; margin: 0 auto 24px;
     }
-    .step-title { display: flex; align-items: center; gap: 8px; font-size: 0.94rem; font-weight: 800; color: var(--ic-heading); margin: 18px 0 9px; }
+    .portal-tag {
+      padding: 6px 13px; border-radius: 999px; background: var(--ic-card);
+      border: 1px solid var(--ic-border); color: var(--ic-text);
+      font-size: 0.76rem; font-weight: 700; cursor: pointer;
+      backdrop-filter: blur(8px);
+      transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease, color 0.18s ease;
+    }
+    .portal-tag:hover { transform: translateY(-2px); border-color: var(--ic-border-strong); color: var(--ic-accent); }
+    .portal-tag.active-preset {
+      background: var(--ic-accent); color: var(--ic-accent-text); border-color: var(--ic-accent);
+      box-shadow: 0 6px 18px rgba(34, 197, 94, 0.28);
+    }
+
+    /* Main Glassmorphic Tool Box */
+    .ic-box {
+      max-width: 920px; margin: 0 auto; background: var(--ic-card);
+      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--ic-border); border-radius: 26px;
+      padding: 26px 24px; box-shadow: var(--ic-shadow); text-align: start;
+      position: relative; overflow: hidden;
+    }
+    .ic-box::before {
+      content: ""; position: absolute; top: 0; left: 10%; right: 10%; height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(52, 211, 153, 0.6), rgba(56, 189, 248, 0.5), transparent);
+    }
+
+    .step-title {
+      display: flex; align-items: center; gap: 10px;
+      font-size: 0.96rem; font-weight: 800; color: var(--ic-heading);
+      margin: 22px 0 11px; letter-spacing: -0.01em;
+    }
     .step-title:first-child { margin-top: 0; }
     .step-num {
-      width: 25px; height: 25px; border-radius: 50%; background: var(--ic-accent); color: var(--ic-accent-text);
-      display: grid; place-items: center; font-size: 0.79rem; font-weight: 900; flex-shrink: 0;
+      width: 27px; height: 27px; border-radius: 9px;
+      background: linear-gradient(135deg, #22c55e, #0ea5e9); color: #03150b;
+      display: grid; place-items: center; font-size: 0.8rem; font-weight: 900; flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(34, 197, 94, 0.25);
     }
 
     .source-box {
       border: 2px dashed var(--ic-drop-border); background: var(--ic-drop-bg);
-      border-radius: 18px; padding: 16px; text-align: center;
+      border-radius: 20px; padding: 18px; text-align: center;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
-    .source-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .source-box.dragover {
+      border-color: var(--ic-accent); transform: scale(1.01);
+      box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.22);
+    }
+    .source-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
     .src-btn {
-      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px;
-      padding: 14px 10px; border-radius: 14px; border: none;
-      font-size: 0.88rem; font-weight: 800; cursor: pointer; user-select: none;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+      padding: 18px 12px; border-radius: 16px; border: 1px solid rgba(255, 255, 255, 0.14);
+      font-size: 0.9rem; font-weight: 800; cursor: pointer; user-select: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
     }
-    .src-btn .ico { font-size: 1.5rem; line-height: 1; }
-    .src-cam { background: linear-gradient(135deg, #0ea5e9, #2563eb); color: #ffffff; box-shadow: 0 8px 20px rgba(37,99,235,0.25); }
-    .src-gal { background: linear-gradient(135deg, #22c55e, #0d9488); color: #04140b; box-shadow: 0 8px 20px rgba(34,197,94,0.22); }
-    .src-note { font-size: 0.78rem; color: var(--ic-muted); margin-top: 10px; }
+    .src-btn:hover { transform: translateY(-2px); filter: brightness(1.06); }
+    .src-btn:active { transform: translateY(0) scale(0.985); }
+    .src-btn .ico { font-size: 1.65rem; line-height: 1; }
+    .src-cam { background: linear-gradient(135deg, #0ea5e9, #2563eb); color: #ffffff; box-shadow: 0 10px 24px rgba(37, 99, 235, 0.28); }
+    .src-gal { background: linear-gradient(135deg, #22c55e, #0d9488); color: #03150b; box-shadow: 0 10px 24px rgba(34, 197, 94, 0.26); }
+    .src-note { font-size: 0.79rem; color: var(--ic-muted); margin-top: 12px; font-weight: 600; }
 
+    /* Mode Switch */
     .mode-switch {
-      display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
-      background: var(--ic-soft); padding: 5px; border-radius: 14px; border: 1px solid var(--ic-border);
+      display: grid; grid-template-columns: 1fr 1fr; gap: 6px;
+      background: var(--ic-input-bg); padding: 5px; border-radius: 14px; border: 1px solid var(--ic-border);
     }
-    .mode-tab { padding: 9px 10px; border-radius: 10px; border: none; background: transparent; color: var(--ic-muted); font-size: 0.84rem; font-weight: 800; cursor: pointer; }
-    .mode-tab.active { background: var(--ic-accent); color: var(--ic-accent-text); }
+    .mode-tab {
+      padding: 10px 12px; border-radius: 10px; border: none; background: transparent;
+      color: var(--ic-muted); font-size: 0.85rem; font-weight: 800; cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .mode-tab.active {
+      background: linear-gradient(135deg, var(--ic-accent), #10b981); color: var(--ic-accent-text);
+      box-shadow: 0 4px 14px rgba(34, 197, 94, 0.28);
+    }
 
-    .preset-row { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; align-items: center; }
+    .preset-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; align-items: center; }
     .p-chip {
-      padding: 7px 13px; border-radius: 999px; border: 1px solid var(--ic-border);
-      background: var(--ic-chip-bg); color: var(--ic-chip-text); font-size: 0.82rem; font-weight: 700; cursor: pointer;
+      padding: 8px 15px; border-radius: 999px; border: 1px solid var(--ic-border);
+      background: var(--ic-chip-bg); color: var(--ic-chip-text); font-size: 0.82rem; font-weight: 800;
+      cursor: pointer; transition: all 0.18s ease;
     }
-    .p-chip.active { background: var(--ic-accent); color: var(--ic-accent-text); border-color: var(--ic-accent); }
+    .p-chip:hover { border-color: var(--ic-border-strong); transform: translateY(-1px); }
+    .p-chip.active {
+      background: var(--ic-accent); color: var(--ic-accent-text); border-color: var(--ic-accent);
+      box-shadow: 0 6px 16px rgba(34, 197, 94, 0.26);
+    }
 
-    .ic-row-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 10px; }
-    .ic-label { display: flex; justify-content: space-between; align-items: center; font-size: 0.81rem; font-weight: 700; color: var(--ic-heading); margin-bottom: 5px; }
-    .ic-label span { color: var(--ic-muted); font-size: 0.76rem; }
-    .ic-input, .ic-select {
-      width: 100%; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--ic-border);
-      background: var(--ic-input-bg); color: var(--ic-input-text); font-size: 0.9rem; outline: none;
+    .ic-row-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 12px; }
+    .ic-label {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 0.82rem; font-weight: 700; color: var(--ic-heading); margin-bottom: 6px;
     }
-    .ic-range { width: 100%; accent-color: var(--ic-accent); cursor: pointer; }
+    .ic-label span { color: var(--ic-accent); font-size: 0.82rem; font-weight: 800; }
+    .ic-input, .ic-select {
+      width: 100%; padding: 11px 13px; border-radius: 12px; border: 1px solid var(--ic-border);
+      background: var(--ic-input-bg); color: var(--ic-input-text); font-size: 0.91rem; outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .ic-input:focus, .ic-select:focus { border-color: var(--ic-accent); box-shadow: var(--ic-ring); }
+    .ic-range { width: 100%; accent-color: var(--ic-accent); cursor: pointer; height: 6px; }
+
+    .rot-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; margin-top: 12px; }
+    .ic-btn-sec {
+      padding: 10px 13px; border-radius: 12px; border: 1px solid var(--ic-border);
+      background: var(--ic-soft); color: var(--ic-heading); font-size: 0.83rem; font-weight: 700;
+      cursor: pointer; text-decoration: none; text-align: center;
+      display: inline-flex; justify-content: center; align-items: center; gap: 6px;
+      transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+    }
+    .ic-btn-sec:hover { transform: translateY(-1px); border-color: var(--ic-border-strong); }
 
     .toggles-box {
-      display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px;
-      margin-top: 12px; padding: 12px; border-radius: 14px; background: var(--ic-soft); border: 1px solid var(--ic-border);
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 9px;
+      margin-top: 12px; padding: 13px; border-radius: 16px;
+      background: var(--ic-input-bg); border: 1px solid var(--ic-border);
     }
-    .ic-check { display: flex; align-items: center; gap: 7px; font-size: 0.8rem; font-weight: 600; color: var(--ic-text); cursor: pointer; }
-    .ic-check input { accent-color: #22c55e; width: 15px; height: 15px; }
+    .ic-check {
+      display: flex; align-items: center; gap: 9px; padding: 8px 10px; border-radius: 10px;
+      background: var(--ic-soft); border: 1px solid transparent;
+      font-size: 0.81rem; font-weight: 700; color: var(--ic-text); cursor: pointer;
+      transition: border-color 0.18s ease;
+    }
+    .ic-check:hover { border-color: var(--ic-border-strong); }
+    .ic-check input { accent-color: #22c55e; width: 16px; height: 16px; flex-shrink: 0; }
 
-    .rot-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px; }
-    .ic-btn-sec {
-      padding: 10px 12px; border-radius: 12px; border: 1px solid var(--ic-border);
-      background: var(--ic-soft); color: var(--ic-heading); font-size: 0.82rem; font-weight: 700;
-      cursor: pointer; text-decoration: none; text-align: center;
-      display: inline-flex; justify-content: center; align-items: center; gap: 5px;
-    }
     .ic-btn-main {
-      position: relative; overflow: hidden; width: 100%; margin-top: 14px; padding: 14px 20px;
-      border-radius: 14px; border: none; background: linear-gradient(135deg, #2ecc71, #16a34a);
-      color: #04140b; font-size: 0.97rem; font-weight: 800; cursor: pointer;
+      position: relative; overflow: hidden; width: 100%; margin-top: 16px; padding: 15px 22px;
+      border-radius: 15px; border: none;
+      background: linear-gradient(135deg, #22c55e 0%, #10b981 55%, #0ea5e9 100%);
+      background-size: 180% 180%; color: #03150b; font-size: 1rem; font-weight: 900;
+      cursor: pointer; letter-spacing: 0.01em;
+      box-shadow: 0 12px 28px rgba(34, 197, 94, 0.30);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background-position 0.35s ease;
     }
+    .ic-btn-main:hover:not(:disabled) { transform: translateY(-2px); background-position: 100% 50%; box-shadow: 0 16px 34px rgba(34, 197, 94, 0.38); }
     .ic-btn-main:disabled { opacity: 0.55; cursor: not-allowed; }
-    .ic-status {
-      display: none; margin-top: 14px; padding: 11px 14px; border-radius: 12px;
-      background: var(--ic-info-bg); color: var(--ic-info-text); font-size: 0.86rem; font-weight: 700;
+    .ic-btn-main::after {
+      content: ""; position: absolute; top: 0; left: -100%; width: 60%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+      transform: skewX(-20deg); animation: btnSweep 3.8s infinite;
     }
-    .ic-status.warn { background: var(--ic-warn-bg); color: var(--ic-warn-text); }
+    @keyframes btnSweep { 0%, 60% { left: -100%; } 100% { left: 160%; } }
 
-    .ic-results { display: none; margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--ic-border); }
+    .ic-status {
+      display: none; margin-top: 14px; padding: 12px 15px; border-radius: 13px;
+      background: var(--ic-info-bg); color: var(--ic-info-text);
+      border: 1px solid rgba(56, 189, 248, 0.25); font-size: 0.87rem; font-weight: 700;
+    }
+    .ic-status.warn { background: var(--ic-warn-bg); color: var(--ic-warn-text); border-color: rgba(250, 204, 21, 0.28); }
+
+    /* Results */
+    .ic-results { display: none; margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--ic-border); }
     .batch-bar {
       display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
-      padding: 12px 14px; border-radius: 14px; background: var(--ic-soft); border: 1px solid var(--ic-border); margin-bottom: 14px;
+      padding: 13px 16px; border-radius: 15px; background: var(--ic-soft);
+      border: 1px solid var(--ic-border-strong); margin-bottom: 14px;
     }
-    .batch-bar strong { color: var(--ic-heading); font-size: 0.92rem; }
-    .save-pill { display: inline-block; padding: 4px 10px; border-radius: 999px; background: var(--ic-badge-bg); color: var(--ic-badge-text); font-size: 0.78rem; font-weight: 800; }
-    .res-card { background: var(--ic-soft); border: 1px solid var(--ic-border); border-radius: 18px; padding: 14px; margin-bottom: 12px; }
-    .res-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
-    .res-name { font-size: 0.88rem; font-weight: 800; color: var(--ic-heading); word-break: break-all; }
-    .res-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 12px; }
-    .r-stat { background: var(--ic-card); border: 1px solid var(--ic-border); border-radius: 11px; padding: 8px; text-align: center; }
-    .r-stat small { display: block; font-size: 0.72rem; color: var(--ic-muted); }
-    .r-stat strong { font-size: 0.92rem; color: var(--ic-heading); }
+    .batch-bar strong { color: var(--ic-heading); font-size: 0.94rem; }
+    .save-pill {
+      display: inline-block; padding: 4px 11px; border-radius: 999px; margin-inline-start: 6px;
+      background: var(--ic-badge-bg); color: var(--ic-badge-text);
+      border: 1px solid var(--ic-border-strong); font-size: 0.77rem; font-weight: 800;
+    }
+    .res-card {
+      background: var(--ic-soft); border: 1px solid var(--ic-border);
+      border-radius: 20px; padding: 16px; margin-bottom: 14px; box-shadow: var(--ic-shadow-sm);
+    }
+    .res-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 12px; }
+    .res-name { font-size: 0.89rem; font-weight: 800; color: var(--ic-heading); word-break: break-all; }
+    .res-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; margin-bottom: 12px; }
+    .r-stat { background: var(--ic-input-bg); border: 1px solid var(--ic-border); border-radius: 12px; padding: 9px; text-align: center; }
+    .r-stat small { display: block; font-size: 0.72rem; color: var(--ic-muted); margin-bottom: 2px; }
+    .r-stat strong { font-size: 0.93rem; color: var(--ic-heading); }
+    .r-stat.good { border-color: var(--ic-border-strong); }
     .r-stat.good strong { color: var(--ic-accent); }
-    .cmp-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
-    .cmp-box { background: var(--ic-card); border: 1px solid var(--ic-border); border-radius: 12px; padding: 8px; text-align: center; }
-    .cmp-box span { display: block; font-size: 0.72rem; font-weight: 700; color: var(--ic-muted); margin-bottom: 6px; }
-    .cmp-box img { max-width: 100%; max-height: 200px; border-radius: 8px; display: inline-block; }
-    .res-actions { display: flex; flex-wrap: wrap; gap: 8px; }
-    .res-dl { flex: 1; min-width: 160px; padding: 10px 14px; border-radius: 11px; background: var(--ic-accent); color: var(--ic-accent-text); font-size: 0.85rem; font-weight: 800; text-decoration: none; text-align: center; }
+    .cmp-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 13px; }
+    .cmp-box { background: var(--ic-input-bg); border: 1px solid var(--ic-border); border-radius: 14px; padding: 10px; text-align: center; }
+    .cmp-box span { display: inline-block; font-size: 0.72rem; font-weight: 800; color: var(--ic-muted); background: var(--ic-soft); padding: 3px 10px; border-radius: 999px; margin-bottom: 8px; }
+    .cmp-box img { max-width: 100%; max-height: 220px; border-radius: 9px; display: inline-block; }
+    .res-actions { display: flex; flex-wrap: wrap; gap: 9px; }
+    .res-dl {
+      flex: 1; min-width: 165px; padding: 11px 16px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--ic-accent), #10b981); color: var(--ic-accent-text);
+      font-size: 0.87rem; font-weight: 800; text-decoration: none; text-align: center;
+      box-shadow: 0 6px 16px rgba(34, 197, 94, 0.24);
+      transition: transform 0.18s ease;
+    }
+    .res-dl:hover { transform: translateY(-1px); }
 
-    .rel-section { max-width: 900px; margin: 34px auto 0; text-align: start; }
-    .rel-head { margin-bottom: 14px; }
-    .rel-head h2 { font-size: clamp(1.25rem, 3vw, 1.55rem); color: var(--ic-heading); margin-bottom: 4px; }
+    /* Bento Trust Strip */
+    .trust-grid {
+      max-width: 920px; margin: 18px auto 0;
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px;
+    }
+    .trust-item {
+      background: var(--ic-card); border: 1px solid var(--ic-border); border-radius: 16px;
+      padding: 13px 12px; text-align: center; box-shadow: var(--ic-shadow-sm);
+    }
+    .trust-item strong { display: block; font-size: 0.86rem; color: var(--ic-heading); margin-top: 3px; }
+    .trust-item small { display: block; font-size: 0.74rem; color: var(--ic-muted); margin-top: 2px; }
+
+    /* Related Tools & Apps */
+    .rel-section { max-width: 920px; margin: 38px auto 0; text-align: start; }
+    .rel-head { margin-bottom: 15px; }
+    .rel-head h2 { font-size: clamp(1.25rem, 3vw, 1.58rem); color: var(--ic-heading); margin: 0 0 4px; letter-spacing: -0.015em; }
     .rel-head p { font-size: 0.9rem; color: var(--ic-muted); margin: 0; }
-    .rel-tools-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
-    .rel-tool-card { background: var(--ic-card); border: 1px solid var(--ic-border); border-radius: 18px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; box-shadow: var(--ic-shadow); }
-    .rt-top { display: flex; align-items: center; gap: 12px; }
-    .rt-ico { width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0; display: grid; place-items: center; font-size: 1.3rem; }
-    .rt-card-title { font-size: 0.98rem; font-weight: 800; color: var(--ic-heading); margin: 0 0 2px; }
-    .rt-card-desc { font-size: 0.82rem; color: var(--ic-muted); margin: 0; line-height: 1.45; }
+    .rel-tools-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 13px; }
+    .rel-tool-card, .rel-app-card {
+      background: var(--ic-card); border: 1px solid var(--ic-border); border-radius: 20px;
+      padding: 17px; display: flex; flex-direction: column; justify-content: space-between; gap: 13px;
+      box-shadow: var(--ic-shadow-sm);
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .rel-tool-card:hover, .rel-app-card:hover { transform: translateY(-3px); border-color: var(--ic-border-strong); }
+    .rt-top, .ra-top { display: flex; align-items: center; gap: 12px; }
+    .rt-ico { width: 46px; height: 46px; border-radius: 13px; flex-shrink: 0; display: grid; place-items: center; font-size: 1.35rem; color: #fff; }
+    .rt-card-title { font-size: 0.98rem; font-weight: 800; color: var(--ic-heading); margin: 0 0 3px; }
+    .rt-card-desc { font-size: 0.82rem; color: var(--ic-muted); margin: 0; line-height: 1.48; }
 
-    .rel-apps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-    .rel-app-card { background: var(--ic-card); border: 1px solid var(--ic-border); border-radius: 18px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; box-shadow: var(--ic-shadow); }
-    .ra-top { display: flex; align-items: center; gap: 11px; }
-    .ra-icon { width: 48px; height: 48px; border-radius: 13px; overflow: hidden; flex-shrink: 0; background: var(--ic-soft); display: grid; place-items: center; font-size: 1.4rem; }
+    .rel-apps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; }
+    .ra-icon { width: 50px; height: 50px; border-radius: 14px; overflow: hidden; flex-shrink: 0; background: var(--ic-soft); display: grid; place-items: center; font-size: 1.4rem; border: 1px solid var(--ic-border); }
     .ra-icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .ra-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
-    .ra-play { padding: 8px 10px; border-radius: 10px; background: var(--ic-accent); color: var(--ic-accent-text); font-size: 0.78rem; font-weight: 800; text-decoration: none; text-align: center; }
-    .ra-det { padding: 8px 10px; border-radius: 10px; border: 1px solid var(--ic-border); background: var(--ic-soft); color: var(--ic-heading); font-size: 0.78rem; font-weight: 700; text-decoration: none; text-align: center; }
+    .ra-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .ra-play {
+      padding: 9px 10px; border-radius: 11px; background: var(--ic-accent); color: var(--ic-accent-text);
+      font-size: 0.79rem; font-weight: 800; text-decoration: none; text-align: center;
+    }
+    .ra-det {
+      padding: 9px 10px; border-radius: 11px; border: 1px solid var(--ic-border);
+      background: var(--ic-soft); color: var(--ic-heading); font-size: 0.79rem; font-weight: 700;
+      text-decoration: none; text-align: center;
+    }
 
-    .ic-faq { max-width: 900px; margin: 0 auto; }
-    .ic-faq h2 { color: var(--ic-heading); }
-    .ic-faq p { color: var(--ic-muted); }
+    /* SEO & AdSense User Guide Section (2027 Bento Style) */
+    .ic-guide-wrap {
+      max-width: 920px; margin: 40px auto 0; text-align: start;
+      background: var(--ic-card); border: 1px solid var(--ic-border);
+      border-radius: 24px; padding: 28px 24px; box-shadow: var(--ic-shadow-sm);
+    }
+    .ic-guide-wrap h2 {
+      font-size: clamp(1.25rem, 3vw, 1.6rem); color: var(--ic-heading); margin: 0 0 10px; letter-spacing: -0.015em;
+    }
+    .ic-guide-wrap h3 {
+      font-size: 1.06rem; color: var(--ic-accent); margin: 24px 0 10px; font-weight: 800;
+    }
+    .ic-guide-wrap p, .ic-guide-wrap li { font-size: 0.94rem; color: var(--ic-text); line-height: 1.72; }
+    .ic-guide-wrap p { margin: 0 0 10px; }
+    .guide-steps {
+      list-style: none; padding: 0; margin: 12px 0 0; counter-reset: gs;
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 11px;
+    }
+    .guide-steps li {
+      counter-increment: gs; background: var(--ic-soft); border: 1px solid var(--ic-border);
+      border-radius: 15px; padding: 14px 15px; font-size: 0.87rem; line-height: 1.55;
+    }
+    .guide-steps li::before {
+      content: "Step " counter(gs); display: inline-block; font-size: 0.72rem; font-weight: 900;
+      text-transform: uppercase; letter-spacing: 0.04em; color: var(--ic-accent-text);
+      background: var(--ic-accent); padding: 2px 9px; border-radius: 999px; margin-bottom: 6px;
+    }
+    .guide-steps li strong { display: block; color: var(--ic-heading); margin-bottom: 3px; font-size: 0.91rem; }
 
-    @media (max-width: 820px) { .rel-apps-grid { grid-template-columns: 1fr; } }
-    @media (max-width: 640px) { .ic-row-2, .source-btns, .toggles-box, .res-stats, .cmp-pair, .rel-tools-grid { grid-template-columns: 1fr; } }
+    .guide-table-wrap { overflow-x: auto; margin-top: 10px; border-radius: 14px; border: 1px solid var(--ic-border); }
+    .guide-table { width: 100%; border-collapse: collapse; font-size: 0.87rem; }
+    .guide-table th, .guide-table td { padding: 11px 13px; text-align: start; border-bottom: 1px solid var(--ic-border); }
+    .guide-table tr:last-child td { border-bottom: none; }
+    .guide-table th { background: var(--ic-soft); color: var(--ic-heading); font-weight: 800; }
+    .guide-table td { color: var(--ic-text); }
+    .kb-badge {
+      display: inline-block; padding: 2px 9px; border-radius: 999px;
+      background: var(--ic-badge-bg); color: var(--ic-badge-text); font-weight: 800; font-size: 0.78rem;
+    }
+
+    .tips-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 11px; margin-top: 10px; }
+    .tip-card {
+      background: var(--ic-soft); border: 1px solid var(--ic-border); border-radius: 15px; padding: 14px;
+    }
+    .tip-card strong { display: block; color: var(--ic-heading); font-size: 0.9rem; margin-bottom: 4px; }
+    .tip-card p { font-size: 0.82rem; color: var(--ic-muted); margin: 0; line-height: 1.55; }
+
+    /* Styled FAQs */
+    .ic-faq { max-width: 920px; margin: 0 auto; padding: 38px 0 64px; }
+    .ic-faq .section-head { text-align: center; margin-bottom: 22px; }
+    .ic-faq h2 { color: var(--ic-heading); font-size: clamp(1.25rem, 3vw, 1.65rem); margin-bottom: 6px; }
+    .ic-faq .section-head p { color: var(--ic-muted); margin: 0; font-size: 0.92rem; }
+    .ic-faq .faq-list { display: grid; gap: 10px; max-width: 920px; margin: 0 auto; }
+    .ic-faq details.faq {
+      background: var(--ic-card); border: 1px solid var(--ic-border); border-radius: 16px;
+      padding: 15px 18px; box-shadow: var(--ic-shadow-sm); transition: border-color 0.2s ease;
+    }
+    .ic-faq details.faq[open] { border-color: var(--ic-border-strong); }
+    .ic-faq details.faq summary {
+      list-style: none; cursor: pointer; font-weight: 800; color: var(--ic-heading);
+      font-size: 0.94rem; display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    }
+    .ic-faq details.faq summary::-webkit-details-marker { display: none; }
+    .ic-faq details.faq summary::after {
+      content: "+"; width: 26px; height: 26px; border-radius: 8px; flex-shrink: 0;
+      display: grid; place-items: center; background: var(--ic-soft); color: var(--ic-accent);
+      font-size: 1.1rem; font-weight: 800; transition: transform 0.2s ease;
+    }
+    .ic-faq details.faq[open] summary::after { content: "−"; background: var(--ic-badge-bg); }
+    .ic-faq details.faq p { color: var(--ic-muted); margin: 10px 0 0; font-size: 0.89rem; line-height: 1.65; }
+
+    @media (max-width: 820px) {
+      .rel-apps-grid, .tips-grid { grid-template-columns: 1fr; }
+      .trust-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 640px) {
+      .ic-box, .ic-guide-wrap { padding: 18px 15px; border-radius: 20px; }
+      .ic-row-2, .source-btns, .toggles-box, .res-stats, .cmp-pair, .rel-tools-grid, .guide-steps { grid-template-columns: 1fr; }
+      .rot-row { grid-template-columns: repeat(3, 1fr); gap: 6px; }
+      .ic-btn-sec { font-size: 0.78rem; padding: 9px 7px; }
+    }
   </style>
 
+  <!-- Structured Data: WebApplication + Breadcrumb + FAQPage -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "Smart Image Compressor (20KB, 50KB, Batch JPG/WebP & Camera Scan)",
-    "url": "https://ajmapps.github.io/image-compressor.html",
-    "applicationCategory": "UtilityApplication",
-    "operatingSystem": "All",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-    "publisher": { "@type": "Organization", "name": "Ajm Apps", "url": "https://ajmapps.github.io/" }
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Smart Image Compressor (20KB, 50KB, Batch JPG/WebP & Camera Scan)",
+        "url": "https://ajmapps.github.io/image-compressor.html",
+        "applicationCategory": "UtilityApplication",
+        "operatingSystem": "All",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "publisher": { "@type": "Organization", "name": "Ajm Apps", "url": "https://ajmapps.github.io/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ajmapps.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "Smart Image Compressor", "item": "https://ajmapps.github.io/image-compressor.html" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Are my CNIC, passport, or degree photos uploaded to any server?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No! Never. Every scan, rotation, B&W enhancement, and compression runs 100% locally inside your browser." }
+          },
+          {
+            "@type": "Question",
+            "name": "What is B&W CNIC / Doc Scan Boost?",
+            "acceptedAnswer": { "@type": "Answer", "text": "It turns dim phone-camera scans of CNIC cards, signatures, or paper forms into sharp, clean black and white documents that compress smaller while staying crystal readable." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I compress multiple photos together?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes! Tap Pick Gallery (Batch OK) and select multiple photos at once to compress all under your exact KB target and download individually or all together." }
+          },
+          {
+            "@type": "Question",
+            "name": "Why do FPSC, PPSC, SPSC, or NTS portals reject my photo?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Most portals reject WebP or HEIC phone photos or images larger than their KB cap. Select JPG format, target 20KB to 50KB, and re-upload the newly downloaded JPG file." }
+          },
+          {
+            "@type": "Question",
+            "name": "Will compressing a photo to 20KB make my face blurry?",
+            "acceptedAnswer": { "@type": "Answer", "text": "With Auto Smart Fit enabled, dimensions scale intelligently so your face stays crisp even under 20KB. For text documents like CNIC or degrees, use 50KB-100KB with B&W Scan Boost." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this tool free and does it work offline or without login?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, Smart Image Compressor Studio is completely free with no login, watermark, or daily file limits." }
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -247,7 +605,7 @@
         <span class="brand-mark"><img src="icons/logo.png" alt="Ajm Apps Logo" onerror="this.parentNode.innerHTML='A'" /></span>
         <div>Ajm <span>Apps</span></div>
       </a>
-      <a class="btn" href="https://ajmapps.github.io/" data-i18n="back_home" style="padding: 6px 14px; font-size: 0.82rem; background: var(--ic-soft); border: 1px solid var(--ic-border); color: var(--ic-heading);">
+      <a class="btn nav-back" href="https://ajmapps.github.io/" data-i18n="back_home">
         ← Back to Home
       </a>
     </div>
@@ -259,9 +617,14 @@
       <h1><span data-pi18n="h1_a">Smart</span> <span class="grad-text" data-pi18n="h1_b">Image Compressor Studio</span></h1>
       <p data-pi18n="subtitle">Shrink camera photos or batch documents to exact 20KB, 50KB, or 100KB in JPG / WebP / PNG — with B&amp;W CNIC scan boost, rotate &amp; Before/After preview!</p>
 
-      <div class="portal-strip">
-        <span class="portal-tag">FPSC</span><span class="portal-tag">PPSC</span><span class="portal-tag">NTS</span>
-        <span class="portal-tag">MDCAT</span><span class="portal-tag">NADRA / CNIC</span><span class="portal-tag">Passport 413×531</span>
+      <!-- One-Click Interactive Portal Presets -->
+      <div class="portal-strip" aria-label="Quick Portal Presets">
+        <button type="button" class="portal-tag" data-quick="fpsc">&#x26A1; FPSC / SPSC (20KB)</button>
+        <button type="button" class="portal-tag" data-quick="ppsc">PPSC / NTS (30KB)</button>
+        <button type="button" class="portal-tag" data-quick="mdcat">MDCAT (50KB)</button>
+        <button type="button" class="portal-tag" data-quick="cnic">&#x1F4C4; NADRA / CNIC (B&amp;W)</button>
+        <button type="button" class="portal-tag" data-quick="passport">&#x1F933; Passport 413×531</button>
+        <button type="button" class="portal-tag" data-quick="web">&#x1F310; WebP Blog (100KB)</button>
       </div>
 
       <div class="ic-box">
@@ -317,10 +680,10 @@
           </div>
         </div>
 
-        <div id="panel-manual" style="display: none; margin-top: 10px;">
+        <div id="panel-manual" style="display: none; margin-top: 12px;">
           <label class="ic-label" for="r-quality"><span data-pi18n="lbl_quality">Compression Quality</span> <span id="v-quality">75%</span></label>
           <input type="range" id="r-quality" class="ic-range" min="10" max="95" step="1" value="75" />
-          <div style="margin-top: 8px;">
+          <div style="margin-top: 10px;">
             <label class="ic-label" for="opt-format-m" data-pi18n="lbl_format">Output Format:</label>
             <select id="opt-format-m" class="ic-select">
               <option value="image/jpeg" selected data-pi18n="fmt_jpg">JPG (Best for Govt Portals)</option>
@@ -373,6 +736,14 @@
         </div>
       </div>
 
+      <!-- Mini Trust Highlights -->
+      <div class="trust-grid" aria-label="Key Highlights">
+        <div class="trust-item"><div>&#x1F512;</div><strong>100% On-Device</strong><small>Zero server uploads</small></div>
+        <div class="trust-item"><div>&#x26A1;</div><strong>Exact KB Engine</strong><small>Smart binary quality fit</small></div>
+        <div class="trust-item"><div>&#x1F4DA;</div><strong>Batch + Camera</strong><small>Scan CNIC &amp; docs fast</small></div>
+        <div class="trust-item"><div>&#x1F30D;</div><strong>8 Live Languages</strong><small>Includes Roman Urdu</small></div>
+      </div>
+
       <!-- Related Tools -->
       <section class="rel-section">
         <div class="rel-head">
@@ -420,17 +791,107 @@
           </div>
         </div>
       </section>
+
+      <!-- Complete SEO & AdSense User Guide -->
+      <article class="ic-guide-wrap" aria-labelledby="guide-main-h2">
+        <h2 id="guide-main-h2" data-pi18n="gd_h2">&#x1F4D8; Complete Guide: How to Compress Photos to 20KB, 50KB, or 100KB Online</h2>
+        <p data-pi18n="gd_intro">
+          Applying for online jobs, university admissions, or government portals in Pakistan — such as FPSC, PPSC, SPSC, NTS, MDCAT, and NADRA — often fails because modern phone cameras save 3MB–8MB photos. Smart Image Compressor Studio fixes that in seconds directly inside your browser with zero server uploads and full privacy for your CNIC, passport photo, and certificates.
+        </p>
+
+        <h3 data-pi18n="gd_steps_h3">Step-by-Step Instructions</h3>
+        <ol class="guide-steps">
+          <li><strong data-pi18n="gd_s1_t">Pick a Quick Preset or Upload</strong><span data-pi18n="gd_s1_d">Tap any portal button above (like FPSC 20KB or CNIC B&amp;W) to auto-fill optimal settings, then choose Open Camera or Pick Gallery (batch multiple photos supported).</span></li>
+          <li><strong data-pi18n="gd_s2_t">Choose Exact Target KB &amp; Format</strong><span data-pi18n="gd_s2_d">Select 20KB, 30KB, 50KB, 100KB, or enter a custom KB value. Keep JPG for government and exam portals, or select WebP for faster website pages.</span></li>
+          <li><strong data-pi18n="gd_s3_t">Adjust Scan, Rotate &amp; Passport Fit</strong><span data-pi18n="gd_s3_d">Fix sideways camera photos with Rotate -90° / +90°, enable B&amp;W CNIC / Doc Scan Boost for sharper text, or pick Exact Passport 413×531 px (35×45mm).</span></li>
+          <li><strong data-pi18n="gd_s4_t">Verify Before / After &amp; Download</strong><span data-pi18n="gd_s4_d">Inspect face and text clarity in the Before / After comparison card, then tap Download (or Download All for batch jobs) to save directly to your phone.</span></li>
+        </ol>
+
+        <h3 data-pi18n="gd_tbl_h3">Common Photo &amp; Document Size Reference</h3>
+        <div class="guide-table-wrap">
+          <table class="guide-table">
+            <thead>
+              <tr>
+                <th data-pi18n="gt_c1">Portal / Document Type</th>
+                <th data-pi18n="gt_c2">Recommended Format</th>
+                <th data-pi18n="gt_c3">Typical Limit</th>
+                <th data-pi18n="gt_c4">Best Studio Setting</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>FPSC / PPSC / SPSC Profile Photo</td>
+                <td>JPG</td>
+                <td><span class="kb-badge">20 KB – 30 KB</span></td>
+                <td>Auto Smart Fit</td>
+              </tr>
+              <tr>
+                <td>NTS / MDCAT / University Admission</td>
+                <td>JPG</td>
+                <td><span class="kb-badge">30 KB – 50 KB</span></td>
+                <td>Auto Smart Fit</td>
+              </tr>
+              <tr>
+                <td>NADRA / CNIC Front &amp; Back Scan</td>
+                <td>JPG</td>
+                <td><span class="kb-badge">50 KB – 100 KB</span></td>
+                <td>B&amp;W Scan Boost ON</td>
+              </tr>
+              <tr>
+                <td>Degrees, Domicile &amp; Transcripts</td>
+                <td>JPG</td>
+                <td><span class="kb-badge">100 KB – 200 KB</span></td>
+                <td>Max 1200 px</td>
+              </tr>
+              <tr>
+                <td>Passport Size Digital Photo</td>
+                <td>JPG</td>
+                <td><span class="kb-badge">20 KB – 50 KB</span></td>
+                <td>Exact 413×531 px</td>
+              </tr>
+              <tr>
+                <td>Website, Blog &amp; E-Commerce Images</td>
+                <td>WebP</td>
+                <td><span class="kb-badge">50 KB – 150 KB</span></td>
+                <td>Max 800–1200 px</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:0.8rem; color:var(--ic-muted); margin-top:8px;" data-pi18n="gd_note">
+          * Tip: Requirements can change by advertisement. Always verify the exact KB limit and pixel dimensions listed on your official application form before submitting.
+        </p>
+
+        <h3 data-pi18n="gd_tips_h3">Pro Tips for Crisp Uploads</h3>
+        <div class="tips-grid">
+          <div class="tip-card">
+            <strong data-pi18n="tip1_t">&#x1F4A1; Bright Natural Light</strong>
+            <p data-pi18n="tip1_d">Stand facing a window with a plain light wall behind you. Good lighting keeps faces clear even at 20KB.</p>
+          </div>
+          <div class="tip-card">
+            <strong data-pi18n="tip2_t">&#x1F4C4; Flat CNIC Scans</strong>
+            <p data-pi18n="tip2_d">Keep your phone parallel above the card to avoid glare, then turn on B&amp;W Scan Boost so serial numbers stay sharp.</p>
+          </div>
+          <div class="tip-card">
+            <strong data-pi18n="tip3_t">&#x26A0;&#xFE0F; Fix "Invalid Format"</strong>
+            <p data-pi18n="tip3_d">Modern phones save HEIC/WebP images that portals reject. Always export as JPG here before re-uploading.</p>
+          </div>
+        </div>
+      </article>
     </section>
 
-    <section class="ic-faq" style="padding: 36px 0 60px;">
-      <div class="section-head" style="text-align: center; margin-bottom: 20px;">
+    <section class="ic-faq">
+      <div class="section-head">
         <h2 data-pi18n="faq_h2">Frequently Asked Questions</h2>
         <p data-pi18n="faq_p">Fast, secure compression built for mobile forms, exams, and websites.</p>
       </div>
-      <div class="faq-list" style="margin: 0 auto;">
+      <div class="faq-list">
         <details class="faq"><summary data-pi18n="q1">Are my CNIC, passport, or degree photos uploaded to any server?</summary><p data-pi18n="a1">No! Never. Every scan, rotation, B&amp;W enhancement, and compression runs 100% locally inside your browser.</p></details>
         <details class="faq"><summary data-pi18n="q2">What is B&amp;W CNIC / Doc Scan Boost?</summary><p data-pi18n="a2">It turns dim phone-camera scans of CNIC cards, signatures, or paper forms into sharp, clean black &amp; white documents that compress smaller while staying crystal readable.</p></details>
         <details class="faq"><summary data-pi18n="q3">Can I compress multiple photos together?</summary><p data-pi18n="a3">Yes! Tap Pick Gallery (Batch OK) and select multiple photos at once — compress all under your exact KB target and download individually or all together.</p></details>
+        <details class="faq"><summary data-pi18n="q4">Why do FPSC, PPSC, SPSC, or NTS portals reject my photo?</summary><p data-pi18n="a4">Most portals reject WebP or HEIC files or photos exceeding their KB cap. Select JPG format, choose 20KB to 50KB, and upload the newly downloaded JPG file.</p></details>
+        <details class="faq"><summary data-pi18n="q5">Will compressing a photo to 20KB make my face blurry?</summary><p data-pi18n="a5">With Auto Smart Fit enabled, dimensions scale intelligently so faces stay clear even under 20KB. For text documents like CNIC or degrees, use 50KB–100KB with B&amp;W Scan Boost.</p></details>
+        <details class="faq"><summary data-pi18n="q6">Is this tool free and does it work without login?</summary><p data-pi18n="a6">Yes! Smart Image Compressor Studio is completely free with no account, watermark, or daily file limits.</p></details>
       </div>
     </section>
   </main>
@@ -444,7 +905,7 @@
         <a href="courses.html" data-i18n="nav_courses">Courses</a>
         <a href="privacy-policy.html" data-i18n="nav_privacy">Privacy Policy</a>
       </div>
-      <p data-i18n="foot_copy">&copy; 2026 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
+      <p data-i18n="foot_copy">&copy; 2027 Ajm Apps &amp; Tech With Waqar. All rights reserved.</p>
     </div>
   </footer>
 
@@ -472,10 +933,27 @@
         rt_email_t:'AI Email & Application Writer', rt_email_d:'Turn simple Roman Urdu into formal job emails & leave applications.',
         open_tool:'Open Tool →', rel_apps_h2:'📱 Related Android Apps by Ajm Apps', rel_apps_p:'Get AI camera scanning, PDF solving & smart helpers on Google Play.',
         ra_hw_d:'Scan homework photos, solve PDFs & study with 3D flashcards.', ra_ai_d:'Visual photo scanner, PDF chat, AI images & voice calls.', ra_pl_d:'Scan plant leaves, diagnose diseases & use 8 farming tools.',
-        btn_dl:'Download', btn_det:'Details', faq_h2:'Frequently Asked Questions', faq_p:'Fast, secure compression built for mobile forms, exams, and websites.',
+        btn_dl:'Download', btn_det:'Details',
+        gd_h2:'📘 Complete Guide: How to Compress Photos to 20KB, 50KB, or 100KB Online',
+        gd_intro:'Applying for online jobs, university admissions, or government portals in Pakistan — such as FPSC, PPSC, SPSC, NTS, MDCAT, and NADRA — often fails because modern phone cameras save 3MB–8MB photos. Smart Image Compressor Studio fixes that in seconds directly inside your browser with zero server uploads and full privacy for your CNIC, passport photo, and certificates.',
+        gd_steps_h3:'Step-by-Step Instructions',
+        gd_s1_t:'Pick a Quick Preset or Upload', gd_s1_d:'Tap any portal button above (like FPSC 20KB or CNIC B&W) to auto-fill optimal settings, then choose Open Camera or Pick Gallery (batch multiple photos supported).',
+        gd_s2_t:'Choose Exact Target KB & Format', gd_s2_d:'Select 20KB, 30KB, 50KB, 100KB, or enter a custom KB value. Keep JPG for government and exam portals, or select WebP for faster website pages.',
+        gd_s3_t:'Adjust Scan, Rotate & Passport Fit', gd_s3_d:'Fix sideways camera photos with Rotate -90° / +90°, enable B&W CNIC / Doc Scan Boost for sharper text, or pick Exact Passport 413×531 px (35×45mm).',
+        gd_s4_t:'Verify Before / After & Download', gd_s4_d:'Inspect face and text clarity in the Before / After comparison card, then tap Download (or Download All for batch jobs) to save directly to your phone.',
+        gd_tbl_h3:'Common Photo & Document Size Reference', gt_c1:'Portal / Document Type', gt_c2:'Recommended Format', gt_c3:'Typical Limit', gt_c4:'Best Studio Setting',
+        gd_note:'* Tip: Requirements can change by advertisement. Always verify the exact KB limit and pixel dimensions listed on your official application form before submitting.',
+        gd_tips_h3:'Pro Tips for Crisp Uploads',
+        tip1_t:'💡 Bright Natural Light', tip1_d:'Stand facing a window with a plain light wall behind you. Good lighting keeps faces clear even at 20KB.',
+        tip2_t:'📄 Flat CNIC Scans', tip2_d:'Keep your phone parallel above the card to avoid glare, then turn on B&W Scan Boost so serial numbers stay sharp.',
+        tip3_t:'⚠️ Fix "Invalid Format"', tip3_d:'Modern phones save HEIC/WebP images that portals reject. Always export as JPG here before re-uploading.',
+        faq_h2:'Frequently Asked Questions', faq_p:'Fast, secure compression built for mobile forms, exams, and websites.',
         q1:'Are my CNIC, passport, or degree photos uploaded to any server?', a1:'No! Never. Every scan, rotation, B&W enhancement, and compression runs 100% locally inside your browser.',
         q2:'What is B&W CNIC / Doc Scan Boost?', a2:'It turns dim phone-camera scans of CNIC cards, signatures, or paper forms into sharp, clean black & white documents that compress smaller while staying crystal readable.',
-        q3:'Can I compress multiple photos together?', a3:'Yes! Tap Pick Gallery (Batch OK) and select multiple photos at once — compress all under your exact KB target and download individually or all together.'
+        q3:'Can I compress multiple photos together?', a3:'Yes! Tap Pick Gallery (Batch OK) and select multiple photos at once — compress all under your exact KB target and download individually or all together.',
+        q4:'Why do FPSC, PPSC, SPSC, or NTS portals reject my photo?', a4:'Most portals reject WebP or HEIC files or photos exceeding their KB cap. Select JPG format, choose 20KB to 50KB, and upload the newly downloaded JPG file.',
+        q5:'Will compressing a photo to 20KB make my face blurry?', a5:'With Auto Smart Fit enabled, dimensions scale intelligently so faces stay clear even under 20KB. For text documents like CNIC or degrees, use 50KB–100KB with B&W Scan Boost.',
+        q6:'Is this tool free and does it work without login?', a6:'Yes! Smart Image Compressor Studio is completely free with no account, watermark, or daily file limits.'
       },
       'ur-Latn': {
         pill:'🔒 100% Private • Camera + Batch • Zero Upload', h1_a:'Smart', h1_b:'Image Compressor Studio',
@@ -499,10 +977,27 @@
         rt_email_t:'AI Email & Application Writer', rt_email_d:'Aam Roman Urdu likh kar pro English job email ya chutti ki darkhwast banayein.',
         open_tool:'Tool Kholein →', rel_apps_h2:'📱 Is Tool Se Jude Ajm Apps (Play Store)', rel_apps_p:'AI camera scan, PDF solver aur smart helpers apne phone par install karein.',
         ra_hw_d:'Homework scan karein, PDFs solve karein aur 3D flashcards se parhein.', ra_ai_d:'Photo scanner, PDF chat, AI images aur live voice calling ek app mein.', ra_pl_d:'Paudon ke patte scan karein, bimari pakrein aur 8 farming tools use karein.',
-        btn_dl:'Download', btn_det:'Details', faq_h2:'Aam Sawalat (FAQs)', faq_p:'Online forms, exams aur websites ke liye tez aur mehfooz tool.',
+        btn_dl:'Download', btn_det:'Details',
+        gd_h2:'📘 Mukammal Guide: Mobile Se 20KB, 50KB Ya 100KB Photo Kaise Banayein',
+        gd_intro:'Pakistan mein FPSC, PPSC, SPSC, NTS, MDCAT ya NADRA ke online forms fill karte waqt aksar photo size bara hone ki wajah se reject ho jata hai. Smart Image Compressor Studio aapki photo aur documents ko 100% private tareeqay se browser ke andar hi exact KB mein badal deta hai — bina kisi server upload ke.',
+        gd_steps_h3:'Step-by-Step Tareeqa',
+        gd_s1_t:'Preset Chunein Ya Photo Upload Karein', gd_s1_d:'Upar diye gaye quick button (jaise FPSC 20KB ya CNIC B&W) par tap karein, phir Open Camera ya Pick Gallery se 1 ya multiple photos chunein.',
+        gd_s2_t:'Target KB Aur Format Set Karein', gd_s2_d:'20KB, 30KB, 50KB, 100KB ya custom KB dalein. Sarkari forms ke liye JPG best hai; website ke liye WebP select karein.',
+        gd_s3_t:'Rotate, Scan Boost Ya Passport Fit', gd_s3_d:'Tedhi photo ko Rotate se seedha karein, CNIC/documents ke liye B&W Scan Boost ON karein, ya Exact Passport 413×531 px chunein.',
+        gd_s4_t:'Preview Dekhein Aur Download Karein', gd_s4_d:'Before / After preview mein face aur text ki safayi check kar ke Download (ya Download All) dabayein.',
+        gd_tbl_h3:'Aam Online Forms Ke Photo Size', gt_c1:'Portal / Document', gt_c2:'Best Format', gt_c3:'Aam Size Limit', gt_c4:'Best Setting',
+        gd_note:'* Tip: Har ishtihar (advertisement) ki shart alag ho sakti hai. Submit karne se pehle official form par likha exact KB aur pixel size lazmi check karein.',
+        gd_tips_h3:'Behtar Result Ke Liye Pro Tips',
+        tip1_t:'💡 Achi Roshni Mein Photo', tip1_d:'Khidki ke samne saaf halka background rakh kar photo lein — 20KB mein bhi chehra bilkul saaf rehta hai.',
+        tip2_t:'📄 Seedha CNIC Scan', tip2_d:'Phone card ke upar bilkul seedha rakhein aur B&W Scan Boost ON karein taake numbers saaf parhe jayein.',
+        tip3_t:'⚠️ "Invalid Format" Ka Hal', tip3_d:'Naye phones HEIC/WebP save karte hain jo portals reject karte hain. Hamesha JPG select kar ke download karein.',
+        faq_h2:'Aam Sawalat (FAQs)', faq_p:'Online forms, exams aur websites ke liye tez aur mehfooz tool.',
         q1:'Kya meri CNIC, passport ya degree ki photos kisi server par upload hoti hain?', a1:'Bilkul nahi! Saara kaam 100% aapke apne phone browser ke andar hota hai — koi file bahar nahi jati.',
         q2:'B&W CNIC / Doc Scan Boost kya karta hai?', a2:'Andhere camera se li hui CNIC, dastakhat ya kagaz ki photo ko sharp safed-aur-siyah scan bana deta hai jo chhote KB mein bhi bilkul saaf parha jata hai.',
-        q3:'Kya ek sath kayi photos compress ho sakti hain?', a3:'Haan! Pick Gallery daba kar multiple photos ek sath chunein aur sab ko ek sath download karein.'
+        q3:'Kya ek sath kayi photos compress ho sakti hain?', a3:'Haan! Pick Gallery daba kar multiple photos ek sath chunein aur sab ko ek sath download karein.',
+        q4:'FPSC, PPSC, SPSC ya NTS portal meri photo reject kyun karta hai?', a4:'Aksar portal WebP/HEIC format ya badi KB size reject karte hain. JPG format aur 20KB–50KB select kar ke dobara upload karein.',
+        q5:'20KB karne se kya chehra dhundhla (blur) ho jayega?', a5:'Auto Smart Fit ki wajah se chehra 20KB mein bhi saaf rehta hai. Documents aur CNIC ke liye 50KB–100KB + B&W Boost rakhein.',
+        q6:'Kya ye tool free hai aur bina login ke chalta hai?', a6:'Haan! Bilkul free hai, na account banana parta hai, na watermark aata hai.'
       },
       ar: {
         pill:'🔒 خاص 100% • كاميرا + دفعات • بدون رفع', h1_a:'أداة', h1_b:'ضغط الصور الذكية',
@@ -618,6 +1113,7 @@
     const panelTarget = document.getElementById('panel-target');
     const panelManual = document.getElementById('panel-manual');
     const presetBtns = document.querySelectorAll('.p-chip');
+    const quickBtns = document.querySelectorAll('[data-quick]');
     const customKb = document.getElementById('custom-kb');
     const optFormat = document.getElementById('opt-format');
     const optFormatM = document.getElementById('opt-format-m');
@@ -651,13 +1147,42 @@
       curLang = PAGE_I18N[code] ? code : 'en';
       document.querySelectorAll('[data-pi18n]').forEach((el) => {
         const k = el.getAttribute('data-pi18n');
-        if (PAGE_I18N[curLang][k]) el.textContent = PAGE_I18N[curLang][k];
+        const val = (PAGE_I18N[curLang] && PAGE_I18N[curLang][k]) || PAGE_I18N.en[k];
+        if (val) el.textContent = val;
       });
       if (outputs.length && resultsSec.style.display === 'block') updateResultLabels();
     }
     new MutationObserver(() => applyPageLang(document.documentElement.lang || 'en'))
       .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
     applyPageLang(curLang);
+
+    // Interactive Quick Portal Presets
+    const QUICK_PRESETS = {
+      fpsc: { kb: '20', fmt: 'image/jpeg', resize: 'auto', bw: false },
+      ppsc: { kb: '30', fmt: 'image/jpeg', resize: 'auto', bw: false },
+      mdcat: { kb: '50', fmt: 'image/jpeg', resize: 'auto', bw: false },
+      cnic: { kb: '100', fmt: 'image/jpeg', resize: '1200', bw: true },
+      passport: { kb: '50', fmt: 'image/jpeg', resize: 'passport', bw: false },
+      web: { kb: '100', fmt: 'image/webp', resize: '1200', bw: false }
+    };
+    quickBtns.forEach((btn) => btn.addEventListener('click', () => {
+      const cfg = QUICK_PRESETS[btn.dataset.quick];
+      if (!cfg) return;
+      quickBtns.forEach((b) => b.classList.remove('active-preset'));
+      btn.classList.add('active-preset');
+      compMode = 'target';
+      modeTabs.forEach((t) => t.classList.toggle('active', t.dataset.cmode === 'target'));
+      panelTarget.style.display = 'block';
+      panelManual.style.display = 'none';
+      customKb.value = cfg.kb;
+      presetBtns.forEach((b) => b.classList.toggle('active', b.dataset.kb === cfg.kb));
+      optFormat.value = cfg.fmt;
+      optFormatM.value = cfg.fmt;
+      optResize.value = cfg.resize;
+      chkBw.checked = cfg.bw;
+      if (selectedFiles.length) runBatch();
+      else showStatus(`Preset ready: ${btn.textContent.trim()} — now tap Camera or Gallery!`);
+    }));
 
     function fmtBytes(b) { return b < 1024 ? `${b} B` : b < 1048576 ? `${(b / 1024).toFixed(1)} KB` : `${(b / 1048576).toFixed(2)} MB`; }
     function showStatus(msg, isWarn = false) { statusEl.textContent = msg; statusEl.classList.toggle('warn', isWarn); statusEl.style.display = 'block'; }
@@ -715,7 +1240,12 @@
 
     btnRotL.addEventListener('click', () => { rotDeg = (rotDeg + 270) % 360; if (selectedFiles.length) runBatch(); });
     btnRotR.addEventListener('click', () => { rotDeg = (rotDeg + 90) % 360; if (selectedFiles.length) runBatch(); });
-    btnClear.addEventListener('click', () => { revokeUrls(); selectedFiles = []; rotDeg = 0; resultsSec.style.display = 'none'; statusEl.style.display = 'none'; srcNote.textContent = T('src_note'); });
+    btnClear.addEventListener('click', () => {
+      revokeUrls(); selectedFiles = []; rotDeg = 0;
+      quickBtns.forEach((b) => b.classList.remove('active-preset'));
+      resultsSec.style.display = 'none'; statusEl.style.display = 'none';
+      srcNote.textContent = T('src_note');
+    });
 
     function loadImg(file) {
       return new Promise((resolve, reject) => {
